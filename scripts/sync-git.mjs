@@ -15,7 +15,7 @@ const files=run('git',['diff','--cached','--name-only','--diff-filter=ACMR','-z'
 const patterns=[/-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/,/\bghp_[A-Za-z0-9]{30,}\b/,/\bgithub_pat_[A-Za-z0-9_]{40,}\b/,/\bAIza[0-9A-Za-z_-]{30,}\b/,/\bsk-[A-Za-z0-9]{32,}\b/];
 for(const f of files){if(/(?:^|\/)(?:\.env(?:\.|$)|id_rsa|id_ed25519)|\.(?:sqlite|pem|key)(?:$|-)/i.test(f))throw Error('禁止提交登入／私鑰／本機資料庫：'+f);if(statSync(f).size>100*1024*1024&&!run('git',['show',':'+f],{capture:true}).startsWith('version https://git-lfs.github.com/spec/v1'))throw Error('大型檔案未使用LFS：'+f);if(/\.(?:[cm]?js|tsx?|json|md|txt|ps1|cmd|html|css|ya?ml)$/i.test(f)){const text=readFileSync(f,'utf8');if(patterns.some(p=>p.test(text)))throw Error('疑似憑證，已停止提交（不輸出內容）：'+f);}}
 const changed=spawnSync('git',['diff','--cached','--quiet'],{windowsHide:true});
-if(changed.status===1)run('git',['commit','-m',message]);else if(changed.status!==0)throw Error('無法檢查暫存區');
+if(changed.status===1)run('git',['commit','--quiet','-m',message]);else if(changed.status!==0)throw Error('無法檢查暫存區');
 run('git',['push','-u','origin','main']);
 const local=run('git',['rev-parse','HEAD'],{capture:true}),remoteHead=run('git',['ls-remote','origin','refs/heads/main'],{capture:true}).split(/\s/)[0];
 if(local!==remoteHead)throw Error('推送後遠端版本不一致，請檢查');
