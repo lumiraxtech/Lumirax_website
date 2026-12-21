@@ -1,0 +1,378 @@
+{
+  "id": "n-5bdb205121400076-1",
+  "name": "離線設備容錯：本機佇列與斷線重連策略",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#0b1120",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-5bdb205121400076-2",
+      "name": "離線設備容錯：斷線期間不丟失關鍵紀錄",
+      "type": "heading",
+      "props": {
+        "text": "離線設備容錯：斷線期間不丟失關鍵紀錄",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-5bdb205121400076-3",
+      "name": "當現場網路波動或隔離時，裝置寫入本機環形佇列，連線恢復後按序回補。",
+      "type": "text",
+      "props": {
+        "text": "當現場網路波動或隔離時，裝置寫入本機環形佇列，連線恢復後按序回補。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#94a3b8",
+        "margin": "0 0 24px 0",
+        "maxWidth": "680px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-5bdb205121400076-4",
+      "name": "離線設備容錯：本機佇列與斷線重連策略",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "18px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-5bdb205121400076-5",
+          "name": "離線設備容錯：本機佇列與斷線重連策略",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#111827",
+            "border": "1px solid #1e293b",
+            "borderRadius": "8px",
+            "padding": "20px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-5bdb205121400076-6",
+              "name": "驗證證據",
+              "type": "heading",
+              "props": {
+                "text": "驗證證據",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#38bdf8",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-5bdb205121400076-7",
+              "name": "經 72 小時斷網模擬測試，斷線重連後事件序號完整無缺漏。",
+              "type": "text",
+              "props": {
+                "text": "經 72 小時斷網模擬測試，斷線重連後事件序號完整無缺漏。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-5bdb205121400076-8",
+          "name": "離線設備容錯：本機佇列與斷線重連策略",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#111827",
+            "border": "1px solid #1e293b",
+            "borderRadius": "8px",
+            "padding": "20px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-5bdb205121400076-9",
+              "name": "限制條件",
+              "type": "heading",
+              "props": {
+                "text": "限制條件",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-5bdb205121400076-10",
+              "name": "受本機儲存空間限制，長時間離線需設定舊資料覆寫或抽樣規則。",
+              "type": "text",
+              "props": {
+                "text": "受本機儲存空間限制，長時間離線需設定舊資料覆寫或抽樣規則。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-5bdb205121400076-11",
+          "name": "離線設備容錯：本機佇列與斷線重連策略",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#111827",
+            "border": "1px solid #1e293b",
+            "borderRadius": "8px",
+            "padding": "20px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-5bdb205121400076-12",
+              "name": "使用情境",
+              "type": "heading",
+              "props": {
+                "text": "使用情境",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#34d399",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-5bdb205121400076-13",
+              "name": "適用於地下廠區、移動載具與高資安隔離產線端點。",
+              "type": "text",
+              "props": {
+                "text": "適用於地下廠區、移動載具與高資安隔離產線端點。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-5bdb205121400076-14",
+      "name": "檢視邊緣容錯軟體",
+      "type": "button",
+      "props": {
+        "text": "檢視邊緣容錯軟體",
+        "href": "/software"
+      },
+      "style": {
+        "background": "#0284c7",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "按鍵觸覺點擊微壓定",
+        "trigger": "click",
+        "duration": 350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "scale": 0.95,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.35
+          },
+          {
+            "x": 0,
+            "y": -2,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.78
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

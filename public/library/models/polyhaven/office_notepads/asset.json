@@ -1,0 +1,53 @@
+{
+  "id": "polyhaven-model-office_notepads",
+  "name": "辦公便條紙組 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "辦公便條紙組 團隊協作與腦力激盪展示、日常辦公桌面文具 stationery notepad lined paper blank paper art supplies office admin sticky notes filing writing business 三維 產品 實物",
+  "path": "/library/models/polyhaven/office_notepads/09920b7fd7611e14.glb",
+  "sha256": "09920b7fd7611e1427f86d36279af247797d9fb89dba91479e2e728a95b3f68f",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/office_notepads",
+  "author": "Ulan Cabanilla",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/office_notepads/09920b7fd7611e14.glb",
+    "cover": "/library/models/polyhaven/office_notepads/preview.png",
+    "countsAs": 1,
+    "description": "團隊協作與腦力激盪展示、日常辦公桌面文具",
+    "sourceModelId": "office_notepads",
+    "polycount": 666,
+    "meshCount": 10,
+    "partNames": [
+      "office_notepads_yellow_sheet",
+      "office_notepads_yellow_pad",
+      "office_notepads_note_stack",
+      "office_notepads_sticky_stack",
+      "office_notepads_sticky_sheet",
+      "office_notepads_note_sheet",
+      "office_notepads_a4_stack",
+      "office_notepads_a4_a",
+      "office_notepads_a4_b",
+      "office_notepads_a4_c"
+    ],
+    "sourceHashes": {
+      "gltf": "dec1bd1f656e21bbda8957bcd19a715b1d1fbc5f9f153ada7ccdaf8407d97411",
+      "office_notepads.bin": "4095356347a19a2e64ee2f5cee46d50d9bdf7c52f617573bca94cfe6e494842c",
+      "textures/office_notepads_nor_gl_1k.jpg": "d6be173e3c16755e3c163724b205114f0dc93ff2d6a746b819815f4100432018",
+      "textures/office_notepads_diff_1k.jpg": "6cce5f76748a73954a9158904b6d26319f028f796166c140b3cbf0bbb7c62727",
+      "textures/office_notepads_arm_1k.jpg": "a4a1c7356075ab0de890ae7de0397a0b4c35f6dd7feacafe3a32e773b76c7e68"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "bf65e46cb18bac4e6957f200bf0000ede3c6de680c16366d89e85be5cd0fb461",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

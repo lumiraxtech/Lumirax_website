@@ -1,0 +1,192 @@
+{
+  "id": "n-0cb7f0025bcfe042-1",
+  "name": "無塵室搬運流程與旁註誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#eef2f6",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-0cb7f0025bcfe042-2",
+      "name": "無塵室搬運流程與旁註誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.3fr 0.7fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-0cb7f0025bcfe042-3",
+          "name": "無塵室搬運節拍與排程改善",
+          "type": "heading",
+          "props": {
+            "text": "無塵室搬運節拍與排程改善",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.25,
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-0cb7f0025bcfe042-4",
+          "name": "了解控制軟體",
+          "type": "button",
+          "props": {
+            "text": "了解控制軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-0cb7f0025bcfe042-5",
+      "name": "無塵室自動化設備與產線畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-03.png",
+        "alt": "無塵室自動化設備與產線畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-0cb7f0025bcfe042-6",
+      "name": "無塵室搬運流程與旁註誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "20px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-0cb7f0025bcfe042-7",
+          "name": "流程摘要：盤點站點緩衝 → 調整派送優先權 → 追蹤尖峰時段等待時間變化。",
+          "type": "text",
+          "props": {
+            "text": "流程摘要：盤點站點緩衝 → 調整派送優先權 → 追蹤尖峰時段等待時間變化。"
+          },
+          "style": {
+            "padding": "14px 18px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.55,
+            "borderRadius": "8px",
+            "background": "#ffffff",
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-0cb7f0025bcfe042-8",
+          "name": "旁註：在不增加硬體機台的前提下，透過排程優化釋放既有產能潛力。",
+          "type": "text",
+          "props": {
+            "text": "旁註：在不增加硬體機台的前提下，透過排程優化釋放既有產能潛力。"
+          },
+          "style": {
+            "padding": "14px 18px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "lineHeight": 1.55,
+            "borderRadius": "8px",
+            "background": "#e0f2fe",
+            "color": "#0369a1",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

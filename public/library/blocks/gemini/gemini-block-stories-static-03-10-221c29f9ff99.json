@@ -1,0 +1,188 @@
+{
+  "id": "n-0069e801fb9379e0-1",
+  "name": "光學自動對焦演進與圖像註解誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-0069e801fb9379e0-2",
+      "name": "自動對焦演進與清晰度提升",
+      "type": "heading",
+      "props": {
+        "text": "自動對焦演進與清晰度提升",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-0069e801fb9379e0-3",
+      "name": "光學自動對焦演進與圖像註解誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-0069e801fb9379e0-4",
+          "name": "光學自動對焦演進與圖像註解誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#ffffff"
+          },
+          "children": [
+            {
+              "id": "n-0069e801fb9379e0-5",
+              "name": "演進重點：由多步搜尋改為預測式對焦，在表面起伏樣本上更快鎖定清晰焦點。",
+              "type": "text",
+              "props": {
+                "text": "演進重點：由多步搜尋改為預測式對焦，在表面起伏樣本上更快鎖定清晰焦點。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#334155",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-0069e801fb9379e0-6",
+              "name": "圖說：光學量測平台在連續掃描下保持影像邊緣銳利。",
+              "type": "text",
+              "props": {
+                "text": "圖說：光學量測平台在連續掃描下保持影像邊緣銳利。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#64748b",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-0069e801fb9379e0-7",
+              "name": "查看量測設備",
+              "type": "button",
+              "props": {
+                "text": "查看量測設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-0069e801fb9379e0-8",
+          "name": "光學量測設備與實驗室場景",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-15.png",
+            "alt": "光學量測設備與實驗室場景"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

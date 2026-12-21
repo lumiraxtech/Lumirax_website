@@ -1,0 +1,195 @@
+{
+  "id": "n-471d1b13a4fd9999-1",
+  "name": "電競場館網路連線公告範圍",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "64px 32px",
+    "background": "#18181b",
+    "color": "#f4f4f5"
+  },
+  "children": [
+    {
+      "id": "n-471d1b13a4fd9999-2",
+      "name": "電競場館網路連線公告範圍",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1040px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-471d1b13a4fd9999-3",
+          "name": "公告適用範圍 · 場館網路規範",
+          "type": "text",
+          "props": {
+            "text": "公告適用範圍 · 場館網路規範"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#fbbf24"
+          },
+          "children": []
+        },
+        {
+          "id": "n-471d1b13a4fd9999-4",
+          "name": "賽事對戰區專屬有線網路與觀眾席無線網路分區說明",
+          "type": "heading",
+          "props": {
+            "text": "賽事對戰區專屬有線網路與觀眾席無線網路分區說明",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "27px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#ffffff"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-471d1b13a4fd9999-5",
+          "name": "公告適用範圍：賽事進行期間，選手席與裁判台採用獨立實體網路與 VLAN 隔離；觀眾席與體驗區使用獨立公共頻段。",
+          "type": "text",
+          "props": {
+            "text": "公告適用範圍：賽事進行期間，選手席與裁判台採用獨立實體網路與 VLAN 隔離；觀眾席與體驗區使用獨立公共頻段。"
+          },
+          "style": {
+            "padding": "16px 20px",
+            "background": "#27272a",
+            "border": "1px solid #3f3f46",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "1.65",
+            "color": "#fde68a"
+          },
+          "children": []
+        },
+        {
+          "id": "n-471d1b13a4fd9999-6",
+          "name": "旁註：賽前將進行連線穩定度與封包遺失檢查，確保雙方選手於一致環境出賽。",
+          "type": "text",
+          "props": {
+            "text": "旁註：賽前將進行連線穩定度與封包遺失檢查，確保雙方選手於一致環境出賽。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#d4d4d8"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "按鍵觸覺點擊微壓定",
+            "trigger": "click",
+            "duration": 350,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 5,
+                "scale": 0.95,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.35
+              },
+              {
+                "x": 0,
+                "y": -2,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": -1,
+                "scale": 1.01,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-471d1b13a4fd9999-7",
+          "name": "資料註解：場館活動與企業包場可提前洽詢專屬網路頻寬規劃。",
+          "type": "text",
+          "props": {
+            "text": "資料註解：場館活動與企業包場可提前洽詢專屬網路頻寬規劃。"
+          },
+          "style": {
+            "fontSize": "13px",
+            "lineHeight": "1.55",
+            "color": "#fbbf24"
+          },
+          "children": []
+        },
+        {
+          "id": "n-471d1b13a4fd9999-8",
+          "name": "聯繫電競活動窗口",
+          "type": "button",
+          "props": {
+            "text": "聯繫電競活動窗口",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#f59e0b",
+            "color": "#18181b",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "n-816332d1533ed6a7-1",
+  "name": "電競賽事展位與品牌合作頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#0b0d13",
+    "color": "#f8fafc",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-816332d1533ed6a7-2",
+      "name": "電競賽事展位與品牌合作頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-816332d1533ed6a7-3",
+          "name": "電競賽事展位與品牌合作頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-816332d1533ed6a7-4",
+              "name": "賽事展位與現場體驗合作",
+              "type": "heading",
+              "props": {
+                "text": "賽事展位與現場體驗合作",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "700",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-816332d1533ed6a7-5",
+              "name": "提供賽事場外展示區、試玩機台配置與品牌合作方案，歡迎洽詢檔期與電力網路需求。",
+              "type": "text",
+              "props": {
+                "text": "提供賽事場外展示區、試玩機台配置與品牌合作方案，歡迎洽詢檔期與電力網路需求。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-816332d1533ed6a7-6",
+              "name": "展位合作信箱：booth-ops@example-esports.org｜(02) 7700-5108",
+              "type": "text",
+              "props": {
+                "text": "展位合作信箱：booth-ops@example-esports.org｜(02) 7700-5108"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#22d3ee"
+              },
+              "children": []
+            },
+            {
+              "id": "n-816332d1533ed6a7-7",
+              "name": "申請賽事展位",
+              "type": "button",
+              "props": {
+                "text": "申請賽事展位",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 20px",
+                "background": "#06b6d4",
+                "color": "#051218",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "700",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-816332d1533ed6a7-8",
+          "name": "電競活動展位與競技體驗區",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-03.png",
+            "alt": "電競活動展位與競技體驗區"
+          },
+          "style": {
+            "width": "100%",
+            "height": "215px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

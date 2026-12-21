@@ -1,0 +1,50 @@
+{
+  "id": "polyhaven-model-metal_tool_chest",
+  "name": "金屬工具櫃 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "金屬工具櫃 工程實驗室與工廠收納展示、大型設備與零件管理 old metal garage workshop storage shed worn mechanics toolbox rusted steel red 三維 產品 實物",
+  "path": "/library/models/polyhaven/metal_tool_chest/2a03b5062fbab2e3.glb",
+  "sha256": "2a03b5062fbab2e30a04dff1e71f79c54101d2b9fb2d3bde32dab94de7959b34",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/metal_tool_chest",
+  "author": "Yann Kervran、John Hutcheson",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/metal_tool_chest/2a03b5062fbab2e3.glb",
+    "cover": "/library/models/polyhaven/metal_tool_chest/preview.png",
+    "countsAs": 1,
+    "description": "工程實驗室與工廠收納展示、大型設備與零件管理",
+    "sourceModelId": "metal_tool_chest",
+    "polycount": 14576,
+    "meshCount": 7,
+    "partNames": [
+      "metal_tool_chest_chest",
+      "metal_tool_chest_hinge_chest",
+      "metal_tool_chest_lid",
+      "metal_tool_chest_handle_left",
+      "metal_tool_chest_lock",
+      "metal_tool_chest_hinge_lid",
+      "metal_tool_chest_handle_right"
+    ],
+    "sourceHashes": {
+      "gltf": "2f66fbb723cd52382f73daec184b68d9b36842a488ecaf120e5c3a6354e9dea4",
+      "metal_tool_chest.bin": "c2bde4e96af4aad171e57e00ff78f0aa9e3b603286a2c74cd6d7c2a20c487342",
+      "textures/metal_tool_chest_nor_gl_1k.jpg": "bc5a4009a544a9504849b951afd984d6ac7c5adb0d43c5a08c0a834f8e811a01",
+      "textures/metal_tool_chest_diff_1k.jpg": "da37ba2a8d064637c7206cb091597275986e788ce379bee58a96c949cce06511",
+      "textures/metal_tool_chest_arm_1k.jpg": "d5552ee63ac9bc53527ee1bf19bcbd31d8424bcc15fe9861f79bba917e857828"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "fab4790bc60f3905e98eeac44414bc589bac984d2e08f1ba7943a12a8664aa36",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

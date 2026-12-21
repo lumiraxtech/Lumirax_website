@@ -1,0 +1,244 @@
+{
+  "id": "n-c1442f61d0916ddd-1",
+  "name": "煙燻炭烤與高溫鎖汁烹調",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#1c1917",
+    "color": "#fafaf9"
+  },
+  "children": [
+    {
+      "id": "n-c1442f61d0916ddd-2",
+      "name": "炭火炙香與溫潤汁水並存",
+      "type": "heading",
+      "props": {
+        "text": "炭火炙香與溫潤汁水並存",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "color": "#fbbf24",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-c1442f61d0916ddd-3",
+      "name": "善用不同木種煙燻與分區熱源，讓表層酥香迷人、內部保持柔嫩多汁。",
+      "type": "text",
+      "props": {
+        "text": "善用不同木種煙燻與分區熱源，讓表層酥香迷人、內部保持柔嫩多汁。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#d6d3d1",
+        "margin": "0 auto 28px auto",
+        "maxWidth": "640px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-c1442f61d0916ddd-4",
+      "name": "煙燻炭烤與高溫鎖汁烹調",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px",
+        "maxWidth": "960px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-c1442f61d0916ddd-5",
+          "name": "煙燻炭烤與高溫鎖汁烹調",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#292524",
+            "padding": "20px",
+            "borderRadius": "8px",
+            "border": "1px solid #44403c",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-c1442f61d0916ddd-6",
+              "name": "分區熱度管理",
+              "type": "heading",
+              "props": {
+                "text": "分區熱度管理",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-c1442f61d0916ddd-7",
+              "name": "高溫區快速上色鎖香，溫和區緩慢熟成中心溫度。",
+              "type": "text",
+              "props": {
+                "text": "高溫區快速上色鎖香，溫和區緩慢熟成中心溫度。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e7e5e4",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-c1442f61d0916ddd-8",
+          "name": "煙燻炭烤與高溫鎖汁烹調",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#292524",
+            "padding": "20px",
+            "borderRadius": "8px",
+            "border": "1px solid #44403c",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-c1442f61d0916ddd-9",
+              "name": "充分靜置回溫",
+              "type": "heading",
+              "props": {
+                "text": "充分靜置回溫",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-c1442f61d0916ddd-10",
+              "name": "切分前讓肌纖維舒張並重分配肉汁，切面色澤均勻。",
+              "type": "text",
+              "props": {
+                "text": "切分前讓肌纖維舒張並重分配肉汁，切面色澤均勻。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e7e5e4",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-c1442f61d0916ddd-11",
+      "name": "煙燻炭烤與高溫鎖汁烹調",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-c1442f61d0916ddd-12",
+          "name": "查看烹調設備介紹",
+          "type": "button",
+          "props": {
+            "text": "查看烹調設備介紹",
+            "href": "/equipment"
+          },
+          "style": {
+            "background": "#d97706",
+            "color": "#1c1917",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "700"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

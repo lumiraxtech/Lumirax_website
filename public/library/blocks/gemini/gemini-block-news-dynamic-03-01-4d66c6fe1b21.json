@@ -1,0 +1,212 @@
+{
+  "id": "n-b94e7930f9161578-1",
+  "name": "光電共封裝熱流研究摘要",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 32px",
+    "background": "#07101f",
+    "color": "#f1f5f9"
+  },
+  "children": [
+    {
+      "id": "n-b94e7930f9161578-2",
+      "name": "光電共封裝熱流研究摘要",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1080px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-b94e7930f9161578-3",
+          "name": "研究摘要 · 封裝熱管理",
+          "type": "text",
+          "props": {
+            "text": "研究摘要 · 封裝熱管理"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "letterSpacing": "1.4px",
+            "color": "#38bdf8"
+          },
+          "children": []
+        },
+        {
+          "id": "n-b94e7930f9161578-4",
+          "name": "雷射驅動器與光調變器近距離整合時的熱耦合觀察",
+          "type": "heading",
+          "props": {
+            "text": "雷射驅動器與光調變器近距離整合時的熱耦合觀察",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "29px",
+            "fontWeight": "700",
+            "lineHeight": "1.28",
+            "color": "#ffffff"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-b94e7930f9161578-5",
+          "name": "研究摘要：在 125 Gbps 以上單波調變條件下，局域溫升會影響波長對齊穩定度，需透過導熱路徑分流與均熱底座抑制熱串擾。",
+          "type": "text",
+          "props": {
+            "text": "研究摘要：在 125 Gbps 以上單波調變條件下，局域溫升會影響波長對齊穩定度，需透過導熱路徑分流與均熱底座抑制熱串擾。"
+          },
+          "style": {
+            "padding": "18px 22px",
+            "background": "#0f1d35",
+            "border": "1px solid #1e3a5f",
+            "borderRadius": "10px",
+            "fontSize": "15px",
+            "lineHeight": "1.7",
+            "color": "#e0f2fe"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-b94e7930f9161578-6",
+          "name": "旁註：實測環境控制在室溫 25°C 與強制氣流條件下，重點比較不同介面導熱材在連續負載 24 小時後的熱阻變化。",
+          "type": "text",
+          "props": {
+            "text": "旁註：實測環境控制在室溫 25°C 與強制氣流條件下，重點比較不同介面導熱材在連續負載 24 小時後的熱阻變化。"
+          },
+          "style": {
+            "padding": "12px 16px",
+            "background": "#0b1526",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#94a3b8"
+          },
+          "children": []
+        },
+        {
+          "id": "n-b94e7930f9161578-7",
+          "name": "資料註解：量測數據取自連續三輪熱循環測試均值，不含外部機櫃進風口壓損波動。",
+          "type": "text",
+          "props": {
+            "text": "資料註解：量測數據取自連續三輪熱循環測試均值，不含外部機櫃進風口壓損波動。"
+          },
+          "style": {
+            "fontSize": "13px",
+            "lineHeight": "1.55",
+            "color": "#7dd3fc"
+          },
+          "children": []
+        },
+        {
+          "id": "n-b94e7930f9161578-8",
+          "name": "延伸閱讀：可搭配光學量測與熱模擬工具，進一步檢核封裝基板銅箔分布與散熱翅片間距。",
+          "type": "text",
+          "props": {
+            "text": "延伸閱讀：可搭配光學量測與熱模擬工具，進一步檢核封裝基板銅箔分布與散熱翅片間距。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#cbd5e1"
+          },
+          "children": []
+        },
+        {
+          "id": "n-b94e7930f9161578-9",
+          "name": "探索相關軟體工具",
+          "type": "button",
+          "props": {
+            "text": "探索相關軟體工具",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

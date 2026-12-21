@@ -1,0 +1,202 @@
+{
+  "id": "n-df6b42d9465c8ca8-1",
+  "name": "分散式感測資料管線串流階段",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "60px 28px",
+    "margin": "0",
+    "background": "#131126",
+    "color": "#ede9fe",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "20px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-df6b42d9465c8ca8-2",
+      "name": "感測資料管線處理階段",
+      "type": "heading",
+      "props": {
+        "text": "感測資料管線處理階段",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#c4b5fd",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "lineHeight": "1.25",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-df6b42d9465c8ca8-3",
+      "name": "以下管線節點與吞吐標籤皆為虛構模擬資料：採集端（示範 12k msg/s）→ 欄位校驗 → 時序彙整。",
+      "type": "text",
+      "props": {
+        "text": "以下管線節點與吞吐標籤皆為虛構模擬資料：採集端（示範 12k msg/s）→ 欄位校驗 → 時序彙整。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 24px 0",
+        "background": "transparent",
+        "color": "#a5b4fc",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "1.6",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-df6b42d9465c8ca8-4",
+      "name": "分散式感測資料管線串流階段",
+      "type": "grid",
+      "props": {
+        "backgroundImage": ""
+      },
+      "style": {
+        "padding": "16px",
+        "margin": "0 0 24px 0",
+        "background": "#1e1b4b",
+        "color": "#ede9fe",
+        "border": "1px solid #3730a3",
+        "borderRadius": "10px",
+        "display": "grid",
+        "gap": "14px",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))"
+      },
+      "children": [
+        {
+          "id": "n-df6b42d9465c8ca8-5",
+          "name": "階段 A：邊緣時間戳記對齊與遺漏封包標記（示範）",
+          "type": "text",
+          "props": {
+            "text": "階段 A：邊緣時間戳記對齊與遺漏封包標記（示範）"
+          },
+          "style": {
+            "padding": "14px",
+            "margin": "0",
+            "background": "#131126",
+            "color": "#e0e7ff",
+            "border": "1px solid #4338ca",
+            "borderRadius": "6px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-df6b42d9465c8ca8-6",
+          "name": "階段 B：異常離群值隔離與降頻快照輸出（示範）",
+          "type": "text",
+          "props": {
+            "text": "階段 B：異常離群值隔離與降頻快照輸出（示範）"
+          },
+          "style": {
+            "padding": "14px",
+            "margin": "0",
+            "background": "#131126",
+            "color": "#e0e7ff",
+            "border": "1px solid #4338ca",
+            "borderRadius": "6px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-df6b42d9465c8ca8-7",
+      "name": "伺服器機房與資料管線架構示範圖",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-03.png",
+        "alt": "伺服器機房與資料管線架構示範圖"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 24px 0",
+        "background": "#1e1b4b",
+        "border": "1px solid #3730a3",
+        "borderRadius": "10px",
+        "display": "block",
+        "width": "100%",
+        "height": "220px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-df6b42d9465c8ca8-8",
+      "name": "探索資料管線軟體",
+      "type": "button",
+      "props": {
+        "text": "探索資料管線軟體",
+        "href": "/software"
+      },
+      "style": {
+        "padding": "12px 24px",
+        "margin": "0",
+        "background": "#7c3aed",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

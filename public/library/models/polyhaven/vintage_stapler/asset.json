@@ -1,0 +1,47 @@
+{
+  "id": "polyhaven-model-vintage_stapler",
+  "name": "復古釘書機 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "復古釘書機 文件裝訂與辦公桌擺件展示、傳統文書工具視覺 vintage stationery metal retro 三維 產品 實物",
+  "path": "/library/models/polyhaven/vintage_stapler/e4cca5a28c4311c1.glb",
+  "sha256": "e4cca5a28c4311c1852a77060473101da0517c2308c5f00b122f5abcf7555c0f",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/vintage_stapler",
+  "author": "Mateusz Sadek",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/vintage_stapler/e4cca5a28c4311c1.glb",
+    "cover": "/library/models/polyhaven/vintage_stapler/preview.png",
+    "countsAs": 1,
+    "description": "文件裝訂與辦公桌擺件展示、傳統文書工具視覺",
+    "sourceModelId": "vintage_stapler",
+    "polycount": 4370,
+    "meshCount": 4,
+    "partNames": [
+      "vintage_stapler_top",
+      "vintage_stapler_staple_single",
+      "vintage_stapler_staples",
+      "vintage_stapler_base"
+    ],
+    "sourceHashes": {
+      "gltf": "0cd8f8200e4b9756cd7873a12567252c8fae9e74284b1a610b7cba760be39f2e",
+      "vintage_stapler.bin": "7ffa9b1cc3722dd4de8cd754851884c3897f4e281ebe55defc7fc7d3223b27bf",
+      "textures/vintage_stapler_nor_gl_1k.jpg": "b286c6a02bc757919962a7eaef4e6851df53844d3fcc31aed71c4d7a85c29b43",
+      "textures/vintage_stapler_diff_1k.jpg": "37bbfabfef6ee261dfcb63c99334af0389976ee3b58d80d279c4a430397ae020",
+      "textures/vintage_stapler_arm_1k.jpg": "53592697b5c9088cf77d3fcb723dc7feebf5bb2889d2c33f1865ccd02be45774"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "a405f5bc8fc366ca8b6f36ef3478185d0efa0125c9aaacf6d153e39b7f3228b2",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

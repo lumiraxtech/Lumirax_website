@@ -1,0 +1,64 @@
+{
+  "id": "font-source-serif-pro",
+  "name": "Source Serif Pro",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Source Serif Pro source-serif-pro 襯線 深度產業分析文章、建築專訪與經典襯線內文 英文 字體",
+  "path": "/library/fonts/families/source-serif-pro/family.css",
+  "sha256": "f16b9fa6dfec274c6ee8d8e983a472b31b6fc6315f59af9ad35e16640553f9d4",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/source-serif-pro",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Source Serif Pro",
+    "css": "/library/fonts/families/source-serif-pro/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/source-serif-pro/family.css",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-cyrillic-400-normal.woff2",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-cyrillic-400-normal.woff",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-greek-400-normal.woff2",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-greek-400-normal.woff",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-vietnamese-400-normal.woff2",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-vietnamese-400-normal.woff",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-latin-ext-400-normal.woff2",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-latin-ext-400-normal.woff",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-latin-400-normal.woff2",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-latin-400-normal.woff",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-cyrillic-700-normal.woff2",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-cyrillic-700-normal.woff",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-greek-700-normal.woff2",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-greek-700-normal.woff",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-vietnamese-700-normal.woff2",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-vietnamese-700-normal.woff",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-latin-ext-700-normal.woff2",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-latin-ext-700-normal.woff",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-latin-700-normal.woff2",
+      "/library/fonts/families/source-serif-pro/source-serif-pro-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-source-serif-pro.txt",
+    "package": "@fontsource/source-serif-pro",
+    "version": "5.3.1",
+    "integrity": "sha512-S24RNTP+iW8gCP3KoGRkSukps8LvMOfyuKfkxgL591ZUmTrJY1gT06+GB2zsgbg2zLU0JOUcZCRncDbDQ+FbrA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 24,
+    "countsAs": 1,
+    "description": "襯線 · 深度產業分析文章、建築專訪與經典襯線內文",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

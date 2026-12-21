@@ -1,0 +1,56 @@
+{
+  "id": "font-playfair-display-sc",
+  "name": "Playfair Display SC",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Playfair Display SC playfair-display-sc 襯線 精品餐飲章節小標、文創展覽副標與小型大寫字母裝飾 英文 字體",
+  "path": "/library/fonts/families/playfair-display-sc/family.css",
+  "sha256": "5063687570cd8bc487b7f0666961ef3ae3199e8c7427c8111534ccb6bccde56d",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/playfair-display-sc",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Playfair Display SC",
+    "css": "/library/fonts/families/playfair-display-sc/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/playfair-display-sc/family.css",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-cyrillic-400-normal.woff2",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-cyrillic-400-normal.woff",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-vietnamese-400-normal.woff2",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-vietnamese-400-normal.woff",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-latin-ext-400-normal.woff2",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-latin-ext-400-normal.woff",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-latin-400-normal.woff2",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-latin-400-normal.woff",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-cyrillic-700-normal.woff2",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-cyrillic-700-normal.woff",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-vietnamese-700-normal.woff2",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-vietnamese-700-normal.woff",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-latin-ext-700-normal.woff2",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-latin-ext-700-normal.woff",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-latin-700-normal.woff2",
+      "/library/fonts/families/playfair-display-sc/playfair-display-sc-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-playfair-display-sc.txt",
+    "package": "@fontsource/playfair-display-sc",
+    "version": "5.3.1",
+    "integrity": "sha512-Jh7VOePhE2n8b6TeP068uStAg5qFMYtoe2WmeeCUr2wk5lvffuE6frbQh1tjVHBWGmWE5OevLrq2IHSNr8lQDw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 16,
+    "countsAs": 1,
+    "description": "襯線 · 精品餐飲章節小標、文創展覽副標與小型大寫字母裝飾",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

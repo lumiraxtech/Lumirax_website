@@ -1,0 +1,289 @@
+{
+  "id": "n-f77203fa62e427f7-1",
+  "name": "鋰電池化成充放電分容與內阻篩選",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#101714",
+    "color": "#ecfdf5",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-f77203fa62e427f7-2",
+      "name": "電池測試與能源量測設備示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-28.png",
+        "alt": "電池測試與能源量測設備示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 18px 0",
+        "background": "#18241e",
+        "border": "1px solid #065f46",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "195px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "卡規滑入對齊",
+        "trigger": "scroll",
+        "duration": 1650,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -150,
+            "y": 95,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": -22,
+            "y": 14,
+            "scale": 0.99,
+            "opacity": 0.92,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.52
+          },
+          {
+            "x": -22,
+            "y": 14,
+            "scale": 0.99,
+            "opacity": 0.92,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.68
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-f77203fa62e427f7-3",
+      "name": "電芯化成循環與容量分級流程",
+      "type": "heading",
+      "props": {
+        "text": "電芯化成循環與容量分級流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#34d399",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-f77203fa62e427f7-4",
+      "name": "輸入：注液後電芯批次、充放電電流曲線與溫度上下限（示範為虛構）。",
+      "type": "text",
+      "props": {
+        "text": "輸入：注液後電芯批次、充放電電流曲線與溫度上下限（示範為虛構）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#a7f3d0",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-f77203fa62e427f7-5",
+      "name": "步驟與時間：恆流恆壓充放電（示範 6 小時週期）並量測直流內阻。",
+      "type": "text",
+      "props": {
+        "text": "步驟與時間：恆流恆壓充放電（示範 6 小時週期）並量測直流內阻。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#d1fae5",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-f77203fa62e427f7-6",
+      "name": "驗證與產出：輸出容量分檔清單與內阻分佈紀錄（虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "驗證與產出：輸出容量分檔清單與內阻分佈紀錄（虛構示範）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#6ee7b7",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-f77203fa62e427f7-7",
+      "name": "責任與例外：品保工程師核准分檔；溫度或壓降異常立即斷電隔離。",
+      "type": "text",
+      "props": {
+        "text": "責任與例外：品保工程師核准分檔；溫度或壓降異常立即斷電隔離。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#fcd34d",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-f77203fa62e427f7-8",
+      "name": "查看測試與量測設備",
+      "type": "button",
+      "props": {
+        "text": "查看測試與量測設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#10b981",
+        "color": "#062016",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "按鍵觸覺點擊微壓定",
+        "trigger": "click",
+        "duration": 350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "scale": 0.95,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.35
+          },
+          {
+            "x": 0,
+            "y": -2,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.78
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

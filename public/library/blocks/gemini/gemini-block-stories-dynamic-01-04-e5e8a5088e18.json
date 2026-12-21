@@ -1,0 +1,260 @@
+{
+  "id": "n-f6fdf62b36f64f16-1",
+  "name": "無塵室跨專業協作實錄",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#eef2f6",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-f6fdf62b36f64f16-2",
+      "name": "跨專業協作：無塵室搬運與排程整合",
+      "type": "heading",
+      "props": {
+        "text": "跨專業協作：無塵室搬運與排程整合",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-f6fdf62b36f64f16-3",
+      "name": "無塵室跨專業協作實錄",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-f6fdf62b36f64f16-4",
+          "name": "無塵室跨專業協作實錄",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-f6fdf62b36f64f16-5",
+              "name": "機構團隊確保低微粒與平順加減速，控制團隊同步站點狀態與派送規則。",
+              "type": "text",
+              "props": {
+                "text": "機構團隊確保低微粒與平順加減速，控制團隊同步站點狀態與派送規則。"
+              },
+              "style": {
+                "padding": "14px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.6,
+                "borderRadius": "8px",
+                "background": "#ffffff",
+                "color": "#1e293b",
+                "textAlign": "left"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "多段步進推入",
+                "trigger": "entrance",
+                "duration": 1400,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 140,
+                    "y": 0,
+                    "scale": 0.94,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 6,
+                    "offset": 0
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.45
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.65
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-f6fdf62b36f64f16-6",
+              "name": "查看整合設備",
+              "type": "button",
+              "props": {
+                "text": "查看整合設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0284c7",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-f6fdf62b36f64f16-7",
+          "name": "無塵室自動化設備與產線畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-03.png",
+            "alt": "無塵室自動化設備與產線畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "龍門架回撤推進",
+            "trigger": "scroll",
+            "duration": 1800,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 80,
+                "y": -35,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": 130,
+                "y": -55,
+                "scale": 0.93,
+                "opacity": 0.5,
+                "rotate": 0,
+                "blur": 4,
+                "offset": 0.24
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

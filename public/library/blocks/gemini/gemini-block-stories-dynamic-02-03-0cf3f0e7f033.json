@@ -1,0 +1,241 @@
+{
+  "id": "n-b3dced021b233ba9-1",
+  "name": "運算節點可靠度與容錯演進誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0d1626",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-b3dced021b233ba9-2",
+      "name": "運算節點可靠度與容錯演進誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-b3dced021b233ba9-3",
+          "name": "高密度運算可靠度與容錯機制",
+          "type": "heading",
+          "props": {
+            "text": "高密度運算可靠度與容錯機制",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-b3dced021b233ba9-4",
+          "name": "查看運算設備",
+          "type": "button",
+          "props": {
+            "text": "查看運算設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-b3dced021b233ba9-5",
+      "name": "運算節點可靠度與容錯演進誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "20px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-b3dced021b233ba9-6",
+          "name": "熱管理保護：偵測局部溫升時平滑調整負載，避免突發過熱關機。",
+          "type": "text",
+          "props": {
+            "text": "熱管理保護：偵測局部溫升時平滑調整負載，避免突發過熱關機。"
+          },
+          "style": {
+            "padding": "14px 16px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "lineHeight": 1.55,
+            "borderRadius": "8px",
+            "background": "#15233a",
+            "color": "#38bdf8",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-b3dced021b233ba9-7",
+          "name": "任務接續：節點異常時自動將佇列轉移至健康節點，減少重算耗時。",
+          "type": "text",
+          "props": {
+            "text": "任務接續：節點異常時自動將佇列轉移至健康節點，減少重算耗時。"
+          },
+          "style": {
+            "padding": "14px 16px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "lineHeight": 1.55,
+            "borderRadius": "8px",
+            "background": "#15233a",
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-b3dced021b233ba9-8",
+      "name": "高密度運算節點與硬體設備畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-01.png",
+        "alt": "高密度運算節點與硬體設備畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "推軌放大後撤",
+        "trigger": "scroll",
+        "duration": 1950,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 40,
+            "y": 50,
+            "scale": 0.88,
+            "opacity": 0.3,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 8,
+            "y": 8,
+            "scale": 1.15,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.52
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "scale": 1.04,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.8
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

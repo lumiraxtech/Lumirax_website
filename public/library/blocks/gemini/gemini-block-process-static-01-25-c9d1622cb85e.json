@@ -1,0 +1,128 @@
+{
+  "id": "n-ac0063d353ac4df8-1",
+  "name": "中央廚房備餐出餐與溫控留樣流程",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#fffbeb",
+    "color": "#1c1917",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-ac0063d353ac4df8-2",
+      "name": "餐飲出餐分裝與批次留樣順序",
+      "type": "heading",
+      "props": {
+        "text": "餐飲出餐分裝與批次留樣順序",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#b45309",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-ac0063d353ac4df8-3",
+      "name": "核對訂單與份量 → 完成保溫或冷藏分裝（示範溫度為虛構）→ 填寫批次留樣標籤與時間。",
+      "type": "text",
+      "props": {
+        "text": "核對訂單與份量 → 完成保溫或冷藏分裝（示範溫度為虛構）→ 填寫批次留樣標籤與時間。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#44403c",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-ac0063d353ac4df8-4",
+      "name": "餐飲備餐與出餐空間示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-dining-02.png",
+        "alt": "餐飲備餐與出餐空間示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#fef3c7",
+        "border": "1px solid #fcd34d",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "220px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-ac0063d353ac4df8-5",
+      "name": "聯繫餐飲營運與供應洽詢",
+      "type": "button",
+      "props": {
+        "text": "聯繫餐飲營運與供應洽詢",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#d97706",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

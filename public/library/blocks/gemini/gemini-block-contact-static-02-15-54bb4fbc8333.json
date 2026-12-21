@@ -1,0 +1,158 @@
+{
+  "id": "n-08514e8b935716d2-1",
+  "name": "陶瓷與器物創作工作室合作頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#f6f2ea",
+    "color": "#292524",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-08514e8b935716d2-2",
+      "name": "陶瓷與器物創作工作室合作頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "32px",
+        "maxWidth": "1100px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-08514e8b935716d2-3",
+          "name": "手作陶藝器皿與工作室層架",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-04.png",
+            "alt": "手作陶藝器皿與工作室層架"
+          },
+          "style": {
+            "width": "100%",
+            "height": "200px",
+            "objectFit": "cover",
+            "borderRadius": "6px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-08514e8b935716d2-4",
+          "name": "陶瓷與器物創作工作室合作頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-08514e8b935716d2-5",
+              "name": "器物訂製與工作室預約",
+              "type": "heading",
+              "props": {
+                "text": "器物訂製與工作室預約",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "24px",
+                "fontWeight": "600",
+                "color": "#1c1917"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-08514e8b935716d2-6",
+              "name": "協助餐飲與生活品牌開發專屬釉色與器型，並開放預約工作室現場討論釉色樣本。",
+              "type": "text",
+              "props": {
+                "text": "協助餐飲與生活品牌開發專屬釉色與器型，並開放預約工作室現場討論釉色樣本。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#57534e"
+              },
+              "children": []
+            },
+            {
+              "id": "n-08514e8b935716d2-7",
+              "name": "工作室信箱：kiln-studio@example-craftware.org｜新北市鶯歌區重慶街 72 號",
+              "type": "text",
+              "props": {
+                "text": "工作室信箱：kiln-studio@example-craftware.org｜新北市鶯歌區重慶街 72 號"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#44403c"
+              },
+              "children": []
+            },
+            {
+              "id": "n-08514e8b935716d2-8",
+              "name": "洽詢器物訂製",
+              "type": "button",
+              "props": {
+                "text": "洽詢器物訂製",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "10px 20px",
+                "background": "#7c2d12",
+                "color": "#fff7ed",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

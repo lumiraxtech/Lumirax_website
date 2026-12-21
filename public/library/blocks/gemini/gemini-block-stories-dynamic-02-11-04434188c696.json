@@ -1,0 +1,192 @@
+{
+  "id": "n-380984d5320771de-1",
+  "name": "感測模組可維修與更換誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0e1726",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-380984d5320771de-2",
+      "name": "感測模組快拆更換與校準路徑",
+      "type": "heading",
+      "props": {
+        "text": "感測模組快拆更換與校準路徑",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-380984d5320771de-3",
+      "name": "精密光學量測模組與感測器",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-11.png",
+        "alt": "精密光學量測模組與感測器"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "推軌放大後撤",
+        "trigger": "scroll",
+        "duration": 1950,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 40,
+            "y": 50,
+            "scale": 0.88,
+            "opacity": 0.3,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 8,
+            "y": 8,
+            "scale": 1.15,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.52
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "scale": 1.04,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.8
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-380984d5320771de-4",
+      "name": "感測模組可維修與更換誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "20px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-380984d5320771de-5",
+          "name": "獨立感測單元搭配校準參數記憶，替換後可快速完成基準驗證並恢復量測。",
+          "type": "text",
+          "props": {
+            "text": "獨立感測單元搭配校準參數記憶，替換後可快速完成基準驗證並恢復量測。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-380984d5320771de-6",
+          "name": "查看光學設備",
+          "type": "button",
+          "props": {
+            "text": "查看光學設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

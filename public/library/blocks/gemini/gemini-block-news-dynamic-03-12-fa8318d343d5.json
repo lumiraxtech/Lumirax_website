@@ -1,0 +1,195 @@
+{
+  "id": "n-9e44650a514f2a4d-1",
+  "name": "公共建築無障礙動線公告範圍",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "64px 32px",
+    "background": "#fafaf9",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-9e44650a514f2a4d-2",
+      "name": "公共建築無障礙動線公告範圍",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1040px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-9e44650a514f2a4d-3",
+          "name": "公告適用範圍 · 場館無障礙動線",
+          "type": "text",
+          "props": {
+            "text": "公告適用範圍 · 場館無障礙動線"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#57534e"
+          },
+          "children": []
+        },
+        {
+          "id": "n-9e44650a514f2a4d-4",
+          "name": "西側無障礙坡道扶手更新期間，替代動線與服務支援說明",
+          "type": "heading",
+          "props": {
+            "text": "西側無障礙坡道扶手更新期間，替代動線與服務支援說明",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "27px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#1c1917"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-9e44650a514f2a4d-5",
+          "name": "公告適用範圍：僅限西側入口坡道扶手分段更換時段；東側無障礙電梯與一樓無障礙洗手間皆維持正常啟用。",
+          "type": "text",
+          "props": {
+            "text": "公告適用範圍：僅限西側入口坡道扶手分段更換時段；東側無障礙電梯與一樓無障礙洗手間皆維持正常啟用。"
+          },
+          "style": {
+            "padding": "16px 20px",
+            "background": "#f5f5f4",
+            "border": "1px solid #d6d3d1",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "1.65",
+            "color": "#292524"
+          },
+          "children": []
+        },
+        {
+          "id": "n-9e44650a514f2a4d-6",
+          "name": "旁註：輪椅使用者或推嬰兒車民眾可由東側廣場無階梯通道直接進入大廳。",
+          "type": "text",
+          "props": {
+            "text": "旁註：輪椅使用者或推嬰兒車民眾可由東側廣場無階梯通道直接進入大廳。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#57534e"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "按鍵觸覺點擊微壓定",
+            "trigger": "click",
+            "duration": 350,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 5,
+                "scale": 0.95,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.35
+              },
+              {
+                "x": 0,
+                "y": -2,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": -1,
+                "scale": 1.01,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-9e44650a514f2a4d-7",
+          "name": "資料註解：現場服務台備有即時動線引導人員，若有陪同協助需求可提前來訊預約。",
+          "type": "text",
+          "props": {
+            "text": "資料註解：現場服務台備有即時動線引導人員，若有陪同協助需求可提前來訊預約。"
+          },
+          "style": {
+            "fontSize": "13px",
+            "lineHeight": "1.55",
+            "color": "#78716c"
+          },
+          "children": []
+        },
+        {
+          "id": "n-9e44650a514f2a4d-8",
+          "name": "聯繫場館服務窗口",
+          "type": "button",
+          "props": {
+            "text": "聯繫場館服務窗口",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#292524",
+            "color": "#fafaf9",
+            "borderRadius": "6px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

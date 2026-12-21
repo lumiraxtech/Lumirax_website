@@ -1,0 +1,168 @@
+{
+  "id": "n-89888cc8ceb29478-1",
+  "name": "多站點量測資料管線演進誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-89888cc8ceb29478-2",
+      "name": "量測資料管線的標準化演進",
+      "type": "heading",
+      "props": {
+        "text": "量測資料管線的標準化演進",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-89888cc8ceb29478-3",
+      "name": "多站點量測資料管線演進誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-89888cc8ceb29478-4",
+          "name": "精密光學與量測設備場景",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-08.png",
+            "alt": "精密光學與量測設備場景"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-89888cc8ceb29478-5",
+          "name": "多站點量測資料管線演進誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-89888cc8ceb29478-6",
+              "name": "建立一致的資料結構與欄位驗證，減少跨系統轉檔錯誤與人工整理時間。",
+              "type": "text",
+              "props": {
+                "text": "建立一致的資料結構與欄位驗證，減少跨系統轉檔錯誤與人工整理時間。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#334155",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-89888cc8ceb29478-7",
+              "name": "洽詢技術整合",
+              "type": "button",
+              "props": {
+                "text": "洽詢技術整合",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0284c7",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

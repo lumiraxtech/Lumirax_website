@@ -1,0 +1,59 @@
+{
+  "id": "font-source-sans-3",
+  "name": "Source Sans 3",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Source Sans 3 source-sans-3 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/source-sans-3/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/source-sans-3",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "03a76b7af12f25f136e3b657789407f8193e20f3c995c1067db428880ce9ad78",
+  "meta": {
+    "family": "Source Sans 3",
+    "css": "/library/fonts/families/source-sans-3/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/source-sans-3/family.css",
+      "/library/fonts/families/source-sans-3/source-sans-3-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/source-sans-3/source-sans-3-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/source-sans-3/source-sans-3-cyrillic-400-normal.woff2",
+      "/library/fonts/families/source-sans-3/source-sans-3-cyrillic-400-normal.woff",
+      "/library/fonts/families/source-sans-3/source-sans-3-greek-ext-400-normal.woff2",
+      "/library/fonts/families/source-sans-3/source-sans-3-greek-ext-400-normal.woff",
+      "/library/fonts/families/source-sans-3/source-sans-3-greek-400-normal.woff2",
+      "/library/fonts/families/source-sans-3/source-sans-3-greek-400-normal.woff",
+      "/library/fonts/families/source-sans-3/source-sans-3-vietnamese-400-normal.woff2",
+      "/library/fonts/families/source-sans-3/source-sans-3-vietnamese-400-normal.woff",
+      "/library/fonts/families/source-sans-3/source-sans-3-latin-ext-400-normal.woff2",
+      "/library/fonts/families/source-sans-3/source-sans-3-latin-ext-400-normal.woff",
+      "/library/fonts/families/source-sans-3/source-sans-3-latin-400-normal.woff2",
+      "/library/fonts/families/source-sans-3/source-sans-3-latin-400-normal.woff",
+      "/library/fonts/families/source-sans-3/source-sans-3-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/source-sans-3/source-sans-3-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/source-sans-3/source-sans-3-cyrillic-700-normal.woff2",
+      "/library/fonts/families/source-sans-3/source-sans-3-cyrillic-700-normal.woff",
+      "/library/fonts/families/source-sans-3/source-sans-3-greek-ext-700-normal.woff2",
+      "/library/fonts/families/source-sans-3/source-sans-3-greek-ext-700-normal.woff",
+      "/library/fonts/families/source-sans-3/source-sans-3-greek-700-normal.woff2",
+      "/library/fonts/families/source-sans-3/source-sans-3-greek-700-normal.woff",
+      "/library/fonts/families/source-sans-3/source-sans-3-vietnamese-700-normal.woff2",
+      "/library/fonts/families/source-sans-3/source-sans-3-vietnamese-700-normal.woff",
+      "/library/fonts/families/source-sans-3/source-sans-3-latin-ext-700-normal.woff2",
+      "/library/fonts/families/source-sans-3/source-sans-3-latin-ext-700-normal.woff",
+      "/library/fonts/families/source-sans-3/source-sans-3-latin-700-normal.woff2",
+      "/library/fonts/families/source-sans-3/source-sans-3-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-source-sans-3.txt",
+    "package": "@fontsource/source-sans-3",
+    "version": "5.3.2",
+    "integrity": "sha512-outzgu8IAX3zQ/YI5IxjDQ1Ibg7ksY/2lsqF2IoLWcy7awDHm6SuPVJCoqpLak8RIQbWvzqJqcx0b9tY8PSQKg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 28
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "id": "n-cbbcb94033a12815-1",
+  "name": "主機板訊號完整性量測分頁與干擾摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#ffffff",
+    "color": "#0f172a",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-cbbcb94033a12815-2",
+      "name": "主機板高速通道量測與驗證流程",
+      "type": "heading",
+      "props": {
+        "text": "主機板高速通道量測與驗證流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#1d4ed8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-cbbcb94033a12815-3",
+      "name": "主機板訊號完整性量測分頁與干擾摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "輸入與時間",
+            "body": "連接測試夾具與頻率掃描設定，單板量測時間示範為 20 分鐘（虛構）。"
+          },
+          {
+            "title": "驗證與責任",
+            "body": "比對插入損耗與眼圖指標，由硬體工程師核准樣板（虛構）。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 14px 0",
+        "background": "#f8fafc",
+        "color": "#0f172a",
+        "border": "1px solid #cbd5e1",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-cbbcb94033a12815-4",
+      "name": "主機板訊號完整性量測分頁與干擾摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外說明：通道串擾超標",
+            "body": "鄰近走線串擾超標時標記改板位置並留存波形紀錄供設計評估。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 18px 0",
+        "background": "#eff6ff",
+        "color": "#1e3a8a",
+        "border": "1px solid #bfdbfe",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "按鍵觸覺點擊微壓定",
+        "trigger": "click",
+        "duration": 350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "scale": 0.95,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.35
+          },
+          {
+            "x": 0,
+            "y": -2,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.78
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-cbbcb94033a12815-5",
+      "name": "洽詢硬體測試與方案",
+      "type": "button",
+      "props": {
+        "text": "洽詢硬體測試與方案",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#1d4ed8",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

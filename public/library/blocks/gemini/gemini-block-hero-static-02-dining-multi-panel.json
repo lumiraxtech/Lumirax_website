@@ -1,0 +1,258 @@
+{
+  "id": "n-c396f1bf1fa0c7f7-1",
+  "name": "風味與營運多面板故事橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "28px",
+    "padding": "56px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f6f2ea",
+    "color": "#261f1a"
+  },
+  "children": [
+    {
+      "id": "n-c396f1bf1fa0c7f7-2",
+      "name": "從風味細節到門市營運的完整體驗",
+      "type": "heading",
+      "props": {
+        "text": "從風味細節到門市營運的完整體驗",
+        "level": 1
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 36,
+        "fontWeight": 600,
+        "lineHeight": 1.22,
+        "color": "#261f1a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 38
+        }
+      }
+    },
+    {
+      "id": "n-c396f1bf1fa0c7f7-3",
+      "name": "風味與營運多面板故事橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-c396f1bf1fa0c7f7-4",
+          "name": "風味與營運多面板故事橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#fffdf9"
+          },
+          "children": [
+            {
+              "id": "n-c396f1bf1fa0c7f7-5",
+              "name": "手工陶杯黑咖啡與木桌自然光",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-dining-01.png",
+                "alt": "手工陶杯黑咖啡與木桌自然光"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-c396f1bf1fa0c7f7-6",
+              "name": "注重沖煮溫度、萃取比例與器皿觸感，呈現純粹風味層次。",
+              "type": "text",
+              "props": {
+                "text": "注重沖煮溫度、萃取比例與器皿觸感，呈現純粹風味層次。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#574b42",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-c396f1bf1fa0c7f7-7",
+              "name": "了解營運系統",
+              "type": "button",
+              "props": {
+                "text": "了解營運系統",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#4a6b53",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-c396f1bf1fa0c7f7-8",
+          "name": "風味與營運多面板故事橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#fffdf9"
+          },
+          "children": [
+            {
+              "id": "n-c396f1bf1fa0c7f7-9",
+              "name": "餐飲空間與美食擺盤場景",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-dining-06.png",
+                "alt": "餐飲空間與美食擺盤場景"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-c396f1bf1fa0c7f7-10",
+              "name": "搭配耐用廚房與出餐設備，協助多店維持一致品質。",
+              "type": "text",
+              "props": {
+                "text": "搭配耐用廚房與出餐設備，協助多店維持一致品質。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#574b42",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-c396f1bf1fa0c7f7-11",
+              "name": "聯繫合作洽詢",
+              "type": "button",
+              "props": {
+                "text": "聯繫合作洽詢",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#7c2d12",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

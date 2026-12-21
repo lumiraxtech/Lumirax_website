@@ -1,0 +1,145 @@
+{
+  "id": "n-d705542f8e99d6b1-1",
+  "name": "感測演算法產品研發紀錄",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.44fr 0.56fr",
+    "gap": "32px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-d705542f8e99d6b1-2",
+      "name": "感測演算法產品研發紀錄",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "22px",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "background": "#ffffff"
+      },
+      "children": [
+        {
+          "id": "n-d705542f8e99d6b1-3",
+          "name": "邊緣感測研發紀錄",
+          "type": "heading",
+          "props": {
+            "text": "邊緣感測研發紀錄",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 26,
+            "fontWeight": 700,
+            "lineHeight": 1.25,
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-d705542f8e99d6b1-4",
+          "name": "針對高頻振動與溫度訊號建立濾波與基準比對，在裝置端即時識別早期異常並降低誤報。",
+          "type": "text",
+          "props": {
+            "text": "針對高頻振動與溫度訊號建立濾波與基準比對，在裝置端即時識別早期異常並降低誤報。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#334155",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-d705542f8e99d6b1-5",
+          "name": "了解分析軟體",
+          "type": "button",
+          "props": {
+            "text": "了解分析軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "4px 0 0 0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-d705542f8e99d6b1-6",
+      "name": "邊緣感測器與現場設備監測畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-07.png",
+        "alt": "邊緣感測器與現場設備監測畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

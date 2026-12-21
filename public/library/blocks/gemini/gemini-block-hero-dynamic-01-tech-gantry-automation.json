@@ -1,0 +1,232 @@
+{
+  "id": "n-78673ce3348b4c61-1",
+  "name": "龍門機構與智慧控制橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.9fr 1.1fr",
+    "gap": "40px",
+    "padding": "60px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#0e1726",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-78673ce3348b4c61-2",
+      "name": "龍門機構與智慧控制橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-78673ce3348b4c61-3",
+          "name": "高速穩定的龍門定位與控制核心",
+          "type": "heading",
+          "props": {
+            "text": "高速穩定的龍門定位與控制核心",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-78673ce3348b4c61-4",
+          "name": "針對高重複定位與連續作業情境設計，兼顧移動速度、軌跡平順與系統安全。",
+          "type": "text",
+          "props": {
+            "text": "針對高重複定位與連續作業情境設計，兼顧移動速度、軌跡平順與系統安全。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-78673ce3348b4c61-5",
+          "name": "探索設備方案",
+          "type": "button",
+          "props": {
+            "text": "探索設備方案",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-78673ce3348b4c61-6",
+      "name": "精密科技設備與自動化量測畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-04.png",
+        "alt": "精密科技設備與自動化量測畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "龍門架回撤推進",
+        "trigger": "scroll",
+        "duration": 1800,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 80,
+            "y": -35,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": 130,
+            "y": -55,
+            "scale": 0.93,
+            "opacity": 0.5,
+            "rotate": 0,
+            "blur": 4,
+            "offset": 0.24
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

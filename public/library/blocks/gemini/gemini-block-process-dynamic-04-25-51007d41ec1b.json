@@ -1,0 +1,180 @@
+{
+  "id": "n-5c50db8eebfd2341-1",
+  "name": "餐飲批次留樣封存分頁與銷毀摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#ffffff",
+    "color": "#1c1917",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-5c50db8eebfd2341-2",
+      "name": "批次留樣封存與保存期限管理",
+      "type": "heading",
+      "props": {
+        "text": "批次留樣封存與保存期限管理",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#b45309",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-5c50db8eebfd2341-3",
+      "name": "餐飲批次留樣封存分頁與銷毀摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "輸入與時間",
+            "body": "留取每批次餐點樣本並標記日期時間，保存週期示範為 48 小時（虛構）。"
+          },
+          {
+            "title": "驗證與責任",
+            "body": "確認密封完整與冷藏溫度紀錄，由品管或廚務主管核對（虛構）。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 14px 0",
+        "background": "#fffbeb",
+        "color": "#1c1917",
+        "border": "1px solid #fde68a",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-5c50db8eebfd2341-4",
+      "name": "餐飲批次留樣封存分頁與銷毀摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外說明：樣本未封口或溫層異常",
+            "body": "發現樣本未妥善封存或溫層偏離時立即註記並補強監測措施。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 18px 0",
+        "background": "#fef3c7",
+        "color": "#92400e",
+        "border": "1px solid #fcd34d",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "按鍵觸覺點擊微壓定",
+        "trigger": "click",
+        "duration": 350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "scale": 0.95,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.35
+          },
+          {
+            "x": 0,
+            "y": -2,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.78
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-5c50db8eebfd2341-5",
+      "name": "聯繫餐飲營運與品管團隊",
+      "type": "button",
+      "props": {
+        "text": "聯繫餐飲營運與品管團隊",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#d97706",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

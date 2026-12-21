@@ -1,0 +1,281 @@
+{
+  "id": "n-af03c26ebc85b993-1",
+  "name": "運算機房沉浸空間全幅橫幅",
+  "type": "section",
+  "props": {
+    "backgroundImage": "/library/generated/gemini-technology-11.png"
+  },
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "68px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0b1423",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-af03c26ebc85b993-2",
+      "name": "運算機房沉浸空間全幅橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "28px 32px",
+        "margin": "0",
+        "width": "100%",
+        "maxWidth": 780,
+        "borderRadius": "10px",
+        "background": "#0f1c2e"
+      },
+      "children": [
+        {
+          "id": "n-af03c26ebc85b993-3",
+          "name": "高密度運算節點與智慧資源調度",
+          "type": "heading",
+          "props": {
+            "text": "高密度運算節點與智慧資源調度",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-af03c26ebc85b993-4",
+          "name": "透過自動化排程與即時負載監測，讓分散式算力在密集任務下依然維持穩定效率。",
+          "type": "text",
+          "props": {
+            "text": "透過自動化排程與即時負載監測，讓分散式算力在密集任務下依然維持穩定效率。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-af03c26ebc85b993-5",
+          "name": "運算機房沉浸空間全幅橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "auto auto",
+            "gap": "14px",
+            "padding": "4px 0 0 0",
+            "margin": "0",
+            "width": "100%",
+            "justifyContent": "start"
+          },
+          "children": [
+            {
+              "id": "n-af03c26ebc85b993-6",
+              "name": "了解調度軟體",
+              "type": "button",
+              "props": {
+                "text": "了解調度軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "12px 22px",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#38bdf8",
+                "color": "#061220",
+                "textAlign": "center"
+              },
+              "children": []
+            },
+            {
+              "id": "n-af03c26ebc85b993-7",
+              "name": "洽詢系統架構",
+              "type": "button",
+              "props": {
+                "text": "洽詢系統架構",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "12px 22px",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 500,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#1e293b",
+                "color": "#f8fafc",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "腔門側滑卡合",
+        "trigger": "entrance",
+        "duration": 1300,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 240,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 4,
+            "offset": 0
+          },
+          {
+            "x": -14,
+            "y": 0,
+            "scale": 1,
+            "opacity": 0.98,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.68
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.85
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-af03c26ebc85b993-8",
+      "name": "運算機房沉浸空間全幅橫幅",
+      "type": "spacer",
+      "props": {},
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "height": 180
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "角隅拉回鎖定",
+        "trigger": "scroll",
+        "duration": 1650,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -160,
+            "y": -100,
+            "scale": 0.92,
+            "opacity": 0.2,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 16,
+            "y": 10,
+            "scale": 1.02,
+            "opacity": 0.98,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.66
+          },
+          {
+            "x": -5,
+            "y": -3,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.84
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

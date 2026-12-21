@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-cross_pein_hammer",
+  "name": "尖頭鐵鎚 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "尖頭鐵鎚 金屬敲擊與工坊成型展示、五金工具與裝配場景 old vintage antique wooden hammer blacksmith rustic aged worn 三維 產品 實物",
+  "path": "/library/models/polyhaven/cross_pein_hammer/1c28a46eb1463657.glb",
+  "sha256": "1c28a46eb14636573622bf92c5750c27e2e85f0dc4f9a8868cd07aaf13906748",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/cross_pein_hammer",
+  "author": "Tics",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/cross_pein_hammer/1c28a46eb1463657.glb",
+    "cover": "/library/models/polyhaven/cross_pein_hammer/preview.png",
+    "countsAs": 1,
+    "description": "金屬敲擊與工坊成型展示、五金工具與裝配場景",
+    "sourceModelId": "cross_pein_hammer",
+    "polycount": 2124,
+    "meshCount": 1,
+    "partNames": [
+      "cross_pein_hammer"
+    ],
+    "sourceHashes": {
+      "gltf": "c198c0d9213a7ee9d6872f8c1edd7e2c0cad3814d173d31127ff2812c8895a6c",
+      "cross_pein_hammer.bin": "dbf5c3691425c75ae60cbba13455125daddc51b05ebe7dad93e4a05875394c9c",
+      "textures/cross_pein_hammer_nor_gl_1k.jpg": "cab11318330482b997c51be786b7ca9f627634478408aaa08ac745bed704b2cc",
+      "textures/cross_pein_hammer_diff_1k.jpg": "911025292459eacbcaa0a0b07265e96c6562152339fc0c727369dfe9ef45d9b1",
+      "textures/cross_pein_hammer_arm_1k.jpg": "0c99266770bc95bb7df76db7fd65dde581ffcb3ad6434869dde4954f152257a7"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "08b2f15707e2dfce36c6ed7173915c476d6ed30f07f987a6ca5f97d3e706ecf0",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

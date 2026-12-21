@@ -1,0 +1,124 @@
+{
+  "id": "n-887992a168fafe8e-1",
+  "name": "展演空間全幅疊字橫幅",
+  "type": "section",
+  "props": {
+    "backgroundImage": "/library/generated/gemini-creative-05.png"
+  },
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "72px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#1c1917",
+    "color": "#fafaf9"
+  },
+  "children": [
+    {
+      "id": "n-887992a168fafe8e-2",
+      "name": "展演空間全幅疊字橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "28px 32px",
+        "margin": "0",
+        "width": "100%",
+        "maxWidth": 720,
+        "borderRadius": "10px",
+        "background": "#26211e"
+      },
+      "children": [
+        {
+          "id": "n-887992a168fafe8e-3",
+          "name": "打造具策展深度的數位文化體驗",
+          "type": "heading",
+          "props": {
+            "text": "打造具策展深度的數位文化體驗",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.22,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-887992a168fafe8e-4",
+          "name": "結合空間敘事、影像展示與互動工具，陪伴創作者與策展團隊走進更多觀眾視野。",
+          "type": "text",
+          "props": {
+            "text": "結合空間敘事、影像展示與互動工具，陪伴創作者與策展團隊走進更多觀眾視野。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#e7e5e4",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-887992a168fafe8e-5",
+          "name": "聯繫策展合作",
+          "type": "button",
+          "props": {
+            "text": "聯繫策展合作",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#f59e0b",
+            "color": "#1c1917",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

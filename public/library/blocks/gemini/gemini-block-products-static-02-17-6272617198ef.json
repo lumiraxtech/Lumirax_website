@@ -1,0 +1,210 @@
+{
+  "id": "n-24a364e67388fa22-1",
+  "name": "文創版面與打樣工序說明",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f7f3ea",
+    "color": "#1e1b18"
+  },
+  "children": [
+    {
+      "id": "n-24a364e67388fa22-2",
+      "name": "文創版面與打樣工序說明",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr",
+        "gap": "12px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-24a364e67388fa22-3",
+          "name": "文創版面與打樣工序說明",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/palette.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-24a364e67388fa22-4",
+          "name": "出版與視覺製作工序",
+          "type": "heading",
+          "props": {
+            "text": "出版與視覺製作工序",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#1e1b18",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-24a364e67388fa22-5",
+      "name": "文創版面與打樣工序說明",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-24a364e67388fa22-6",
+          "name": "文創紙感與視覺設計工序畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-04.png",
+            "alt": "文創紙感與視覺設計工序畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-24a364e67388fa22-7",
+          "name": "文創版面與打樣工序說明",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#fffdf8"
+          },
+          "children": [
+            {
+              "id": "n-24a364e67388fa22-8",
+              "name": "從版面試排、紙材測試到色彩校對，逐步確認質感與閱讀節奏。",
+              "type": "text",
+              "props": {
+                "text": "從版面試排、紙材測試到色彩校對，逐步確認質感與閱讀節奏。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#44403c",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-24a364e67388fa22-9",
+              "name": "查看創作平台",
+              "type": "button",
+              "props": {
+                "text": "查看創作平台",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#9a3412",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

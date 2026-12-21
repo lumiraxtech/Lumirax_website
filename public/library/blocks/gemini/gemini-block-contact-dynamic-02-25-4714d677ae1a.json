@@ -1,0 +1,247 @@
+{
+  "id": "n-e5864886f71373d4-1",
+  "name": "電競賽事轉播與網路支援動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#0b0e14",
+    "color": "#f8fafc",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-e5864886f71373d4-2",
+      "name": "電競賽事轉播與網路支援動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-e5864886f71373d4-3",
+          "name": "電競賽事轉播與網路支援動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-e5864886f71373d4-4",
+              "name": "賽事轉播連線與舞台支援",
+              "type": "heading",
+              "props": {
+                "text": "賽事轉播連線與舞台支援",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "700",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-e5864886f71373d4-5",
+              "name": "協助賽事製作團隊規劃低延遲網路、競技席位與現場設備配置。",
+              "type": "text",
+              "props": {
+                "text": "協助賽事製作團隊規劃低延遲網路、競技席位與現場設備配置。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-e5864886f71373d4-6",
+              "name": "broadcast-ops@example-arena.org｜(02) 7700-1012",
+              "type": "text",
+              "props": {
+                "text": "broadcast-ops@example-arena.org｜(02) 7700-1012"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#22d3ee"
+              },
+              "children": []
+            },
+            {
+              "id": "n-e5864886f71373d4-7",
+              "name": "電競賽事轉播與網路支援動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-e5864886f71373d4-8",
+                  "name": "洽詢轉播支援",
+                  "type": "button",
+                  "props": {
+                    "text": "洽詢轉播支援",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#06b6d4",
+                    "color": "#051218",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "700"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-e5864886f71373d4-9",
+                  "name": "賽事設備一覽",
+                  "type": "button",
+                  "props": {
+                    "text": "賽事設備一覽",
+                    "href": "/equipment"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#1d2230",
+                    "color": "#f1f5f9",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-e5864886f71373d4-10",
+          "name": "電競賽事競技主機與螢幕配置",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-01.png",
+            "alt": "電競賽事競技主機與螢幕配置"
+          },
+          "style": {
+            "width": "100%",
+            "height": "205px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

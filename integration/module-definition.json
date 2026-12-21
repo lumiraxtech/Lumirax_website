@@ -1,0 +1,11 @@
+{
+  "id": "website-management",
+  "name": "官網管理",
+  "englishName": "Website Management",
+  "permissionPrefix": "website-management.",
+  "views": [],
+  "status": "planned",
+  "description": "官網管理完成整合後開放使用。",
+  "entryView": null,
+  "categoryId": "general"
+}

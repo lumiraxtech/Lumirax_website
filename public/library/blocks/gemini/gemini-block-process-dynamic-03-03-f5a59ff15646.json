@@ -1,0 +1,313 @@
+{
+  "id": "n-9b5cd5951d6fc67a-1",
+  "name": "API 閘道版本灰度切換與錯誤率回滾",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#110e24",
+    "color": "#ede9fe",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-9b5cd5951d6fc67a-2",
+      "name": "服務版本灰度分流與回滾守衛",
+      "type": "heading",
+      "props": {
+        "text": "服務版本灰度分流與回滾守衛",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#a78bfa",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "27px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-9b5cd5951d6fc67a-3",
+      "name": "輸入：新版本映像、路由權重策略與健康檢查端點（示範為虛構）。",
+      "type": "text",
+      "props": {
+        "text": "輸入：新版本映像、路由權重策略與健康檢查端點（示範為虛構）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 16px 0",
+        "background": "transparent",
+        "color": "#c4b5fd",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-9b5cd5951d6fc67a-4",
+      "name": "API 閘道版本灰度切換與錯誤率回滾",
+      "type": "grid",
+      "props": {
+        "backgroundImage": ""
+      },
+      "style": {
+        "padding": "16px",
+        "margin": "0 0 20px 0",
+        "background": "#1a1638",
+        "color": "#ede9fe",
+        "border": "1px solid #3730a3",
+        "borderRadius": "8px",
+        "display": "grid",
+        "gap": "14px",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))"
+      },
+      "children": [
+        {
+          "id": "n-9b5cd5951d6fc67a-5",
+          "name": "步驟與時間：逐步導流（示範 5% → 25% → 100%，每段 15 分鐘）。",
+          "type": "text",
+          "props": {
+            "text": "步驟與時間：逐步導流（示範 5% → 25% → 100%，每段 15 分鐘）。"
+          },
+          "style": {
+            "padding": "12px",
+            "margin": "0",
+            "background": "#110e24",
+            "color": "#e0e7ff",
+            "border": "1px solid #4338ca",
+            "borderRadius": "6px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "textAlign": "left"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-9b5cd5951d6fc67a-6",
+          "name": "驗證與產出：比對回應碼與延遲百分位並輸出發佈報表（虛構示範）。",
+          "type": "text",
+          "props": {
+            "text": "驗證與產出：比對回應碼與延遲百分位並輸出發佈報表（虛構示範）。"
+          },
+          "style": {
+            "padding": "12px",
+            "margin": "0",
+            "background": "#110e24",
+            "color": "#67e8f9",
+            "border": "1px solid #0891b2",
+            "borderRadius": "6px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "left"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-9b5cd5951d6fc67a-7",
+          "name": "責任：值班工程師確認指標穩定後核准擴大比例。",
+          "type": "text",
+          "props": {
+            "text": "責任：值班工程師確認指標穩定後核准擴大比例。"
+          },
+          "style": {
+            "padding": "12px",
+            "margin": "0",
+            "background": "#110e24",
+            "color": "#c7d2fe",
+            "border": "1px solid #4338ca",
+            "borderRadius": "6px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-9b5cd5951d6fc67a-8",
+          "name": "例外：錯誤率逾示範門檻時立即切回前版並保留現場日誌。",
+          "type": "text",
+          "props": {
+            "text": "例外：錯誤率逾示範門檻時立即切回前版並保留現場日誌。"
+          },
+          "style": {
+            "padding": "12px",
+            "margin": "0",
+            "background": "#110e24",
+            "color": "#fca5a5",
+            "border": "1px solid #991b1b",
+            "borderRadius": "6px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-9b5cd5951d6fc67a-9",
+      "name": "查看發佈與監控軟體",
+      "type": "button",
+      "props": {
+        "text": "查看發佈與監控軟體",
+        "href": "/software"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#7c3aed",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

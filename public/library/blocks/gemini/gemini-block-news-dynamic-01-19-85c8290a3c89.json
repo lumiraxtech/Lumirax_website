@@ -1,0 +1,207 @@
+{
+  "id": "n-15702e218e174a1d-1",
+  "name": "智慧藥櫃與調劑設備研究",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#ffffff",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-15702e218e174a1d-2",
+      "name": "智慧藥櫃與調劑設備研究",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.15fr",
+        "gap": "36px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-15702e218e174a1d-3",
+          "name": "智慧藥櫃與調劑設備研究",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-15702e218e174a1d-4",
+              "name": "臨床設備研究 · 藥事安全",
+              "type": "text",
+              "props": {
+                "text": "臨床設備研究 · 藥事安全"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#0d9488"
+              },
+              "children": []
+            },
+            {
+              "id": "n-15702e218e174a1d-5",
+              "name": "視覺重量感測與批號效期提醒降低相似包裝取錯風險",
+              "type": "heading",
+              "props": {
+                "text": "視覺重量感測與批號效期提醒降低相似包裝取錯風險",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#0f172a"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-15702e218e174a1d-6",
+              "name": "透過抽屜指示燈引導與即時重量比對，協助藥師在尖峰時段提升核對準確度。",
+              "type": "text",
+              "props": {
+                "text": "透過抽屜指示燈引導與即時重量比對，協助藥師在尖峰時段提升核對準確度。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#334155"
+              },
+              "children": []
+            },
+            {
+              "id": "n-15702e218e174a1d-7",
+              "name": "洽詢醫療設備導入",
+              "type": "button",
+              "props": {
+                "text": "洽詢醫療設備導入",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "12px 20px",
+                "background": "#0d9488",
+                "color": "#ffffff",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "角隅拉回鎖定",
+            "trigger": "scroll",
+            "duration": 1650,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -160,
+                "y": -100,
+                "scale": 0.92,
+                "opacity": 0.2,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": 10,
+                "scale": 1.02,
+                "opacity": 0.98,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.66
+              },
+              {
+                "x": -5,
+                "y": -3,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-15702e218e174a1d-8",
+          "name": "醫療設備自動化檢測與藥事實驗室環境",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-medical-05.png",
+            "alt": "醫療設備自動化檢測與藥事實驗室環境"
+          },
+          "style": {
+            "width": "100%",
+            "height": "325px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

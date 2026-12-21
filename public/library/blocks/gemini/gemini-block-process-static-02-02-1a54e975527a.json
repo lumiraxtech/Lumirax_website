@@ -1,0 +1,144 @@
+{
+  "id": "n-48b13add22650cdc-1",
+  "name": "感測器零點漂移校準與溫漂補償紀錄",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#f6f3ec",
+    "color": "#292524",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-48b13add22650cdc-2",
+      "name": "感測器零點與溫漂校準步驟",
+      "type": "heading",
+      "props": {
+        "text": "感測器零點與溫漂校準步驟",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#7c2d12",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-48b13add22650cdc-3",
+      "name": "依序完成低溫、常溫與高溫平衡（示範溫度點為虛構模擬），記錄輸出偏差並更新校準表。",
+      "type": "text",
+      "props": {
+        "text": "依序完成低溫、常溫與高溫平衡（示範溫度點為虛構模擬），記錄輸出偏差並更新校準表。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#57534e",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-48b13add22650cdc-4",
+      "name": "感測校準模組圖示",
+      "type": "icon",
+      "props": {
+        "src": "/library/generated/gemini-technology-09.png",
+        "size": 48,
+        "alt": "感測校準模組圖示"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 16px 0",
+        "background": "#ffffff",
+        "border": "1px solid #d6d3d1",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "width": "48px",
+        "height": "48px",
+        "objectFit": "cover"
+      },
+      "children": []
+    },
+    {
+      "id": "n-48b13add22650cdc-5",
+      "name": "校準摘要格線（虛構示範）：[15°C 偏移 +0.12%] · [25°C 基準 0.00%] · [45°C 偏移 -0.18%]",
+      "type": "text",
+      "props": {
+        "text": "校準摘要格線（虛構示範）：[15°C 偏移 +0.12%] · [25°C 基準 0.00%] · [45°C 偏移 -0.18%]"
+      },
+      "style": {
+        "padding": "12px 14px",
+        "margin": "0 0 20px 0",
+        "background": "#ffffff",
+        "color": "#7c2d12",
+        "border": "1px solid #e7e5e4",
+        "borderRadius": "6px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-48b13add22650cdc-6",
+      "name": "洽詢校準系統與服務",
+      "type": "button",
+      "props": {
+        "text": "洽詢校準系統與服務",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#7c2d12",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

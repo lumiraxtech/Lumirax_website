@@ -1,0 +1,41 @@
+{
+  "id": "font-share-tech-mono",
+  "name": "Share Tech Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Share Tech Mono share-tech-mono 等寬 電競戰術面板、硬體遙測數據與科技感等寬數字 英文 字體",
+  "path": "/library/fonts/families/share-tech-mono/family.css",
+  "sha256": "aa4d108bcd3282346426ce46d33defaa2e35a12d741b3b7a328de5db9e9a2895",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/share-tech-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Share Tech Mono",
+    "css": "/library/fonts/families/share-tech-mono/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/share-tech-mono/family.css",
+      "/library/fonts/families/share-tech-mono/share-tech-mono-latin-400-normal.woff2",
+      "/library/fonts/families/share-tech-mono/share-tech-mono-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-share-tech-mono.txt",
+    "package": "@fontsource/share-tech-mono",
+    "version": "5.3.1",
+    "integrity": "sha512-QmsitwQJrPROoa7K+31Fik5fCMSI8guDcOQ10UBUIP/Eh9c7C4byol/182c9UvVCKDmIQ/uoTGHJE5TzHa82kQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 2,
+    "countsAs": 1,
+    "description": "等寬 · 電競戰術面板、硬體遙測數據與科技感等寬數字",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

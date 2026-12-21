@@ -1,0 +1,235 @@
+{
+  "id": "n-1685d073b69791ce-1",
+  "name": "生醫數據分析軟體洽詢動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#e8eff5",
+    "color": "#0f172a",
+    "padding": "60px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-1685d073b69791ce-2",
+      "name": "生醫數據分析軟體洽詢動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-1685d073b69791ce-3",
+          "name": "生醫數據分析軟體洽詢動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "10px"
+          },
+          "children": [
+            {
+              "id": "n-1685d073b69791ce-4",
+              "name": "生醫數據分析軟體洽詢",
+              "type": "heading",
+              "props": {
+                "text": "生醫數據分析軟體洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "24px",
+                "fontWeight": "600",
+                "color": "#0f172a"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-1685d073b69791ce-5",
+              "name": "協助研究團隊規劃資料處理流程與軟體授權｜bio-analytics@example-biolab.org｜(02) 7700-9940",
+              "type": "text",
+              "props": {
+                "text": "協助研究團隊規劃資料處理流程與軟體授權｜bio-analytics@example-biolab.org｜(02) 7700-9940"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#475569"
+              },
+              "children": []
+            },
+            {
+              "id": "n-1685d073b69791ce-6",
+              "name": "生醫數據分析軟體洽詢動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-1685d073b69791ce-7",
+                  "name": "洽詢軟體方案",
+                  "type": "button",
+                  "props": {
+                    "text": "洽詢軟體方案",
+                    "href": "/software"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#0369a1",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-1685d073b69791ce-8",
+                  "name": "聯繫研究團隊",
+                  "type": "button",
+                  "props": {
+                    "text": "聯繫研究團隊",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#ffffff",
+                    "color": "#0f172a",
+                    "border": "1px solid #cbd5e1",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-1685d073b69791ce-9",
+          "name": "醫療實驗室分析工作站與顯示螢幕",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-medical-05.png",
+            "alt": "醫療實驗室分析工作站與顯示螢幕"
+          },
+          "style": {
+            "width": "100%",
+            "height": "185px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

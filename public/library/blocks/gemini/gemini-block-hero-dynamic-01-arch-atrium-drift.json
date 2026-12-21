@@ -1,0 +1,165 @@
+{
+  "id": "n-58b4fb6f964c06b9-1",
+  "name": "中庭空間與結構導覽橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "28px",
+    "padding": "56px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#eae7e1",
+    "color": "#1e201e"
+  },
+  "children": [
+    {
+      "id": "n-58b4fb6f964c06b9-2",
+      "name": "中庭空間與結構導覽橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "32px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-58b4fb6f964c06b9-3",
+          "name": "以穩重構造承載四季光線變化",
+          "type": "heading",
+          "props": {
+            "text": "以穩重構造承載四季光線變化",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 37,
+            "fontWeight": 600,
+            "lineHeight": 1.22,
+            "color": "#1e201e",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-58b4fb6f964c06b9-4",
+          "name": "預約空間諮詢",
+          "type": "button",
+          "props": {
+            "text": "預約空間諮詢",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "4px",
+            "background": "#1e201e",
+            "color": "#f5f4f0",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-58b4fb6f964c06b9-5",
+      "name": "現代建築立面與結構線條畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-02.png",
+        "alt": "現代建築立面與結構線條畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "中庭斜滑調平",
+        "trigger": "scroll",
+        "duration": 2050,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 165,
+            "y": -90,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 6,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 36,
+            "y": -18,
+            "scale": 0.99,
+            "opacity": 0.88,
+            "rotate": 2,
+            "blur": 2,
+            "offset": 0.56
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

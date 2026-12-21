@@ -1,0 +1,145 @@
+{
+  "id": "n-46b1c8272dac4302-1",
+  "name": "運算機房氣流重整案例",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.42fr 0.58fr",
+    "gap": "36px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#0d1524",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-46b1c8272dac4302-2",
+      "name": "運算機房氣流重整案例",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "24px",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "background": "#15233b"
+      },
+      "children": [
+        {
+          "id": "n-46b1c8272dac4302-3",
+          "name": "高密度機房熱點改善實錄",
+          "type": "heading",
+          "props": {
+            "text": "高密度機房熱點改善實錄",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 26,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-46b1c8272dac4302-4",
+          "name": "透過冷熱通道隔離與動態任務排程，機櫃進氣溫差下降 4.5°C，節能成效顯著。",
+          "type": "text",
+          "props": {
+            "text": "透過冷熱通道隔離與動態任務排程，機櫃進氣溫差下降 4.5°C，節能成效顯著。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-46b1c8272dac4302-5",
+          "name": "查看機房設備",
+          "type": "button",
+          "props": {
+            "text": "查看機房設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "4px 0 0 0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-46b1c8272dac4302-6",
+      "name": "高密度運算機房與硬體設備畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-01.png",
+        "alt": "高密度運算機房與硬體設備畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

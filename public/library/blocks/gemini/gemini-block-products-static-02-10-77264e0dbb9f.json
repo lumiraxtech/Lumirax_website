@@ -1,0 +1,170 @@
+{
+  "id": "n-150295a99aa51251-1",
+  "name": "實驗室數位紀錄與追溯系統",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-150295a99aa51251-2",
+      "name": "實驗室數位紀錄與可追溯系統",
+      "type": "heading",
+      "props": {
+        "text": "實驗室數位紀錄與可追溯系統",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-150295a99aa51251-3",
+      "name": "實驗室數位紀錄與追溯系統",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-150295a99aa51251-4",
+          "name": "精密實驗室量測與紀錄系統",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-13.png",
+            "alt": "精密實驗室量測與紀錄系統"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-150295a99aa51251-5",
+          "name": "實驗室數位紀錄與追溯系統",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#ffffff"
+          },
+          "children": [
+            {
+              "id": "n-150295a99aa51251-6",
+              "name": "自動關聯量測原始檔與校準版本，方便稽核與跨階段回溯。",
+              "type": "text",
+              "props": {
+                "text": "自動關聯量測原始檔與校準版本，方便稽核與跨階段回溯。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#334155",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-150295a99aa51251-7",
+              "name": "查看軟體系統",
+              "type": "button",
+              "props": {
+                "text": "查看軟體系統",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

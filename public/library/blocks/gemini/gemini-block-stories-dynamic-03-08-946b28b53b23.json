@@ -1,0 +1,286 @@
+{
+  "id": "n-becb591303949c98-1",
+  "name": "精密零件公差與交期取捨誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-becb591303949c98-2",
+      "name": "原始問題：全件最高公差導致交期拉長",
+      "type": "heading",
+      "props": {
+        "text": "原始問題：全件最高公差導致交期拉長",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-becb591303949c98-3",
+      "name": "精密零件公差與交期取捨誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-becb591303949c98-4",
+          "name": "精密機構組件與加工表面細節",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-14.png",
+            "alt": "精密機構組件與加工表面細節"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "致動分段回退定位",
+            "trigger": "scroll",
+            "duration": 1800,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -180,
+                "y": 30,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": -24,
+                "y": 4,
+                "scale": 1,
+                "opacity": 0.92,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.46
+              },
+              {
+                "x": -52,
+                "y": 10,
+                "scale": 0.98,
+                "opacity": 0.96,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.72
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-becb591303949c98-5",
+          "name": "精密零件公差與交期取捨誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "10px",
+            "padding": "18px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#ffffff"
+          },
+          "children": [
+            {
+              "id": "n-becb591303949c98-6",
+              "name": "材料與加工取捨：關鍵基準面精磨控管公差，一般結構面採標準加工與抽檢。",
+              "type": "text",
+              "props": {
+                "text": "材料與加工取捨：關鍵基準面精磨控管公差，一般結構面採標準加工與抽檢。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "color": "#0f172a",
+                "textAlign": "left"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "多段步進推入",
+                "trigger": "entrance",
+                "duration": 1400,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 140,
+                    "y": 0,
+                    "scale": 0.94,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 6,
+                    "offset": 0
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.45
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.65
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-becb591303949c98-7",
+              "name": "結果反思與延伸線索：裝配精度維持不變且交期改善，後續將建立標準件庫。",
+              "type": "text",
+              "props": {
+                "text": "結果反思與延伸線索：裝配精度維持不變且交期改善，後續將建立標準件庫。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#0284c7",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-becb591303949c98-8",
+              "name": "查看硬體設備",
+              "type": "button",
+              "props": {
+                "text": "查看硬體設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

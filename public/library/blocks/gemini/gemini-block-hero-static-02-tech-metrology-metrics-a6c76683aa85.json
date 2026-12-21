@@ -1,0 +1,277 @@
+{
+  "id": "n-616a53a65b68c3a4-1",
+  "name": "晶圓量測數據導引橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "28px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0a1628",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-616a53a65b68c3a4-2",
+      "name": "晶圓量測數據導引橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.35fr 0.65fr",
+        "gap": "32px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-616a53a65b68c3a4-3",
+          "name": "精密光學晶圓檢測平台與矽晶圓量測場景",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-wafer-inspection.png",
+            "alt": "精密光學晶圓檢測平台與矽晶圓量測場景"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-616a53a65b68c3a4-4",
+          "name": "晶圓量測數據導引橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "14px",
+            "padding": "24px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#11223a"
+          },
+          "children": [
+            {
+              "id": "n-616a53a65b68c3a4-5",
+              "name": "晶圓量測數據導引橫幅",
+              "type": "icon",
+              "props": {
+                "src": "/library/icons/lucide/cpu.svg",
+                "size": 32
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-616a53a65b68c3a4-6",
+              "name": "重複性量測 ±0.15 nm",
+              "type": "heading",
+              "props": {
+                "text": "重複性量測 ±0.15 nm",
+                "level": 2
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 26,
+                "fontWeight": 600,
+                "lineHeight": 1.25,
+                "color": "#38bdf8",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-616a53a65b68c3a4-7",
+              "name": "單片掃描 throughput 提升 38%，支援高密度晶粒表面缺陷與線寬監測。",
+              "type": "text",
+              "props": {
+                "text": "單片掃描 throughput 提升 38%，支援高密度晶粒表面缺陷與線寬監測。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-616a53a65b68c3a4-8",
+      "name": "晶圓量測數據導引橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr auto",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-616a53a65b68c3a4-9",
+          "name": "晶圓量測數據導引橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-616a53a65b68c3a4-10",
+              "name": "全自動光學晶圓檢測與製程回饋",
+              "type": "heading",
+              "props": {
+                "text": "全自動光學晶圓檢測與製程回饋",
+                "level": 1
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 36,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "color": "#ffffff",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 38
+                }
+              }
+            },
+            {
+              "id": "n-616a53a65b68c3a4-11",
+              "name": "將即時光學影像與自動對準演算法結合，協助產線快速定位微米與次微米異常。",
+              "type": "text",
+              "props": {
+                "text": "將即時光學影像與自動對準演算法結合，協助產線快速定位微米與次微米異常。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 16,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#94a3b8",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-616a53a65b68c3a4-12",
+          "name": "查看量測設備",
+          "type": "button",
+          "props": {
+            "text": "查看量測設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "id": "n-b55d4d73d7442803-1",
+  "name": "文化專案策展與協作動態誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f7f3ea",
+    "color": "#1e1b18"
+  },
+  "children": [
+    {
+      "id": "n-b55d4d73d7442803-2",
+      "name": "文化專案策展與跨界協作",
+      "type": "heading",
+      "props": {
+        "text": "文化專案策展與跨界協作",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#1e1b18",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-b55d4d73d7442803-3",
+      "name": "文化展演與創意視覺畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-03.png",
+        "alt": "文化展演與創意視覺畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "角隅拉回鎖定",
+        "trigger": "scroll",
+        "duration": 1650,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -160,
+            "y": -100,
+            "scale": 0.92,
+            "opacity": 0.2,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 16,
+            "y": 10,
+            "scale": 1.02,
+            "opacity": 0.98,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.66
+          },
+          {
+            "x": -5,
+            "y": -3,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.84
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-b55d4d73d7442803-4",
+      "name": "文化專案策展與協作動態誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "20px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-b55d4d73d7442803-5",
+          "name": "結合故事脈絡、視覺設計與展演動線，打造具溫度的文化體驗。",
+          "type": "text",
+          "props": {
+            "text": "結合故事脈絡、視覺設計與展演動線，打造具溫度的文化體驗。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#57534e",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-b55d4d73d7442803-6",
+          "name": "洽談策展合作",
+          "type": "button",
+          "props": {
+            "text": "洽談策展合作",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#9a3412",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

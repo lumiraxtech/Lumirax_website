@@ -1,0 +1,157 @@
+{
+  "id": "n-0b02424f1245382d-1",
+  "name": "低延遲競技硬體橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr 1.15fr",
+    "gap": "36px",
+    "padding": "60px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#0c0f17",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-0b02424f1245382d-2",
+      "name": "低延遲競技硬體橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-0b02424f1245382d-3",
+          "name": "低延遲競技硬體橫幅",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/gamepad-2.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-0b02424f1245382d-4",
+          "name": "為高幀率與極低延遲而生的硬體",
+          "type": "heading",
+          "props": {
+            "text": "為高幀率與極低延遲而生的硬體",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 40,
+            "fontWeight": 700,
+            "lineHeight": 1.18,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-0b02424f1245382d-5",
+          "name": "強化供電相數、散熱風道與訊號傳輸路徑，讓長時間競技依然維持銳利回應。",
+          "type": "text",
+          "props": {
+            "text": "強化供電相數、散熱風道與訊號傳輸路徑，讓長時間競技依然維持銳利回應。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-0b02424f1245382d-6",
+          "name": "探索競技設備",
+          "type": "button",
+          "props": {
+            "text": "探索競技設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#ef4444",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-0b02424f1245382d-7",
+      "name": "高效能電競與硬體設備畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-01.png",
+        "alt": "高效能電競與硬體設備畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

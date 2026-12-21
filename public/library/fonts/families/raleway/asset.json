@@ -1,0 +1,51 @@
+{
+  "id": "font-raleway",
+  "name": "Raleway",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Raleway raleway 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/raleway/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/raleway",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "bb83f5111ab9aa336dc346cfda6cbe5fb5fe37cb8ec38120fe6e5feda797e53b",
+  "meta": {
+    "family": "Raleway",
+    "css": "/library/fonts/families/raleway/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/raleway/family.css",
+      "/library/fonts/families/raleway/raleway-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/raleway/raleway-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/raleway/raleway-cyrillic-400-normal.woff2",
+      "/library/fonts/families/raleway/raleway-cyrillic-400-normal.woff",
+      "/library/fonts/families/raleway/raleway-vietnamese-400-normal.woff2",
+      "/library/fonts/families/raleway/raleway-vietnamese-400-normal.woff",
+      "/library/fonts/families/raleway/raleway-latin-ext-400-normal.woff2",
+      "/library/fonts/families/raleway/raleway-latin-ext-400-normal.woff",
+      "/library/fonts/families/raleway/raleway-latin-400-normal.woff2",
+      "/library/fonts/families/raleway/raleway-latin-400-normal.woff",
+      "/library/fonts/families/raleway/raleway-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/raleway/raleway-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/raleway/raleway-cyrillic-700-normal.woff2",
+      "/library/fonts/families/raleway/raleway-cyrillic-700-normal.woff",
+      "/library/fonts/families/raleway/raleway-vietnamese-700-normal.woff2",
+      "/library/fonts/families/raleway/raleway-vietnamese-700-normal.woff",
+      "/library/fonts/families/raleway/raleway-latin-ext-700-normal.woff2",
+      "/library/fonts/families/raleway/raleway-latin-ext-700-normal.woff",
+      "/library/fonts/families/raleway/raleway-latin-700-normal.woff2",
+      "/library/fonts/families/raleway/raleway-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-raleway.txt",
+    "package": "@fontsource/raleway",
+    "version": "5.3.1",
+    "integrity": "sha512-DD+vark8UwlwxrG0J5Ish9v+6JqCfE8WxqM1iVIWrsnV72Bes7TTDc4v/kavZU+KL4xEJnNmA4rVpfCisWSYbw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 20
+  }
+}

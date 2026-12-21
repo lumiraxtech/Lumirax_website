@@ -1,0 +1,216 @@
+{
+  "id": "n-7d8f17b16a460e00-1",
+  "name": "光譜儀器光柵分度與售後動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#121822",
+    "color": "#f1f5f9",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-7d8f17b16a460e00-2",
+      "name": "光譜儀器光柵分度與售後動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-7d8f17b16a460e00-3",
+          "name": "光譜分析儀內部光柵與光學模組",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-10.png",
+            "alt": "光譜分析儀內部光柵與光學模組"
+          },
+          "style": {
+            "width": "100%",
+            "height": "205px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-7d8f17b16a460e00-4",
+          "name": "光譜儀器光柵分度與售後動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-7d8f17b16a460e00-5",
+              "name": "光譜光學校準與維保洽詢",
+              "type": "heading",
+              "props": {
+                "text": "光譜光學校準與維保洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-7d8f17b16a460e00-6",
+              "name": "提供波長校正、光柵模組檢測與分析軟體升級協助，維持實驗數據一致性。",
+              "type": "text",
+              "props": {
+                "text": "提供波長校正、光柵模組檢測與分析軟體升級協助，維持實驗數據一致性。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-7d8f17b16a460e00-7",
+              "name": "光學維保信箱：spec-care@example-opticsys.org｜(03) 6500-2590",
+              "type": "text",
+              "props": {
+                "text": "光學維保信箱：spec-care@example-opticsys.org｜(03) 6500-2590"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#60a5fa"
+              },
+              "children": []
+            },
+            {
+              "id": "n-7d8f17b16a460e00-8",
+              "name": "預約光學校準",
+              "type": "button",
+              "props": {
+                "text": "預約光學校準",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 20px",
+                "background": "#2563eb",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "光柵分度步進循環",
+            "trigger": "loop",
+            "duration": 3000,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": -6,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.28
+              },
+              {
+                "x": 16,
+                "y": -6,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.48
+              },
+              {
+                "x": -8,
+                "y": 4,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

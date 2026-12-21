@@ -1,0 +1,44 @@
+{
+  "id": "community-font-abbr-fes-font",
+  "name": "簡語生活體（AbbrFesFont）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "簡語生活體（AbbrFesFont） 流行簡語與生活標語向展示字體（由 justfont 團隊釋出） 中文 字體 開源 zh-TW",
+  "path": "/library/fonts/community/abbr-fes-font/family.css",
+  "sha256": "a5de36bb8a1e16064c09ca232f53a8798e049cdc5d918288c0965f1a42b10a13",
+  "license": "OFL-1.1",
+  "source": "https://github.com/justfont/AbbrFesFont",
+  "author": "justfont",
+  "meta": {
+    "family": "WebsiteFont-abbr-fes-font",
+    "familyKey": "font-family:abbrfesfont",
+    "css": "/library/fonts/community/abbr-fes-font/family.css",
+    "folder": "中文",
+    "languageLabel": "繁體中文",
+    "verifiedHanCharacters": 9215,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/abbr-fes-font/family.css",
+      "/library/fonts/community/abbr-fes-font/aafbb0d683a8fc68.ttf"
+    ],
+    "licensePath": "/library/licenses/community-abbr-fes-font-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "流行簡語與生活標語向展示字體（由 justfont 團隊釋出）",
+    "sourceFile": "font/AbbrFesFont.ttf",
+    "fontSha256": "aafbb0d683a8fc6805bb873889e902ad590e2f56bf3f05bf6e362f40e8b53e55",
+    "licenseFile": "LICENSE",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-003.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

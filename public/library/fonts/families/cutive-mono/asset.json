@@ -1,0 +1,43 @@
+{
+  "id": "font-cutive-mono",
+  "name": "Cutive Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Cutive Mono cutive-mono 等寬 獨立咖啡館手寫感憑證、文創信箋與古典打字機等寬 英文 字體",
+  "path": "/library/fonts/families/cutive-mono/family.css",
+  "sha256": "35acb354d3aed80d9cfc6322b608709cbe58bc934df79fa919ca15a0d8bce063",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/cutive-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Cutive Mono",
+    "css": "/library/fonts/families/cutive-mono/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/cutive-mono/family.css",
+      "/library/fonts/families/cutive-mono/cutive-mono-latin-ext-400-normal.woff2",
+      "/library/fonts/families/cutive-mono/cutive-mono-latin-ext-400-normal.woff",
+      "/library/fonts/families/cutive-mono/cutive-mono-latin-400-normal.woff2",
+      "/library/fonts/families/cutive-mono/cutive-mono-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-cutive-mono.txt",
+    "package": "@fontsource/cutive-mono",
+    "version": "5.3.1",
+    "integrity": "sha512-VasEAblpdzG9HgPwzZ4P/ZtUAmD7WaSRrfVBRaB0kdf2WFG88BKr7QXfmP6+zCbys6d4HyBEIeGlqFWyRN4sPg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 4,
+    "countsAs": 1,
+    "description": "等寬 · 獨立咖啡館手寫感憑證、文創信箋與古典打字機等寬",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

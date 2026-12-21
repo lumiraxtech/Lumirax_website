@@ -1,0 +1,212 @@
+{
+  "id": "n-42a340ed622e54d9-1",
+  "name": "結構安全與抗震工程可靠度",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "80px 24px",
+    "background": "#e7e5e4",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-42a340ed622e54d9-2",
+      "name": "以結構韌性守護百年空間安全",
+      "type": "heading",
+      "props": {
+        "text": "以結構韌性守護百年空間安全",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "letterSpacing": "-0.01em",
+        "margin": "0 0 12px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-42a340ed622e54d9-3",
+      "name": "結合數值力學分析與嚴謹材料配比，讓建築在極端載重下仍保有良好變形能力。",
+      "type": "text",
+      "props": {
+        "text": "結合數值力學分析與嚴謹材料配比，讓建築在極端載重下仍保有良好變形能力。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.65",
+        "color": "#44403c",
+        "margin": "0 0 36px 0",
+        "maxWidth": "700px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-42a340ed622e54d9-4",
+      "name": "結構安全與抗震工程可靠度",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 1fr",
+        "gap": "32px",
+        "alignItems": "center",
+        "margin": "0 0 28px 0"
+      },
+      "children": [
+        {
+          "id": "n-42a340ed622e54d9-5",
+          "name": "混凝土結構建築立面與柱樑幾何",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-01.png",
+            "alt": "混凝土結構建築立面與柱樑幾何"
+          },
+          "style": {
+            "width": "100%",
+            "height": "340px",
+            "objectFit": "cover",
+            "borderRadius": "2px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-42a340ed622e54d9-6",
+          "name": "結構安全與抗震工程可靠度",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "16px"
+          },
+          "children": [
+            {
+              "id": "n-42a340ed622e54d9-7",
+              "name": "多向勁度配置",
+              "type": "heading",
+              "props": {
+                "text": "多向勁度配置",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "19px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-42a340ed622e54d9-8",
+              "name": "平衡平面與立面剛度分布，降低扭轉效應對結構構件的集中應力。",
+              "type": "text",
+              "props": {
+                "text": "平衡平面與立面剛度分布，降低扭轉效應對結構構件的集中應力。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.65",
+                "color": "#292524",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-42a340ed622e54d9-9",
+              "name": "耐久防護層設計",
+              "type": "heading",
+              "props": {
+                "text": "耐久防護層設計",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "19px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-42a340ed622e54d9-10",
+              "name": "強化混凝土保護層與排水細節，減緩潮濕與鹽害對鋼筋的侵蝕。",
+              "type": "text",
+              "props": {
+                "text": "強化混凝土保護層與排水細節，減緩潮濕與鹽害對鋼筋的侵蝕。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.65",
+                "color": "#292524",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-42a340ed622e54d9-11",
+      "name": "預約結構顧問諮詢",
+      "type": "button",
+      "props": {
+        "text": "預約結構顧問諮詢",
+        "href": "/contact"
+      },
+      "style": {
+        "background": "#292524",
+        "color": "#fafaf9",
+        "padding": "12px 26px",
+        "borderRadius": "2px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

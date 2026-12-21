@@ -1,0 +1,216 @@
+{
+  "id": "n-c2b91a6aa34f1479-1",
+  "name": "光譜儀光柵分度研發記事",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "70px 32px",
+    "background": "#0a1628",
+    "color": "#e0f2fe"
+  },
+  "children": [
+    {
+      "id": "n-c2b91a6aa34f1479-2",
+      "name": "光譜儀光柵分度研發記事",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 1fr",
+        "gap": "38px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-c2b91a6aa34f1479-3",
+          "name": "光譜量測儀器與光學元件測試畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-16.png",
+            "alt": "光譜量測儀器與光學元件測試畫面"
+          },
+          "style": {
+            "width": "100%",
+            "height": "335px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "光柵分度步進循環",
+            "trigger": "loop",
+            "duration": 3000,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": -6,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.28
+              },
+              {
+                "x": 16,
+                "y": -6,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.48
+              },
+              {
+                "x": -8,
+                "y": 4,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-c2b91a6aa34f1479-4",
+          "name": "光譜儀光柵分度研發記事",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "15px"
+          },
+          "children": [
+            {
+              "id": "n-c2b91a6aa34f1479-5",
+              "name": "研發記事 · 光學量測",
+              "type": "text",
+              "props": {
+                "text": "研發記事 · 光學量測"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#38bdf8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-c2b91a6aa34f1479-6",
+              "name": "多段波長掃描下的光柵角度微調與訊噪比改善",
+              "type": "heading",
+              "props": {
+                "text": "多段波長掃描下的光柵角度微調與訊噪比改善",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-c2b91a6aa34f1479-7",
+              "name": "透過步進角度校準與暗電流扣除，提升微弱吸收峰值的量測重現性。",
+              "type": "text",
+              "props": {
+                "text": "透過步進角度校準與暗電流扣除，提升微弱吸收峰值的量測重現性。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#bae6fd"
+              },
+              "children": []
+            },
+            {
+              "id": "n-c2b91a6aa34f1479-8",
+              "name": "查看光學量測軟體",
+              "type": "button",
+              "props": {
+                "text": "查看光學量測軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "12px 20px",
+                "background": "#0284c7",
+                "color": "#ffffff",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

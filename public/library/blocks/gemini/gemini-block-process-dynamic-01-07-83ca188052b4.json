@@ -1,0 +1,186 @@
+{
+  "id": "n-7e6408812ba03cba-1",
+  "name": "晶圓載台索引步進與缺陷定位循環",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#121316",
+    "color": "#f4f4f5",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-7e6408812ba03cba-2",
+      "name": "晶圓載台步進與場域掃描循環",
+      "type": "heading",
+      "props": {
+        "text": "晶圓載台步進與場域掃描循環",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#fbbf24",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-7e6408812ba03cba-3",
+      "name": "依 X/Y 座標步進至目標場域 → 自動對焦與擷取影像 → 累積缺陷座標分佈（示範皆為虛構）。",
+      "type": "text",
+      "props": {
+        "text": "依 X/Y 座標步進至目標場域 → 自動對焦與擷取影像 → 累積缺陷座標分佈（示範皆為虛構）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#d4d4d8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-7e6408812ba03cba-4",
+      "name": "晶圓檢測載台與光學鏡頭示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-18.png",
+        "alt": "晶圓檢測載台與光學鏡頭示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#1c1e24",
+        "border": "1px solid #3f3f46",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "210px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "晶圓載台步進循環",
+        "trigger": "loop",
+        "duration": 2600,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "linear",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 18,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.3
+          },
+          {
+            "x": 18,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.45
+          },
+          {
+            "x": 18,
+            "y": -14,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.75
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-7e6408812ba03cba-5",
+      "name": "檢視晶圓檢測設備",
+      "type": "button",
+      "props": {
+        "text": "檢視晶圓檢測設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#f59e0b",
+        "color": "#121316",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

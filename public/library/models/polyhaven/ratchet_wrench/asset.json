@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-ratchet_wrench",
+  "name": "棘輪扳手 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "棘輪扳手 高效率組裝與機櫃維護展示、快速緊固工具視覺 metal shed workshop construction garage mechanic wrench nuts bolts 三維 產品 實物",
+  "path": "/library/models/polyhaven/ratchet_wrench/21e7fb5f14513cd5.glb",
+  "sha256": "21e7fb5f14513cd512c842da5d5489c596ff26f45e85c58105e95dd6efa24c8a",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/ratchet_wrench",
+  "author": "John Hutcheson",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/ratchet_wrench/21e7fb5f14513cd5.glb",
+    "cover": "/library/models/polyhaven/ratchet_wrench/preview.png",
+    "countsAs": 1,
+    "description": "高效率組裝與機櫃維護展示、快速緊固工具視覺",
+    "sourceModelId": "ratchet_wrench",
+    "polycount": 8796,
+    "meshCount": 1,
+    "partNames": [
+      "ratchet_wrench"
+    ],
+    "sourceHashes": {
+      "gltf": "6212af117eaba863be506d0dbca06d3aefbef84e1a4172b7f8fc3c8170576eff",
+      "ratchet_wrench.bin": "97b2ddbb13baeefd1abe76a18f89352410614af470eb60f4cada170a6c00ab5e",
+      "textures/ratchet_wrench_nor_gl_1k.jpg": "abdfce5991b4ecf0eaef6f3553040cec76f0c2a2028212c81d1b199df0a50605",
+      "textures/ratchet_wrench_diff_1k.jpg": "257bef443968e50d8806bac546cdc4f1655b39ee77a4ffce2b873853279cee6e",
+      "textures/ratchet_wrench_arm_1k.jpg": "54a5ea2885a73be0b7a01a997c8dd3a2e6e03513e90f1b019fd6b6b45f240fe0"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "3db70dd5c2ba15447cc81027c4ad70ed3cf0f442bd77be3430d667cb2d77473c",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

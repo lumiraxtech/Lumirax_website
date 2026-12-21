@@ -1,0 +1,301 @@
+{
+  "id": "n-184fb7374ffb2466-1",
+  "name": "多語策展導覽與票務整合系統",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#fff7ed",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-184fb7374ffb2466-2",
+      "name": "讓每位觀眾以自己的步調看展",
+      "type": "heading",
+      "props": {
+        "text": "讓每位觀眾以自己的步調看展",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-184fb7374ffb2466-3",
+      "name": "整合多語導覽解說、親子與深度版內容，並簡化入場預約與展期資訊管理。",
+      "type": "text",
+      "props": {
+        "text": "整合多語導覽解說、親子與深度版內容，並簡化入場預約與展期資訊管理。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#57534e",
+        "margin": "0 auto 28px auto",
+        "maxWidth": "640px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-184fb7374ffb2466-4",
+      "name": "多語策展導覽與票務整合系統",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "18px",
+        "maxWidth": "1040px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-184fb7374ffb2466-5",
+          "name": "多語策展導覽與票務整合系統",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-184fb7374ffb2466-6",
+              "name": "分齡分眾解說",
+              "type": "heading",
+              "props": {
+                "text": "分齡分眾解說",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#c2410c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-184fb7374ffb2466-7",
+              "name": "提供淺白導覽與專業背景補充，滿足不同觀展需求。",
+              "type": "text",
+              "props": {
+                "text": "提供淺白導覽與專業背景補充，滿足不同觀展需求。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-184fb7374ffb2466-8",
+          "name": "多語策展導覽與票務整合系統",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-184fb7374ffb2466-9",
+              "name": "即時展品資訊更新",
+              "type": "heading",
+              "props": {
+                "text": "即時展品資訊更新",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#c2410c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-184fb7374ffb2466-10",
+              "name": "巡迴展或檔期調整時快速同步展品說明與延伸活動。",
+              "type": "text",
+              "props": {
+                "text": "巡迴展或檔期調整時快速同步展品說明與延伸活動。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-184fb7374ffb2466-11",
+          "name": "多語策展導覽與票務整合系統",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-184fb7374ffb2466-12",
+              "name": "觀展回饋統計",
+              "type": "heading",
+              "props": {
+                "text": "觀展回饋統計",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#c2410c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-184fb7374ffb2466-13",
+              "name": "了解熱門展區與停留分布，作為後續策展企劃參考。",
+              "type": "text",
+              "props": {
+                "text": "了解熱門展區與停留分布，作為後續策展企劃參考。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-184fb7374ffb2466-14",
+      "name": "多語策展導覽與票務整合系統",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-184fb7374ffb2466-15",
+          "name": "探索導覽管理軟體",
+          "type": "button",
+          "props": {
+            "text": "探索導覽管理軟體",
+            "href": "/software"
+          },
+          "style": {
+            "background": "#ea580c",
+            "color": "#ffffff",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

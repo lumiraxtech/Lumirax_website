@@ -1,0 +1,241 @@
+{
+  "id": "n-e1108228e3a886a1-1",
+  "name": "客製化文化策展與製作服務",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.88fr 1.12fr",
+    "gap": "32px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f7f3ea",
+    "color": "#1e1b18"
+  },
+  "children": [
+    {
+      "id": "n-e1108228e3a886a1-2",
+      "name": "客製化文化策展與製作服務",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-e1108228e3a886a1-3",
+          "name": "客製化策展與跨媒材製作",
+          "type": "heading",
+          "props": {
+            "text": "客製化策展與跨媒材製作",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#1e1b18",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-e1108228e3a886a1-4",
+          "name": "陪伴文化團隊完成主題梳理、視覺編排與展演現場呈現。",
+          "type": "text",
+          "props": {
+            "text": "陪伴文化團隊完成主題梳理、視覺編排與展演現場呈現。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#57534e",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-e1108228e3a886a1-5",
+          "name": "洽談策展合作",
+          "type": "button",
+          "props": {
+            "text": "洽談策展合作",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#9a3412",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-e1108228e3a886a1-6",
+      "name": "文化展演與創意視覺畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-03.png",
+        "alt": "文化展演與創意視覺畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "角隅拉回鎖定",
+        "trigger": "scroll",
+        "duration": 1650,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -160,
+            "y": -100,
+            "scale": 0.92,
+            "opacity": 0.2,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 16,
+            "y": 10,
+            "scale": 1.02,
+            "opacity": 0.98,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.66
+          },
+          {
+            "x": -5,
+            "y": -3,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.84
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

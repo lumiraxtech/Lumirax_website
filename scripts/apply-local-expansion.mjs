@@ -1,0 +1,24 @@
+import {mkdir,readFile,writeFile,cp} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {resolve} from 'node:path';
+import {DatabaseSync} from 'node:sqlite';
+import {openDatabase,getProject,saveProject,putAsset} from '../server/db.mjs';
+import {initBusiness,seedBusiness} from '../server/business.mjs';
+import {expandDemo,extraBlocks} from '../src/shared/expansion-seed.mjs';
+import {walk,validateProject} from '../src/shared/core.mjs';
+const folder=resolve('maintenance/records/20261216_擴充與共用介面/local-0.2.0-'+Date.now());await mkdir(folder,{recursive:true});
+const db=openDatabase(),before=getProject(db);db.prepare('VACUUM INTO ?').run(resolve(folder,'before.sqlite'));await writeFile(resolve(folder,'before-project.json'),JSON.stringify(before,null,2));
+const backup=new DatabaseSync(resolve(folder,'before.sqlite'),{readOnly:true}),expanded=expandDemo(before.project),errors=validateProject(expanded.project);if(errors.length)throw new Error(errors.join('；'));
+const oldNodes=new Map(),newNodes=new Map();before.project.pages.forEach(p=>walk(p.nodes,n=>oldNodes.set(n.id,n)));expanded.project.pages.forEach(p=>walk(p.nodes,n=>newNodes.set(n.id,n)));
+for(const [id,node] of oldNodes){const next=newNodes.get(id);if(!next)throw new Error('既有元素遺失：'+id);for(const key of ['type','name','style','motion','responsive','hidden','locked'])if(JSON.stringify(node[key])!==JSON.stringify(next[key]))throw new Error('既有元素遭修改：'+id+'.'+key);for(const [key,value] of Object.entries(node.props))if(JSON.stringify(value)!==JSON.stringify(next.props[key]))throw new Error('既有內容遭修改：'+id+'.'+key);}
+if(JSON.stringify(before.project.collections)!==JSON.stringify(expanded.project.collections))throw new Error('原集合資料變動');
+initBusiness(db);seedBusiness(db);
+if(JSON.stringify(expanded.project)!==JSON.stringify(before.project))saveProject(db,expanded.project,before.revision,'0.2.0 追加商務、語系與完整效果示範');
+let addedAssets=0;for(const b of extraBlocks()){const id='block-'+b.id;if(db.prepare('SELECT id FROM assets WHERE id=?').get(id))continue;putAsset(db,{id,name:b.name,type:'block',category:b.category,tags:b.category+' 版型 區塊',path:'',license:'CC0',source:'本專案原創區塊',author:'ORBITA demonstration studio',sha256:createHash('sha256').update(JSON.stringify(b.node)).digest('hex'),meta:{templateId:b.id}});addedAssets++;}
+const preserved=[];for(const {name} of backup.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name NOT IN ('projects','sqlite_sequence','views')").all()){const original=backup.prepare('SELECT * FROM "'+name+'"').all(),currentRows=new Set(db.prepare('SELECT * FROM "'+name+'"').all().map(row=>JSON.stringify(row)));if(original.some(row=>!currentRows.has(JSON.stringify(row))))throw new Error(name+' 原始資料比對失敗');preserved.push({table:name,rows:original.length,unchanged:true});}
+for(const row of backup.prepare('SELECT * FROM views').all()){const current=db.prepare('SELECT count FROM views WHERE day=? AND project_id=? AND page=?').get(row.day,row.project_id,row.page);if(!current||current.count<row.count)throw new Error('既有統計不可減少');}
+const definition=JSON.parse(await readFile('integration/module-definition.json','utf8'));if(definition.status!=='planned'||definition.entryView!==null||definition.views.length||definition.categoryId!=='general')throw new Error('子系統入口狀態不正確');
+const motherRoot='D:/Codex_洸研管理系統/work/lumirax-hr-server-deploy/src',platform=await readFile(motherRoot+'/platform.js','utf8'),entry=platform.split('\n').find(line=>line.includes("id:'website-management'"));if(!entry?.includes("status:'planned'")||!entry.includes('entryView:null')||!entry.includes('views:Object.freeze([])'))throw new Error('母系統入口應維持準備中');
+const logos=[];for(const name of ['company-logo-light.svg','company-logo-dark.svg']){const mother=await readFile(motherRoot+'/assets/'+name),local=await readFile('public/platform/'+name);if(!mother.equals(local))throw new Error('平台標誌不同：'+name);logos.push({name,sha256:createHash('sha256').update(local).digest('hex'),matchesMother:true});}
+await cp('dist/candidate/editor','dist/editor',{recursive:true});await cp('dist/candidate/site','dist/site',{recursive:true});
+const after=getProject(db),report={version:'0.2.0',created:new Date().toISOString(),beforeRevision:before.revision,revision:after.revision,addedPages:expanded.added,pageCount:after.project.pages.length,preservedOriginalNodes:oldNodes.size,preserved,addedAssets,totalAssets:db.prepare('SELECT count(*) n FROM assets').get().n,integrity:db.prepare('PRAGMA integrity_check').get(),motherEntry:entry.trim(),logos,externalServices:'未接通；本機沙盒',testedOrdersCopied:false};await writeFile(resolve(folder,'result.json'),JSON.stringify(report,null,2));await writeFile('maintenance/current-local-expansion.json',JSON.stringify({folder,...report},null,2));console.log(JSON.stringify({folder,...report},null,2));backup.close();db.close();

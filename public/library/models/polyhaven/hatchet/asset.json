@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-hatchet",
+  "name": "手斧 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "手斧 戶外作業與木材裁切工具展示、工地與野外裝備視覺 weapon axe lumber hatchet chopping woodwork camping forestry hiking firewood hand tool 三維 產品 實物",
+  "path": "/library/models/polyhaven/hatchet/991fb2c5f7e7b932.glb",
+  "sha256": "991fb2c5f7e7b9329341a11e92109a491df87de7f73bc0c3e63a704e4f4f957b",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/hatchet",
+  "author": "James Ray Cock、Ulan Cabanilla",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/hatchet/991fb2c5f7e7b932.glb",
+    "cover": "/library/models/polyhaven/hatchet/preview.png",
+    "countsAs": 1,
+    "description": "戶外作業與木材裁切工具展示、工地與野外裝備視覺",
+    "sourceModelId": "hatchet",
+    "polycount": 5250,
+    "meshCount": 1,
+    "partNames": [
+      "hatchet"
+    ],
+    "sourceHashes": {
+      "gltf": "db11c85ef102708ca71a4a53a6367703fd325be6a7bc7d06522d37eaab7dbf61",
+      "hatchet.bin": "f4dc3fe12fc317eadae59d1c3ebd2ce8475bbfe0743c91a3bb754648781fda4b",
+      "textures/hatchet_nor_gl_1k.jpg": "dc5c088475267262496c0d0e477c3a0f4626b9d9f079ce909e6540d0dbb342ea",
+      "textures/hatchet_diff_1k.jpg": "da58deb8065cb3f86883f4255e767b376b3ca9d1a238a2f3eafd3c78c2b1cc5f",
+      "textures/hatchet_arm_1k.jpg": "25bfecb4758c3f49f14804c5cfd40e55353c8fe10a00a58e01b45c464a051db5"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "fa6e69cc1d384b381ca47d41795f85175e3588f61ae47c25a90eda4629986029",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

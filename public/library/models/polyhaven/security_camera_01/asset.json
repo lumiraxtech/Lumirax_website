@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-security_camera_01",
+  "name": "監控攝影機 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "監控攝影機 智慧安防與物聯網系統展示、企業空間監控解決方案 cctv surveillance monitoring police security camera utility infrastructure 三維 產品 實物",
+  "path": "/library/models/polyhaven/security_camera_01/3bb4ebae4d220753.glb",
+  "sha256": "3bb4ebae4d220753a8963a874e58a68cfdbc7fea6c59f98eb88123e80cb5f973",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/security_camera_01",
+  "author": "Alexander Otterbeck、Yann Kervran",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/security_camera_01/3bb4ebae4d220753.glb",
+    "cover": "/library/models/polyhaven/security_camera_01/preview.png",
+    "countsAs": 1,
+    "description": "智慧安防與物聯網系統展示、企業空間監控解決方案",
+    "sourceModelId": "security_camera_01",
+    "polycount": 13571,
+    "meshCount": 1,
+    "partNames": [
+      "security_camera_01"
+    ],
+    "sourceHashes": {
+      "gltf": "d2468fe353cd9f992a5549709cf9efcfae67e9fd17f80bf7ff3866e2881dd2ae",
+      "security_camera_01.bin": "c43dd3576213c169d1b3a9968788c0da2d14073e59c7d2503bc230c05042bb21",
+      "textures/security_camera_01_nor_gl_1k.jpg": "80e791da5d975177d16d5f30202deac0b262ffe6b13311605c09c630b93d0de5",
+      "textures/security_camera_01_diff_1k.jpg": "572968d8c693682aa5c87d59428e1db234b0d81ec620af8a019c72e3f011d53f",
+      "textures/security_camera_01_arm_1k.jpg": "68bb728aff5af6bd4141201cd221c7e17ef537f49978c321b0e183677f8877ba"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "6f9bfa6ce7da4cfec173db934c2e0c7aa9487aee50f783934ad5bd723cbd0069",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

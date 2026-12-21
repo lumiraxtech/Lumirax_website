@@ -1,0 +1,451 @@
+{
+  "id": "n-cea94d9663af3c5d-1",
+  "name": "效能指標：高吞吐與低尾端延遲雙軌平衡",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#090d16",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-cea94d9663af3c5d-2",
+      "name": "滿載下仍守住尾端延遲的效能表現",
+      "type": "heading",
+      "props": {
+        "text": "滿載下仍守住尾端延遲的效能表現",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-cea94d9663af3c5d-3",
+      "name": "透過動態批次與優先級排程，在提升整體吞吐的同時避免少數請求久候。",
+      "type": "text",
+      "props": {
+        "text": "透過動態批次與優先級排程，在提升整體吞吐的同時避免少數請求久候。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#94a3b8",
+        "margin": "0 auto 30px auto",
+        "maxWidth": "640px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-cea94d9663af3c5d-4",
+      "name": "效能指標：高吞吐與低尾端延遲雙軌平衡",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "20px",
+        "maxWidth": "1040px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-cea94d9663af3c5d-5",
+          "name": "效能指標：高吞吐與低尾端延遲雙軌平衡",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#111827",
+            "padding": "22px",
+            "borderRadius": "10px",
+            "border": "1px solid #1e293b",
+            "display": "grid",
+            "gap": "6px"
+          },
+          "children": [
+            {
+              "id": "n-cea94d9663af3c5d-6",
+              "name": "高併發吞吐",
+              "type": "heading",
+              "props": {
+                "text": "高併發吞吐",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "700",
+                "color": "#38bdf8",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-cea94d9663af3c5d-7",
+              "name": "連續批次打包提升計算核心占用率。",
+              "type": "text",
+              "props": {
+                "text": "連續批次打包提升計算核心占用率。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-cea94d9663af3c5d-8",
+          "name": "效能指標：高吞吐與低尾端延遲雙軌平衡",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#111827",
+            "padding": "22px",
+            "borderRadius": "10px",
+            "border": "1px solid #1e293b",
+            "display": "grid",
+            "gap": "6px"
+          },
+          "children": [
+            {
+              "id": "n-cea94d9663af3c5d-9",
+              "name": "P99 延遲收斂",
+              "type": "heading",
+              "props": {
+                "text": "P99 延遲收斂",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "700",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-cea94d9663af3c5d-10",
+              "name": "限制最長等待佇列，維持互動體驗一致。",
+              "type": "text",
+              "props": {
+                "text": "限制最長等待佇列，維持互動體驗一致。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-cea94d9663af3c5d-11",
+          "name": "效能指標：高吞吐與低尾端延遲雙軌平衡",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#111827",
+            "padding": "22px",
+            "borderRadius": "10px",
+            "border": "1px solid #1e293b",
+            "display": "grid",
+            "gap": "6px"
+          },
+          "children": [
+            {
+              "id": "n-cea94d9663af3c5d-12",
+              "name": "零冷啟動預熱",
+              "type": "heading",
+              "props": {
+                "text": "零冷啟動預熱",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "700",
+                "color": "#38bdf8",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-cea94d9663af3c5d-13",
+              "name": "常駐核心與快取預載縮短首個回應時間。",
+              "type": "text",
+              "props": {
+                "text": "常駐核心與快取預載縮短首個回應時間。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-cea94d9663af3c5d-14",
+      "name": "效能指標：高吞吐與低尾端延遲雙軌平衡",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-cea94d9663af3c5d-15",
+          "name": "探索效能調校軟體",
+          "type": "button",
+          "props": {
+            "text": "探索效能調校軟體",
+            "href": "/software"
+          },
+          "style": {
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

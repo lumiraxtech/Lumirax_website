@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-WetFloorSign_01",
+  "name": "小心地滑警示牌 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "小心地滑警示牌 企業安全規範與廠區工安展示、場域安全標誌 prop plastic sign safety caution warning yellow hazard slippery slippery when wet utility 三維 產品 實物",
+  "path": "/library/models/polyhaven/WetFloorSign_01/da576816d9698864.glb",
+  "sha256": "da576816d969886493cf425d3cb7004f90842c2c299f4082aad2b6b9c1cefe2a",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/WetFloorSign_01",
+  "author": "Fran Calvente",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/WetFloorSign_01/da576816d9698864.glb",
+    "cover": "/library/models/polyhaven/WetFloorSign_01/preview.png",
+    "countsAs": 1,
+    "description": "企業安全規範與廠區工安展示、場域安全標誌",
+    "sourceModelId": "WetFloorSign_01",
+    "polycount": 228,
+    "meshCount": 1,
+    "partNames": [
+      "WetFloorSign_01"
+    ],
+    "sourceHashes": {
+      "gltf": "ba5b10d2de7bb60b77dc3e44a96446181a078e35597947a490a4b6de906059e4",
+      "WetFloorSign_01.bin": "d23cdec8975ac452d64ae97b08f1eecd22e38f052bd5d588d352dbc0f0373af0",
+      "textures/WetFloorSign_01_nor_gl_1k.jpg": "62269358f3b30569783c1872613d1d70d5eda36babe5b5f04fcfd5e92de1af62",
+      "textures/WetFloorSign_01_diff_1k.jpg": "01e18486a858defc0f44a73ec5037c4bee770bae88e7fed5beb6877df120fa90",
+      "textures/WetFloorSign_01_arm_1k.jpg": "6cd1d7c6648c36d2d66a7ddfc620ea78374ac770a5726f879b6914366e133e1a"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "03dafb48e1b3eb99e831060e00d74202f6c3d12fb530018dd5e540862d748a20",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

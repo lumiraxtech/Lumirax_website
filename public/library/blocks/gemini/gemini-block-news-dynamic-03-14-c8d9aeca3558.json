@@ -1,0 +1,209 @@
+{
+  "id": "n-a9b95eec3846d022-1",
+  "name": "活字印刷與版面節奏活動議程",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "70px 32px",
+    "background": "#fffbf5",
+    "color": "#292524"
+  },
+  "children": [
+    {
+      "id": "n-a9b95eec3846d022-2",
+      "name": "活字印刷與版面節奏活動議程",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1040px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-a9b95eec3846d022-3",
+          "name": "活動議程 · 活字與版面工作坊",
+          "type": "text",
+          "props": {
+            "text": "活動議程 · 活字與版面工作坊"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#b91c1c"
+          },
+          "children": []
+        },
+        {
+          "id": "n-a9b95eec3846d022-4",
+          "name": "鉛字檢排、上墨壓力與手工印製一日工作坊議程",
+          "type": "heading",
+          "props": {
+            "text": "鉛字檢排、上墨壓力與手工印製一日工作坊議程",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#1c1917"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-a9b95eec3846d022-5",
+          "name": "專題引言：從字模、字架到版面留白，親手感受每一個字元在紙張上留下的凹痕與墨色。",
+          "type": "text",
+          "props": {
+            "text": "專題引言：從字模、字架到版面留白，親手感受每一個字元在紙張上留下的凹痕與墨色。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#44403c"
+          },
+          "children": []
+        },
+        {
+          "id": "n-a9b95eec3846d022-6",
+          "name": "10:00 認識字架與行距鉛空｜13:30 組版上鎖與滾筒調墨｜15:30 試印校調與作品分享",
+          "type": "text",
+          "props": {
+            "text": "10:00 認識字架與行距鉛空｜13:30 組版上鎖與滾筒調墨｜15:30 試印校調與作品分享"
+          },
+          "style": {
+            "padding": "16px 20px",
+            "background": "#fef2f2",
+            "border": "1px solid #fecaca",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "1.65",
+            "color": "#7f1d1d"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-a9b95eec3846d022-7",
+          "name": "旁註：工作坊將提供圍裙與基礎紙材，建議穿著便於活動的深色衣物。",
+          "type": "text",
+          "props": {
+            "text": "旁註：工作坊將提供圍裙與基礎紙材，建議穿著便於活動的深色衣物。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#57534e"
+          },
+          "children": []
+        },
+        {
+          "id": "n-a9b95eec3846d022-8",
+          "name": "延伸閱讀：歡迎洽詢文化出版與工坊合作，規劃專屬主題印製體驗。",
+          "type": "text",
+          "props": {
+            "text": "延伸閱讀：歡迎洽詢文化出版與工坊合作，規劃專屬主題印製體驗。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#44403c"
+          },
+          "children": []
+        },
+        {
+          "id": "n-a9b95eec3846d022-9",
+          "name": "洽詢工作坊與合作",
+          "type": "button",
+          "props": {
+            "text": "洽詢工作坊與合作",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "background": "#b91c1c",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

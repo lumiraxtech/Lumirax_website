@@ -1,0 +1,43 @@
+{
+  "id": "community-font-iansui",
+  "name": "芫荽（Iansui）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "芫荽（Iansui） 台灣繁體學習楷體（含注音與台客語支援） 中文 字體 開源 zh-TW",
+  "path": "/library/fonts/community/iansui/family.css",
+  "sha256": "8a8391a3ff9f6c92bb856a20373aef8b77855b43fcde84dba292847ef1b66d97",
+  "license": "OFL-1.1",
+  "source": "https://github.com/ButTaiwan/iansui",
+  "author": "ButTaiwan",
+  "meta": {
+    "family": "WebsiteFont-iansui",
+    "css": "/library/fonts/community/iansui/family.css",
+    "folder": "中文",
+    "languageLabel": "繁體中文",
+    "verifiedHanCharacters": 10144,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/iansui/family.css",
+      "/library/fonts/community/iansui/7f1aa62e9dcbf40d.ttf"
+    ],
+    "licensePath": "/library/licenses/community-iansui-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "台灣繁體學習楷體（含注音與台客語支援）",
+    "sourceFile": "fonts/ttf/Iansui-Regular.ttf",
+    "fontSha256": "7f1aa62e9dcbf40d0ce41a5d3f1e5ea602e66c295778ac6fefb6b84d8ed08bd5",
+    "licenseFile": "OFL.txt",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-001.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

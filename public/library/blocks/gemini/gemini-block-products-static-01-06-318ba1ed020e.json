@@ -1,0 +1,168 @@
+{
+  "id": "n-46dfcc91b908bb1c-1",
+  "name": "邊緣感測器使用情境展示",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-46dfcc91b908bb1c-2",
+      "name": "邊緣感測器實際使用情境",
+      "type": "heading",
+      "props": {
+        "text": "邊緣感測器實際使用情境",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-46dfcc91b908bb1c-3",
+      "name": "邊緣感測器使用情境展示",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-46dfcc91b908bb1c-4",
+          "name": "邊緣感測器與現場設備監測",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-07.png",
+            "alt": "邊緣感測器與現場設備監測"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-46dfcc91b908bb1c-5",
+          "name": "邊緣感測器使用情境展示",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-46dfcc91b908bb1c-6",
+              "name": "在設備端即時擷取高頻訊號並篩選異常特徵，減少雲端傳輸延遲。",
+              "type": "text",
+              "props": {
+                "text": "在設備端即時擷取高頻訊號並篩選異常特徵，減少雲端傳輸延遲。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 16,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#334155",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-46dfcc91b908bb1c-7",
+              "name": "了解分析軟體",
+              "type": "button",
+              "props": {
+                "text": "了解分析軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "11px 22px",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

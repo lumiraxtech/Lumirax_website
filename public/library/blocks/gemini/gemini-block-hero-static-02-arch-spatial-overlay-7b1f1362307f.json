@@ -1,0 +1,124 @@
+{
+  "id": "n-007a8ead9914f4a7-1",
+  "name": "山林木構全幅疊字橫幅",
+  "type": "section",
+  "props": {
+    "backgroundImage": "/library/generated/gemini-architecture-05.png"
+  },
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "72px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#1f2922",
+    "color": "#f7f6f2"
+  },
+  "children": [
+    {
+      "id": "n-007a8ead9914f4a7-2",
+      "name": "山林木構全幅疊字橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "28px 32px",
+        "margin": "0",
+        "width": "100%",
+        "maxWidth": 720,
+        "borderRadius": "8px",
+        "background": "#1d2620"
+      },
+      "children": [
+        {
+          "id": "n-007a8ead9914f4a7-3",
+          "name": "與自然地形共生的木質空間",
+          "type": "heading",
+          "props": {
+            "text": "與自然地形共生的木質空間",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 500,
+            "lineHeight": 1.22,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-007a8ead9914f4a7-4",
+          "name": "結合天然材質與智慧環境監測，打造低耗能且舒適的場域體驗。",
+          "type": "text",
+          "props": {
+            "text": "結合天然材質與智慧環境監測，打造低耗能且舒適的場域體驗。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#e2e6e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-007a8ead9914f4a7-5",
+          "name": "洽詢空間規劃",
+          "type": "button",
+          "props": {
+            "text": "洽詢空間規劃",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#a3b18a",
+            "color": "#162018",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

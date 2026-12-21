@@ -1,0 +1,68 @@
+{
+  "id": "font-alegreya",
+  "name": "Alegreya",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Alegreya alegreya 襯線 文創故事平台、藝文活動介紹與富有韻律感的長篇閱讀 英文 字體",
+  "path": "/library/fonts/families/alegreya/family.css",
+  "sha256": "b7a66f839363389f3dabb7085d1147922e2616133f6cfa8ddf2027dbe16d6050",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/alegreya",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Alegreya",
+    "css": "/library/fonts/families/alegreya/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/alegreya/family.css",
+      "/library/fonts/families/alegreya/alegreya-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/alegreya/alegreya-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/alegreya/alegreya-cyrillic-400-normal.woff2",
+      "/library/fonts/families/alegreya/alegreya-cyrillic-400-normal.woff",
+      "/library/fonts/families/alegreya/alegreya-greek-ext-400-normal.woff2",
+      "/library/fonts/families/alegreya/alegreya-greek-ext-400-normal.woff",
+      "/library/fonts/families/alegreya/alegreya-greek-400-normal.woff2",
+      "/library/fonts/families/alegreya/alegreya-greek-400-normal.woff",
+      "/library/fonts/families/alegreya/alegreya-vietnamese-400-normal.woff2",
+      "/library/fonts/families/alegreya/alegreya-vietnamese-400-normal.woff",
+      "/library/fonts/families/alegreya/alegreya-latin-ext-400-normal.woff2",
+      "/library/fonts/families/alegreya/alegreya-latin-ext-400-normal.woff",
+      "/library/fonts/families/alegreya/alegreya-latin-400-normal.woff2",
+      "/library/fonts/families/alegreya/alegreya-latin-400-normal.woff",
+      "/library/fonts/families/alegreya/alegreya-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/alegreya/alegreya-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/alegreya/alegreya-cyrillic-700-normal.woff2",
+      "/library/fonts/families/alegreya/alegreya-cyrillic-700-normal.woff",
+      "/library/fonts/families/alegreya/alegreya-greek-ext-700-normal.woff2",
+      "/library/fonts/families/alegreya/alegreya-greek-ext-700-normal.woff",
+      "/library/fonts/families/alegreya/alegreya-greek-700-normal.woff2",
+      "/library/fonts/families/alegreya/alegreya-greek-700-normal.woff",
+      "/library/fonts/families/alegreya/alegreya-vietnamese-700-normal.woff2",
+      "/library/fonts/families/alegreya/alegreya-vietnamese-700-normal.woff",
+      "/library/fonts/families/alegreya/alegreya-latin-ext-700-normal.woff2",
+      "/library/fonts/families/alegreya/alegreya-latin-ext-700-normal.woff",
+      "/library/fonts/families/alegreya/alegreya-latin-700-normal.woff2",
+      "/library/fonts/families/alegreya/alegreya-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-alegreya.txt",
+    "package": "@fontsource/alegreya",
+    "version": "5.3.1",
+    "integrity": "sha512-KT3tcvvMKftMdxqDAwjb8j6Xy/ww/yvmbcfxKMIDeGzbG0vF4Ago7vzpIj6b8IgVWU9emOHlIowC23ZEgYRHdA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 28,
+    "countsAs": 1,
+    "description": "襯線 · 文創故事平台、藝文活動介紹與富有韻律感的長篇閱讀",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

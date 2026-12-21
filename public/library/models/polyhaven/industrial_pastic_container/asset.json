@@ -1,0 +1,46 @@
+{
+  "id": "polyhaven-model-industrial_pastic_container",
+  "name": "工業塑膠儲物盒 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "工業塑膠儲物盒 產線物料與電子元件收納、整齊倉儲管理視覺 worn storage rectangular dirty 三維 產品 實物",
+  "path": "/library/models/polyhaven/industrial_pastic_container/62093bc507286723.glb",
+  "sha256": "62093bc507286723a457acf23b4b78322982c6e368d612ca55cf4548d3ff93e9",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/industrial_pastic_container",
+  "author": "Galo Benivegna",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/industrial_pastic_container/62093bc507286723.glb",
+    "cover": "/library/models/polyhaven/industrial_pastic_container/preview.png",
+    "countsAs": 1,
+    "description": "產線物料與電子元件收納、整齊倉儲管理視覺",
+    "sourceModelId": "industrial_pastic_container",
+    "polycount": 7118,
+    "meshCount": 3,
+    "partNames": [
+      "industrial_pastic_container",
+      "industrial_pastic_container_lid_a",
+      "industrial_pastic_container_lid_b"
+    ],
+    "sourceHashes": {
+      "gltf": "4f7946b6e2063cfa469cc923d5e4ec304d3127aa33ce2b003981265af81d0d5b",
+      "industrial_pastic_container.bin": "4ee471df26a3a386536109ee5a0c68300eced2706c0f667963a7a54ecb9343fd",
+      "textures/industrial_pastic_container_nor_gl_1k.jpg": "608ccf9fd66eed1cf4c41f30e104e3fc535513e4c67b4912a16d9c6903c72a84",
+      "textures/industrial_pastic_container_diff_1k.jpg": "dd4711467c6976f521983c56116dbcfa68f6ae8bdf02352212fa1468f73b81bc",
+      "textures/industrial_pastic_container_arm_1k.jpg": "41e9b8f374013fc5e552f48de06e3dbdb86cfd3e0ee24576c499e6b4689c363c"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "bb51c4a8ddfe40be322e4f032ada96bc27ce72e6061076541e824cd1b866ac96",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

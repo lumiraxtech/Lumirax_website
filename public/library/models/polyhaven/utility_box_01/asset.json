@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-utility_box_01",
+  "name": "公用事業配電箱 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "公用事業配電箱 智慧城市與基礎建設展示、戶外機櫃與網路節點場景 utility box electrical power circuit breakers transformer distributionpanel junction box control panel utility box infrastructure urban city road 三維 產品 實物",
+  "path": "/library/models/polyhaven/utility_box_01/83fdf8d786c72e41.glb",
+  "sha256": "83fdf8d786c72e41a3e03e865398351fdc17dcba45f93e53c62bdf1a737d9552",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/utility_box_01",
+  "author": "James Ray Cock",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/utility_box_01/83fdf8d786c72e41.glb",
+    "cover": "/library/models/polyhaven/utility_box_01/preview.png",
+    "countsAs": 1,
+    "description": "智慧城市與基礎建設展示、戶外機櫃與網路節點場景",
+    "sourceModelId": "utility_box_01",
+    "polycount": 4404,
+    "meshCount": 1,
+    "partNames": [
+      "utility_box_01_box"
+    ],
+    "sourceHashes": {
+      "gltf": "5b9f8c45f2640c9dd831dc3450529e45b24c987208ddcf73010fe717ce8c454e",
+      "utility_box_01.bin": "e4249eb754d7802154eed36bb12070dc24c90fc331f355d60ef7570d61fc0f5c",
+      "textures/utility_box_01_nor_gl_1k.jpg": "1c4e377906c13e864c9c7ffbd31a7d86075f28b948bf54872d6ad3ab38a08124",
+      "textures/utility_box_01_diff_1k.jpg": "6a703a4cdf20c3fc3d0400fa815e5a1834836c96c207bdb57ba9e4a5db3a5532",
+      "textures/utility_box_01_arm_1k.jpg": "e65428774e94b6a8aeb7a23802e0af8f1568952ea79e21a7a3475b957e34956b"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "48c8c30d5fe865f614f97c2abd72d8d127cc136b2756c4a698f41d811320da10",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

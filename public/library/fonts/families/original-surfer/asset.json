@@ -1,0 +1,43 @@
+{
+  "id": "font-original-surfer",
+  "name": "Original Surfer",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Original Surfer original-surfer 展示 戶外休閒餐飲、文創市集活動與活潑復古風格標題 英文 字體",
+  "path": "/library/fonts/families/original-surfer/family.css",
+  "sha256": "5b65b3473c06897466d62e36636f4677264c6109cca45c6852ef089a64f53b85",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/original-surfer",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Original Surfer",
+    "css": "/library/fonts/families/original-surfer/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/original-surfer/family.css",
+      "/library/fonts/families/original-surfer/original-surfer-latin-ext-400-normal.woff2",
+      "/library/fonts/families/original-surfer/original-surfer-latin-ext-400-normal.woff",
+      "/library/fonts/families/original-surfer/original-surfer-latin-400-normal.woff2",
+      "/library/fonts/families/original-surfer/original-surfer-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-original-surfer.txt",
+    "package": "@fontsource/original-surfer",
+    "version": "5.3.1",
+    "integrity": "sha512-Pdt91EOdig86sMXt4GfrGNrKiyfAPCPilCyGaNOe5J2kat7UDrv/3CkUKC3FxV49TNx6iu4Lyy0VBI0JlpOTcw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 4,
+    "countsAs": 1,
+    "description": "展示 · 戶外休閒餐飲、文創市集活動與活潑復古風格標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

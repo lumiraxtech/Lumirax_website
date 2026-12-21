@@ -1,0 +1,254 @@
+{
+  "id": "n-3b8c0bbd9aa6c688-1",
+  "name": "採光導引：天窗漫射光與深進深補光",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#fafaf9",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-3b8c0bbd9aa6c688-2",
+      "name": "把柔和自然光引進建築深處",
+      "type": "heading",
+      "props": {
+        "text": "把柔和自然光引進建築深處",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-3b8c0bbd9aa6c688-3",
+      "name": "透過反射與漫射設計柔化直射光，讓白天室內照明更均勻、減少人工燈具依賴。",
+      "type": "text",
+      "props": {
+        "text": "透過反射與漫射設計柔化直射光，讓白天室內照明更均勻、減少人工燈具依賴。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.65",
+        "color": "#57534e",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-3b8c0bbd9aa6c688-4",
+      "name": "採光導引：天窗漫射光與深進深補光",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 1fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-3b8c0bbd9aa6c688-5",
+          "name": "建築中庭自然採光與空間層次",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-03.png",
+            "alt": "建築中庭自然採光與空間層次"
+          },
+          "style": {
+            "width": "100%",
+            "height": "290px",
+            "objectFit": "cover",
+            "borderRadius": "6px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "展館雙軸分步進場",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 160,
+                "y": 90,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 90,
+                "scale": 0.97,
+                "opacity": 0.72,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.44
+              },
+              {
+                "x": 0,
+                "y": 18,
+                "scale": 0.99,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.74
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-3b8c0bbd9aa6c688-6",
+          "name": "採光導引：天窗漫射光與深進深補光",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-3b8c0bbd9aa6c688-7",
+              "name": "・漫射光線減少螢幕與桌面刺眼反光\n・高側窗提升空間垂直亮度感\n・白天維持舒適視覺明度，節省照明能耗",
+              "type": "text",
+              "props": {
+                "text": "・漫射光線減少螢幕與桌面刺眼反光\n・高側窗提升空間垂直亮度感\n・白天維持舒適視覺明度，節省照明能耗"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.85",
+                "color": "#292524",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-3b8c0bbd9aa6c688-8",
+              "name": "預約建築照明與採光諮詢",
+              "type": "button",
+              "props": {
+                "text": "預約建築照明與採光諮詢",
+                "href": "/contact"
+              },
+              "style": {
+                "background": "#1c1917",
+                "color": "#fafaf9",
+                "padding": "11px 22px",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "按鍵觸覺點擊微壓定",
+                "trigger": "click",
+                "duration": 350,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 5,
+                    "scale": 0.95,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.35
+                  },
+                  {
+                    "x": 0,
+                    "y": -2,
+                    "scale": 1.02,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.78
+                  },
+                  {
+                    "x": 0,
+                    "y": -1,
+                    "scale": 1.01,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

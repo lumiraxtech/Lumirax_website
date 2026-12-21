@@ -1,0 +1,43 @@
+{
+  "id": "community-font-chenyuluoyan",
+  "name": "辰宇落雁體（ChenYuluoyan）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "辰宇落雁體（ChenYuluoyan） 細筆手寫日記風格字體 中文 字體 開源 zh-TW",
+  "path": "/library/fonts/community/chenyuluoyan/family.css",
+  "sha256": "24f3b926bbcf7cf008a7b2293881c822e72787bf107ea1131267c3be990ad032",
+  "license": "OFL-1.1",
+  "source": "https://github.com/Chenyu-otf/chenyuluoyan_thin",
+  "author": "Chenyu-otf",
+  "meta": {
+    "family": "WebsiteFont-chenyuluoyan",
+    "css": "/library/fonts/community/chenyuluoyan/family.css",
+    "folder": "中文",
+    "languageLabel": "繁體中文",
+    "verifiedHanCharacters": 9215,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/chenyuluoyan/family.css",
+      "/library/fonts/community/chenyuluoyan/1289e42a6d1ec995.ttf"
+    ],
+    "licensePath": "/library/licenses/community-chenyuluoyan-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "細筆手寫日記風格字體",
+    "sourceFile": "ChenYuluoyan-2.0-Thin.ttf",
+    "fontSha256": "1289e42a6d1ec995d0cb23aee89efc69fc95749fbd54a610057a3e992dc453db",
+    "licenseFile": "license.txt",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-001.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

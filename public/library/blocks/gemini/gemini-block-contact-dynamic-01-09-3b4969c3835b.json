@@ -1,0 +1,234 @@
+{
+  "id": "n-8edf8d5585e6ad54-1",
+  "name": "自動化測試機台維護與媒體洽詢動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#171b22",
+    "color": "#f8fafc",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-8edf8d5585e6ad54-2",
+      "name": "自動化測試機台維護與媒體洽詢動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-8edf8d5585e6ad54-3",
+          "name": "自動化測試機台維護與媒體洽詢動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-8edf8d5585e6ad54-4",
+              "name": "自動化測試設備支援與對外聯繫",
+              "type": "heading",
+              "props": {
+                "text": "自動化測試設備支援與對外聯繫",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-8edf8d5585e6ad54-5",
+              "name": "提供測試序列支援、設備維保與產業媒體採訪洽詢｜ate-desk@example-fabtech.org｜(03) 6500-3340",
+              "type": "text",
+              "props": {
+                "text": "提供測試序列支援、設備維保與產業媒體採訪洽詢｜ate-desk@example-fabtech.org｜(03) 6500-3340"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-8edf8d5585e6ad54-6",
+              "name": "自動化測試機台維護與媒體洽詢動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "n-8edf8d5585e6ad54-7",
+                  "name": "立即聯繫窗口",
+                  "type": "button",
+                  "props": {
+                    "text": "立即聯繫窗口",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#3b82f6",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "motion": {
+                    "preset": "none",
+                    "name": "按鍵觸覺點擊微壓定",
+                    "trigger": "click",
+                    "duration": 350,
+                    "delay": 0,
+                    "start": 10,
+                    "end": 85,
+                    "strength": 1,
+                    "easing": "out",
+                    "keyframes": [
+                      {
+                        "x": 0,
+                        "y": 0,
+                        "scale": 1,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 0
+                      },
+                      {
+                        "x": 0,
+                        "y": 5,
+                        "scale": 0.95,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 0.35
+                      },
+                      {
+                        "x": 0,
+                        "y": -2,
+                        "scale": 1.02,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 0.78
+                      },
+                      {
+                        "x": 0,
+                        "y": -1,
+                        "scale": 1.01,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 1
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "n-8edf8d5585e6ad54-8",
+                  "name": "測試軟體介紹",
+                  "type": "button",
+                  "props": {
+                    "text": "測試軟體介紹",
+                    "href": "/software"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#252c37",
+                    "color": "#e2e8f0",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-8edf8d5585e6ad54-9",
+          "name": "自動化測試設備機台與操作螢幕",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-25.png",
+            "alt": "自動化測試設備機台與操作螢幕"
+          },
+          "style": {
+            "width": "100%",
+            "height": "195px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

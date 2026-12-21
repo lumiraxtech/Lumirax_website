@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-small_oil_can_01",
+  "name": "小型油壺 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "小型油壺 機械潤滑與設備保養展示、精密零件維護配件 oil fuel can dropper mechanic tools repair 三維 產品 實物",
+  "path": "/library/models/polyhaven/small_oil_can_01/dfe91397ca537631.glb",
+  "sha256": "dfe91397ca53763153b58af3b48433cd48e6bd45601c7c5961b9245ea8fb1f96",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/small_oil_can_01",
+  "author": "Raven van de Werken",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/small_oil_can_01/dfe91397ca537631.glb",
+    "cover": "/library/models/polyhaven/small_oil_can_01/preview.png",
+    "countsAs": 1,
+    "description": "機械潤滑與設備保養展示、精密零件維護配件",
+    "sourceModelId": "small_oil_can_01",
+    "polycount": 16746,
+    "meshCount": 1,
+    "partNames": [
+      "small_oil_can_01"
+    ],
+    "sourceHashes": {
+      "gltf": "587aba1ab9138a33fc66b41f03c36f1d463bc7b8337ab54d379b7023634c7b18",
+      "small_oil_can_01.bin": "f517be075ab100969ea6d0fa877becdc2c5cf526d9bd95c4fcb84313edbd2a55",
+      "textures/small_oil_can_01_nor_gl_1k.jpg": "bbb3c0e4600fe307ad50ca429261ba7d1b81a477871571e7737e7b8f23fa234c",
+      "textures/small_oil_can_01_diff_1k.jpg": "393441955d94540b724f8eb8b86723af7fdee68ae743b4a3e85805807f2eaf88",
+      "textures/small_oil_can_01_arm_1k.jpg": "256bb8695c92f224c15ff29d0dcac297d189830f931b0e64e1a35ad036158d2a"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "bf93b765396030e1a6add29c6a6b0ea326718fdc374751a4689fe01a116b14d5",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "id": "n-e7bfefd02285d844-1",
+  "name": "光學探針聚焦與對準橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.1fr 0.9fr",
+    "gap": "40px",
+    "padding": "60px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#0f172a",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-e7bfefd02285d844-2",
+      "name": "精密光學元件與量測裝置特寫",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-02.png",
+        "alt": "精密光學元件與量測裝置特寫"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "探針卡微傾放大",
+        "trigger": "scroll",
+        "duration": 1850,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 75,
+            "y": 45,
+            "scale": 0.9,
+            "opacity": 0.25,
+            "rotate": 8,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 15,
+            "y": 8,
+            "scale": 1.1,
+            "opacity": 0.96,
+            "rotate": 2,
+            "blur": 0,
+            "offset": 0.52
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-e7bfefd02285d844-3",
+      "name": "光學探針聚焦與對準橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "16px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-e7bfefd02285d844-4",
+          "name": "微米級光路對準與自動校準",
+          "type": "heading",
+          "props": {
+            "text": "微米級光路對準與自動校準",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "感測臂弧線掃入",
+            "trigger": "entrance",
+            "duration": 1500,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": -135,
+                "y": 95,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 8,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": -80,
+                "y": -18,
+                "scale": 0.97,
+                "opacity": 0.68,
+                "rotate": 3,
+                "blur": 2,
+                "offset": 0.45
+              },
+              {
+                "x": -18,
+                "y": -4,
+                "scale": 1,
+                "opacity": 0.96,
+                "rotate": -1,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-e7bfefd02285d844-5",
+          "name": "維持光學軸線穩定與量測重複性，降低環境微震與溫漂對檢測結果的影響。",
+          "type": "text",
+          "props": {
+            "text": "維持光學軸線穩定與量測重複性，降低環境微震與溫漂對檢測結果的影響。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-e7bfefd02285d844-6",
+          "name": "預約技術評估",
+          "type": "button",
+          "props": {
+            "text": "預約技術評估",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

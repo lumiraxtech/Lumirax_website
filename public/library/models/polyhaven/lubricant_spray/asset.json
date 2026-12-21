@@ -1,0 +1,46 @@
+{
+  "id": "polyhaven-model-lubricant_spray",
+  "name": "潤滑噴霧罐 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "潤滑噴霧罐 機構順暢維護與防鏽保養展示、設備日常養護耗材 shed workshop metal garage cleaning spray can oil grease metal can lubricant maintenance machinery aerosol clutter rust prevention 三維 產品 實物",
+  "path": "/library/models/polyhaven/lubricant_spray/0557cf73a184e6f6.glb",
+  "sha256": "0557cf73a184e6f65fc29926954b7895a8c12cbff9d4d292267c0debc38e79af",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/lubricant_spray",
+  "author": "James Ray Cock",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/lubricant_spray/0557cf73a184e6f6.glb",
+    "cover": "/library/models/polyhaven/lubricant_spray/preview.png",
+    "countsAs": 1,
+    "description": "機構順暢維護與防鏽保養展示、設備日常養護耗材",
+    "sourceModelId": "lubricant_spray",
+    "polycount": 5476,
+    "meshCount": 3,
+    "partNames": [
+      "lubricant_spray_pipe",
+      "lubricant_spray_tape",
+      "lubricant_spray_tin"
+    ],
+    "sourceHashes": {
+      "gltf": "2baacfe5ffad714ba6ec66516d909c29616b965c5369c0d7ad41bce7c9d4086a",
+      "lubricant_spray.bin": "91d550f003a88db773f6a1496e1d41d971276d974ef5dedea8420360411fe7a0",
+      "textures/lubricant_spray_nor_gl_1k.jpg": "1235e7e9479bfcb74f4faa7e02938cc39c7eeb6d02a5814fc4b6d453d512b9b9",
+      "textures/lubricant_spray_diff_1k.jpg": "6783dc7ee3babf43736025410bbcf26d458469cb652d3338d31972fa2a5efe7e",
+      "textures/lubricant_spray_arm_1k.jpg": "22466e3a977fd1b9ab39cdd676e09897f8a71328358a386ae08d21b6405b70e9"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "a6c5e043839e4cbfd7ca92f961d3b0914d96dee12859e2402acf6ac07a69d7cb",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

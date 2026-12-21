@@ -1,0 +1,241 @@
+{
+  "id": "n-de1bfa2500e8c039-1",
+  "name": "模組組裝前置條件檢核區",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0b1423",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-de1bfa2500e8c039-2",
+      "name": "模組組裝前置條件檢核",
+      "type": "heading",
+      "props": {
+        "text": "模組組裝前置條件檢核",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-de1bfa2500e8c039-3",
+      "name": "模組組裝前置條件檢核區",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-de1bfa2500e8c039-4",
+          "name": "無塵室模組組裝與設備環境",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-03.png",
+            "alt": "無塵室模組組裝與設備環境"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "致動分段回退定位",
+            "trigger": "scroll",
+            "duration": 1800,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -180,
+                "y": 30,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": -24,
+                "y": 4,
+                "scale": 1,
+                "opacity": 0.92,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.46
+              },
+              {
+                "x": -52,
+                "y": 10,
+                "scale": 0.98,
+                "opacity": 0.96,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.72
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-de1bfa2500e8c039-5",
+          "name": "模組組裝前置條件檢核區",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-de1bfa2500e8c039-6",
+              "name": "前置一：確認搬運通道寬度、地面承重與維修操作淨空。",
+              "type": "text",
+              "props": {
+                "text": "前置一：確認搬運通道寬度、地面承重與維修操作淨空。"
+              },
+              "style": {
+                "padding": "12px 14px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#122238",
+                "color": "#e2e8f0",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-de1bfa2500e8c039-7",
+              "name": "前置二：備妥獨立電源迴路、接地基準與網路通訊埠。",
+              "type": "text",
+              "props": {
+                "text": "前置二：備妥獨立電源迴路、接地基準與網路通訊埠。"
+              },
+              "style": {
+                "padding": "12px 14px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#122238",
+                "color": "#38bdf8",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-de1bfa2500e8c039-8",
+              "name": "預約現場評估",
+              "type": "button",
+              "props": {
+                "text": "預約現場評估",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#38bdf8",
+                "color": "#061220",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

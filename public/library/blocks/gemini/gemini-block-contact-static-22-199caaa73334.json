@@ -1,0 +1,122 @@
+{
+  "id": "n-cad263d54b321a21-1",
+  "name": "電競戰隊採購與售後保固聯繫頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#181a1f",
+    "color": "#f3f4f6",
+    "padding": "60px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-cad263d54b321a21-2",
+      "name": "電競戰隊採購與售後保固聯繫頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.3fr 0.7fr",
+        "gap": "28px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-cad263d54b321a21-3",
+          "name": "電競戰隊採購與售後保固聯繫頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "10px"
+          },
+          "children": [
+            {
+              "id": "n-cad263d54b321a21-4",
+              "name": "戰隊採購與硬體保固支援",
+              "type": "heading",
+              "props": {
+                "text": "戰隊採購與硬體保固支援",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "24px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-cad263d54b321a21-5",
+              "name": "提供電競館批量建置、備品輪替與保固檢測服務｜team-support@example-arena.org｜(02) 7700-3388",
+              "type": "text",
+              "props": {
+                "text": "提供電競館批量建置、備品輪替與保固檢測服務｜team-support@example-arena.org｜(02) 7700-3388"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#9ca3af"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-cad263d54b321a21-6",
+          "name": "聯繫採購與保固",
+          "type": "button",
+          "props": {
+            "text": "聯繫採購與保固",
+            "href": "/contact"
+          },
+          "style": {
+            "display": "inline-flex",
+            "alignItems": "center",
+            "justifyContent": "center",
+            "padding": "12px 22px",
+            "background": "#ef4444",
+            "color": "#ffffff",
+            "borderRadius": "6px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

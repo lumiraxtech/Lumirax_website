@@ -1,0 +1,258 @@
+{
+  "id": "n-1cad5db52177d18c-1",
+  "name": "創作媒材與設備多面板橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "28px",
+    "padding": "56px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f5f2eb",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-1cad5db52177d18c-2",
+      "name": "從靈感草圖到沉浸展演的創作路徑",
+      "type": "heading",
+      "props": {
+        "text": "從靈感草圖到沉浸展演的創作路徑",
+        "level": 1
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 36,
+        "fontWeight": 600,
+        "lineHeight": 1.22,
+        "color": "#1c1917",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 38
+        }
+      }
+    },
+    {
+      "id": "n-1cad5db52177d18c-3",
+      "name": "創作媒材與設備多面板橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-1cad5db52177d18c-4",
+          "name": "創作媒材與設備多面板橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#ffffff"
+          },
+          "children": [
+            {
+              "id": "n-1cad5db52177d18c-5",
+              "name": "文創視覺與作品展示畫面",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-creative-06.png",
+                "alt": "文創視覺與作品展示畫面"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "6px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-1cad5db52177d18c-6",
+              "name": "高彩度與細膩層次呈現，支援跨平台作品整理與視覺敘事。",
+              "type": "text",
+              "props": {
+                "text": "高彩度與細膩層次呈現，支援跨平台作品整理與視覺敘事。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#44403c",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-1cad5db52177d18c-7",
+              "name": "查看創作平台",
+              "type": "button",
+              "props": {
+                "text": "查看創作平台",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#9a3412",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-1cad5db52177d18c-8",
+          "name": "創作媒材與設備多面板橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#ffffff"
+          },
+          "children": [
+            {
+              "id": "n-1cad5db52177d18c-9",
+              "name": "文創與空間裝置展示畫面",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-creative-01.png",
+                "alt": "文創與空間裝置展示畫面"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "6px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-1cad5db52177d18c-10",
+              "name": "搭配穩定展演輸出設備，讓現場呈現保持高水準畫質。",
+              "type": "text",
+              "props": {
+                "text": "搭配穩定展演輸出設備，讓現場呈現保持高水準畫質。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#44403c",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-1cad5db52177d18c-11",
+              "name": "查看展演設備",
+              "type": "button",
+              "props": {
+                "text": "查看展演設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#292524",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

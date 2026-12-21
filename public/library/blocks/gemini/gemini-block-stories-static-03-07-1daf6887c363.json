@@ -1,0 +1,192 @@
+{
+  "id": "n-3e9f25caec0f0872-1",
+  "name": "精密機構加工工藝與旁註誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0e1726",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-3e9f25caec0f0872-2",
+      "name": "精密機構加工工藝與旁註誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-3e9f25caec0f0872-3",
+          "name": "精密機構加工與裝配紀實",
+          "type": "heading",
+          "props": {
+            "text": "精密機構加工與裝配紀實",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-3e9f25caec0f0872-4",
+          "name": "查看硬體設備",
+          "type": "button",
+          "props": {
+            "text": "查看硬體設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-3e9f25caec0f0872-5",
+      "name": "精密機構組件與加工表面細節",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-14.png",
+        "alt": "精密機構組件與加工表面細節"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-3e9f25caec0f0872-6",
+      "name": "精密機構加工工藝與旁註誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "20px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-3e9f25caec0f0872-7",
+          "name": "工藝流程：粗銑釋放應力 → 精磨基準面 → 光學量測抽檢與裝配鎖定。",
+          "type": "text",
+          "props": {
+            "text": "工藝流程：粗銑釋放應力 → 精磨基準面 → 光學量測抽檢與裝配鎖定。"
+          },
+          "style": {
+            "padding": "14px 18px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "borderRadius": "8px",
+            "background": "#15233a",
+            "color": "#e2e8f0",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-3e9f25caec0f0872-8",
+          "name": "旁註：裝配前清潔與基準面保護，是維持長期重複定位的關鍵細節。",
+          "type": "text",
+          "props": {
+            "text": "旁註：裝配前清潔與基準面保護，是維持長期重複定位的關鍵細節。"
+          },
+          "style": {
+            "padding": "14px 18px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "lineHeight": 1.55,
+            "borderRadius": "8px",
+            "background": "#112036",
+            "color": "#94a3b8",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

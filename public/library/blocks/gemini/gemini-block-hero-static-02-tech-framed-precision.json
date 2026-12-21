@@ -1,0 +1,125 @@
+{
+  "id": "n-12616e8fe61e1fb7-1",
+  "name": "精密機構幾何框架橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "26px",
+    "padding": "56px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0f172a",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-12616e8fe61e1fb7-2",
+      "name": "精密機構幾何框架橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "end"
+      },
+      "children": [
+        {
+          "id": "n-12616e8fe61e1fb7-3",
+          "name": "高穩定硬體與智慧軟體同步演進",
+          "type": "heading",
+          "props": {
+            "text": "高穩定硬體與智慧軟體同步演進",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-12616e8fe61e1fb7-4",
+          "name": "查看系統方案",
+          "type": "button",
+          "props": {
+            "text": "查看系統方案",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "24px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-12616e8fe61e1fb7-5",
+      "name": "高穩定科技設備與光學量測場景",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-04.png",
+        "alt": "高穩定科技設備與光學量測場景"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "32px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

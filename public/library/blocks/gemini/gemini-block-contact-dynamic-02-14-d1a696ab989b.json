@@ -1,0 +1,248 @@
+{
+  "id": "n-34322fae06464450-1",
+  "name": "建築結構監測設備與軟體動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#f2efe9",
+    "color": "#24221f",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-34322fae06464450-2",
+      "name": "建築結構監測設備與軟體動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "32px",
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-34322fae06464450-3",
+          "name": "建築結構空間與柱梁細節",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-04.png",
+            "alt": "建築結構空間與柱梁細節"
+          },
+          "style": {
+            "width": "100%",
+            "height": "205px",
+            "objectFit": "cover",
+            "borderRadius": "4px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "展館雙軸分步進場",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 160,
+                "y": 90,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 90,
+                "scale": 0.97,
+                "opacity": 0.72,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.44
+              },
+              {
+                "x": 0,
+                "y": 18,
+                "scale": 0.99,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.74
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-34322fae06464450-4",
+          "name": "建築結構監測設備與軟體動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-34322fae06464450-5",
+              "name": "結構監測設備與平台洽詢",
+              "type": "heading",
+              "props": {
+                "text": "結構監測設備與平台洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#1c1a17"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-34322fae06464450-6",
+              "name": "支援應變、傾斜與震動感測設備選型及連續監測軟體導入。",
+              "type": "text",
+              "props": {
+                "text": "支援應變、傾斜與震動感測設備選型及連續監測軟體導入。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#4c473f"
+              },
+              "children": []
+            },
+            {
+              "id": "n-34322fae06464450-7",
+              "name": "struct-eng@example-civicarch.org｜(04) 2350-8840",
+              "type": "text",
+              "props": {
+                "text": "struct-eng@example-civicarch.org｜(04) 2350-8840"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#3f3a32"
+              },
+              "children": []
+            },
+            {
+              "id": "n-34322fae06464450-8",
+              "name": "建築結構監測設備與軟體動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-34322fae06464450-9",
+                  "name": "洽詢監測方案",
+                  "type": "button",
+                  "props": {
+                    "text": "洽詢監測方案",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#24221f",
+                    "color": "#f2efe9",
+                    "borderRadius": "4px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-34322fae06464450-10",
+                  "name": "監測軟體說明",
+                  "type": "button",
+                  "props": {
+                    "text": "監測軟體說明",
+                    "href": "/software"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#ffffff",
+                    "color": "#24221f",
+                    "border": "1px solid #c7c0b4",
+                    "borderRadius": "4px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

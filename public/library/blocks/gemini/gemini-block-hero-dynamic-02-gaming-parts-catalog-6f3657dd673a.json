@@ -1,0 +1,271 @@
+{
+  "id": "n-318f466858a35120-1",
+  "name": "電競硬體零件與散熱橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "28px",
+    "padding": "56px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0b0e14",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-318f466858a35120-2",
+      "name": "電競硬體與精密零件配置畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-04.png",
+        "alt": "電競硬體與精密零件配置畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "探針卡微傾放大",
+        "trigger": "scroll",
+        "duration": 1850,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 75,
+            "y": 45,
+            "scale": 0.9,
+            "opacity": 0.25,
+            "rotate": 8,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 15,
+            "y": 8,
+            "scale": 1.1,
+            "opacity": 0.96,
+            "rotate": 2,
+            "blur": 0,
+            "offset": 0.52
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-318f466858a35120-3",
+      "name": "電競硬體零件與散熱橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "32px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-318f466858a35120-4",
+          "name": "電競硬體零件與散熱橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "10px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-318f466858a35120-5",
+              "name": "電競硬體零件與散熱橫幅",
+              "type": "icon",
+              "props": {
+                "src": "/library/icons/lucide/gamepad-2.svg",
+                "size": 32
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-318f466858a35120-6",
+              "name": "強化散熱與供電的競技硬體架構",
+              "type": "heading",
+              "props": {
+                "text": "強化散熱與供電的競技硬體架構",
+                "level": 1
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 37,
+                "fontWeight": 700,
+                "lineHeight": 1.2,
+                "color": "#ffffff",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 38
+                }
+              }
+            },
+            {
+              "id": "n-318f466858a35120-7",
+              "name": "優化氣流路徑與電路設計，讓高幀率輸出與長時間對戰保持穩定。",
+              "type": "text",
+              "props": {
+                "text": "優化氣流路徑與電路設計，讓高幀率輸出與長時間對戰保持穩定。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 16,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-318f466858a35120-8",
+          "name": "查看硬體型錄",
+          "type": "button",
+          "props": {
+            "text": "查看硬體型錄",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#ef4444",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

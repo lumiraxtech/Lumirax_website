@@ -1,0 +1,168 @@
+{
+  "id": "n-26e8d52e07e69e8a-1",
+  "name": "展演空間工藝與圖說誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f5f2eb",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-26e8d52e07e69e8a-2",
+      "name": "展演光影與視覺製作實錄",
+      "type": "heading",
+      "props": {
+        "text": "展演光影與視覺製作實錄",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#1c1917",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-26e8d52e07e69e8a-3",
+      "name": "展演空間工藝與圖說誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-26e8d52e07e69e8a-4",
+          "name": "創意工作室與展演視覺畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-02.png",
+            "alt": "創意工作室與展演視覺畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-26e8d52e07e69e8a-5",
+          "name": "展演空間工藝與圖說誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-26e8d52e07e69e8a-6",
+              "name": "圖說：透過色彩校準與動線測試，讓展演畫面在不同光線下維持一致層次。",
+              "type": "text",
+              "props": {
+                "text": "圖說：透過色彩校準與動線測試，讓展演畫面在不同光線下維持一致層次。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#44403c",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-26e8d52e07e69e8a-7",
+              "name": "查看展演設備",
+              "type": "button",
+              "props": {
+                "text": "查看展演設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#292524",
+                "color": "#fafaf9",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

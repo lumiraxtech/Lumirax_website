@@ -1,0 +1,232 @@
+{
+  "id": "n-fb67fed919ff79be-1",
+  "name": "創作媒材與設備雙欄橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.9fr 1.1fr",
+    "gap": "36px",
+    "padding": "60px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f5f2eb",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-fb67fed919ff79be-2",
+      "name": "創作媒材與設備雙欄橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-fb67fed919ff79be-3",
+          "name": "流暢銜接創作與展演的數位工具",
+          "type": "heading",
+          "props": {
+            "text": "流暢銜接創作與展演的數位工具",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 37,
+            "fontWeight": 600,
+            "lineHeight": 1.24,
+            "color": "#1c1917",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-fb67fed919ff79be-4",
+          "name": "整合素材管理、版本檢視與現場播放控制，讓創意團隊專注於內容品質。",
+          "type": "text",
+          "props": {
+            "text": "整合素材管理、版本檢視與現場播放控制，讓創意團隊專注於內容品質。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#44403c",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-fb67fed919ff79be-5",
+          "name": "查看展演設備",
+          "type": "button",
+          "props": {
+            "text": "查看展演設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#292524",
+            "color": "#fafaf9",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "層次展開靠攏",
+        "trigger": "entrance",
+        "duration": 1200,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 95,
+            "y": 40,
+            "scale": 0.85,
+            "opacity": 0,
+            "rotate": -4,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": 18,
+            "y": 8,
+            "scale": 0.97,
+            "opacity": 0.9,
+            "rotate": -1,
+            "blur": 1,
+            "offset": 0.65
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-fb67fed919ff79be-6",
+      "name": "文化展演與創意視覺畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-03.png",
+        "alt": "文化展演與創意視覺畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "角隅拉回鎖定",
+        "trigger": "scroll",
+        "duration": 1650,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -160,
+            "y": -100,
+            "scale": 0.92,
+            "opacity": 0.2,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 16,
+            "y": 10,
+            "scale": 1.02,
+            "opacity": 0.98,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.66
+          },
+          {
+            "x": -5,
+            "y": -3,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.84
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

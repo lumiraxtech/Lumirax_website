@@ -1,0 +1,143 @@
+{
+  "id": "n-520577147de16da2-1",
+  "name": "分散式訓練佇列治理案例",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.88fr 1.12fr",
+    "gap": "32px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-520577147de16da2-2",
+      "name": "分散式訓練佇列治理案例",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-520577147de16da2-3",
+          "name": "大型任務佇列與資源平衡實績",
+          "type": "heading",
+          "props": {
+            "text": "大型任務佇列與資源平衡實績",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.25,
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-520577147de16da2-4",
+          "name": "導入優先權排程與自動檢查點機制，降低長時訓練中斷風險並加快團隊迭代。",
+          "type": "text",
+          "props": {
+            "text": "導入優先權排程與自動檢查點機制，降低長時訓練中斷風險並加快團隊迭代。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#334155",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-520577147de16da2-5",
+          "name": "查看軟體方案",
+          "type": "button",
+          "props": {
+            "text": "查看軟體方案",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0f172a",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-520577147de16da2-6",
+      "name": "高效能運算系統與監測環境",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-05.png",
+        "alt": "高效能運算系統與監測環境"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

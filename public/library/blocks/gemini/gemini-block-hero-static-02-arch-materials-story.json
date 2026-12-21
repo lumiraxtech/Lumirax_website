@@ -1,0 +1,258 @@
+{
+  "id": "n-46011a8f74bfbe80-1",
+  "name": "建築材質與空間多面板橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "28px",
+    "padding": "56px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#efede7",
+    "color": "#222422"
+  },
+  "children": [
+    {
+      "id": "n-46011a8f74bfbe80-2",
+      "name": "細膩材質與空間比例的雙重敘事",
+      "type": "heading",
+      "props": {
+        "text": "細膩材質與空間比例的雙重敘事",
+        "level": 1
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 36,
+        "fontWeight": 600,
+        "lineHeight": 1.22,
+        "color": "#222422",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 38
+        }
+      }
+    },
+    {
+      "id": "n-46011a8f74bfbe80-3",
+      "name": "建築材質與空間多面板橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-46011a8f74bfbe80-4",
+          "name": "建築材質與空間多面板橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#faf9f6"
+          },
+          "children": [
+            {
+              "id": "n-46011a8f74bfbe80-5",
+              "name": "現代建築空間與光影場景",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-architecture-06.png",
+                "alt": "現代建築空間與光影場景"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "6px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-46011a8f74bfbe80-6",
+              "name": "開窗尺度與自然採光配置，讓室內空間隨日照角度呈現柔和變化。",
+              "type": "text",
+              "props": {
+                "text": "開窗尺度與自然採光配置，讓室內空間隨日照角度呈現柔和變化。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#454845",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-46011a8f74bfbe80-7",
+              "name": "查看空間設備",
+              "type": "button",
+              "props": {
+                "text": "查看空間設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.2,
+                "borderRadius": "4px",
+                "background": "#2d3a30",
+                "color": "#f9f8f4",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-46011a8f74bfbe80-8",
+          "name": "建築材質與空間多面板橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#faf9f6"
+          },
+          "children": [
+            {
+              "id": "n-46011a8f74bfbe80-9",
+              "name": "現代清水混凝土住宅外觀與植栽",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-architecture-01.png",
+                "alt": "現代清水混凝土住宅外觀與植栽"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "6px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-46011a8f74bfbe80-10",
+              "name": "結合環境感測與能源管理系統，兼顧舒適度與營運效率。",
+              "type": "text",
+              "props": {
+                "text": "結合環境感測與能源管理系統，兼顧舒適度與營運效率。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#454845",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-46011a8f74bfbe80-11",
+              "name": "了解管理平台",
+              "type": "button",
+              "props": {
+                "text": "了解管理平台",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.2,
+                "borderRadius": "4px",
+                "background": "#4a5d4e",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

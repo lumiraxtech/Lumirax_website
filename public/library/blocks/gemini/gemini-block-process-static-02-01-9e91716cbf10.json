@@ -1,0 +1,178 @@
+{
+  "id": "n-58d8c4576c9de7c0-1",
+  "name": "晶圓量測機台到廠驗收與光學基準核對",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "58px 28px",
+    "margin": "0",
+    "background": "#0a1628",
+    "color": "#e2e8f0",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "20px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-58d8c4576c9de7c0-2",
+      "name": "量測設備到廠驗收與基準核對",
+      "type": "heading",
+      "props": {
+        "text": "量測設備到廠驗收與基準核對",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#38bdf8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-58d8c4576c9de7c0-3",
+      "name": "1. 機台外觀與氣管電力連接檢查 → 2. 標準參考片量測（示範重複性 0.8 nm 為虛構）→ 3. 驗收紀錄建檔。",
+      "type": "text",
+      "props": {
+        "text": "1. 機台外觀與氣管電力連接檢查 → 2. 標準參考片量測（示範重複性 0.8 nm 為虛構）→ 3. 驗收紀錄建檔。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 22px 0",
+        "background": "transparent",
+        "color": "#cbd5e1",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-58d8c4576c9de7c0-4",
+      "name": "晶圓量測機台到廠驗收與光學基準核對",
+      "type": "grid",
+      "props": {
+        "backgroundImage": ""
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 22px 0",
+        "background": "transparent",
+        "display": "grid",
+        "gap": "16px",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-58d8c4576c9de7c0-5",
+          "name": "精密半導體檢測與量測機台示範",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-08.png",
+            "alt": "精密半導體檢測與量測機台示範"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "background": "#112240",
+            "border": "1px solid #1e3a5f",
+            "borderRadius": "8px",
+            "display": "block",
+            "width": "100%",
+            "height": "190px",
+            "objectFit": "cover"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-58d8c4576c9de7c0-6",
+          "name": "驗收檢核格線（虛構示範）：水平度偏差 0.2 mrad · 震動隔離率 88% · 軟體版本 v2.4",
+          "type": "text",
+          "props": {
+            "text": "驗收檢核格線（虛構示範）：水平度偏差 0.2 mrad · 震動隔離率 88% · 軟體版本 v2.4"
+          },
+          "style": {
+            "padding": "16px",
+            "margin": "0",
+            "background": "#112240",
+            "color": "#bae6fd",
+            "border": "1px solid #1e3a5f",
+            "borderRadius": "8px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "lineHeight": "1.6",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-58d8c4576c9de7c0-7",
+      "name": "查看驗收與量測設備",
+      "type": "button",
+      "props": {
+        "text": "查看驗收與量測設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "12px 22px",
+        "margin": "0",
+        "background": "#0284c7",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

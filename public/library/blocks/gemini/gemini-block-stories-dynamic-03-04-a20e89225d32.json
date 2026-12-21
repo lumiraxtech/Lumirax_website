@@ -1,0 +1,281 @@
+{
+  "id": "n-9c0941efbd14430c-1",
+  "name": "無塵室站點交接與節拍調校誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#eef2f6",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-9c0941efbd14430c-2",
+      "name": "無塵室站點交接與節拍調校誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-9c0941efbd14430c-3",
+          "name": "原始問題：站口交接緩衝不足導致節拍波動",
+          "type": "heading",
+          "props": {
+            "text": "原始問題：站口交接緩衝不足導致節拍波動",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.25,
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-9c0941efbd14430c-4",
+          "name": "查看整合設備",
+          "type": "button",
+          "props": {
+            "text": "查看整合設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-9c0941efbd14430c-5",
+      "name": "無塵室自動化設備與產線畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-03.png",
+        "alt": "無塵室自動化設備與產線畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "龍門架回撤推進",
+        "trigger": "scroll",
+        "duration": 1800,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 80,
+            "y": -35,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": 130,
+            "y": -55,
+            "scale": 0.93,
+            "opacity": 0.5,
+            "rotate": 0,
+            "blur": 4,
+            "offset": 0.24
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-9c0941efbd14430c-6",
+      "name": "無塵室站點交接與節拍調校誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "18px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-9c0941efbd14430c-7",
+          "name": "合作分工與試驗證據：搬運與排程團隊同步站點狀態後，尖峰等待時間明顯收斂。",
+          "type": "text",
+          "props": {
+            "text": "合作分工與試驗證據：搬運與排程團隊同步站點狀態後，尖峰等待時間明顯收斂。"
+          },
+          "style": {
+            "padding": "14px 16px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "lineHeight": 1.55,
+            "borderRadius": "8px",
+            "background": "#ffffff",
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "腔門側滑卡合",
+            "trigger": "entrance",
+            "duration": 1300,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 240,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 4,
+                "offset": 0
+              },
+              {
+                "x": -14,
+                "y": 0,
+                "scale": 1,
+                "opacity": 0.98,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.68
+              },
+              {
+                "x": 6,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.85
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-9c0941efbd14430c-8",
+          "name": "結果反思與延伸線索：節拍穩定後，下一步將檢視異常插單時的自動重排策略。",
+          "type": "text",
+          "props": {
+            "text": "結果反思與延伸線索：節拍穩定後，下一步將檢視異常插單時的自動重排策略。"
+          },
+          "style": {
+            "padding": "14px 16px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "lineHeight": 1.55,
+            "borderRadius": "8px",
+            "background": "#e0f2fe",
+            "color": "#0369a1",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "id": "n-b649ca645d5cc474-1",
+  "name": "建築空間光影模擬與設備動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#16181c",
+    "color": "#f3f4f6",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-b649ca645d5cc474-2",
+      "name": "建築空間光影模擬與設備動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-b649ca645d5cc474-3",
+          "name": "建築空間光影模擬與設備動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-b649ca645d5cc474-4",
+              "name": "空間光影模擬與照明洽詢",
+              "type": "heading",
+              "props": {
+                "text": "空間光影模擬與照明洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-b649ca645d5cc474-5",
+              "name": "協助評估室內自然光與人工照明分佈，提供模擬軟體與設備選型諮詢。",
+              "type": "text",
+              "props": {
+                "text": "協助評估室內自然光與人工照明分佈，提供模擬軟體與設備選型諮詢。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#9ca3af"
+              },
+              "children": []
+            },
+            {
+              "id": "n-b649ca645d5cc474-6",
+              "name": "光影信箱：daylight-lab@example-archspace.org｜(02) 7700-3940",
+              "type": "text",
+              "props": {
+                "text": "光影信箱：daylight-lab@example-archspace.org｜(02) 7700-3940"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#fcd34d"
+              },
+              "children": []
+            },
+            {
+              "id": "n-b649ca645d5cc474-7",
+              "name": "建築空間光影模擬與設備動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "n-b649ca645d5cc474-8",
+                  "name": "預約光影諮詢",
+                  "type": "button",
+                  "props": {
+                    "text": "預約光影諮詢",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#f59e0b",
+                    "color": "#111827",
+                    "borderRadius": "4px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-b649ca645d5cc474-9",
+                  "name": "模擬軟體介紹",
+                  "type": "button",
+                  "props": {
+                    "text": "模擬軟體介紹",
+                    "href": "/software"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#282c34",
+                    "color": "#f3f4f6",
+                    "borderRadius": "4px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-b649ca645d5cc474-10",
+          "name": "建築中庭光線灑落與空間層次",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-06.png",
+            "alt": "建築中庭光線灑落與空間層次"
+          },
+          "style": {
+            "width": "100%",
+            "height": "205px",
+            "objectFit": "cover",
+            "borderRadius": "4px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "font-space-mono",
+  "name": "Space Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Space Mono space-mono 等寬 協作科技 API 文件、版本號標籤與未來感程式碼區塊 英文 字體",
+  "path": "/library/fonts/families/space-mono/family.css",
+  "sha256": "0bb5ed85b6dd174682acc2f80cc9b99551d7b6e6519adb94da28e94b6e60f6ac",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/space-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Space Mono",
+    "css": "/library/fonts/families/space-mono/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/space-mono/family.css",
+      "/library/fonts/families/space-mono/space-mono-vietnamese-400-normal.woff2",
+      "/library/fonts/families/space-mono/space-mono-vietnamese-400-normal.woff",
+      "/library/fonts/families/space-mono/space-mono-latin-ext-400-normal.woff2",
+      "/library/fonts/families/space-mono/space-mono-latin-ext-400-normal.woff",
+      "/library/fonts/families/space-mono/space-mono-latin-400-normal.woff2",
+      "/library/fonts/families/space-mono/space-mono-latin-400-normal.woff",
+      "/library/fonts/families/space-mono/space-mono-vietnamese-700-normal.woff2",
+      "/library/fonts/families/space-mono/space-mono-vietnamese-700-normal.woff",
+      "/library/fonts/families/space-mono/space-mono-latin-ext-700-normal.woff2",
+      "/library/fonts/families/space-mono/space-mono-latin-ext-700-normal.woff",
+      "/library/fonts/families/space-mono/space-mono-latin-700-normal.woff2",
+      "/library/fonts/families/space-mono/space-mono-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-space-mono.txt",
+    "package": "@fontsource/space-mono",
+    "version": "5.3.1",
+    "integrity": "sha512-9GvOsaKXmry6gyltiNRn9fziPrYSHnAL6icqdl5KSujwjFFLaaaBjjSpZHg93LLYeoO9CQTTGpq+BH/bTmifDw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "等寬 · 協作科技 API 文件、版本號標籤與未來感程式碼區塊",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

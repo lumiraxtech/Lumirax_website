@@ -1,0 +1,143 @@
+{
+  "id": "n-7db347bbc1d16943-1",
+  "name": "智慧製造整合平台橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr 1.1fr",
+    "gap": "40px",
+    "padding": "56px 52px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-7db347bbc1d16943-2",
+      "name": "智慧製造整合平台橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-7db347bbc1d16943-3",
+          "name": "軟硬整合的智慧製造底座",
+          "type": "heading",
+          "props": {
+            "text": "軟硬整合的智慧製造底座",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-7db347bbc1d16943-4",
+          "name": "整合設備控制、資料收集與分析模組，協助製造團隊建立透明且可擴充的數位運作。",
+          "type": "text",
+          "props": {
+            "text": "整合設備控制、資料收集與分析模組，協助製造團隊建立透明且可擴充的數位運作。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#334155",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-7db347bbc1d16943-5",
+          "name": "探索設備與系統",
+          "type": "button",
+          "props": {
+            "text": "探索設備與系統",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0f172a",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-7db347bbc1d16943-6",
+      "name": "智慧製造與科技設備場景",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-09.png",
+        "alt": "智慧製造與科技設備場景"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

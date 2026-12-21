@@ -1,0 +1,257 @@
+{
+  "id": "n-d7278dd750cdc105-1",
+  "name": "發酵工藝餐桌故事動態橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.12fr 0.88fr",
+    "gap": "40px",
+    "padding": "60px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f6f2ea",
+    "color": "#261f1a"
+  },
+  "children": [
+    {
+      "id": "n-d7278dd750cdc105-2",
+      "name": "木桌手沖黑咖啡、咖啡豆與亞麻布自然光場景",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-dining-01.png",
+        "alt": "木桌手沖黑咖啡、咖啡豆與亞麻布自然光場景"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "推軌放大後撤",
+        "trigger": "scroll",
+        "duration": 1950,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 40,
+            "y": 50,
+            "scale": 0.88,
+            "opacity": 0.3,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 8,
+            "y": 8,
+            "scale": 1.15,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.52
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "scale": 1.04,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.8
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-d7278dd750cdc105-3",
+      "name": "發酵工藝餐桌故事動態橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "26px",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "background": "#fffdf9"
+      },
+      "children": [
+        {
+          "id": "n-d7278dd750cdc105-4",
+          "name": "發酵工藝餐桌故事動態橫幅",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/utensils.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-d7278dd750cdc105-5",
+          "name": "時間與溫濕度雕琢的發酵餐桌",
+          "type": "heading",
+          "props": {
+            "text": "時間與溫濕度雕琢的發酵餐桌",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 36,
+            "fontWeight": 600,
+            "lineHeight": 1.24,
+            "color": "#261f1a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-d7278dd750cdc105-6",
+          "name": "記錄發酵週期、風味轉化與餐桌搭配，讓每一道風味皆保有自然層次與穩定節奏。",
+          "type": "text",
+          "props": {
+            "text": "記錄發酵週期、風味轉化與餐桌搭配，讓每一道風味皆保有自然層次與穩定節奏。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.65,
+            "color": "#574b42",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-d7278dd750cdc105-7",
+          "name": "預約合作洽談",
+          "type": "button",
+          "props": {
+            "text": "預約合作洽談",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#4a6b53",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "多段步進推入",
+        "trigger": "entrance",
+        "duration": 1400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 140,
+            "y": 0,
+            "scale": 0.94,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.45
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.65
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

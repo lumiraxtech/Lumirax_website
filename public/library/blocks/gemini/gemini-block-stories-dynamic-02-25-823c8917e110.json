@@ -1,0 +1,197 @@
+{
+  "id": "n-9057159492fa547e-1",
+  "name": "競技硬體散熱測試與修正誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0c0f17",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-9057159492fa547e-2",
+      "name": "競技硬體散熱測試與修正誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-9057159492fa547e-3",
+          "name": "競技硬體散熱測試與修正誌",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/gamepad-2.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-9057159492fa547e-4",
+          "name": "高負載散熱測試與風道修正",
+          "type": "heading",
+          "props": {
+            "text": "高負載散熱測試與風道修正",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.22,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-9057159492fa547e-5",
+          "name": "探索競技設備",
+          "type": "button",
+          "props": {
+            "text": "探索競技設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#ef4444",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-9057159492fa547e-6",
+      "name": "高效能電競與硬體設備畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-01.png",
+        "alt": "高效能電競與硬體設備畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "探針卡微傾放大",
+        "trigger": "scroll",
+        "duration": 1850,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 75,
+            "y": 45,
+            "scale": 0.9,
+            "opacity": 0.25,
+            "rotate": 8,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 15,
+            "y": 8,
+            "scale": 1.1,
+            "opacity": 0.96,
+            "rotate": 2,
+            "blur": 0,
+            "offset": 0.52
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-9057159492fa547e-7",
+      "name": "經多輪滿載壓力測試與風扇曲線微調後，溫度爬升更平緩，幀率維持穩定。",
+      "type": "text",
+      "props": {
+        "text": "經多輪滿載壓力測試與風扇曲線微調後，溫度爬升更平緩，幀率維持穩定。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": 1.6,
+        "color": "#cbd5e1",
+        "textAlign": "left"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "projects": [
+    {
+      "id": "lumirax",
+      "sourceRevision": 14,
+      "path": "projects/lumirax.json",
+      "sha256": "700b9769cf71519f6128284b314117e6e63033b0f9be7d3999af426251400f32",
+      "pages": 60
+    },
+    {
+      "id": "orbita",
+      "sourceRevision": 46,
+      "path": "projects/orbita.json",
+      "sha256": "6f7a5f9379d293e8af4079ae208104abb7d79903f449def2502b6352560f2b03",
+      "pages": 28
+    }
+  ],
+  "assets": {
+    "path": "assets.json.gz",
+    "count": 12076,
+    "sha256": "63b9d2e596106f05d662787e5cff1b95e01534a86041dc49f184d142a907d78d"
+  },
+  "state": {
+    "path": "material-state.json",
+    "count": 36,
+    "sha256": "585c6f3f746df8baa3debee059ea48d9e91bf186a408cdfdceff488e7cb24c5b"
+  },
+  "files": {
+    "path": "files.json",
+    "count": 34609,
+    "sha256": "997d5873bfa67600497b6efbd009c50019de1e0490e131a4233f45265e814586"
+  },
+  "excluded": "登入狀態、帳號、收件、訂單、瀏覽統計、生成佇列、本機歷史備份"
+}

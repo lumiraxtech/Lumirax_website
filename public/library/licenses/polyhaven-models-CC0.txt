@@ -1,0 +1,5 @@
+模型原作者以每件素材的 author 欄位及來源網址為準。
+Poly Haven assets: CC0 1.0 Universal.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+本專案自行打包完整幾何與貼圖為GLB、渲染預覽；不表示原始模型由本專案生成。

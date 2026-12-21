@@ -1,0 +1,128 @@
+{
+  "id": "n-b4074398148cf40b-1",
+  "name": "微流控晶片封裝對準與液滴生成測試",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#f0fdfa",
+    "color": "#134e4a",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-b4074398148cf40b-2",
+      "name": "微流控封裝與液滴生成測試流程",
+      "type": "heading",
+      "props": {
+        "text": "微流控封裝與液滴生成測試流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#0f766e",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-b4074398148cf40b-3",
+      "name": "微通道對準接合 → 連接兩相流體管線 → 調整流速觀察液滴尺寸（數值為虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "微通道對準接合 → 連接兩相流體管線 → 調整流速觀察液滴尺寸（數值為虛構示範）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#115e59",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-b4074398148cf40b-4",
+      "name": "微流控晶片與顯微觀測實驗示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-12.png",
+        "alt": "微流控晶片與顯微觀測實驗示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#ccfbf1",
+        "border": "1px solid #5eead4",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "210px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-b4074398148cf40b-5",
+      "name": "查看微流控與光學設備",
+      "type": "button",
+      "props": {
+        "text": "查看微流控與光學設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#0f766e",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

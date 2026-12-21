@@ -1,0 +1,317 @@
+{
+  "id": "n-f6b565921e594ee7-1",
+  "name": "電競賽事硬體租用與備機方案",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0c0f17",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-f6b565921e594ee7-2",
+      "name": "電競賽事硬體租用與備機方案",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-f6b565921e594ee7-3",
+          "name": "電競賽事硬體租用與備機方案",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/gamepad-2.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-f6b565921e594ee7-4",
+          "name": "電競賽事硬體租用與備機方案",
+          "type": "heading",
+          "props": {
+            "text": "電競賽事硬體租用與備機方案",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.22,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-f6b565921e594ee7-5",
+          "name": "洽詢租用檔期",
+          "type": "button",
+          "props": {
+            "text": "洽詢租用檔期",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#ef4444",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-f6b565921e594ee7-6",
+      "name": "電競賽事硬體租用與備機方案",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-f6b565921e594ee7-7",
+          "name": "電競賽事硬體與高效能設備畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-01.png",
+            "alt": "電競賽事硬體與高效能設備畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "探針卡微傾放大",
+            "trigger": "scroll",
+            "duration": 1850,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 75,
+                "y": 45,
+                "scale": 0.9,
+                "opacity": 0.25,
+                "rotate": 8,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 15,
+                "y": 8,
+                "scale": 1.1,
+                "opacity": 0.96,
+                "rotate": 2,
+                "blur": 0,
+                "offset": 0.52
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-f6b565921e594ee7-8",
+          "name": "電競賽事硬體租用與備機方案",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#161c29"
+          },
+          "children": [
+            {
+              "id": "n-f6b565921e594ee7-9",
+              "name": "賽前統一效能設定與散熱檢視，確保選手機台一致性。",
+              "type": "text",
+              "props": {
+                "text": "賽前統一效能設定與散熱檢視，確保選手機台一致性。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-f6b565921e594ee7-10",
+              "name": "配置現場備機與快速替換流程，降低賽事突發中斷風險。",
+              "type": "text",
+              "props": {
+                "text": "配置現場備機與快速替換流程，降低賽事突發中斷風險。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#f97316",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

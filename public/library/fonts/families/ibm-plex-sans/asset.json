@@ -1,0 +1,55 @@
+{
+  "id": "font-ibm-plex-sans",
+  "name": "IBM Plex Sans",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "IBM Plex Sans ibm-plex-sans 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/ibm-plex-sans/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/ibm-plex-sans",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "d639312c8dbbf31ac40fdd3cb6e3b43c7499abdd1bea0108020d141b8c1603cd",
+  "meta": {
+    "family": "IBM Plex Sans",
+    "css": "/library/fonts/families/ibm-plex-sans/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/ibm-plex-sans/family.css",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-cyrillic-400-normal.woff2",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-cyrillic-400-normal.woff",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-greek-400-normal.woff2",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-greek-400-normal.woff",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-vietnamese-400-normal.woff2",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-vietnamese-400-normal.woff",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-latin-ext-400-normal.woff2",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-latin-ext-400-normal.woff",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-latin-400-normal.woff2",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-latin-400-normal.woff",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-cyrillic-700-normal.woff2",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-cyrillic-700-normal.woff",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-greek-700-normal.woff2",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-greek-700-normal.woff",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-vietnamese-700-normal.woff2",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-vietnamese-700-normal.woff",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-latin-ext-700-normal.woff2",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-latin-ext-700-normal.woff",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-latin-700-normal.woff2",
+      "/library/fonts/families/ibm-plex-sans/ibm-plex-sans-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-ibm-plex-sans.txt",
+    "package": "@fontsource/ibm-plex-sans",
+    "version": "5.3.1",
+    "integrity": "sha512-hoPG0UApEs3Ih291ylTaf0nRsX8XJOC6xixDJrjyycEUtsNaEG7u4d2YSljBtxfeMtyBJYITGZXq2ssa1J4nQA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 24
+  }
+}

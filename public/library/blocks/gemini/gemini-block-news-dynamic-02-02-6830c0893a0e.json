@@ -1,0 +1,163 @@
+{
+  "id": "n-3d377af372e31916-1",
+  "name": "微通道水冷散熱技術專題",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "70px 32px",
+    "background": "#091322",
+    "color": "#e0f2fe"
+  },
+  "children": [
+    {
+      "id": "n-3d377af372e31916-2",
+      "name": "微通道水冷散熱技術專題",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1040px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-3d377af372e31916-3",
+          "name": "技術專題 · 熱流與散熱",
+          "type": "text",
+          "props": {
+            "text": "技術專題 · 熱流與散熱"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "letterSpacing": "1.4px",
+            "color": "#38bdf8"
+          },
+          "children": []
+        },
+        {
+          "id": "n-3d377af372e31916-4",
+          "name": "微通道水冷板流道幾何如何平衡壓降與晶片均溫",
+          "type": "heading",
+          "props": {
+            "text": "微通道水冷板流道幾何如何平衡壓降與晶片均溫",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "29px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#ffffff"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "階台升起駐留",
+            "trigger": "scroll",
+            "duration": 1950,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 150,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.58
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.76
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-3d377af372e31916-5",
+          "name": "專題拆解冷板微鰭片設計、冷卻液化學相容性與機櫃分流歧管監測對長期可靠度的影響。",
+          "type": "text",
+          "props": {
+            "text": "專題拆解冷板微鰭片設計、冷卻液化學相容性與機櫃分流歧管監測對長期可靠度的影響。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.7",
+            "color": "#bae6fd"
+          },
+          "children": []
+        },
+        {
+          "id": "n-3d377af372e31916-6",
+          "name": "檢視散熱測試設備",
+          "type": "button",
+          "props": {
+            "text": "檢視散熱測試設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "background": "#0ea5e9",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "205px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

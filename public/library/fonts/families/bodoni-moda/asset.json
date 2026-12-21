@@ -1,0 +1,56 @@
+{
+  "id": "font-bodoni-moda",
+  "name": "Bodoni Moda",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Bodoni Moda bodoni-moda 襯線 高端餐飲品牌形象、建築美學展覽與高對比時尚標題 英文 字體",
+  "path": "/library/fonts/families/bodoni-moda/family.css",
+  "sha256": "4bea266284382479042554b8f4776cd7b4031db054bbd56433a54a64669e3003",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/bodoni-moda",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Bodoni Moda",
+    "css": "/library/fonts/families/bodoni-moda/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/bodoni-moda/family.css",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-math-400-normal.woff2",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-math-400-normal.woff",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-symbols-400-normal.woff2",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-symbols-400-normal.woff",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-latin-ext-400-normal.woff2",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-latin-ext-400-normal.woff",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-latin-400-normal.woff2",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-latin-400-normal.woff",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-math-700-normal.woff2",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-math-700-normal.woff",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-symbols-700-normal.woff2",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-symbols-700-normal.woff",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-latin-ext-700-normal.woff2",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-latin-ext-700-normal.woff",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-latin-700-normal.woff2",
+      "/library/fonts/families/bodoni-moda/bodoni-moda-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-bodoni-moda.txt",
+    "package": "@fontsource/bodoni-moda",
+    "version": "5.3.1",
+    "integrity": "sha512-SeCxAaiOJ9/tiuM1RikmadXwyIoVyGP4oy8g9gWVCnbKn7ZPySLa9m1V7WPClFedTllxQcKPo4ZXG/8XOZnj3A==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 16,
+    "countsAs": 1,
+    "description": "襯線 · 高端餐飲品牌形象、建築美學展覽與高對比時尚標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

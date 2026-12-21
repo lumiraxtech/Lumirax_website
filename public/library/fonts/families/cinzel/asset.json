@@ -1,0 +1,48 @@
+{
+  "id": "font-cinzel",
+  "name": "Cinzel",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Cinzel cinzel 襯線 古典建築紀念碑銘文、高端餐飲主標與莊嚴儀式感標題 英文 字體",
+  "path": "/library/fonts/families/cinzel/family.css",
+  "sha256": "84e4f9e5b325e5502fdb12252e4ac88f48e6563092353a048af72287f812f4e7",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/cinzel",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Cinzel",
+    "css": "/library/fonts/families/cinzel/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/cinzel/family.css",
+      "/library/fonts/families/cinzel/cinzel-latin-ext-400-normal.woff2",
+      "/library/fonts/families/cinzel/cinzel-latin-ext-400-normal.woff",
+      "/library/fonts/families/cinzel/cinzel-latin-400-normal.woff2",
+      "/library/fonts/families/cinzel/cinzel-latin-400-normal.woff",
+      "/library/fonts/families/cinzel/cinzel-latin-ext-700-normal.woff2",
+      "/library/fonts/families/cinzel/cinzel-latin-ext-700-normal.woff",
+      "/library/fonts/families/cinzel/cinzel-latin-700-normal.woff2",
+      "/library/fonts/families/cinzel/cinzel-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-cinzel.txt",
+    "package": "@fontsource/cinzel",
+    "version": "5.3.1",
+    "integrity": "sha512-ufbWVewK5gDCQ2PFu4JX2jQ6IQxXyyLfcLBTHew8DXnF20/sXwewVK/mE1awA4/c03zKSJk5L/YxwEwcBRXmzg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "襯線 · 古典建築紀念碑銘文、高端餐飲主標與莊嚴儀式感標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

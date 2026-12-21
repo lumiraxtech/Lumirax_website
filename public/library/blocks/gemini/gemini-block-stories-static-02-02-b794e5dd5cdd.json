@@ -1,0 +1,146 @@
+{
+  "id": "n-5b2ad601643f61c8-1",
+  "name": "光學與散熱跨領域協作案例",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.1fr 0.9fr",
+    "gap": "32px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-5b2ad601643f61c8-2",
+      "name": "精密光學與熱流工程協作裝置",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-02.png",
+        "alt": "精密光學與熱流工程協作裝置"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-5b2ad601643f61c8-3",
+      "name": "光學與散熱跨領域協作案例",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "12px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-5b2ad601643f61c8-4",
+          "name": "光學與熱流跨領域協作",
+          "type": "heading",
+          "props": {
+            "text": "光學與熱流跨領域協作",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.25,
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-5b2ad601643f61c8-5",
+          "name": "光學組件重焦點穩定，熱流組件重均溫散熱；雙方共同設定結構隔熱介面，避免局部熱源影響光路。",
+          "type": "text",
+          "props": {
+            "text": "光學組件重焦點穩定，熱流組件重均溫散熱；雙方共同設定結構隔熱介面，避免局部熱源影響光路。"
+          },
+          "style": {
+            "padding": "16px 18px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.65,
+            "borderRadius": "8px",
+            "background": "#ffffff",
+            "color": "#334155",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-5b2ad601643f61c8-6",
+          "name": "洽詢工程合作",
+          "type": "button",
+          "props": {
+            "text": "洽詢工程合作",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

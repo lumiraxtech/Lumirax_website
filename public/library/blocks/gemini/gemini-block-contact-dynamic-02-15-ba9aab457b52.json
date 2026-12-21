@@ -1,0 +1,207 @@
+{
+  "id": "n-9216b8fb3befbbe4-1",
+  "name": "室內裝修建材取樣與專案洽詢動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#1d1b19",
+    "color": "#f5f3ef",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-9216b8fb3befbbe4-2",
+      "name": "室內裝修建材取樣與專案洽詢動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-9216b8fb3befbbe4-3",
+          "name": "室內裝修建材取樣與專案洽詢動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-9216b8fb3befbbe4-4",
+              "name": "室內建材樣品與專案洽詢",
+              "type": "heading",
+              "props": {
+                "text": "室內建材樣品與專案洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "500",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-9216b8fb3befbbe4-5",
+              "name": "提供天然石材、木作與表面塗裝樣品索取，協助空間設計團隊確認質感。",
+              "type": "text",
+              "props": {
+                "text": "提供天然石材、木作與表面塗裝樣品索取，協助空間設計團隊確認質感。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#d6d1c7"
+              },
+              "children": []
+            },
+            {
+              "id": "n-9216b8fb3befbbe4-6",
+              "name": "interior-sample@example-atelier.org｜(02) 7700-8960",
+              "type": "text",
+              "props": {
+                "text": "interior-sample@example-atelier.org｜(02) 7700-8960"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#eab308"
+              },
+              "children": []
+            },
+            {
+              "id": "n-9216b8fb3befbbe4-7",
+              "name": "索取建材樣品",
+              "type": "button",
+              "props": {
+                "text": "索取建材樣品",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 20px",
+                "background": "#d6c3a5",
+                "color": "#1c1917",
+                "borderRadius": "4px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-9216b8fb3befbbe4-8",
+          "name": "室內空間木質與石材立面細節",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-05.png",
+            "alt": "室內空間木質與石材立面細節"
+          },
+          "style": {
+            "width": "100%",
+            "height": "205px",
+            "objectFit": "cover",
+            "borderRadius": "4px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

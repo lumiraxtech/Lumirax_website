@@ -1,0 +1,185 @@
+{
+  "id": "n-e4df812f5d189678-1",
+  "name": "高刷新率電競沉浸全幅橫幅",
+  "type": "section",
+  "props": {
+    "backgroundImage": "/library/generated/gemini-gaming-07.png"
+  },
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "68px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0c0f17",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-e4df812f5d189678-2",
+      "name": "高刷新率電競沉浸全幅橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "28px 32px",
+        "margin": "0",
+        "width": "100%",
+        "maxWidth": 720,
+        "borderRadius": "10px",
+        "background": "#161b29"
+      },
+      "children": [
+        {
+          "id": "n-e4df812f5d189678-3",
+          "name": "以俐落反應與穩定輸出迎戰每一局",
+          "type": "heading",
+          "props": {
+            "text": "以俐落反應與穩定輸出迎戰每一局",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 700,
+            "lineHeight": 1.18,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-e4df812f5d189678-4",
+          "name": "結合高刷新率支援與散熱調校，協助玩家與團隊維持一致手感。",
+          "type": "text",
+          "props": {
+            "text": "結合高刷新率支援與散熱調校，協助玩家與團隊維持一致手感。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-e4df812f5d189678-5",
+          "name": "聯繫合作洽詢",
+          "type": "button",
+          "props": {
+            "text": "聯繫合作洽詢",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#f97316",
+            "color": "#111827",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "腔門側滑卡合",
+        "trigger": "entrance",
+        "duration": 1300,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 240,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 4,
+            "offset": 0
+          },
+          {
+            "x": -14,
+            "y": 0,
+            "scale": 1,
+            "opacity": 0.98,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.68
+          },
+          {
+            "x": 6,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.85
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-e4df812f5d189678-6",
+      "name": "高刷新率電競沉浸全幅橫幅",
+      "type": "spacer",
+      "props": {},
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "height": 160
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

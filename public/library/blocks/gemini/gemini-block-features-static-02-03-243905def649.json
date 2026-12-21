@@ -1,0 +1,218 @@
+{
+  "id": "n-772c15853856cff9-1",
+  "name": "冗餘電源與雙路徑網路韌性",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-772c15853856cff9-2",
+      "name": "雙路徑備援，抵禦單點斷電與斷線",
+      "type": "heading",
+      "props": {
+        "text": "雙路徑備援，抵禦單點斷電與斷線",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 8px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-772c15853856cff9-3",
+      "name": "關鍵元件採獨立備援配置，遭遇電源波動或光纖中斷時維持業務不中斷。",
+      "type": "text",
+      "props": {
+        "text": "關鍵元件採獨立備援配置，遭遇電源波動或光纖中斷時維持業務不中斷。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#475569",
+        "margin": "0 0 28px 0"
+      },
+      "children": []
+    },
+    {
+      "id": "n-772c15853856cff9-4",
+      "name": "冗餘電源與雙路徑網路韌性",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "24px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-772c15853856cff9-5",
+          "name": "冗餘電源與雙路徑網路韌性",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "24px",
+            "borderRadius": "10px",
+            "border": "1px solid #cbd5e1",
+            "display": "grid",
+            "gap": "10px"
+          },
+          "children": [
+            {
+              "id": "n-772c15853856cff9-6",
+              "name": "雙電源輸入負載分擔",
+              "type": "heading",
+              "props": {
+                "text": "雙電源輸入負載分擔",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#1d4ed8",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-772c15853856cff9-7",
+              "name": "正常運作時平行分擔電流，單一電源模組離線時無縫接手全載。",
+              "type": "text",
+              "props": {
+                "text": "正常運作時平行分擔電流，單一電源模組離線時無縫接手全載。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-772c15853856cff9-8",
+          "name": "冗餘電源與雙路徑網路韌性",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "24px",
+            "borderRadius": "10px",
+            "border": "1px solid #cbd5e1",
+            "display": "grid",
+            "gap": "10px"
+          },
+          "children": [
+            {
+              "id": "n-772c15853856cff9-9",
+              "name": "多路徑流量自動轉移",
+              "type": "heading",
+              "props": {
+                "text": "多路徑流量自動轉移",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#1d4ed8",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-772c15853856cff9-10",
+              "name": "偵測鏈路異常後迅速切換至備用通道，維持連線會話穩定。",
+              "type": "text",
+              "props": {
+                "text": "偵測鏈路異常後迅速切換至備用通道，維持連線會話穩定。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-772c15853856cff9-11",
+      "name": "聯繫架構規劃團隊",
+      "type": "button",
+      "props": {
+        "text": "聯繫架構規劃團隊",
+        "href": "/contact"
+      },
+      "style": {
+        "background": "#1d4ed8",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

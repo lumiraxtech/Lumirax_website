@@ -1,0 +1,188 @@
+{
+  "id": "n-b4660f13f99e42a0-1",
+  "name": "光學量測章節與證據說明誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0b1423",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-b4660f13f99e42a0-2",
+      "name": "章節 02｜光學量測基準與重複性驗證",
+      "type": "heading",
+      "props": {
+        "text": "章節 02｜光學量測基準與重複性驗證",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-b4660f13f99e42a0-3",
+      "name": "光學量測章節與證據說明誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-b4660f13f99e42a0-4",
+          "name": "光學量測平台與精密儀器畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-04.png",
+            "alt": "光學量測平台與精密儀器畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-b4660f13f99e42a0-5",
+          "name": "光學量測章節與證據說明誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "22px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#122238"
+          },
+          "children": [
+            {
+              "id": "n-b4660f13f99e42a0-6",
+              "name": "證據紀錄：連續多日量測標準參考樣本，數值離散度維持在窄幅區間。",
+              "type": "text",
+              "props": {
+                "text": "證據紀錄：連續多日量測標準參考樣本，數值離散度維持在窄幅區間。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#e2e8f0",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-b4660f13f99e42a0-7",
+              "name": "圖說：光學鏡頭組件與微調機構協同運作，減少雜散光干擾。",
+              "type": "text",
+              "props": {
+                "text": "圖說：光學鏡頭組件與微調機構協同運作，減少雜散光干擾。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#94a3b8",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-b4660f13f99e42a0-8",
+              "name": "聯繫工程團隊",
+              "type": "button",
+              "props": {
+                "text": "聯繫工程團隊",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#38bdf8",
+                "color": "#061220",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

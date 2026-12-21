@@ -1,0 +1,44 @@
+{
+  "id": "community-font-glow-sans",
+  "name": "未來熒黑 Wêlai Glow Sans",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "未來熒黑 Wêlai Glow Sans 字形重新建模的現代黑體；繁中標準寬度 中文 字體 開源 zh-TW",
+  "path": "/library/fonts/community/glow-sans/family.css",
+  "sha256": "868d0cf801dd532bf4c8cc3ed22a4b5bc1334f2b249c6e103b3596366ed089cb",
+  "license": "OFL-1.1",
+  "source": "https://github.com/welai/glow-sans",
+  "author": "welai",
+  "meta": {
+    "family": "WebsiteFont-glow-sans",
+    "familyKey": "font-family:glowsans",
+    "css": "/library/fonts/community/glow-sans/family.css",
+    "folder": "中文",
+    "languageLabel": "繁體中文",
+    "verifiedHanCharacters": 27501,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/glow-sans/family.css",
+      "/library/fonts/community/glow-sans/8005c40f3777c540.otf"
+    ],
+    "licensePath": "/library/licenses/community-glow-sans-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "字形重新建模的現代黑體；繁中標準寬度",
+    "sourceFile": "GlowSansTC-Normal-Bold.otf",
+    "fontSha256": "8005c40f3777c540ec10ed352793f2a53363a13ec41bc0eeaf18d28e9c8c4312",
+    "licenseFile": "OFL.txt",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-005.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

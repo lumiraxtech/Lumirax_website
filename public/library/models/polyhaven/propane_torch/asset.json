@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-propane_torch",
+  "name": "丙烷噴火槍 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "丙烷噴火槍 工業加熱與材料加工展示、熱縮與焊接輔助設備 garage workshop maintenance propane torch gas torch welding automotive repair shop construction industrial 三維 產品 實物",
+  "path": "/library/models/polyhaven/propane_torch/a494f5b86785e28f.glb",
+  "sha256": "a494f5b86785e28f8a620855047a2629b84f59f2f4154ce0f8417c0defa857cc",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/propane_torch",
+  "author": "Jan W",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/propane_torch/a494f5b86785e28f.glb",
+    "cover": "/library/models/polyhaven/propane_torch/preview.png",
+    "countsAs": 1,
+    "description": "工業加熱與材料加工展示、熱縮與焊接輔助設備",
+    "sourceModelId": "propane_torch",
+    "polycount": 4848,
+    "meshCount": 1,
+    "partNames": [
+      "propane_torch"
+    ],
+    "sourceHashes": {
+      "gltf": "8816c84faad17251c6f03ba8e6cf12d63908c7c1249dfde44f1052eb5eeb9d8b",
+      "propane_torch.bin": "49b8eabfeaf1c7558b23b4bb81742eefc76e965e9c99d9035cef16a407488876",
+      "textures/propane_torch_nor_gl_1k.jpg": "4c21441e80a6b066493761f38b59fdb3b50a747b52130a190b88a8af183f775d",
+      "textures/propane_torch_diff_1k.jpg": "04ce19c9f4516928c0e8cf748b368e0326643163638aa417ab8abdc594b20197",
+      "textures/propane_torch_arm_1k.jpg": "21f53b611f7691dcd6d0ac22ca03d6e43c6c4be962dc2e66f8f4de36270ea496"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "2b8afe99325c59fd917564d0ba34a773d28af929db57e467f50cbcca274791d2",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "id": "n-6d4271aec346228c-1",
+  "name": "照護團隊合作分工與追蹤誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f4f7f5",
+    "color": "#1f2d27"
+  },
+  "children": [
+    {
+      "id": "n-6d4271aec346228c-2",
+      "name": "日常健康追蹤與照護協作",
+      "type": "heading",
+      "props": {
+        "text": "日常健康追蹤與照護協作",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#1f2d27",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-6d4271aec346228c-3",
+      "name": "照護團隊合作分工與追蹤誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-6d4271aec346228c-4",
+          "name": "照護團隊合作分工與追蹤誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-6d4271aec346228c-5",
+              "name": "日常量測自動彙整成趨勢摘要，讓照護人員在有限時間內掌握重點變化。",
+              "type": "text",
+              "props": {
+                "text": "日常量測自動彙整成趨勢摘要，讓照護人員在有限時間內掌握重點變化。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#475c52",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-6d4271aec346228c-6",
+              "name": "預約專業諮詢",
+              "type": "button",
+              "props": {
+                "text": "預約專業諮詢",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#2d6a4f",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-6d4271aec346228c-7",
+          "name": "健康照護與醫療科技應用畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-medical-03.png",
+            "alt": "健康照護與醫療科技應用畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

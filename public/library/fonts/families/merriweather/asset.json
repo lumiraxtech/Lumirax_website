@@ -1,0 +1,51 @@
+{
+  "id": "font-merriweather",
+  "name": "Merriweather",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Merriweather merriweather 英文 字體 英文字型 serif",
+  "path": "/library/fonts/families/merriweather/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/merriweather",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "dc3f37985e760332664f71e6d2e6136e384459c41f578a14baf429131601f1dd",
+  "meta": {
+    "family": "Merriweather",
+    "css": "/library/fonts/families/merriweather/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/merriweather/family.css",
+      "/library/fonts/families/merriweather/merriweather-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/merriweather/merriweather-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/merriweather/merriweather-cyrillic-400-normal.woff2",
+      "/library/fonts/families/merriweather/merriweather-cyrillic-400-normal.woff",
+      "/library/fonts/families/merriweather/merriweather-vietnamese-400-normal.woff2",
+      "/library/fonts/families/merriweather/merriweather-vietnamese-400-normal.woff",
+      "/library/fonts/families/merriweather/merriweather-latin-ext-400-normal.woff2",
+      "/library/fonts/families/merriweather/merriweather-latin-ext-400-normal.woff",
+      "/library/fonts/families/merriweather/merriweather-latin-400-normal.woff2",
+      "/library/fonts/families/merriweather/merriweather-latin-400-normal.woff",
+      "/library/fonts/families/merriweather/merriweather-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/merriweather/merriweather-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/merriweather/merriweather-cyrillic-700-normal.woff2",
+      "/library/fonts/families/merriweather/merriweather-cyrillic-700-normal.woff",
+      "/library/fonts/families/merriweather/merriweather-vietnamese-700-normal.woff2",
+      "/library/fonts/families/merriweather/merriweather-vietnamese-700-normal.woff",
+      "/library/fonts/families/merriweather/merriweather-latin-ext-700-normal.woff2",
+      "/library/fonts/families/merriweather/merriweather-latin-ext-700-normal.woff",
+      "/library/fonts/families/merriweather/merriweather-latin-700-normal.woff2",
+      "/library/fonts/families/merriweather/merriweather-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-merriweather.txt",
+    "package": "@fontsource/merriweather",
+    "version": "5.3.1",
+    "integrity": "sha512-pdgsIA85WYDkEGRhnquVIo6xZ8VC0idOmvprCmy6mb1FTDEdsIxelaXG2jSf+EYrtiAr/Me6/Gz3fUFo6nYeTQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 20
+  }
+}

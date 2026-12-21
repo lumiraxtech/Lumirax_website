@@ -1,0 +1,43 @@
+{
+  "id": "community-font-boutique-bitmap-9x9",
+  "name": "精品點陣體 9×9（BoutiqueBitmap9x9）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "精品點陣體 9×9（BoutiqueBitmap9x9） 9×9 像素點陣體（支援繁簡、台客閩粵與港字編碼） 中文 字體 開源 both",
+  "path": "/library/fonts/community/boutique-bitmap-9x9/family.css",
+  "sha256": "55b600845d2e8473ea6f9406b39860ab2741682a4f5c078d2b5044b69fbccaaa",
+  "license": "OFL-1.1",
+  "source": "https://github.com/scott0107000/BoutiqueBitmap9x9",
+  "author": "scott0107000",
+  "meta": {
+    "family": "WebsiteFont-boutique-bitmap-9x9",
+    "css": "/library/fonts/community/boutique-bitmap-9x9/family.css",
+    "folder": "中文",
+    "languageLabel": "中文／漢字",
+    "verifiedHanCharacters": 10351,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/boutique-bitmap-9x9/family.css",
+      "/library/fonts/community/boutique-bitmap-9x9/39442f4341b2af5e.ttf"
+    ],
+    "licensePath": "/library/licenses/community-boutique-bitmap-9x9-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "9×9 像素點陣體（支援繁簡、台客閩粵與港字編碼）",
+    "sourceFile": "Bold_Add_Spacing/BoutiqueBitmap9x9_Bold_1.9.ttf",
+    "fontSha256": "39442f4341b2af5e2d95391dcba4483161bcadce63d3484c8c94ecdebd51a05a",
+    "licenseFile": "OFL.txt",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-001.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "font-nunito",
+  "name": "Nunito",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Nunito nunito 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/nunito/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/nunito",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "ed864d0c8ceb86756b8e17bd263983147bbc08334bf2fff5308d0dfa8801f76e",
+  "meta": {
+    "family": "Nunito",
+    "css": "/library/fonts/families/nunito/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/nunito/family.css",
+      "/library/fonts/families/nunito/nunito-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/nunito/nunito-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/nunito/nunito-cyrillic-400-normal.woff2",
+      "/library/fonts/families/nunito/nunito-cyrillic-400-normal.woff",
+      "/library/fonts/families/nunito/nunito-vietnamese-400-normal.woff2",
+      "/library/fonts/families/nunito/nunito-vietnamese-400-normal.woff",
+      "/library/fonts/families/nunito/nunito-latin-ext-400-normal.woff2",
+      "/library/fonts/families/nunito/nunito-latin-ext-400-normal.woff",
+      "/library/fonts/families/nunito/nunito-latin-400-normal.woff2",
+      "/library/fonts/families/nunito/nunito-latin-400-normal.woff",
+      "/library/fonts/families/nunito/nunito-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/nunito/nunito-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/nunito/nunito-cyrillic-700-normal.woff2",
+      "/library/fonts/families/nunito/nunito-cyrillic-700-normal.woff",
+      "/library/fonts/families/nunito/nunito-vietnamese-700-normal.woff2",
+      "/library/fonts/families/nunito/nunito-vietnamese-700-normal.woff",
+      "/library/fonts/families/nunito/nunito-latin-ext-700-normal.woff2",
+      "/library/fonts/families/nunito/nunito-latin-ext-700-normal.woff",
+      "/library/fonts/families/nunito/nunito-latin-700-normal.woff2",
+      "/library/fonts/families/nunito/nunito-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-nunito.txt",
+    "package": "@fontsource/nunito",
+    "version": "5.3.1",
+    "integrity": "sha512-3/rJbalkzyF1Hj6lXnS15AJc+B8fLWLmSGtseDLYFKaNyamJXz6fMNUMbvpnkAQShRaLiS+su5t7oap4UpvlIA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 20
+  }
+}

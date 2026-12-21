@@ -1,0 +1,151 @@
+{
+  "id": "n-dd49e397ace0c59e-1",
+  "name": "當代工藝與版畫策展觀點",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "70px 32px",
+    "background": "#fffaf5",
+    "color": "#292524"
+  },
+  "children": [
+    {
+      "id": "n-dd49e397ace0c59e-2",
+      "name": "策展觀點｜季展筆記",
+      "type": "text",
+      "props": {
+        "text": "策展觀點｜季展筆記"
+      },
+      "style": {
+        "fontSize": "13px",
+        "fontWeight": "700",
+        "color": "#881337",
+        "margin": "0 0 8px 0"
+      },
+      "children": []
+    },
+    {
+      "id": "n-dd49e397ace0c59e-3",
+      "name": "印痕與纖維：觸感記憶的當代轉譯",
+      "type": "heading",
+      "props": {
+        "text": "印痕與纖維：觸感記憶的當代轉譯",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 22px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-dd49e397ace0c59e-4",
+      "name": "當代工藝與版畫策展觀點",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.1fr 0.9fr",
+        "gap": "24px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-dd49e397ace0c59e-5",
+          "name": "當代工藝與版畫策展觀點",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-dd49e397ace0c59e-6",
+              "name": "創作者將傳統版畫壓印與天然染織融入立體裝置，讓觀者在近距離端詳油墨層次與紙張纖維的細微起伏。",
+              "type": "text",
+              "props": {
+                "text": "創作者將傳統版畫壓印與天然染織融入立體裝置，讓觀者在近距離端詳油墨層次與紙張纖維的細微起伏。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-dd49e397ace0c59e-7",
+              "name": "展區透過柔和側光突顯材質紋理，邀請觀眾放慢腳步感受時間留下的痕跡。",
+              "type": "text",
+              "props": {
+                "text": "展區透過柔和側光突顯材質紋理，邀請觀眾放慢腳步感受時間留下的痕跡。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#57534e",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-dd49e397ace0c59e-8",
+          "name": "手工版畫與纖維工藝策展作品",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-05.png",
+            "alt": "手工版畫與纖維工藝策展作品"
+          },
+          "style": {
+            "width": "100%",
+            "height": "260px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

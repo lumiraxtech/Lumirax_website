@@ -1,0 +1,143 @@
+{
+  "id": "n-a8295f4268a60a05-1",
+  "name": "即時數據與排程軟體平台",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0c1829",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-a8295f4268a60a05-2",
+      "name": "即時數據與排程軟體平台",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-a8295f4268a60a05-3",
+          "name": "智慧排程與即時分析軟體平台",
+          "type": "heading",
+          "props": {
+            "text": "智慧排程與即時分析軟體平台",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-a8295f4268a60a05-4",
+          "name": "探索軟體功能",
+          "type": "button",
+          "props": {
+            "text": "探索軟體功能",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-a8295f4268a60a05-5",
+      "name": "智慧排程與資料分析系統畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-18.png",
+        "alt": "智慧排程與資料分析系統畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-a8295f4268a60a05-6",
+      "name": "支援多裝置即時檢視、異常閾值通知與歷史趨勢比對，讓團隊更快做出決策。",
+      "type": "text",
+      "props": {
+        "text": "支援多裝置即時檢視、異常閾值通知與歷史趨勢比對，讓團隊更快做出決策。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": 1.6,
+        "color": "#cbd5e1",
+        "textAlign": "left"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

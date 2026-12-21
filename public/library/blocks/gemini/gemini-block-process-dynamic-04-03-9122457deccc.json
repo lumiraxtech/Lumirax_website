@@ -1,0 +1,228 @@
+{
+  "id": "n-01355241c274341c-1",
+  "name": "高溫燒機測試分階段指標與異常摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#151310",
+    "color": "#f5f5f4",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-01355241c274341c-2",
+      "name": "高溫偏壓老化測試與篩選流程",
+      "type": "heading",
+      "props": {
+        "text": "高溫偏壓老化測試與篩選流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#fbbf24",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-01355241c274341c-3",
+      "name": "輸入與時間：載入待測元件與偏壓條件，示範測試時長為 48 小時（虛構模擬）。",
+      "type": "text",
+      "props": {
+        "text": "輸入與時間：載入待測元件與偏壓條件，示範測試時長為 48 小時（虛構模擬）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 14px 0",
+        "background": "transparent",
+        "color": "#d6d3d1",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-01355241c274341c-4",
+      "name": "高溫燒機測試分階段指標與異常摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "驗證指標",
+            "body": "比對老化前後漏電流與電壓漂移示範值（虛構），確認符合篩選規格。"
+          },
+          {
+            "title": "責任交接",
+            "body": "可靠度工程師完成資料判讀後，將合格批次交接至品保放行。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 14px 0",
+        "background": "#242019",
+        "color": "#fef3c7",
+        "border": "1px solid #78350f",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-01355241c274341c-5",
+      "name": "高溫燒機測試分階段指標與異常摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外處置：過溫或過流保護",
+            "body": "腔體溫度或電流超出示範警戒線時立即切斷偏壓並保留異常時間戳。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 18px 0",
+        "background": "#1c1813",
+        "color": "#fde68a",
+        "border": "1px solid #92400e",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-01355241c274341c-6",
+      "name": "測試機台與實驗環境證據示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-03.png",
+        "alt": "測試機台與實驗環境證據示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 18px 0",
+        "background": "#242019",
+        "border": "1px solid #57534e",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "185px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "卡規滑入對齊",
+        "trigger": "scroll",
+        "duration": 1650,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -150,
+            "y": 95,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": -22,
+            "y": 14,
+            "scale": 0.99,
+            "opacity": 0.92,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.52
+          },
+          {
+            "x": -22,
+            "y": 14,
+            "scale": 0.99,
+            "opacity": 0.92,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.68
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-01355241c274341c-7",
+      "name": "洽詢可靠度與測試設備",
+      "type": "button",
+      "props": {
+        "text": "洽詢可靠度與測試設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#d97706",
+        "color": "#151310",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

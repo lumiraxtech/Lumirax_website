@@ -1,0 +1,241 @@
+{
+  "id": "n-287344168737e622-1",
+  "name": "智慧實驗室整合導覽橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.1fr 0.9fr",
+    "gap": "40px",
+    "padding": "60px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-287344168737e622-2",
+      "name": "智慧實驗室與科技設備整合畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-09.png",
+        "alt": "智慧實驗室與科技設備整合畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "角隅拉回鎖定",
+        "trigger": "scroll",
+        "duration": 1650,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -160,
+            "y": -100,
+            "scale": 0.92,
+            "opacity": 0.2,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 16,
+            "y": 10,
+            "scale": 1.02,
+            "opacity": 0.98,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.66
+          },
+          {
+            "x": -5,
+            "y": -3,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.84
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-287344168737e622-3",
+      "name": "智慧實驗室整合導覽橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-287344168737e622-4",
+          "name": "串聯研發、量測與生產的整合底座",
+          "type": "heading",
+          "props": {
+            "text": "串聯研發、量測與生產的整合底座",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 37,
+            "fontWeight": 600,
+            "lineHeight": 1.22,
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "腔門側滑卡合",
+            "trigger": "entrance",
+            "duration": 1300,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 240,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 4,
+                "offset": 0
+              },
+              {
+                "x": -14,
+                "y": 0,
+                "scale": 1,
+                "opacity": 0.98,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.68
+              },
+              {
+                "x": 6,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.85
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-287344168737e622-5",
+          "name": "以一致的資料格式與控制介面整合多台設備，降低跨系統維護成本。",
+          "type": "text",
+          "props": {
+            "text": "以一致的資料格式與控制介面整合多台設備，降低跨系統維護成本。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#334155",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-287344168737e622-6",
+          "name": "查看設備清單",
+          "type": "button",
+          "props": {
+            "text": "查看設備清單",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0f172a",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

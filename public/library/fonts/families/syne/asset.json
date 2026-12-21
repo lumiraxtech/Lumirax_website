@@ -1,0 +1,52 @@
+{
+  "id": "font-syne",
+  "name": "Syne",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Syne syne 展示 前衛建築展覽、當代藝術文創與實驗性品牌主標 英文 字體",
+  "path": "/library/fonts/families/syne/family.css",
+  "sha256": "09b8799450711f1e5f3ff4704e4bd938e9625f0f2e08d3f75ef5c39943dfed18",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/syne",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Syne",
+    "css": "/library/fonts/families/syne/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/syne/family.css",
+      "/library/fonts/families/syne/syne-greek-400-normal.woff2",
+      "/library/fonts/families/syne/syne-greek-400-normal.woff",
+      "/library/fonts/families/syne/syne-latin-ext-400-normal.woff2",
+      "/library/fonts/families/syne/syne-latin-ext-400-normal.woff",
+      "/library/fonts/families/syne/syne-latin-400-normal.woff2",
+      "/library/fonts/families/syne/syne-latin-400-normal.woff",
+      "/library/fonts/families/syne/syne-greek-700-normal.woff2",
+      "/library/fonts/families/syne/syne-greek-700-normal.woff",
+      "/library/fonts/families/syne/syne-latin-ext-700-normal.woff2",
+      "/library/fonts/families/syne/syne-latin-ext-700-normal.woff",
+      "/library/fonts/families/syne/syne-latin-700-normal.woff2",
+      "/library/fonts/families/syne/syne-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-syne.txt",
+    "package": "@fontsource/syne",
+    "version": "5.3.1",
+    "integrity": "sha512-cPhbHJ+/iyB5mf/gpiQmliBY9o+PuIfIhEo3nmTdI7Xjb54Uh+zgK4eIuRIQkWGRtAYE9QprCCAUx0WBwytd3Q==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "展示 · 前衛建築展覽、當代藝術文創與實驗性品牌主標",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

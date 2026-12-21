@@ -1,0 +1,213 @@
+{
+  "id": "n-ccf4811f37ec2c02-1",
+  "name": "手工發酵熟成與風味層次堆疊",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "76px 24px",
+    "background": "#fffbeb",
+    "color": "#292524"
+  },
+  "children": [
+    {
+      "id": "n-ccf4811f37ec2c02-2",
+      "name": "讓時間參與發酵，堆疊細膩風味",
+      "type": "heading",
+      "props": {
+        "text": "讓時間參與發酵，堆疊細膩風味",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-ccf4811f37ec2c02-3",
+      "name": "透過穩定溫濕度控制與充分熟成，展現穀物麥香、酸甜平衡與彈性組織。",
+      "type": "text",
+      "props": {
+        "text": "透過穩定溫濕度控制與充分熟成，展現穀物麥香、酸甜平衡與彈性組織。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.65",
+        "color": "#57534e",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-ccf4811f37ec2c02-4",
+      "name": "手工發酵熟成與風味層次堆疊",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 1fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-ccf4811f37ec2c02-5",
+          "name": "手工發酵麵團與烘焙料理細節",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-dining-03.png",
+            "alt": "手工發酵麵團與烘焙料理細節"
+          },
+          "style": {
+            "width": "100%",
+            "height": "300px",
+            "objectFit": "cover",
+            "borderRadius": "12px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-ccf4811f37ec2c02-6",
+          "name": "手工發酵熟成與風味層次堆疊",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-ccf4811f37ec2c02-7",
+              "name": "低溫慢發酵",
+              "type": "heading",
+              "props": {
+                "text": "低溫慢發酵",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#b45309",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ccf4811f37ec2c02-8",
+              "name": "延長風味醞釀時間，讓香氣更柔和深邃，入口不易厚重。",
+              "type": "text",
+              "props": {
+                "text": "延長風味醞釀時間，讓香氣更柔和深邃，入口不易厚重。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-ccf4811f37ec2c02-9",
+              "name": "純粹原料配方",
+              "type": "heading",
+              "props": {
+                "text": "純粹原料配方",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#b45309",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ccf4811f37ec2c02-10",
+              "name": "減少不必要的改良劑與香精，回到食材本身的自然表現。",
+              "type": "text",
+              "props": {
+                "text": "減少不必要的改良劑與香精，回到食材本身的自然表現。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-ccf4811f37ec2c02-11",
+      "name": "預約品嚐或洽詢",
+      "type": "button",
+      "props": {
+        "text": "預約品嚐或洽詢",
+        "href": "/contact"
+      },
+      "style": {
+        "background": "#b45309",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

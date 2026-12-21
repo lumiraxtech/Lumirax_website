@@ -1,0 +1,52 @@
+{
+  "id": "font-archivo-narrow",
+  "name": "Archivo Narrow",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Archivo Narrow archivo-narrow 無襯線 餐飲菜單價格表、電競戰隊排行榜與窄欄數據標籤 英文 字體",
+  "path": "/library/fonts/families/archivo-narrow/family.css",
+  "sha256": "d6424ef217171656240b974c931915e769e515cc46191856f31002e2609e0165",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/archivo-narrow",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Archivo Narrow",
+    "css": "/library/fonts/families/archivo-narrow/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/archivo-narrow/family.css",
+      "/library/fonts/families/archivo-narrow/archivo-narrow-vietnamese-400-normal.woff2",
+      "/library/fonts/families/archivo-narrow/archivo-narrow-vietnamese-400-normal.woff",
+      "/library/fonts/families/archivo-narrow/archivo-narrow-latin-ext-400-normal.woff2",
+      "/library/fonts/families/archivo-narrow/archivo-narrow-latin-ext-400-normal.woff",
+      "/library/fonts/families/archivo-narrow/archivo-narrow-latin-400-normal.woff2",
+      "/library/fonts/families/archivo-narrow/archivo-narrow-latin-400-normal.woff",
+      "/library/fonts/families/archivo-narrow/archivo-narrow-vietnamese-700-normal.woff2",
+      "/library/fonts/families/archivo-narrow/archivo-narrow-vietnamese-700-normal.woff",
+      "/library/fonts/families/archivo-narrow/archivo-narrow-latin-ext-700-normal.woff2",
+      "/library/fonts/families/archivo-narrow/archivo-narrow-latin-ext-700-normal.woff",
+      "/library/fonts/families/archivo-narrow/archivo-narrow-latin-700-normal.woff2",
+      "/library/fonts/families/archivo-narrow/archivo-narrow-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-archivo-narrow.txt",
+    "package": "@fontsource/archivo-narrow",
+    "version": "5.3.1",
+    "integrity": "sha512-rDO24NM0kQkuKJ662fPsoz+o9SGX4zUybOmyFw/DiQu8UkHJ6lcxofVwJFyzfq/EtrX1ZaHStcTp3UHDNwXNjQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "無襯線 · 餐飲菜單價格表、電競戰隊排行榜與窄欄數據標籤",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "id": "n-28bb7a9e4f45ddd2-1",
+  "name": "保養：建築外殼易檢修與防潮排水設計",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#e7e5e4",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-28bb7a9e4f45ddd2-2",
+      "name": "把日常保養與排水細節寫進建築圖面",
+      "type": "heading",
+      "props": {
+        "text": "把日常保養與排水細節寫進建築圖面",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-28bb7a9e4f45ddd2-3",
+      "name": "預留檢修動線與正確導水坡度，讓建築在多年使用後仍易於維護。",
+      "type": "text",
+      "props": {
+        "text": "預留檢修動線與正確導水坡度，讓建築在多年使用後仍易於維護。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#44403c",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-28bb7a9e4f45ddd2-4",
+      "name": "建築外牆立面與排水遮陽構造",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-02.png",
+        "alt": "建築外牆立面與排水遮陽構造"
+      },
+      "style": {
+        "width": "100%",
+        "height": "280px",
+        "objectFit": "cover",
+        "borderRadius": "4px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-28bb7a9e4f45ddd2-5",
+      "name": "保養：建築外殼易檢修與防潮排水設計",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-28bb7a9e4f45ddd2-6",
+          "name": "清晰滴水與洩水路徑：減少雨水沿立面流淌造成的壁癌與污漬。",
+          "type": "text",
+          "props": {
+            "text": "清晰滴水與洩水路徑：減少雨水沿立面流淌造成的壁癌與污漬。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#292524",
+            "margin": "0"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "卡規滑入對齊",
+            "trigger": "scroll",
+            "duration": 1650,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -150,
+                "y": 95,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": -22,
+                "y": 14,
+                "scale": 0.99,
+                "opacity": 0.92,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.52
+              },
+              {
+                "x": -22,
+                "y": 14,
+                "scale": 0.99,
+                "opacity": 0.92,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.68
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-28bb7a9e4f45ddd2-7",
+          "name": "安全檢修通道：方便人員定期清潔落水口與檢查密封接縫。",
+          "type": "text",
+          "props": {
+            "text": "安全檢修通道：方便人員定期清潔落水口與檢查密封接縫。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#292524",
+            "margin": "0"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "卡規滑入對齊",
+            "trigger": "scroll",
+            "duration": 1650,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -150,
+                "y": 95,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": -22,
+                "y": 14,
+                "scale": 0.99,
+                "opacity": 0.92,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.52
+              },
+              {
+                "x": -22,
+                "y": 14,
+                "scale": 0.99,
+                "opacity": 0.92,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.68
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-28bb7a9e4f45ddd2-8",
+      "name": "預約建築維管諮詢",
+      "type": "button",
+      "props": {
+        "text": "預約建築維管諮詢",
+        "href": "/contact"
+      },
+      "style": {
+        "background": "#292524",
+        "color": "#fafaf9",
+        "padding": "11px 22px",
+        "borderRadius": "4px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

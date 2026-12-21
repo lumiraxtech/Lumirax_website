@@ -1,0 +1,255 @@
+{
+  "id": "n-88787e322df60d1d-1",
+  "name": "多區域服務公告分流",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "64px 32px",
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-88787e322df60d1d-2",
+      "name": "多區域服務公告分流",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1060px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "20px"
+      },
+      "children": [
+        {
+          "id": "n-88787e322df60d1d-3",
+          "name": "公告分流 · 服務與維運",
+          "type": "text",
+          "props": {
+            "text": "公告分流 · 服務與維運"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#1d4ed8"
+          },
+          "children": []
+        },
+        {
+          "id": "n-88787e322df60d1d-4",
+          "name": "依您的使用情境快速查看對應公告與支援通道",
+          "type": "heading",
+          "props": {
+            "text": "依您的使用情境快速查看對應公告與支援通道",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#0f172a"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-88787e322df60d1d-5",
+          "name": "多區域服務公告分流",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr 1fr",
+            "gap": "20px"
+          },
+          "children": [
+            {
+              "id": "n-88787e322df60d1d-6",
+              "name": "【正式環境客戶】本週五凌晨進行核心路由表優化，單次連線重連約 15 秒內完成。",
+              "type": "text",
+              "props": {
+                "text": "【正式環境客戶】本週五凌晨進行核心路由表優化，單次連線重連約 15 秒內完成。"
+              },
+              "style": {
+                "padding": "18px 20px",
+                "background": "#ffffff",
+                "border": "1px solid #cbd5e1",
+                "borderRadius": "10px",
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#1e293b"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "卡規滑入對齊",
+                "trigger": "scroll",
+                "duration": 1650,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": -150,
+                    "y": 95,
+                    "scale": 0.95,
+                    "opacity": 0.25,
+                    "rotate": 0,
+                    "blur": 5,
+                    "offset": 0
+                  },
+                  {
+                    "x": -22,
+                    "y": 14,
+                    "scale": 0.99,
+                    "opacity": 0.92,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.52
+                  },
+                  {
+                    "x": -22,
+                    "y": 14,
+                    "scale": 0.99,
+                    "opacity": 0.92,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.68
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-88787e322df60d1d-7",
+              "name": "【沙盒與測試環境】新增高併發模擬節點配額，歡迎工程團隊提早驗證壓測腳本。",
+              "type": "text",
+              "props": {
+                "text": "【沙盒與測試環境】新增高併發模擬節點配額，歡迎工程團隊提早驗證壓測腳本。"
+              },
+              "style": {
+                "padding": "18px 20px",
+                "background": "#ffffff",
+                "border": "1px solid #cbd5e1",
+                "borderRadius": "10px",
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#1e293b"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-88787e322df60d1d-8",
+          "name": "聯繫服務支援團隊",
+          "type": "button",
+          "props": {
+            "text": "聯繫服務支援團隊",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "background": "#1d4ed8",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "200px",
+            "textAlign": "center"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "按鍵觸覺點擊微壓定",
+            "trigger": "click",
+            "duration": 350,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 5,
+                "scale": 0.95,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.35
+              },
+              {
+                "x": 0,
+                "y": -2,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": -1,
+                "scale": 1.01,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

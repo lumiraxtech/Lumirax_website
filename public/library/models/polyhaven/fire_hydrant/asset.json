@@ -1,0 +1,56 @@
+{
+  "id": "polyhaven-model-fire_hydrant",
+  "name": "消防栓 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "消防栓 園區安全與公共設施展示、消防系統與建築外景 city urban street road emergency valve extinguisher utility municipal infrastructure 三維 產品 實物",
+  "path": "/library/models/polyhaven/fire_hydrant/3f011d7f1f5779a6.glb",
+  "sha256": "3f011d7f1f5779a6c3dea5b702eced5ed51de914de3186b7c93ec0bc85586c0d",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/fire_hydrant",
+  "author": "Gonçalo Felício",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/fire_hydrant/3f011d7f1f5779a6.glb",
+    "cover": "/library/models/polyhaven/fire_hydrant/preview.png",
+    "countsAs": 1,
+    "description": "園區安全與公共設施展示、消防系統與建築外景",
+    "sourceModelId": "fire_hydrant",
+    "polycount": 86316,
+    "meshCount": 10,
+    "partNames": [
+      "fire_hydrant",
+      "fire_hydrant_cap_01",
+      "fire_hydrant_cap_02",
+      "fire_hydrant_cap_03",
+      "fire_hydrant_chain",
+      "fire_hydrant_aged",
+      "fire_hydrant_cap_01_aged",
+      "fire_hydrant_cap_02_aged",
+      "fire_hydrant_cap_03_aged",
+      "fire_hydrant_chain_aged"
+    ],
+    "sourceHashes": {
+      "gltf": "aaca81b2904e6e5f1fb10a854c7b9a921232624387d1f8757b5c6bdaedcd9eb0",
+      "fire_hydrant.bin": "a3c7ed023bc4aff190902764326e7f83ae1a108f6bac2a1b637c38a8e03eb516",
+      "textures/fire_hydrant_nor_gl_1k.jpg": "f6786775276c7b48f0582fdd7c43984b63b15b7a8e0ea0e2f2af8cdab98c06d7",
+      "textures/fire_hydrant_diff_1k.jpg": "a3d0b8b6fcd8a39c8d5067f8ef95e3290053131887398f89baf57c1f8d24ab45",
+      "textures/fire_hydrant_arm_1k.jpg": "d15bf8fc6389ae48a1060a38057c2093469e62f585c8033d300b80af81d40f9d",
+      "textures/fire_hydrant_aged_nor_gl_1k.jpg": "6fadc78fd5d696bf594ff021aaf93a0c6aced761830f9aa6971c51b17c869c35",
+      "textures/fire_hydrant_aged_diff_1k.jpg": "3198cabcaf5107e59109bd07dfe8e4c87b3f0533173d10fafdaf86f8024a291e",
+      "textures/fire_hydrant_aged_arm_1k.jpg": "9c46b014735a4e8df5a80e4c030ddb321c9aeaa715ad4ea3eb60e6f0909c9d0a"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "6a4e71cac1384c320f687ceeea632ef5086f103e3bb1d43162ddd3a519af610e",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

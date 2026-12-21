@@ -1,0 +1,173 @@
+{
+  "id": "n-cd51f8d71d9641fd-1",
+  "name": "邊緣模型版本發佈與影子推論流程",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#111827",
+    "color": "#f3f4f6",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-cd51f8d71d9641fd-2",
+      "name": "模型封裝與影子推論驗證步驟",
+      "type": "heading",
+      "props": {
+        "text": "模型封裝與影子推論驗證步驟",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#34d399",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "27px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-cd51f8d71d9641fd-3",
+      "name": "依序完成算子相容檢查、量化誤差紀錄（示範 0.4% 偏差）與影子流量並行比對。",
+      "type": "text",
+      "props": {
+        "text": "依序完成算子相容檢查、量化誤差紀錄（示範 0.4% 偏差）與影子流量並行比對。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#d1d5db",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-cd51f8d71d9641fd-4",
+      "name": "邊緣模型版本發佈與影子推論流程",
+      "type": "grid",
+      "props": {
+        "backgroundImage": ""
+      },
+      "style": {
+        "padding": "16px",
+        "margin": "0 0 20px 0",
+        "background": "#1f2937",
+        "color": "#f3f4f6",
+        "border": "1px solid #374151",
+        "borderRadius": "8px",
+        "display": "grid",
+        "gap": "12px",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))"
+      },
+      "children": [
+        {
+          "id": "n-cd51f8d71d9641fd-5",
+          "name": "關卡 1：權重校驗與延遲基準（示範 9.2 ms）",
+          "type": "text",
+          "props": {
+            "text": "關卡 1：權重校驗與延遲基準（示範 9.2 ms）"
+          },
+          "style": {
+            "padding": "10px",
+            "margin": "0",
+            "background": "#111827",
+            "color": "#a7f3d0",
+            "border": "1px solid #065f46",
+            "borderRadius": "4px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-cd51f8d71d9641fd-6",
+          "name": "關卡 2：影子模式一致性比對與回滾預案",
+          "type": "text",
+          "props": {
+            "text": "關卡 2：影子模式一致性比對與回滾預案"
+          },
+          "style": {
+            "padding": "10px",
+            "margin": "0",
+            "background": "#111827",
+            "color": "#a7f3d0",
+            "border": "1px solid #065f46",
+            "borderRadius": "4px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-cd51f8d71d9641fd-7",
+      "name": "查看模型部署軟體",
+      "type": "button",
+      "props": {
+        "text": "查看模型部署軟體",
+        "href": "/software"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#10b981",
+        "color": "#062016",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

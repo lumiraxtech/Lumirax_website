@@ -1,0 +1,241 @@
+{
+  "id": "n-abfce1d593168722-1",
+  "name": "高負載渲染與客製整合服務",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.9fr 1.1fr",
+    "gap": "32px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#120f1d",
+    "color": "#f5f3ff"
+  },
+  "children": [
+    {
+      "id": "n-abfce1d593168722-2",
+      "name": "高負載渲染與客製整合服務",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-abfce1d593168722-3",
+          "name": "高效渲染環境與客製部署支援",
+          "type": "heading",
+          "props": {
+            "text": "高效渲染環境與客製部署支援",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.22,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "腔門側滑卡合",
+            "trigger": "entrance",
+            "duration": 1300,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 240,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 4,
+                "offset": 0
+              },
+              {
+                "x": -14,
+                "y": 0,
+                "scale": 1,
+                "opacity": 0.98,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.68
+              },
+              {
+                "x": 6,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.85
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-abfce1d593168722-4",
+          "name": "協助規劃高負載硬體配置與散熱氣流，維持穩定輸出與流暢互動。",
+          "type": "text",
+          "props": {
+            "text": "協助規劃高負載硬體配置與散熱氣流，維持穩定輸出與流暢互動。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#ddd6fe",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-abfce1d593168722-5",
+          "name": "聯繫技術合作",
+          "type": "button",
+          "props": {
+            "text": "聯繫技術合作",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#a855f7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-abfce1d593168722-6",
+      "name": "電競與即時光影渲染畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-03.png",
+        "alt": "電競與即時光影渲染畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "角隅拉回鎖定",
+        "trigger": "scroll",
+        "duration": 1650,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -160,
+            "y": -100,
+            "scale": 0.92,
+            "opacity": 0.2,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 16,
+            "y": 10,
+            "scale": 1.02,
+            "opacity": 0.98,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.66
+          },
+          {
+            "x": -5,
+            "y": -3,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.84
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

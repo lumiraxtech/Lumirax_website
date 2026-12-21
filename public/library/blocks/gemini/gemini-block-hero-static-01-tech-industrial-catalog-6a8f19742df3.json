@@ -1,0 +1,191 @@
+{
+  "id": "n-075cfb5fd092b6b0-1",
+  "name": "工業算力模組型錄橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr 1fr",
+    "gap": "36px",
+    "padding": "56px 48px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-075cfb5fd092b6b0-2",
+      "name": "工業算力模組型錄橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "16px",
+        "padding": "8px 0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-075cfb5fd092b6b0-3",
+          "name": "企業級邊緣與機架運算平台",
+          "type": "heading",
+          "props": {
+            "text": "企業級邊緣與機架運算平台",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 700,
+            "lineHeight": 1.2,
+            "letterSpacing": "-0.015em",
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-075cfb5fd092b6b0-4",
+          "name": "針對高密度機房與工業現場設計，兼顧持續負載穩定度、散熱效率與標準化部署流程。",
+          "type": "text",
+          "props": {
+            "text": "針對高密度機房與工業現場設計，兼顧持續負載穩定度、散熱效率與標準化部署流程。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#334155",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-075cfb5fd092b6b0-5",
+          "name": "工業算力模組型錄橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "auto auto",
+            "gap": "14px",
+            "padding": "6px 0 0 0",
+            "margin": "0",
+            "width": "100%",
+            "justifyContent": "start"
+          },
+          "children": [
+            {
+              "id": "n-075cfb5fd092b6b0-6",
+              "name": "探索運算設備",
+              "type": "button",
+              "props": {
+                "text": "探索運算設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "12px 22px",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "4px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            },
+            {
+              "id": "n-075cfb5fd092b6b0-7",
+              "name": "了解控制軟體",
+              "type": "button",
+              "props": {
+                "text": "了解控制軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "12px 22px",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 500,
+                "lineHeight": 1.2,
+                "borderRadius": "4px",
+                "background": "#e2e8f0",
+                "color": "#0f172a",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-075cfb5fd092b6b0-8",
+      "name": "高密度運算硬體與精密設備配置",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-01.png",
+        "alt": "高密度運算硬體與精密設備配置"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

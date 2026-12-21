@@ -1,0 +1,341 @@
+{
+  "id": "n-7f85edbd4614e219-1",
+  "name": "對照解說：傳統外掛遮陽與整合建築立面",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#fafaf9",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-7f85edbd4614e219-2",
+      "name": "立面整合遮陽與事後加裝的差異",
+      "type": "heading",
+      "props": {
+        "text": "立面整合遮陽與事後加裝的差異",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-7f85edbd4614e219-3",
+      "name": "從設計階段納入遮陽與導風幾何，兼顧立面比例、抗風壓與長期耐用。",
+      "type": "text",
+      "props": {
+        "text": "從設計階段納入遮陽與導風幾何，兼顧立面比例、抗風壓與長期耐用。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#57534e",
+        "margin": "0 auto 28px auto",
+        "maxWidth": "640px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-7f85edbd4614e219-4",
+      "name": "對照解說：傳統外掛遮陽與整合建築立面",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "22px",
+        "maxWidth": "1020px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-7f85edbd4614e219-5",
+          "name": "對照解說：傳統外掛遮陽與整合建築立面",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "22px",
+            "borderRadius": "6px",
+            "border": "1px solid #d6d3d1",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-7f85edbd4614e219-6",
+              "name": "一體化建築立面",
+              "type": "heading",
+              "props": {
+                "text": "一體化建築立面",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#3f6212",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-7f85edbd4614e219-7",
+              "name": "遮陽構件與主結構一併考量風荷載與排水，外觀俐落一致。",
+              "type": "text",
+              "props": {
+                "text": "遮陽構件與主結構一併考量風荷載與排水，外觀俐落一致。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "階台升起駐留",
+            "trigger": "scroll",
+            "duration": 1950,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 150,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.58
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.76
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-7f85edbd4614e219-8",
+          "name": "對照解說：傳統外掛遮陽與整合建築立面",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "22px",
+            "borderRadius": "6px",
+            "border": "1px solid #d6d3d1",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-7f85edbd4614e219-9",
+              "name": "事後加裝限制",
+              "type": "heading",
+              "props": {
+                "text": "事後加裝限制",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#78716c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-7f85edbd4614e219-10",
+              "name": "易受既有牆體錨固條件限制，且可能影響採光或立面整潔。",
+              "type": "text",
+              "props": {
+                "text": "易受既有牆體錨固條件限制，且可能影響採光或立面整潔。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "階台升起駐留",
+            "trigger": "scroll",
+            "duration": 1950,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 150,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.58
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.76
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-7f85edbd4614e219-11",
+      "name": "對照解說：傳統外掛遮陽與整合建築立面",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-7f85edbd4614e219-12",
+          "name": "探索立面系統與建材",
+          "type": "button",
+          "props": {
+            "text": "探索立面系統與建材",
+            "href": "/equipment"
+          },
+          "style": {
+            "background": "#3f6212",
+            "color": "#ffffff",
+            "padding": "12px 24px",
+            "borderRadius": "6px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

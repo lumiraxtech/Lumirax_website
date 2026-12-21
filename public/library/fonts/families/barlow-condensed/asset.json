@@ -1,0 +1,52 @@
+{
+  "id": "font-barlow-condensed",
+  "name": "Barlow Condensed",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Barlow Condensed barlow-condensed 無襯線 電競賽事時程表、建築圖面編號與緊湊型導覽列標題 英文 字體",
+  "path": "/library/fonts/families/barlow-condensed/family.css",
+  "sha256": "11ddc7151bc5afc17b05ef8729f04006ba6691b553810bd23fb4c46401f18158",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/barlow-condensed",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Barlow Condensed",
+    "css": "/library/fonts/families/barlow-condensed/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/barlow-condensed/family.css",
+      "/library/fonts/families/barlow-condensed/barlow-condensed-vietnamese-400-normal.woff2",
+      "/library/fonts/families/barlow-condensed/barlow-condensed-vietnamese-400-normal.woff",
+      "/library/fonts/families/barlow-condensed/barlow-condensed-latin-ext-400-normal.woff2",
+      "/library/fonts/families/barlow-condensed/barlow-condensed-latin-ext-400-normal.woff",
+      "/library/fonts/families/barlow-condensed/barlow-condensed-latin-400-normal.woff2",
+      "/library/fonts/families/barlow-condensed/barlow-condensed-latin-400-normal.woff",
+      "/library/fonts/families/barlow-condensed/barlow-condensed-vietnamese-700-normal.woff2",
+      "/library/fonts/families/barlow-condensed/barlow-condensed-vietnamese-700-normal.woff",
+      "/library/fonts/families/barlow-condensed/barlow-condensed-latin-ext-700-normal.woff2",
+      "/library/fonts/families/barlow-condensed/barlow-condensed-latin-ext-700-normal.woff",
+      "/library/fonts/families/barlow-condensed/barlow-condensed-latin-700-normal.woff2",
+      "/library/fonts/families/barlow-condensed/barlow-condensed-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-barlow-condensed.txt",
+    "package": "@fontsource/barlow-condensed",
+    "version": "5.3.1",
+    "integrity": "sha512-SEowCWoitdlMlYn4zSME7DcmpLwU5KFOnoyetqwJ7FowreqvUlBVIF1vD4csKU8zEcRMOlcE8yBmf0nuJKXBrg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "無襯線 · 電競賽事時程表、建築圖面編號與緊湊型導覽列標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

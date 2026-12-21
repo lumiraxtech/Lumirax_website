@@ -1,0 +1,48 @@
+{
+  "id": "font-karla",
+  "name": "Karla",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Karla karla 無襯線 新創科技官網、文創活動售票頁與乾淨現代的介面文案 英文 字體",
+  "path": "/library/fonts/families/karla/family.css",
+  "sha256": "27073cc9a4c2f59205b04e244be7b8398dc99bef366ffee86cc999fc80c852e8",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/karla",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Karla",
+    "css": "/library/fonts/families/karla/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/karla/family.css",
+      "/library/fonts/families/karla/karla-latin-ext-400-normal.woff2",
+      "/library/fonts/families/karla/karla-latin-ext-400-normal.woff",
+      "/library/fonts/families/karla/karla-latin-400-normal.woff2",
+      "/library/fonts/families/karla/karla-latin-400-normal.woff",
+      "/library/fonts/families/karla/karla-latin-ext-700-normal.woff2",
+      "/library/fonts/families/karla/karla-latin-ext-700-normal.woff",
+      "/library/fonts/families/karla/karla-latin-700-normal.woff2",
+      "/library/fonts/families/karla/karla-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-karla.txt",
+    "package": "@fontsource/karla",
+    "version": "5.3.1",
+    "integrity": "sha512-08XsqHcTlsswbCHLLrRy5rJwIgCcKzFS0prQiEX6oKGvOMtNmKtc7nYDSGbySR6EisNhDUTK9AYPE7qJZvRdrA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "無襯線 · 新創科技官網、文創活動售票頁與乾淨現代的介面文案",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

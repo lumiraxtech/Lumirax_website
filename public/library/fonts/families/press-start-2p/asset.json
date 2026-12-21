@@ -1,0 +1,49 @@
+{
+  "id": "font-press-start-2p",
+  "name": "Press Start 2P",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Press Start 2P press-start-2p 展示 復古像素電競活動、獨立遊戲彩蛋與懷舊主機視覺標題 英文 字體",
+  "path": "/library/fonts/families/press-start-2p/family.css",
+  "sha256": "3d23b242af806adbba136e91e018982f02e934f24cfac9c560e6422b2df41373",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/press-start-2p",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Press Start 2P",
+    "css": "/library/fonts/families/press-start-2p/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/press-start-2p/family.css",
+      "/library/fonts/families/press-start-2p/press-start-2p-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/press-start-2p/press-start-2p-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/press-start-2p/press-start-2p-cyrillic-400-normal.woff2",
+      "/library/fonts/families/press-start-2p/press-start-2p-cyrillic-400-normal.woff",
+      "/library/fonts/families/press-start-2p/press-start-2p-greek-400-normal.woff2",
+      "/library/fonts/families/press-start-2p/press-start-2p-greek-400-normal.woff",
+      "/library/fonts/families/press-start-2p/press-start-2p-latin-ext-400-normal.woff2",
+      "/library/fonts/families/press-start-2p/press-start-2p-latin-ext-400-normal.woff",
+      "/library/fonts/families/press-start-2p/press-start-2p-latin-400-normal.woff2",
+      "/library/fonts/families/press-start-2p/press-start-2p-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-press-start-2p.txt",
+    "package": "@fontsource/press-start-2p",
+    "version": "5.3.1",
+    "integrity": "sha512-dyMnUtvCuQsIDrPk77UkTeqzw2YO+7wsmOJcxaGlf3s1WQ6WDXqVO3SBpkBfZZLvUtegLAKkbRoMyUZK7g+OSA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 10,
+    "countsAs": 1,
+    "description": "展示 · 復古像素電競活動、獨立遊戲彩蛋與懷舊主機視覺標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "font-lato",
+  "name": "Lato",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Lato lato 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/lato/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/lato",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "1f48eb4f47e66cbbc11d2c6d131f9ff44118527ee94b0102195e9f63d5b5baae",
+  "meta": {
+    "family": "Lato",
+    "css": "/library/fonts/families/lato/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/lato/family.css",
+      "/library/fonts/families/lato/lato-latin-ext-400-normal.woff2",
+      "/library/fonts/families/lato/lato-latin-ext-400-normal.woff",
+      "/library/fonts/families/lato/lato-latin-400-normal.woff2",
+      "/library/fonts/families/lato/lato-latin-400-normal.woff",
+      "/library/fonts/families/lato/lato-latin-ext-700-normal.woff2",
+      "/library/fonts/families/lato/lato-latin-ext-700-normal.woff",
+      "/library/fonts/families/lato/lato-latin-700-normal.woff2",
+      "/library/fonts/families/lato/lato-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-lato.txt",
+    "package": "@fontsource/lato",
+    "version": "5.3.1",
+    "integrity": "sha512-3fCexcl0jgsXaKforqhq4OW8R+Fumi0hJMwQGFfbr6yOBWpKhv8HF5DeLnNMB2LKGbTnh8Mv2jvXIXSsEeZHGg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8
+  }
+}

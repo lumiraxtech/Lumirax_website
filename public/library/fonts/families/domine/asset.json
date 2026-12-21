@@ -1,0 +1,48 @@
+{
+  "id": "font-domine",
+  "name": "Domine",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Domine domine 襯線 品牌故事章節標題、文化策展簡介與穩重 editorial 文字 英文 字體",
+  "path": "/library/fonts/families/domine/family.css",
+  "sha256": "8188432af1b0ef5b940d5dda86b89df1252009f80411906335c2186aacd05004",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/domine",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Domine",
+    "css": "/library/fonts/families/domine/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/domine/family.css",
+      "/library/fonts/families/domine/domine-latin-ext-400-normal.woff2",
+      "/library/fonts/families/domine/domine-latin-ext-400-normal.woff",
+      "/library/fonts/families/domine/domine-latin-400-normal.woff2",
+      "/library/fonts/families/domine/domine-latin-400-normal.woff",
+      "/library/fonts/families/domine/domine-latin-ext-700-normal.woff2",
+      "/library/fonts/families/domine/domine-latin-ext-700-normal.woff",
+      "/library/fonts/families/domine/domine-latin-700-normal.woff2",
+      "/library/fonts/families/domine/domine-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-domine.txt",
+    "package": "@fontsource/domine",
+    "version": "5.3.1",
+    "integrity": "sha512-gwfdhlLsMoAbYyzMCBuecrclxT870QgvCu+/0hVTFFtTdayujECZs8pjkRl7NHaS8P09UCFxbNTj4tSg7veP1g==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "襯線 · 品牌故事章節標題、文化策展簡介與穩重 editorial 文字",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

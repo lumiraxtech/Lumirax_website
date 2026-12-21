@@ -1,0 +1,52 @@
+{
+  "id": "font-bricolage-grotesque",
+  "name": "Bricolage Grotesque",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Bricolage Grotesque bricolage-grotesque 無襯線 科技產品主視覺標題與文創策展品牌標語，兼具現代俐落感與辨識度 英文 字體",
+  "path": "/library/fonts/families/bricolage-grotesque/family.css",
+  "sha256": "87b21929f285f84da72586bead9410f4ec844b61c9054ccba64509c9a328cadd",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/bricolage-grotesque",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Bricolage Grotesque",
+    "css": "/library/fonts/families/bricolage-grotesque/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/bricolage-grotesque/family.css",
+      "/library/fonts/families/bricolage-grotesque/bricolage-grotesque-vietnamese-400-normal.woff2",
+      "/library/fonts/families/bricolage-grotesque/bricolage-grotesque-vietnamese-400-normal.woff",
+      "/library/fonts/families/bricolage-grotesque/bricolage-grotesque-latin-ext-400-normal.woff2",
+      "/library/fonts/families/bricolage-grotesque/bricolage-grotesque-latin-ext-400-normal.woff",
+      "/library/fonts/families/bricolage-grotesque/bricolage-grotesque-latin-400-normal.woff2",
+      "/library/fonts/families/bricolage-grotesque/bricolage-grotesque-latin-400-normal.woff",
+      "/library/fonts/families/bricolage-grotesque/bricolage-grotesque-vietnamese-700-normal.woff2",
+      "/library/fonts/families/bricolage-grotesque/bricolage-grotesque-vietnamese-700-normal.woff",
+      "/library/fonts/families/bricolage-grotesque/bricolage-grotesque-latin-ext-700-normal.woff2",
+      "/library/fonts/families/bricolage-grotesque/bricolage-grotesque-latin-ext-700-normal.woff",
+      "/library/fonts/families/bricolage-grotesque/bricolage-grotesque-latin-700-normal.woff2",
+      "/library/fonts/families/bricolage-grotesque/bricolage-grotesque-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-bricolage-grotesque.txt",
+    "package": "@fontsource/bricolage-grotesque",
+    "version": "5.3.2",
+    "integrity": "sha512-ia4eZsujU4HLVZ757OHCnggKmPxS2w1HBOqhen3EmSD32nzj7Wowteexg3yH4WJboK2pJhjDq8YXwVma5ao4iQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "無襯線 · 科技產品主視覺標題與文創策展品牌標語，兼具現代俐落感與辨識度",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "id": "n-86d14cd53ac63917-1",
+  "name": "建築設計專案與工地勘查諮詢頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#232220",
+    "color": "#f5f3ef",
+    "padding": "72px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-86d14cd53ac63917-2",
+      "name": "建築設計專案與工地勘查諮詢頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.1fr 0.9fr",
+        "gap": "40px",
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-86d14cd53ac63917-3",
+          "name": "建築設計專案與工地勘查諮詢頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-86d14cd53ac63917-4",
+              "name": "建築規劃委託與基地勘查洽詢",
+              "type": "heading",
+              "props": {
+                "text": "建築規劃委託與基地勘查洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "500",
+                "lineHeight": "1.3",
+                "color": "#faf8f5"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-86d14cd53ac63917-5",
+              "name": "針對基地條件分析、空間動線規劃與結構立面整合提供前期諮詢，歡迎業主與開發單位預約面談。",
+              "type": "text",
+              "props": {
+                "text": "針對基地條件分析、空間動線規劃與結構立面整合提供前期諮詢，歡迎業主與開發單位預約面談。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.7",
+                "color": "#d6d1c7"
+              },
+              "children": []
+            },
+            {
+              "id": "n-86d14cd53ac63917-6",
+              "name": "案務信箱：studio@example-atelier.org｜事務所專線：(02) 7700-1102",
+              "type": "text",
+              "props": {
+                "text": "案務信箱：studio@example-atelier.org｜事務所專線：(02) 7700-1102"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#e5c07b"
+              },
+              "children": []
+            },
+            {
+              "id": "n-86d14cd53ac63917-7",
+              "name": "預約專案會談",
+              "type": "button",
+              "props": {
+                "text": "預約專案會談",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 22px",
+                "background": "#d6c3a5",
+                "color": "#1c1b18",
+                "borderRadius": "4px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-86d14cd53ac63917-8",
+          "name": "現代混凝土與玻璃立面建築外觀",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-01.png",
+            "alt": "現代混凝土與玻璃立面建築外觀"
+          },
+          "style": {
+            "width": "100%",
+            "height": "250px",
+            "objectFit": "cover",
+            "borderRadius": "4px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

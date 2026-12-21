@@ -1,0 +1,192 @@
+{
+  "id": "n-36550394311e3d36-1",
+  "name": "展演設備兼容與多屏配置區",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f5f2eb",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-36550394311e3d36-2",
+      "name": "展演設備兼容與多屏配置區",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-36550394311e3d36-3",
+          "name": "多螢幕同步與展演設備兼容",
+          "type": "heading",
+          "props": {
+            "text": "多螢幕同步與展演設備兼容",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#1c1917",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-36550394311e3d36-4",
+          "name": "查看展演設備",
+          "type": "button",
+          "props": {
+            "text": "查看展演設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#292524",
+            "color": "#fafaf9",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-36550394311e3d36-5",
+      "name": "創意工作室與展演視覺畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-02.png",
+        "alt": "創意工作室與展演視覺畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "案例弧線逼近駐留",
+        "trigger": "entrance",
+        "duration": 1550,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 140,
+            "y": 105,
+            "scale": 0.93,
+            "opacity": 0,
+            "rotate": -6,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 24,
+            "y": 16,
+            "scale": 0.99,
+            "opacity": 0.92,
+            "rotate": -2,
+            "blur": 1,
+            "offset": 0.52
+          },
+          {
+            "x": 24,
+            "y": 16,
+            "scale": 0.99,
+            "opacity": 0.92,
+            "rotate": -2,
+            "blur": 1,
+            "offset": 0.72
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-36550394311e3d36-6",
+      "name": "支援不同解析度輸出與排程播放，協助展場維持穩定的光影與畫面節奏。",
+      "type": "text",
+      "props": {
+        "text": "支援不同解析度輸出與排程播放，協助展場維持穩定的光影與畫面節奏。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": 1.6,
+        "color": "#44403c",
+        "textAlign": "left"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

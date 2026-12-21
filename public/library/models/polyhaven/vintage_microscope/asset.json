@@ -1,0 +1,51 @@
+{
+  "id": "polyhaven-model-vintage_microscope",
+  "name": "復古顯微鏡 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "復古顯微鏡 精密光學與實驗室設備展示、科學儀器與歷史演進視覺 antique brass scientific optical lab equipment gold 三維 產品 實物",
+  "path": "/library/models/polyhaven/vintage_microscope/f0fcb9d21154e2d0.glb",
+  "sha256": "f0fcb9d21154e2d08922a641e9e9f793b77094839bc3f06a0583a08b0d863d89",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/vintage_microscope",
+  "author": "Luis José Fernández Rodríguez",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/vintage_microscope/f0fcb9d21154e2d0.glb",
+    "cover": "/library/models/polyhaven/vintage_microscope/preview.png",
+    "countsAs": 1,
+    "description": "精密光學與實驗室設備展示、科學儀器與歷史演進視覺",
+    "sourceModelId": "vintage_microscope",
+    "polycount": 20631,
+    "meshCount": 8,
+    "partNames": [
+      "vintage_microscope_mirror_arm",
+      "vintage_microscope_condenser",
+      "vintage_microscope_rack_mount_support",
+      "vintage_microscope_base",
+      "vintage_microscope_mirror_base",
+      "vintage_microscope_eye_piece",
+      "vintage_microscope_adjustment",
+      "vintage_microscope_revolver"
+    ],
+    "sourceHashes": {
+      "gltf": "f7b748cb95f0b1c8eaf88b827a568347cfbd25f750e27efd52c59029d92e3345",
+      "vintage_microscope.bin": "b4f906ab5fe5ba71f12dc174064ab54a7417ea89740a1c1d2247d220e7c265db",
+      "textures/vintage_microscope_nor_gl_1k.jpg": "8b383c862185a45031d4b68bf3ba62ee2658063cf8495c7b6421afadea1f57d4",
+      "textures/vintage_microscope_diff_1k.jpg": "54b6f1b0b5e9df4656d7963a8c764552ae02d697c4b36de4000e5d849b1eb167",
+      "textures/vintage_microscope_arm_1k.jpg": "dd636dbb76345d2c44ed699c997859ed1ca908c2b3fe3516449566710ec86068"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "541ffe868db2e1d5942c1aa48e993178b5bc2d2d2978849b751dfb8f5a2a8475",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

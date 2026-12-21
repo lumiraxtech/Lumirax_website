@@ -1,0 +1,194 @@
+{
+  "id": "n-cc5cdfe0b1d1072c-1",
+  "name": "發酵麵團溫度與濕度資料註解",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#fffbeb",
+    "color": "#292524"
+  },
+  "children": [
+    {
+      "id": "n-cc5cdfe0b1d1072c-2",
+      "name": "發酵麵團溫度與濕度資料註解",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1040px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-cc5cdfe0b1d1072c-3",
+          "name": "資料註解 · 烘焙與發酵工藝",
+          "type": "text",
+          "props": {
+            "text": "資料註解 · 烘焙與發酵工藝"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#b45309"
+          },
+          "children": []
+        },
+        {
+          "id": "n-cc5cdfe0b1d1072c-4",
+          "name": "低溫環境下延長冷藏發酵與控管麵團表皮乾燥的實務紀錄",
+          "type": "heading",
+          "props": {
+            "text": "低溫環境下延長冷藏發酵與控管麵團表皮乾燥的實務紀錄",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#78350f"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-cc5cdfe0b1d1072c-5",
+          "name": "研究摘要：冬季廚房環境乾燥且溫度較低，酵母與乳酸菌活性放緩，需調整水溫、覆蓋保濕與發酵觀察頻率。",
+          "type": "text",
+          "props": {
+            "text": "研究摘要：冬季廚房環境乾燥且溫度較低，酵母與乳酸菌活性放緩，需調整水溫、覆蓋保濕與發酵觀察頻率。"
+          },
+          "style": {
+            "padding": "16px 20px",
+            "background": "#fef3c7",
+            "border": "1px solid #fcd34d",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#78350f"
+          },
+          "children": []
+        },
+        {
+          "id": "n-cc5cdfe0b1d1072c-6",
+          "name": "旁註：麵團表面若形成乾硬膜，烘烤時可能限制膨脹均勻度，發酵箱濕度維持十分重要。",
+          "type": "text",
+          "props": {
+            "text": "旁註：麵團表面若形成乾硬膜，烘烤時可能限制膨脹均勻度，發酵箱濕度維持十分重要。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#44403c"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "卡規滑入對齊",
+            "trigger": "scroll",
+            "duration": 1650,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -150,
+                "y": 95,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": -22,
+                "y": 14,
+                "scale": 0.99,
+                "opacity": 0.92,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.52
+              },
+              {
+                "x": -22,
+                "y": 14,
+                "scale": 0.99,
+                "opacity": 0.92,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.68
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-cc5cdfe0b1d1072c-7",
+          "name": "資料註解：實際發酵時間依粉類吸水性、含水量與天然酵種比例而有所差異。",
+          "type": "text",
+          "props": {
+            "text": "資料註解：實際發酵時間依粉類吸水性、含水量與天然酵種比例而有所差異。"
+          },
+          "style": {
+            "fontSize": "13px",
+            "lineHeight": "1.55",
+            "color": "#92400e"
+          },
+          "children": []
+        },
+        {
+          "id": "n-cc5cdfe0b1d1072c-8",
+          "name": "查看商用烘焙與溫控設備",
+          "type": "button",
+          "props": {
+            "text": "查看商用烘焙與溫控設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#b45309",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "215px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

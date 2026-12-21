@@ -1,0 +1,158 @@
+{
+  "id": "n-9fea4cdd6268314c-1",
+  "name": "精密電源與訊號模組維修送件頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#16191f",
+    "color": "#f8fafc",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-9fea4cdd6268314c-2",
+      "name": "精密電源與訊號模組維修送件頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-9fea4cdd6268314c-3",
+          "name": "精密電源與訊號模組維修送件頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-9fea4cdd6268314c-4",
+              "name": "模組維修送件與檢測中心",
+              "type": "heading",
+              "props": {
+                "text": "模組維修送件與檢測中心",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-9fea4cdd6268314c-5",
+              "name": "請先取得 RMA 編號再寄送待修模組，收件後完成靜電防護檢視與老化測試並回報檢測結果。",
+              "type": "text",
+              "props": {
+                "text": "請先取得 RMA 編號再寄送待修模組，收件後完成靜電防護檢視與老化測試並回報檢測結果。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-9fea4cdd6268314c-6",
+              "name": "收件位址：桃園市龜山區科技一路 65 號維修站｜rma-desk@example-powergrid.org",
+              "type": "text",
+              "props": {
+                "text": "收件位址：桃園市龜山區科技一路 65 號維修站｜rma-desk@example-powergrid.org"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#38bdf8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-9fea4cdd6268314c-7",
+              "name": "申請維修送件",
+              "type": "button",
+              "props": {
+                "text": "申請維修送件",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 20px",
+                "background": "#0284c7",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-9fea4cdd6268314c-8",
+          "name": "電子模組電路板與精密測試接線",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-08.png",
+            "alt": "電子模組電路板與精密測試接線"
+          },
+          "style": {
+            "width": "100%",
+            "height": "200px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "community-font-qiji-font",
+  "name": "齊伋體 · 古籍刻本",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "齊伋體 · 古籍刻本 古籍刻本漢字部分支援；原刻字形，非完整繁簡字集 中文 字體 開源 zh-partial",
+  "path": "/library/fonts/community/qiji-font/family.css",
+  "sha256": "4423569d43d31b7fd6fb199ff3c7e2baa052d48aa2cddbfa15729f4a9bead89b",
+  "license": "OFL-1.1",
+  "source": "https://github.com/LingDong-/qiji-font",
+  "author": "LingDong-",
+  "meta": {
+    "family": "WebsiteFont-qiji-font",
+    "familyKey": "font-family:qijifont",
+    "css": "/library/fonts/community/qiji-font/family.css",
+    "folder": "中文",
+    "languageLabel": "古籍漢字部分支援",
+    "verifiedHanCharacters": 5902,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/qiji-font/family.css",
+      "/library/fonts/community/qiji-font/2ee30738d37b102b.ttf"
+    ],
+    "licensePath": "/library/licenses/community-qiji-font-OFL.txt",
+    "languages": [
+      "zh-partial",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "古籍刻本漢字部分支援；原刻字形，非完整繁簡字集",
+    "sourceFile": "qiji.ttf",
+    "fontSha256": "2ee30738d37b102bfa90e56cd04fde2620ccef012b44390b77b0703cf995cf5b",
+    "licenseFile": "LICENSE",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-005.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

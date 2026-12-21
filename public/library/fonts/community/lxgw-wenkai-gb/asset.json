@@ -1,0 +1,43 @@
+{
+  "id": "community-font-lxgw-wenkai-gb",
+  "name": "霞鶩文楷 GB（LXGW WenKai GB）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "霞鶩文楷 GB（LXGW WenKai GB） 簡體國標規範向楷體（Klee One 衍生） 中文 字體 開源 zh-CN",
+  "path": "/library/fonts/community/lxgw-wenkai-gb/family.css",
+  "sha256": "f4f251df4ec332c51ff49ea0d1fbabd2a552c1a96b9d678c26d0e44b8be2d860",
+  "license": "OFL-1.1",
+  "source": "https://github.com/lxgw/LxgwWenkaiGB",
+  "author": "lxgw",
+  "meta": {
+    "family": "WebsiteFont-lxgw-wenkai-gb",
+    "css": "/library/fonts/community/lxgw-wenkai-gb/family.css",
+    "folder": "中文",
+    "languageLabel": "簡體中文",
+    "verifiedHanCharacters": 27648,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/lxgw-wenkai-gb/family.css",
+      "/library/fonts/community/lxgw-wenkai-gb/5561d48097d92e5a.ttf"
+    ],
+    "licensePath": "/library/licenses/community-lxgw-wenkai-gb-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "簡體國標規範向楷體（Klee One 衍生）",
+    "sourceFile": "fonts/TTF/LXGWWenKaiGB-Regular.ttf",
+    "fontSha256": "5561d48097d92e5ab99fe7b1459d381bbcdff533bfc479207b089c6860c3990e",
+    "licenseFile": "OFL.txt",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-001.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

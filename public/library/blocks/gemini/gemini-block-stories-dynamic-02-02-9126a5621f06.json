@@ -1,0 +1,281 @@
+{
+  "id": "n-e2ea95bc61379c2f-1",
+  "name": "光學鏡組可維修性與模組交接誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-e2ea95bc61379c2f-2",
+      "name": "可維修光學模組與現場交接機制",
+      "type": "heading",
+      "props": {
+        "text": "可維修光學模組與現場交接機制",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-e2ea95bc61379c2f-3",
+      "name": "光學鏡組可維修性與模組交接誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-e2ea95bc61379c2f-4",
+          "name": "精密光學元件與可維修模組結構",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-02.png",
+            "alt": "精密光學元件與可維修模組結構"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "探針卡微傾放大",
+            "trigger": "scroll",
+            "duration": 1850,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 75,
+                "y": 45,
+                "scale": 0.9,
+                "opacity": 0.25,
+                "rotate": 8,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 15,
+                "y": 8,
+                "scale": 1.1,
+                "opacity": 0.96,
+                "rotate": 2,
+                "blur": 0,
+                "offset": 0.52
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-e2ea95bc61379c2f-5",
+          "name": "光學鏡組可維修性與模組交接誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-e2ea95bc61379c2f-6",
+              "name": "模組設計：保留定位銷與校準基準面，更換單一組件後可快速重現光軸。",
+              "type": "text",
+              "props": {
+                "text": "模組設計：保留定位銷與校準基準面，更換單一組件後可快速重現光軸。"
+              },
+              "style": {
+                "padding": "14px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#ffffff",
+                "color": "#0f172a",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-e2ea95bc61379c2f-7",
+              "name": "團隊交接：附帶光路校準步驟與量測基準檔，讓現場工程師獨立完成查核。",
+              "type": "text",
+              "props": {
+                "text": "團隊交接：附帶光路校準步驟與量測基準檔，讓現場工程師獨立完成查核。"
+              },
+              "style": {
+                "padding": "14px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#ffffff",
+                "color": "#0369a1",
+                "textAlign": "left"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "腔門側滑卡合",
+                "trigger": "entrance",
+                "duration": 1300,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 240,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 4,
+                    "offset": 0
+                  },
+                  {
+                    "x": -14,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 0.98,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.68
+                  },
+                  {
+                    "x": 6,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.85
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-e2ea95bc61379c2f-8",
+              "name": "洽詢維保支援",
+              "type": "button",
+              "props": {
+                "text": "洽詢維保支援",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

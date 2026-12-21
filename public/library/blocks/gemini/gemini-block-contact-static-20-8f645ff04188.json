@@ -1,0 +1,199 @@
+{
+  "id": "n-3c2866d216fb0f84-1",
+  "name": "電競賽事合作與場地設備支援頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#0c0e14",
+    "color": "#f8fafc",
+    "padding": "72px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-3c2866d216fb0f84-2",
+      "name": "電競賽事合作與場地設備支援頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "36px",
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-3c2866d216fb0f84-3",
+          "name": "電競賽事合作與場地設備支援頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-3c2866d216fb0f84-4",
+              "name": "電競賽事合作與舞台設備支援",
+              "type": "heading",
+              "props": {
+                "text": "電競賽事合作與舞台設備支援",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "27px",
+                "fontWeight": "700",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-3c2866d216fb0f84-5",
+              "name": "支援線下盃賽、戰隊訓練基地與實況轉播設備配置，提供高更新率顯示與低延遲網路規劃。",
+              "type": "text",
+              "props": {
+                "text": "支援線下盃賽、戰隊訓練基地與實況轉播設備配置，提供高更新率顯示與低延遲網路規劃。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-3c2866d216fb0f84-6",
+              "name": "賽事合作信箱：esports-ops@example-arena.org｜(02) 7700-3105",
+              "type": "text",
+              "props": {
+                "text": "賽事合作信箱：esports-ops@example-arena.org｜(02) 7700-3105"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#22d3ee"
+              },
+              "children": []
+            },
+            {
+              "id": "n-3c2866d216fb0f84-7",
+              "name": "電競賽事合作與場地設備支援頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-3c2866d216fb0f84-8",
+                  "name": "洽詢賽事合作",
+                  "type": "button",
+                  "props": {
+                    "text": "洽詢賽事合作",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 20px",
+                    "background": "#06b6d4",
+                    "color": "#061318",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "700"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-3c2866d216fb0f84-9",
+                  "name": "查看電競設備",
+                  "type": "button",
+                  "props": {
+                    "text": "查看電競設備",
+                    "href": "/equipment"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 20px",
+                    "background": "#1e2230",
+                    "color": "#f1f5f9",
+                    "border": "1px solid #334155",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-3c2866d216fb0f84-10",
+          "name": "電競賽事競技主機與高更新率螢幕配置",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-01.png",
+            "alt": "電競賽事競技主機與高更新率螢幕配置"
+          },
+          "style": {
+            "width": "100%",
+            "height": "225px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

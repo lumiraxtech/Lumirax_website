@@ -1,0 +1,198 @@
+{
+  "id": "n-cc5bfa22c8a94f0e-1",
+  "name": "電競外設展示體驗與試玩預約區",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#14111f",
+    "color": "#f5f3ff",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-cc5bfa22c8a94f0e-2",
+      "name": "電競外設展示體驗與試玩預約區",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "32px",
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-cc5bfa22c8a94f0e-3",
+          "name": "電競機械式鍵盤與競技桌面配置",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-05.png",
+            "alt": "電競機械式鍵盤與競技桌面配置"
+          },
+          "style": {
+            "width": "100%",
+            "height": "205px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-cc5bfa22c8a94f0e-4",
+          "name": "電競外設展示體驗與試玩預約區",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-cc5bfa22c8a94f0e-5",
+              "name": "電競外設試玩與調校預約",
+              "type": "heading",
+              "props": {
+                "text": "電競外設試玩與調校預約",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "24px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-cc5bfa22c8a94f0e-6",
+              "name": "開放軸體手感、滑鼠握感與低延遲驅動設定體驗，歡迎預約單人試玩或團隊集訓測試。",
+              "type": "text",
+              "props": {
+                "text": "開放軸體手感、滑鼠握感與低延遲驅動設定體驗，歡迎預約單人試玩或團隊集訓測試。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#ddd6fe"
+              },
+              "children": []
+            },
+            {
+              "id": "n-cc5bfa22c8a94f0e-7",
+              "name": "體驗館信箱：gear-lounge@example-arena.org｜台北市信義區松壽路 48 號",
+              "type": "text",
+              "props": {
+                "text": "體驗館信箱：gear-lounge@example-arena.org｜台北市信義區松壽路 48 號"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#c4b5fd"
+              },
+              "children": []
+            },
+            {
+              "id": "n-cc5bfa22c8a94f0e-8",
+              "name": "電競外設展示體驗與試玩預約區",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "n-cc5bfa22c8a94f0e-9",
+                  "name": "預約體驗時段",
+                  "type": "button",
+                  "props": {
+                    "text": "預約體驗時段",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#8b5cf6",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-cc5bfa22c8a94f0e-10",
+                  "name": "調校軟體介紹",
+                  "type": "button",
+                  "props": {
+                    "text": "調校軟體介紹",
+                    "href": "/software"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#231e36",
+                    "color": "#ede9fe",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

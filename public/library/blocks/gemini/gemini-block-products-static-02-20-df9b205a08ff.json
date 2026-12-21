@@ -1,0 +1,210 @@
+{
+  "id": "n-5ff05544d1be4680-1",
+  "name": "電競硬體供電與散熱規格",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0b0e14",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-5ff05544d1be4680-2",
+      "name": "電競硬體供電與散熱規格",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr",
+        "gap": "12px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-5ff05544d1be4680-3",
+          "name": "電競硬體供電與散熱規格",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/gamepad-2.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-5ff05544d1be4680-4",
+          "name": "電競硬體核心規格與散熱設計",
+          "type": "heading",
+          "props": {
+            "text": "電競硬體核心規格與散熱設計",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.22,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-5ff05544d1be4680-5",
+      "name": "電競硬體供電與散熱規格",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-5ff05544d1be4680-6",
+          "name": "電競硬體零件與散熱配置畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-04.png",
+            "alt": "電競硬體零件與散熱配置畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-5ff05544d1be4680-7",
+          "name": "電競硬體供電與散熱規格",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#151a24"
+          },
+          "children": [
+            {
+              "id": "n-5ff05544d1be4680-8",
+              "name": "多相穩定供電與高導熱散熱模組，維持長時間對戰的幀率表現。",
+              "type": "text",
+              "props": {
+                "text": "多相穩定供電與高導熱散熱模組，維持長時間對戰的幀率表現。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-5ff05544d1be4680-9",
+              "name": "查看硬體規格",
+              "type": "button",
+              "props": {
+                "text": "查看硬體規格",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#ef4444",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

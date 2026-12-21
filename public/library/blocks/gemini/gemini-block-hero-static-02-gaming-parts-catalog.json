@@ -1,0 +1,208 @@
+{
+  "id": "n-35aa44d98c656aeb-1",
+  "name": "電競硬體零件圖錄橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "28px",
+    "padding": "56px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0b0e14",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-35aa44d98c656aeb-2",
+      "name": "電競硬體零件圖錄橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "32px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-35aa44d98c656aeb-3",
+          "name": "電競硬體與精密零件配置",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-04.png",
+            "alt": "電競硬體與精密零件配置"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-35aa44d98c656aeb-4",
+          "name": "電競硬體零件圖錄橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "14px",
+            "padding": "24px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#151a24"
+          },
+          "children": [
+            {
+              "id": "n-35aa44d98c656aeb-5",
+              "name": "電競硬體零件圖錄橫幅",
+              "type": "icon",
+              "props": {
+                "src": "/library/icons/lucide/gamepad-2.svg",
+                "size": 32
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-35aa44d98c656aeb-6",
+              "name": "零件級效能與散熱架構",
+              "type": "heading",
+              "props": {
+                "text": "零件級效能與散熱架構",
+                "level": 2
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 22,
+                "fontWeight": 700,
+                "lineHeight": 1.25,
+                "color": "#ffffff",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-35aa44d98c656aeb-7",
+              "name": "01 高導熱鰭片陣列 · 02 低延遲輸入路徑 · 03 模組化電源管理",
+              "type": "text",
+              "props": {
+                "text": "01 高導熱鰭片陣列 · 02 低延遲輸入路徑 · 03 模組化電源管理"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.6,
+                "color": "#94a3b8",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-35aa44d98c656aeb-8",
+              "name": "查看硬體型錄",
+              "type": "button",
+              "props": {
+                "text": "查看硬體型錄",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#ef4444",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-35aa44d98c656aeb-9",
+      "name": "以硬核工程實力支撐每一次極限反應",
+      "type": "heading",
+      "props": {
+        "text": "以硬核工程實力支撐每一次極限反應",
+        "level": 1
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 36,
+        "fontWeight": 700,
+        "lineHeight": 1.2,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 38
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

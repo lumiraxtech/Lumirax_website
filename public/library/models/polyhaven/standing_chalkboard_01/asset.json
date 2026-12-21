@@ -1,0 +1,47 @@
+{
+  "id": "polyhaven-model-standing_chalkboard_01",
+  "name": "立式黑板 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "立式黑板 文創咖啡廳與活動導覽展示、手寫看板與空間佈置 resturant sign signage chalk board coffee workshop cafe urban deli menu 三維 產品 實物",
+  "path": "/library/models/polyhaven/standing_chalkboard_01/629b8b3cbb236eb2.glb",
+  "sha256": "629b8b3cbb236eb270b9e278a754fb489afc93f8324289124fe1959c9e0b4c37",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/standing_chalkboard_01",
+  "author": "ParzivalCG",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/standing_chalkboard_01/629b8b3cbb236eb2.glb",
+    "cover": "/library/models/polyhaven/standing_chalkboard_01/preview.png",
+    "countsAs": 1,
+    "description": "文創咖啡廳與活動導覽展示、手寫看板與空間佈置",
+    "sourceModelId": "standing_chalkboard_01",
+    "polycount": 2372,
+    "meshCount": 1,
+    "partNames": [
+      "standing_chalkboard_01"
+    ],
+    "sourceHashes": {
+      "gltf": "95e3a825067d6a96adf1e732ff088485bc8edc1f87e79f707c97a44702be0574",
+      "standing_chalkboard_01.bin": "5d848d6ed6dd5c69a99620bbddc7516b2175cbc4b1fdefc02538c27dd8ddeb69",
+      "textures/standing_chalkboard_01_frame_nor_gl_1k.jpg": "941c640d2d9aa63fe78302569868ceb1277bdd85a503faf5ac5a14fef6c85ef7",
+      "textures/standing_chalkboard_01_frame_diff_1k.jpg": "37bb9789728b29eb30d02f82ad96d8a123d7dda14438314f40d2721ce8ab7617",
+      "textures/standing_chalkboard_01_frame_arm_1k.jpg": "a2922087465730645fbf32724fa4c44a276d91d339e5c97ff421826de171ec4a",
+      "textures/standing_chalkboard_01_board_nor_gl_1k.jpg": "3ac29c09203e61c4d96eded3f90c4247a0178214913a94cffb7dfd55a5f4b9f3",
+      "textures/standing_chalkboard_01_board_diff_1k.jpg": "27a77bb4472385470469a2dcc25c2dc4e3ce303d46ba2fb60f5e6b1f6242fc4f",
+      "textures/standing_chalkboard_01_board_arm_1k.jpg": "090e2f7e70170e2d22c710ff19fb368a78c1c010cf59a51bde9b8647d6cf3b4d"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "0b1d7a7cfbc987ecea53c2680186d9abe908a96787508dc96acd54474b07f000",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

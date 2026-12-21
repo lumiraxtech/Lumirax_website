@@ -1,0 +1,128 @@
+{
+  "id": "n-38c825cbccf510a5-1",
+  "name": "賽事計分板同步與轉播字幕更新流程",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#120f24",
+    "color": "#ede9fe",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-38c825cbccf510a5-2",
+      "name": "計分同步與轉播字幕更新順序",
+      "type": "heading",
+      "props": {
+        "text": "計分同步與轉播字幕更新順序",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#22d3ee",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-38c825cbccf510a5-3",
+      "name": "確認比賽狀態連線 → 核對局數與比分變化 → 推送轉播畫面圖層（延遲秒數為虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "確認比賽狀態連線 → 核對局數與比分變化 → 推送轉播畫面圖層（延遲秒數為虛構示範）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#c4b5fd",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-38c825cbccf510a5-4",
+      "name": "電競轉播控台與顯示畫面示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-03.png",
+        "alt": "電競轉播控台與顯示畫面示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#1e1938",
+        "border": "1px solid #4c1d95",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "210px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-38c825cbccf510a5-5",
+      "name": "查看轉播與管理軟體",
+      "type": "button",
+      "props": {
+        "text": "查看轉播與管理軟體",
+        "href": "/software"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#06b6d4",
+        "color": "#090d16",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

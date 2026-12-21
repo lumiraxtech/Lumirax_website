@@ -1,0 +1,241 @@
+{
+  "id": "n-d6873569bc45c3cc-1",
+  "name": "邊緣訊號擷取與異常預警區",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.9fr 1.1fr",
+    "gap": "32px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-d6873569bc45c3cc-2",
+      "name": "邊緣訊號擷取與異常預警區",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-d6873569bc45c3cc-3",
+          "name": "邊緣訊號擷取與即時預警",
+          "type": "heading",
+          "props": {
+            "text": "邊緣訊號擷取與即時預警",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.25,
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-d6873569bc45c3cc-4",
+          "name": "在現場端完成高頻訊號篩選與狀態判別，加快異常通報與維護排程。",
+          "type": "text",
+          "props": {
+            "text": "在現場端完成高頻訊號篩選與狀態判別，加快異常通報與維護排程。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#334155",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-d6873569bc45c3cc-5",
+          "name": "查看感測設備",
+          "type": "button",
+          "props": {
+            "text": "查看感測設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0f172a",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-d6873569bc45c3cc-6",
+      "name": "邊緣感測器與現場設備監測畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-07.png",
+        "alt": "邊緣感測器與現場設備監測畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "致動分段回退定位",
+        "trigger": "scroll",
+        "duration": 1800,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -180,
+            "y": 30,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": -24,
+            "y": 4,
+            "scale": 1,
+            "opacity": 0.92,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.46
+          },
+          {
+            "x": -52,
+            "y": 10,
+            "scale": 0.98,
+            "opacity": 0.96,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.72
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

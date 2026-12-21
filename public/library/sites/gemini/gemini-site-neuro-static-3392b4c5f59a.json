@@ -1,0 +1,1410 @@
+{
+  "id": "orbita",
+  "schemaVersion": 1,
+  "name": "NEURO 生醫儀研 · 靜態精選",
+  "brand": "NEURO 生醫儀研",
+  "tagline": "聚焦神經訊號擷取與眼底光學研究儀器開發。",
+  "theme": {
+    "dark": "#102A2A",
+    "accent": "#0F5C5C",
+    "background": "#F2F7F6",
+    "font": "\"Noto Sans TC Variable\",sans-serif",
+    "radius": 8
+  },
+  "pages": [
+    {
+      "id": "neuro-page-0",
+      "name": "首頁",
+      "slug": "",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "首頁｜NEURO 生醫儀研",
+        "description": "NEURO 生醫儀研首頁，以深青色全寬置中科研主標開場，接續左窄欄實驗索引與右大幅微流體圖說、研究流程分頁與細字 CTA。"
+      },
+      "nodes": [
+        {
+          "id": "neuro-0-1",
+          "name": "首頁",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "neuro-0-2",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "64px 24px",
+                "background": "#0E3B3B",
+                "color": "#F2F7F6",
+                "display": "grid",
+                "gap": "14px",
+                "textAlign": "center"
+              },
+              "children": [
+                {
+                  "id": "neuro-0-3",
+                  "name": "神經感測與眼底光學研究儀器",
+                  "type": "heading",
+                  "props": {
+                    "text": "神經感測與眼底光學研究儀器",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "38px",
+                    "fontWeight": "700",
+                    "lineHeight": "1.2",
+                    "color": "#F2F7F6"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "neuro-0-4",
+                  "name": "實驗室訊號擷取與光路研究平台（僅供科研與儀器評估用途）。",
+                  "type": "text",
+                  "props": {
+                    "text": "實驗室訊號擷取與光路研究平台（僅供科研與儀器評估用途）。"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "lineHeight": "1.6",
+                    "color": "#CBE3E1"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "neuro-0-5",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#F2F7F6",
+                "color": "#102A2A",
+                "display": "grid",
+                "gap": "28px",
+                "gridTemplateColumns": "0.65fr 1.35fr",
+                "alignItems": "start"
+              },
+              "children": [
+                {
+                  "id": "neuro-0-6",
+                  "name": "首頁",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "14px",
+                    "padding": "18px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #B7D3D1"
+                  },
+                  "children": [
+                    {
+                      "id": "neuro-0-7",
+                      "name": "實驗室索引",
+                      "type": "heading",
+                      "props": {
+                        "text": "實驗室索引",
+                        "level": 2
+                      },
+                      "style": {
+                        "fontSize": "20px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "neuro-0-8",
+                      "name": "IDX-M01｜微流道光學感測匣",
+                      "type": "text",
+                      "props": {
+                        "text": "IDX-M01｜微流道光學感測匣"
+                      },
+                      "style": {
+                        "fontSize": "14px",
+                        "lineHeight": "1.5"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "neuro-0-9",
+                      "name": "IDX-M02｜眼底光學同調掃描",
+                      "type": "text",
+                      "props": {
+                        "text": "IDX-M02｜眼底光學同調掃描"
+                      },
+                      "style": {
+                        "fontSize": "14px",
+                        "lineHeight": "1.5"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "neuro-0-10",
+                      "name": "IDX-M03｜多通道神經電位擷取",
+                      "type": "text",
+                      "props": {
+                        "text": "IDX-M03｜多通道神經電位擷取"
+                      },
+                      "style": {
+                        "fontSize": "14px",
+                        "lineHeight": "1.5"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "neuro-0-11",
+                  "name": "首頁",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "12px"
+                  },
+                  "children": [
+                    {
+                      "id": "neuro-0-12",
+                      "name": "玻璃微流道晶片實驗與光學量測配置",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-medical-33.jpeg",
+                        "alt": "玻璃微流道晶片實驗與光學量測配置"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "340px",
+                        "objectFit": "cover",
+                        "border": "1px solid #B7D3D1"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "neuro-0-13",
+                      "name": "圖說：玻璃微流道晶片於低溫光學台上進行流體通道對齊與光訊號觀測。",
+                      "type": "text",
+                      "props": {
+                        "text": "圖說：玻璃微流道晶片於低溫光學台上進行流體通道對齊與光訊號觀測。"
+                      },
+                      "style": {
+                        "fontSize": "14px",
+                        "lineHeight": "1.6",
+                        "color": "#2E4F4F"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "neuro-0-14",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "44px 24px",
+                "background": "#E6F0EF",
+                "color": "#102A2A",
+                "display": "grid",
+                "gap": "16px"
+              },
+              "children": [
+                {
+                  "id": "neuro-0-15",
+                  "name": "研究流程章節切換",
+                  "type": "heading",
+                  "props": {
+                    "text": "研究流程章節切換",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "neuro-0-16",
+                  "name": "首頁",
+                  "type": "tabs",
+                  "props": {
+                    "title": "擷取／同步／分析三階段流程",
+                    "items": [
+                      {
+                        "title": "擷取",
+                        "body": "量測電極阻抗與光路焦面基準，以低噪聲前端擷取原始通道波形與影像。"
+                      },
+                      {
+                        "title": "同步",
+                        "body": "對齊外部觸發脈衝與硬體時間戳，確保多通道電位與光學影格時序一致。"
+                      },
+                      {
+                        "title": "分析",
+                        "body": "匯出無壓縮資料檔供研究團隊執行頻譜比對、焦面層析與離線統計。"
+                      }
+                    ],
+                    "presentation": "content"
+                  },
+                  "style": {
+                    "padding": "20px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #B7D3D1"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "neuro-0-17",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "32px 24px",
+                "background": "#F2F7F6",
+                "color": "#102A2A",
+                "display": "grid",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "neuro-0-18",
+                  "name": "需要研究樣機規格或實驗室整合說明？",
+                  "type": "text",
+                  "props": {
+                    "text": "需要研究樣機規格或實驗室整合說明？"
+                  },
+                  "style": {
+                    "fontSize": "13px",
+                    "color": "#2E4F4F"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "neuro-0-19",
+                  "name": "前往聯絡與儀器諮詢",
+                  "type": "button",
+                  "props": {
+                    "text": "前往聯絡與儀器諮詢",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "padding": "8px 14px",
+                    "background": "#0F5C5C",
+                    "color": "#FFFFFF",
+                    "borderRadius": "4px",
+                    "fontSize": "13px",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "neuro-page-1",
+      "name": "研究儀器",
+      "slug": "discover",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "研究儀器｜NEURO 生醫儀研",
+        "description": "展示四款神經感測與光學研究設備，附清楚圖像註解。"
+      },
+      "nodes": [
+        {
+          "id": "neuro-1-1",
+          "name": "研究儀器",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "neuro-1-2",
+              "name": "研究儀器",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#0E3B3B",
+                "color": "#F2F7F6",
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "neuro-1-3",
+                  "name": "神經感測與光學研究平台",
+                  "type": "heading",
+                  "props": {
+                    "text": "神經感測與光學研究平台",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "700",
+                    "color": "#F2F7F6"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "neuro-1-4",
+                  "name": "四項實驗室儀器模組，支援多通道資料擷取與光路參數調整。",
+                  "type": "text",
+                  "props": {
+                    "text": "四項實驗室儀器模組，支援多通道資料擷取與光路參數調整。"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "color": "#CBE3E1"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "neuro-1-5",
+              "name": "研究儀器",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#F2F7F6",
+                "color": "#102A2A",
+                "display": "grid",
+                "gap": "24px",
+                "gridTemplateColumns": "repeat(2, 1fr)"
+              },
+              "children": [
+                {
+                  "id": "neuro-1-6",
+                  "name": "研究儀器",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #B7D3D1",
+                    "borderRadius": "6px",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "neuro-1-7",
+                      "name": "視網膜光學影像儀鏡頭與實驗台座",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-medical-13.jpeg",
+                        "alt": "視網膜光學影像儀鏡頭與實驗台座"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover",
+                        "borderRadius": "4px"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "neuro-1-8",
+                      "name": "NR-O10 眼底光學成像儀",
+                      "type": "heading",
+                      "props": {
+                        "text": "NR-O10 眼底光學成像儀",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "neuro-1-9",
+                      "name": "圖像註解：近紅外照明模組與對焦環刻度，用於視網膜光學研究紀錄。",
+                      "type": "text",
+                      "props": {
+                        "text": "圖像註解：近紅外照明模組與對焦環刻度，用於視網膜光學研究紀錄。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#2E4F4F"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "neuro-1-10",
+                  "name": "研究儀器",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #B7D3D1",
+                    "borderRadius": "6px",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "neuro-1-11",
+                      "name": "眼科光學同調斷層平台掃描頭與工作台",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-medical-29.jpeg",
+                        "alt": "眼科光學同調斷層平台掃描頭與工作台"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover",
+                        "borderRadius": "4px"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "neuro-1-12",
+                      "name": "NR-T20 光學同調掃描單元",
+                      "type": "heading",
+                      "props": {
+                        "text": "NR-T20 光學同調掃描單元",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "neuro-1-13",
+                      "name": "圖像註解：干涉參考臂與軸向掃描光頭，擷取微米級層次剖面影像。",
+                      "type": "text",
+                      "props": {
+                        "text": "圖像註解：干涉參考臂與軸向掃描光頭，擷取微米級層次剖面影像。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#2E4F4F"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "neuro-1-14",
+                  "name": "研究儀器",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #B7D3D1",
+                    "borderRadius": "6px",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "neuro-1-15",
+                      "name": "醫療影像研究工作站雙螢幕分析介面",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-medical-24.jpeg",
+                        "alt": "醫療影像研究工作站雙螢幕分析介面"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover",
+                        "borderRadius": "4px"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "neuro-1-16",
+                      "name": "NR-S60 多通道訊號擷取站",
+                      "type": "heading",
+                      "props": {
+                        "text": "NR-S60 多通道訊號擷取站",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "neuro-1-17",
+                      "name": "圖像註解：即時頻譜與波形顯示工作站，支援實驗室多感測器同步。",
+                      "type": "text",
+                      "props": {
+                        "text": "圖像註解：即時頻譜與波形顯示工作站，支援實驗室多感測器同步。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#2E4F4F"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "neuro-1-18",
+                  "name": "研究儀器",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #B7D3D1",
+                    "borderRadius": "6px",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "neuro-1-19",
+                      "name": "微流體晶片與微細流道結構特寫",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-medical-04.png",
+                        "alt": "微流體晶片與微細流道結構特寫"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover",
+                        "borderRadius": "4px"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "neuro-1-20",
+                      "name": "NR-F08 微流道光學感測匣",
+                      "type": "heading",
+                      "props": {
+                        "text": "NR-F08 微流道光學感測匣",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "neuro-1-21",
+                      "name": "圖像註解：微米級流道與光學偵測區，供樣本流體動力學實驗使用。",
+                      "type": "text",
+                      "props": {
+                        "text": "圖像註解：微米級流道與光學偵測區，供樣本流體動力學實驗使用。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#2E4F4F"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "neuro-1-22",
+              "name": "研究儀器",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "36px 24px",
+                "background": "#F2F7F6",
+                "color": "#102A2A",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "neuro-1-23",
+                  "name": "了解生醫儀研團隊的研發歷程",
+                  "type": "heading",
+                  "props": {
+                    "text": "了解生醫儀研團隊的研發歷程",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "neuro-1-24",
+                  "name": "閱讀 NEURO 研發故事",
+                  "type": "button",
+                  "props": {
+                    "text": "閱讀 NEURO 研發故事",
+                    "href": "/story"
+                  },
+                  "style": {
+                    "padding": "10px 18px",
+                    "background": "#0F5C5C",
+                    "color": "#FFFFFF",
+                    "borderRadius": "4px",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "neuro-page-2",
+      "name": "研發故事",
+      "slug": "story",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "研發故事｜NEURO 生醫儀研",
+        "description": "說明 NEURO 生醫儀研的硬體設計重點與實驗室協作模式。"
+      },
+      "nodes": [
+        {
+          "id": "neuro-2-1",
+          "name": "研發故事",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "neuro-2-2",
+              "name": "研發故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#0E3B3B",
+                "color": "#F2F7F6",
+                "display": "grid",
+                "gap": "14px"
+              },
+              "children": [
+                {
+                  "id": "neuro-2-3",
+                  "name": "讓研究儀器的訊號與光路更易驗證",
+                  "type": "heading",
+                  "props": {
+                    "text": "讓研究儀器的訊號與光路更易驗證",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "700",
+                    "color": "#F2F7F6"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "neuro-2-4",
+                  "name": "NEURO 生醫儀研由光電工程與訊號處理人員組成，專注於實驗室級感測模組與可重現擷取流程。",
+                  "type": "text",
+                  "props": {
+                    "text": "NEURO 生醫儀研由光電工程與訊號處理人員組成，專注於實驗室級感測模組與可重現擷取流程。"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "lineHeight": "1.65",
+                    "color": "#CBE3E1"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "neuro-2-5",
+              "name": "研發故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#F2F7F6",
+                "color": "#102A2A",
+                "display": "grid",
+                "gap": "16px"
+              },
+              "children": [
+                {
+                  "id": "neuro-2-6",
+                  "name": "三項實驗室設計原則",
+                  "type": "heading",
+                  "props": {
+                    "text": "三項實驗室設計原則",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "neuro-2-7",
+                  "name": "研發故事",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "14px",
+                    "gridTemplateColumns": "repeat(3, 1fr)"
+                  },
+                  "children": [
+                    {
+                      "id": "neuro-2-8",
+                      "name": "低噪聲前端：強化屏蔽與接地隔離，降低環境電源干擾對微弱訊號影響。",
+                      "type": "text",
+                      "props": {
+                        "text": "低噪聲前端：強化屏蔽與接地隔離，降低環境電源干擾對微弱訊號影響。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #B7D3D1",
+                        "borderRadius": "4px",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "neuro-2-9",
+                      "name": "開放資料格式：支援標準時間戳與原始取樣匯出，方便研究團隊自建腳本。",
+                      "type": "text",
+                      "props": {
+                        "text": "開放資料格式：支援標準時間戳與原始取樣匯出，方便研究團隊自建腳本。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #B7D3D1",
+                        "borderRadius": "4px",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "neuro-2-10",
+                      "name": "模組化光座：光學元件採標準螺紋與定位銷，利於實驗室校準與維護。",
+                      "type": "text",
+                      "props": {
+                        "text": "模組化光座：光學元件採標準螺紋與定位銷，利於實驗室校準與維護。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #B7D3D1",
+                        "borderRadius": "4px",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "neuro-2-11",
+              "name": "研發故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "36px 24px",
+                "background": "#F2F7F6",
+                "color": "#102A2A",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "neuro-2-12",
+                  "name": "聯繫研發團隊了解技術文件",
+                  "type": "heading",
+                  "props": {
+                    "text": "聯繫研發團隊了解技術文件",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "neuro-2-13",
+                  "name": "前往聯絡與諮詢頁面",
+                  "type": "button",
+                  "props": {
+                    "text": "前往聯絡與諮詢頁面",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "padding": "10px 18px",
+                    "background": "#0F5C5C",
+                    "color": "#FFFFFF",
+                    "borderRadius": "4px",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "neuro-page-3",
+      "name": "聯絡我們",
+      "slug": "contact",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "聯絡我們｜NEURO 生醫儀研",
+        "description": "提供 NEURO 生醫儀研示範實驗室地址、電子信箱與研究需求表單。"
+      },
+      "nodes": [
+        {
+          "id": "neuro-3-1",
+          "name": "聯絡我們",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "neuro-3-2",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#0E3B3B",
+                "color": "#F2F7F6",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "neuro-3-3",
+                  "name": "聯絡 NEURO 生醫儀研",
+                  "type": "heading",
+                  "props": {
+                    "text": "聯絡 NEURO 生醫儀研",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "700",
+                    "color": "#F2F7F6"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "neuro-3-4",
+                  "name": "示範地址：台北市南港區生技示範一路 64 號 5 樓｜電子郵件：research@neuro-lab.example",
+                  "type": "text",
+                  "props": {
+                    "text": "示範地址：台北市南港區生技示範一路 64 號 5 樓｜電子郵件：research@neuro-lab.example"
+                  },
+                  "style": {
+                    "fontSize": "14px",
+                    "lineHeight": "1.6",
+                    "color": "#CBE3E1"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "neuro-3-5",
+                  "name": "寄信至生醫儀研團隊",
+                  "type": "button",
+                  "props": {
+                    "text": "寄信至生醫儀研團隊",
+                    "href": "mailto:research@neuro-lab.example"
+                  },
+                  "style": {
+                    "padding": "10px 16px",
+                    "background": "#1E8A8A",
+                    "color": "#FFFFFF",
+                    "borderRadius": "4px",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "neuro-3-6",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#F2F7F6",
+                "color": "#102A2A",
+                "display": "grid",
+                "gap": "16px",
+                "maxWidth": "680px"
+              },
+              "children": [
+                {
+                  "id": "neuro-3-7",
+                  "name": "聯絡我們",
+                  "type": "form",
+                  "props": {
+                    "title": "科研儀器評估與技術諮詢單",
+                    "button": "送出研究需求",
+                    "success": "需求已儲存於本機示範工作區。"
+                  },
+                  "style": {
+                    "padding": "24px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #B7D3D1",
+                    "borderRadius": "6px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "neuro-3-8",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "32px 24px",
+                "background": "#E6F0EF",
+                "color": "#102A2A",
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "neuro-3-9",
+                  "name": "返回首頁或檢視研究儀器",
+                  "type": "heading",
+                  "props": {
+                    "text": "返回首頁或檢視研究儀器",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "20px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "neuro-3-10",
+                  "name": "回到 NEURO 首頁",
+                  "type": "button",
+                  "props": {
+                    "text": "回到 NEURO 首頁",
+                    "href": "/"
+                  },
+                  "style": {
+                    "padding": "10px 16px",
+                    "background": "#0F5C5C",
+                    "color": "#FFFFFF",
+                    "borderRadius": "4px",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "collections": {},
+  "components": [],
+  "settings": {
+    "siteUrl": "https://neuro.example",
+    "locale": "zh-Hant",
+    "contactEmail": "hello@orbita.example",
+    "navigation": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "研究儀器",
+        "href": "/discover"
+      },
+      {
+        "label": "研發故事",
+        "href": "/story"
+      },
+      {
+        "label": "聯絡我們",
+        "href": "/contact"
+      }
+    ],
+    "fontCss": [],
+    "footerText": "NEURO 生醫儀研 · 虛構品牌原創範本",
+    "materialAttributions": []
+  }
+}

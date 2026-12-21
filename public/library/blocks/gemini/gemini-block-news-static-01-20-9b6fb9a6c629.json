@@ -1,0 +1,159 @@
+{
+  "id": "n-c971532768f73224-1",
+  "name": "冬季電競聯賽決賽消息",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 32px",
+    "background": "#090d16",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-c971532768f73224-2",
+      "name": "冬季電競聯賽決賽消息",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 1fr",
+        "gap": "40px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-c971532768f73224-3",
+          "name": "電競主舞台燈光與選手競技對戰畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-01.png",
+            "alt": "電競主舞台燈光與選手競技對戰畫面"
+          },
+          "style": {
+            "width": "100%",
+            "height": "360px",
+            "objectFit": "cover",
+            "borderRadius": "12px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-c971532768f73224-4",
+          "name": "冬季電競聯賽決賽消息",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "16px"
+          },
+          "children": [
+            {
+              "id": "n-c971532768f73224-5",
+              "name": "賽事消息 · 總決賽倒數",
+              "type": "text",
+              "props": {
+                "text": "賽事消息 · 總決賽倒數"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "letterSpacing": "1.5px",
+                "color": "#22d3ee"
+              },
+              "children": []
+            },
+            {
+              "id": "n-c971532768f73224-6",
+              "name": "冬季冠軍賽四強出爐，主舞台雙敗淘汰賽本週末開打",
+              "type": "heading",
+              "props": {
+                "text": "冬季冠軍賽四強出爐，主舞台雙敗淘汰賽本週末開打",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "29px",
+                "fontWeight": "700",
+                "lineHeight": "1.25",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-c971532768f73224-7",
+              "name": "各隊針對新版本地圖控制與經濟節奏展開高強度集訓，現場同步開放觀賽互動區與周邊體驗。",
+              "type": "text",
+              "props": {
+                "text": "各隊針對新版本地圖控制與經濟節奏展開高強度集訓，現場同步開放觀賽互動區與周邊體驗。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-c971532768f73224-8",
+              "name": "探索電競硬體設備",
+              "type": "button",
+              "props": {
+                "text": "探索電競硬體設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "12px 22px",
+                "background": "#06b6d4",
+                "color": "#042f2e",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "700",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

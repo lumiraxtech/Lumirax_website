@@ -1,0 +1,373 @@
+{
+  "id": "n-9551b1c63da00bdb-1",
+  "name": "工業光學五段規格交錯首頁橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "28px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#081220",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-9551b1c63da00bdb-2",
+      "name": "工業光學檢測平台與晶圓表面量測全幅畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-wafer-inspection.png",
+        "alt": "工業光學檢測平台與晶圓表面量測全幅畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "12px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "推軌放大後撤",
+        "trigger": "scroll",
+        "duration": 1950,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 40,
+            "y": 50,
+            "scale": 0.88,
+            "opacity": 0.3,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 8,
+            "y": 8,
+            "scale": 1.15,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.52
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "scale": 1.04,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.8
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-9551b1c63da00bdb-3",
+      "name": "工業光學五段規格交錯首頁橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "32px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "start"
+      },
+      "children": [
+        {
+          "id": "n-9551b1c63da00bdb-4",
+          "name": "工業光學五段規格交錯首頁橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-9551b1c63da00bdb-5",
+              "name": "工業光學五段規格交錯首頁橫幅",
+              "type": "icon",
+              "props": {
+                "src": "/library/icons/lucide/cpu.svg",
+                "size": 32
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-9551b1c63da00bdb-6",
+              "name": "全幅光學量測與五段製程規格索引",
+              "type": "heading",
+              "props": {
+                "text": "全幅光學量測與五段製程規格索引",
+                "level": 1
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 37,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "color": "#ffffff",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 38
+                }
+              },
+              "motion": {
+                "preset": "none",
+                "name": "多段步進推入",
+                "trigger": "entrance",
+                "duration": 1400,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 140,
+                    "y": 0,
+                    "scale": 0.94,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 6,
+                    "offset": 0
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.45
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.65
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-9551b1c63da00bdb-7",
+              "name": "01 次微米缺陷辨識 · 02 雙光路同步取像 · 03 氣浮隔振載台",
+              "type": "text",
+              "props": {
+                "text": "01 次微米缺陷辨識 · 02 雙光路同步取像 · 03 氣浮隔振載台"
+              },
+              "style": {
+                "padding": "10px 14px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.5,
+                "borderRadius": "6px",
+                "background": "#102036",
+                "color": "#38bdf8",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-9551b1c63da00bdb-8",
+              "name": "04 自動對準補償 · 05 即時製程良率回報",
+              "type": "text",
+              "props": {
+                "text": "04 自動對準補償 · 05 即時製程良率回報"
+              },
+              "style": {
+                "padding": "10px 14px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.5,
+                "borderRadius": "6px",
+                "background": "#102036",
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-9551b1c63da00bdb-9",
+          "name": "工業光學五段規格交錯首頁橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "16px",
+            "padding": "24px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#12243d"
+          },
+          "children": [
+            {
+              "id": "n-9551b1c63da00bdb-10",
+              "name": "可追溯量測基準",
+              "type": "heading",
+              "props": {
+                "text": "可追溯量測基準",
+                "level": 2
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 22,
+                "fontWeight": 600,
+                "lineHeight": 1.3,
+                "color": "#ffffff",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-9551b1c63da00bdb-11",
+              "name": "協助產線在高速掃描下維持一致的重複性與檢出率，縮短異常排查時間。",
+              "type": "text",
+              "props": {
+                "text": "協助產線在高速掃描下維持一致的重複性與檢出率，縮短異常排查時間。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-9551b1c63da00bdb-12",
+              "name": "查看檢測設備",
+              "type": "button",
+              "props": {
+                "text": "查看檢測設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "12px 22px",
+                "margin": "4px 0 0 0",
+                "fontSize": 15,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#38bdf8",
+                "color": "#061220",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "font-inter-tight",
+  "name": "Inter Tight",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Inter Tight inter-tight 無襯線 專案管理看板標題、財務報表表頭與緊湊型數據卡片 英文 字體",
+  "path": "/library/fonts/families/inter-tight/family.css",
+  "sha256": "3dd4fbb130eb6c614b41cfa2207f99cead3dfd486e5331b838569918bcb1cb4d",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/inter-tight",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Inter Tight",
+    "css": "/library/fonts/families/inter-tight/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/inter-tight/family.css",
+      "/library/fonts/families/inter-tight/inter-tight-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/inter-tight/inter-tight-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/inter-tight/inter-tight-cyrillic-400-normal.woff2",
+      "/library/fonts/families/inter-tight/inter-tight-cyrillic-400-normal.woff",
+      "/library/fonts/families/inter-tight/inter-tight-greek-ext-400-normal.woff2",
+      "/library/fonts/families/inter-tight/inter-tight-greek-ext-400-normal.woff",
+      "/library/fonts/families/inter-tight/inter-tight-greek-400-normal.woff2",
+      "/library/fonts/families/inter-tight/inter-tight-greek-400-normal.woff",
+      "/library/fonts/families/inter-tight/inter-tight-vietnamese-400-normal.woff2",
+      "/library/fonts/families/inter-tight/inter-tight-vietnamese-400-normal.woff",
+      "/library/fonts/families/inter-tight/inter-tight-latin-ext-400-normal.woff2",
+      "/library/fonts/families/inter-tight/inter-tight-latin-ext-400-normal.woff",
+      "/library/fonts/families/inter-tight/inter-tight-latin-400-normal.woff2",
+      "/library/fonts/families/inter-tight/inter-tight-latin-400-normal.woff",
+      "/library/fonts/families/inter-tight/inter-tight-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/inter-tight/inter-tight-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/inter-tight/inter-tight-cyrillic-700-normal.woff2",
+      "/library/fonts/families/inter-tight/inter-tight-cyrillic-700-normal.woff",
+      "/library/fonts/families/inter-tight/inter-tight-greek-ext-700-normal.woff2",
+      "/library/fonts/families/inter-tight/inter-tight-greek-ext-700-normal.woff",
+      "/library/fonts/families/inter-tight/inter-tight-greek-700-normal.woff2",
+      "/library/fonts/families/inter-tight/inter-tight-greek-700-normal.woff",
+      "/library/fonts/families/inter-tight/inter-tight-vietnamese-700-normal.woff2",
+      "/library/fonts/families/inter-tight/inter-tight-vietnamese-700-normal.woff",
+      "/library/fonts/families/inter-tight/inter-tight-latin-ext-700-normal.woff2",
+      "/library/fonts/families/inter-tight/inter-tight-latin-ext-700-normal.woff",
+      "/library/fonts/families/inter-tight/inter-tight-latin-700-normal.woff2",
+      "/library/fonts/families/inter-tight/inter-tight-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-inter-tight.txt",
+    "package": "@fontsource/inter-tight",
+    "version": "5.3.1",
+    "integrity": "sha512-q809I3p/tzwdSKadHK0D9KL8euYuqtomY6pzW8i/0m34pLyvqY63VstSocaAiZHnHU4Zkr/sPPBpE8z2rkqSYQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 28,
+    "countsAs": 1,
+    "description": "無襯線 · 專案管理看板標題、財務報表表頭與緊湊型數據卡片",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

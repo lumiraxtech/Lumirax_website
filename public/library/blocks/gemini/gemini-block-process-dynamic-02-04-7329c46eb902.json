@@ -1,0 +1,177 @@
+{
+  "id": "n-12fdcba0bd268ce4-1",
+  "name": "光學薄膜應力翹曲雷射量測與退火",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#121026",
+    "color": "#ede9fe",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-12fdcba0bd268ce4-2",
+      "name": "薄膜曲率量測與退火應力調校",
+      "type": "heading",
+      "props": {
+        "text": "薄膜曲率量測與退火應力調校",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#67e8f9",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-12fdcba0bd268ce4-3",
+      "name": "量測沉積後表面曲率 → 執行退火保溫 → 複測應力變化（示範數值為虛構）。",
+      "type": "text",
+      "props": {
+        "text": "量測沉積後表面曲率 → 執行退火保溫 → 複測應力變化（示範數值為虛構）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#c4b5fd",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-12fdcba0bd268ce4-4",
+      "name": "光學量測與材料檢測實驗示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-22.png",
+        "alt": "光學量測與材料檢測實驗示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#1d193b",
+        "border": "1px solid #3730a3",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "210px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "卡規滑入對齊",
+        "trigger": "scroll",
+        "duration": 1650,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -150,
+            "y": 95,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": -22,
+            "y": 14,
+            "scale": 0.99,
+            "opacity": 0.92,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.52
+          },
+          {
+            "x": -22,
+            "y": 14,
+            "scale": 0.99,
+            "opacity": 0.92,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.68
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-12fdcba0bd268ce4-5",
+      "name": "洽詢材料與光學測試",
+      "type": "button",
+      "props": {
+        "text": "洽詢材料與光學測試",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#22d3ee",
+        "color": "#121026",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

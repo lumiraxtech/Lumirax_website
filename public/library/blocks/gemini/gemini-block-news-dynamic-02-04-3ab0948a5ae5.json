@@ -1,0 +1,162 @@
+{
+  "id": "n-006365d7eea4ca31-1",
+  "name": "客製化加速器研究動態",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#12162e",
+    "color": "#e0e7ff"
+  },
+  "children": [
+    {
+      "id": "n-006365d7eea4ca31-2",
+      "name": "客製化加速器研究動態",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1040px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-006365d7eea4ca31-3",
+          "name": "研究動態 · 運算硬體",
+          "type": "text",
+          "props": {
+            "text": "研究動態 · 運算硬體"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#818cf8"
+          },
+          "children": []
+        },
+        {
+          "id": "n-006365d7eea4ca31-4",
+          "name": "片上快取排程優化減少權重搬移造成的能源損耗",
+          "type": "heading",
+          "props": {
+            "text": "片上快取排程優化減少權重搬移造成的能源損耗",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#ffffff"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-006365d7eea4ca31-5",
+          "name": "研究顯示依層級算子特性動態調整資料重用策略，可在特定工作負載下提升每瓦效能。",
+          "type": "text",
+          "props": {
+            "text": "研究顯示依層級算子特性動態調整資料重用策略，可在特定工作負載下提升每瓦效能。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#c7d2fe"
+          },
+          "children": []
+        },
+        {
+          "id": "n-006365d7eea4ca31-6",
+          "name": "了解硬體與軟體協同方案",
+          "type": "button",
+          "props": {
+            "text": "了解硬體與軟體協同方案",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "background": "#6366f1",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "220px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

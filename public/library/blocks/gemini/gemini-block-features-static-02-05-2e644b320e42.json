@@ -1,0 +1,239 @@
+{
+  "id": "n-ce383f363162a780-1",
+  "name": "動態頻率縮放與閒置休眠節能",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#ecfdf5",
+    "color": "#064e3b"
+  },
+  "children": [
+    {
+      "id": "n-ce383f363162a780-2",
+      "name": "隨負載呼吸的動態功耗管理",
+      "type": "heading",
+      "props": {
+        "text": "隨負載呼吸的動態功耗管理",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-ce383f363162a780-3",
+      "name": "尖峰時段釋放完整效能，離峰與閒置期間迅速降頻休眠，避免無效耗電。",
+      "type": "text",
+      "props": {
+        "text": "尖峰時段釋放完整效能，離峰與閒置期間迅速降頻休眠，避免無效耗電。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#047857",
+        "margin": "0 auto 32px auto",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-ce383f363162a780-4",
+      "name": "動態頻率縮放與閒置休眠節能",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px",
+        "maxWidth": "980px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-ce383f363162a780-5",
+          "name": "動態頻率縮放與閒置休眠節能",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "22px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-ce383f363162a780-6",
+              "name": "毫秒級頻率與電壓調整",
+              "type": "heading",
+              "props": {
+                "text": "毫秒級頻率與電壓調整",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ce383f363162a780-7",
+              "name": "依佇列深度即時匹配運算頻率，兼顧回應速度與每瓦效能。",
+              "type": "text",
+              "props": {
+                "text": "依佇列深度即時匹配運算頻率，兼顧回應速度與每瓦效能。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#1f2937",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-ce383f363162a780-8",
+          "name": "動態頻率縮放與閒置休眠節能",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "22px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-ce383f363162a780-9",
+              "name": "分層深度休眠模式",
+              "type": "heading",
+              "props": {
+                "text": "分層深度休眠模式",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ce383f363162a780-10",
+              "name": "對閒置通道關閉時脈與供電域，喚醒延遲維持在可預期範圍內。",
+              "type": "text",
+              "props": {
+                "text": "對閒置通道關閉時脈與供電域，喚醒延遲維持在可預期範圍內。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#1f2937",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-ce383f363162a780-11",
+      "name": "動態頻率縮放與閒置休眠節能",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-ce383f363162a780-12",
+          "name": "了解節能硬體系列",
+          "type": "button",
+          "props": {
+            "text": "了解節能硬體系列",
+            "href": "/equipment"
+          },
+          "style": {
+            "background": "#059669",
+            "color": "#ffffff",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

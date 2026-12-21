@@ -1,0 +1,243 @@
+{
+  "id": "n-a50e5c84191e1d36-1",
+  "name": "戰隊數據分析與自訂鍵位軟體",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#111111",
+    "color": "#f5f5f5"
+  },
+  "children": [
+    {
+      "id": "n-a50e5c84191e1d36-2",
+      "name": "個人化設定檔與對戰數據洞察",
+      "type": "heading",
+      "props": {
+        "text": "個人化設定檔與對戰數據洞察",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-a50e5c84191e1d36-3",
+      "name": "隨遊戲切換專屬按鍵與 DPI 設定，並透過數據回顧提升穩定度。",
+      "type": "text",
+      "props": {
+        "text": "隨遊戲切換專屬按鍵與 DPI 設定，並透過數據回顧提升穩定度。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#a3a3a3",
+        "margin": "0 auto 32px auto",
+        "maxWidth": "640px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-a50e5c84191e1d36-4",
+      "name": "戰隊數據分析與自訂鍵位軟體",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px",
+        "maxWidth": "960px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-a50e5c84191e1d36-5",
+          "name": "戰隊數據分析與自訂鍵位軟體",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#1c1c1c",
+            "padding": "22px",
+            "borderRadius": "8px",
+            "border": "1px solid #2e2e2e",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-a50e5c84191e1d36-6",
+              "name": "多組設定檔即時切換",
+              "type": "heading",
+              "props": {
+                "text": "多組設定檔即時切換",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#fb923c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-a50e5c84191e1d36-7",
+              "name": "針對不同類型遊戲儲存獨立按鍵與光效配置，換機也能快速上手。",
+              "type": "text",
+              "props": {
+                "text": "針對不同類型遊戲儲存獨立按鍵與光效配置，換機也能快速上手。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d4",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-a50e5c84191e1d36-8",
+          "name": "戰隊數據分析與自訂鍵位軟體",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#1c1c1c",
+            "padding": "22px",
+            "borderRadius": "8px",
+            "border": "1px solid #2e2e2e",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-a50e5c84191e1d36-9",
+              "name": "操作熱區與節奏檢視",
+              "type": "heading",
+              "props": {
+                "text": "操作熱區與節奏檢視",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#fb923c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-a50e5c84191e1d36-10",
+              "name": "協助玩家檢視高壓時段的按鍵分布與反應節奏，針對性調整習慣。",
+              "type": "text",
+              "props": {
+                "text": "協助玩家檢視高壓時段的按鍵分布與反應節奏，針對性調整習慣。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d4",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-a50e5c84191e1d36-11",
+      "name": "戰隊數據分析與自訂鍵位軟體",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-a50e5c84191e1d36-12",
+          "name": "探索控制軟體",
+          "type": "button",
+          "props": {
+            "text": "探索控制軟體",
+            "href": "/software"
+          },
+          "style": {
+            "background": "#ea580c",
+            "color": "#ffffff",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "700"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

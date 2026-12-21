@@ -1,0 +1,241 @@
+{
+  "id": "n-9d6ce662ef509b31-1",
+  "name": "智慧點餐與廚房出餐同步整合",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#fff7ed",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-9d6ce662ef509b31-2",
+      "name": "前場點餐與後場出餐零落差",
+      "type": "heading",
+      "props": {
+        "text": "前場點餐與後場出餐零落差",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-9d6ce662ef509b31-3",
+      "name": "客製口味、過敏提醒與加點順序即時同步至廚房，減少漏單與溝通往返。",
+      "type": "text",
+      "props": {
+        "text": "客製口味、過敏提醒與加點順序即時同步至廚房，減少漏單與溝通往返。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#57534e",
+        "margin": "0 auto 32px auto",
+        "maxWidth": "640px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-9d6ce662ef509b31-4",
+      "name": "智慧點餐與廚房出餐同步整合",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px",
+        "maxWidth": "980px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-9d6ce662ef509b31-5",
+          "name": "智慧點餐與廚房出餐同步整合",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "22px",
+            "borderRadius": "12px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-9d6ce662ef509b31-6",
+              "name": "客製備註精準傳達",
+              "type": "heading",
+              "props": {
+                "text": "客製備註精準傳達",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#c2410c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-9d6ce662ef509b31-7",
+              "name": "辣度、熟度與忌口資訊清楚呈現於對應料理單，降低做錯風險。",
+              "type": "text",
+              "props": {
+                "text": "辣度、熟度與忌口資訊清楚呈現於對應料理單，降低做錯風險。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-9d6ce662ef509b31-8",
+          "name": "智慧點餐與廚房出餐同步整合",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "22px",
+            "borderRadius": "12px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-9d6ce662ef509b31-9",
+              "name": "出餐順序智慧排程",
+              "type": "heading",
+              "props": {
+                "text": "出餐順序智慧排程",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#c2410c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-9d6ce662ef509b31-10",
+              "name": "依烹調耗時協調同桌菜色上桌節奏，提升整體用餐體驗。",
+              "type": "text",
+              "props": {
+                "text": "依烹調耗時協調同桌菜色上桌節奏，提升整體用餐體驗。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-9d6ce662ef509b31-11",
+      "name": "智慧點餐與廚房出餐同步整合",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-9d6ce662ef509b31-12",
+          "name": "了解餐飲管理軟體",
+          "type": "button",
+          "props": {
+            "text": "了解餐飲管理軟體",
+            "href": "/software"
+          },
+          "style": {
+            "background": "#ea580c",
+            "color": "#ffffff",
+            "padding": "12px 26px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "id": "n-6f1748033fcaaf0d-1",
+  "name": "溫潤照護與健康管理橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.1fr 0.9fr",
+    "gap": "40px",
+    "padding": "60px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f4f7f5",
+    "color": "#1f2d27"
+  },
+  "children": [
+    {
+      "id": "n-6f1748033fcaaf0d-2",
+      "name": "溫潤照護與健康管理橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-6f1748033fcaaf0d-3",
+          "name": "讓智慧照護走入日常安心時刻",
+          "type": "heading",
+          "props": {
+            "text": "讓智慧照護走入日常安心時刻",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 37,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#1f2d27",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-6f1748033fcaaf0d-4",
+          "name": "透過直覺介面與穩定感測數據，協助照護團隊與家庭掌握健康變化。",
+          "type": "text",
+          "props": {
+            "text": "透過直覺介面與穩定感測數據，協助照護團隊與家庭掌握健康變化。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.65,
+            "color": "#475c52",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-6f1748033fcaaf0d-5",
+          "name": "預約專業諮詢",
+          "type": "button",
+          "props": {
+            "text": "預約專業諮詢",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#2d6a4f",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-6f1748033fcaaf0d-6",
+      "name": "健康照護與醫療科技應用場景",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-medical-03.png",
+        "alt": "健康照護與醫療科技應用場景"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

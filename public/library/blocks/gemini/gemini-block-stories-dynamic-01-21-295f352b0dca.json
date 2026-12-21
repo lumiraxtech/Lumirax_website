@@ -1,0 +1,192 @@
+{
+  "id": "n-ccf4a3ff5e8366e8-1",
+  "name": "散熱結構調校與軟體動態誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#131722",
+    "color": "#f1f5f9"
+  },
+  "children": [
+    {
+      "id": "n-ccf4a3ff5e8366e8-2",
+      "name": "散熱結構與效能模式調校實錄",
+      "type": "heading",
+      "props": {
+        "text": "散熱結構與效能模式調校實錄",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.22,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-ccf4a3ff5e8366e8-3",
+      "name": "電競硬體與散熱結構特寫",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-02.png",
+        "alt": "電競硬體與散熱結構特寫"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "推軌放大後撤",
+        "trigger": "scroll",
+        "duration": 1950,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 40,
+            "y": 50,
+            "scale": 0.88,
+            "opacity": 0.3,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 8,
+            "y": 8,
+            "scale": 1.15,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.52
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "scale": 1.04,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.8
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-ccf4a3ff5e8366e8-4",
+      "name": "散熱結構調校與軟體動態誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "20px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-ccf4a3ff5e8366e8-5",
+          "name": "依據即時溫度回饋調整散熱曲線，在峰值效能與安靜運作間取得平衡。",
+          "type": "text",
+          "props": {
+            "text": "依據即時溫度回饋調整散熱曲線，在峰值效能與安靜運作間取得平衡。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-ccf4a3ff5e8366e8-6",
+          "name": "查看調校軟體",
+          "type": "button",
+          "props": {
+            "text": "查看調校軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#06b6d4",
+            "color": "#041c24",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

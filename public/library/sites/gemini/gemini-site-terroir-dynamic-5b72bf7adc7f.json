@@ -1,0 +1,1720 @@
+{
+  "id": "orbita",
+  "schemaVersion": 1,
+  "name": "TERROIR 原野餐桌 · 動態敘事",
+  "brand": "TERROIR 原野餐桌",
+  "tagline": "以四季採收與農園風土記錄每一道餐桌風味。",
+  "theme": {
+    "dark": "#16261B",
+    "accent": "#2E6F40",
+    "background": "#F4F7F2",
+    "font": "\"Noto Serif TC\",serif",
+    "radius": 8
+  },
+  "pages": [
+    {
+      "id": "terroir-page-0",
+      "name": "首頁",
+      "slug": "",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "首頁｜TERROIR 原野餐桌",
+        "description": "TERROIR 原野餐桌產地紀錄首頁，呈現農園採收、食材日記與季節餐桌。"
+      },
+      "nodes": [
+        {
+          "id": "terroir-0-1",
+          "name": "首頁",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "terroir-0-2",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "56px 24px",
+                "background": "#F4F7F2",
+                "color": "#16261B",
+                "display": "grid",
+                "gap": "28px",
+                "gridTemplateColumns": "1fr 1.1fr",
+                "alignItems": "center"
+              },
+              "children": [
+                {
+                  "id": "terroir-0-3",
+                  "name": "首頁",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "14px",
+                    "maxWidth": "540px"
+                  },
+                  "children": [
+                    {
+                      "id": "terroir-0-4",
+                      "name": "從晨間採收到原野餐桌",
+                      "type": "heading",
+                      "props": {
+                        "text": "從晨間採收到原野餐桌",
+                        "level": 1
+                      },
+                      "style": {
+                        "fontSize": "38px",
+                        "fontWeight": "600",
+                        "lineHeight": "1.2",
+                        "color": "#16261B"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 38
+                        }
+                      }
+                    },
+                    {
+                      "id": "terroir-0-5",
+                      "name": "食材日記 [HARVEST / ORCHARD / CELLAR]｜依當令採收節氣調整菜色與茶席。",
+                      "type": "text",
+                      "props": {
+                        "text": "食材日記 [HARVEST / ORCHARD / CELLAR]｜依當令採收節氣調整菜色與茶席。"
+                      },
+                      "style": {
+                        "fontSize": "15px",
+                        "lineHeight": "1.65",
+                        "color": "#334A3A"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "terroir-0-6",
+                      "name": "翻閱季節產地與菜色",
+                      "type": "button",
+                      "props": {
+                        "text": "翻閱季節產地與菜色",
+                        "href": "/discover"
+                      },
+                      "style": {
+                        "padding": "12px 20px",
+                        "background": "#2E6F40",
+                        "color": "#FFFFFF",
+                        "borderRadius": "4px",
+                        "fontSize": "14px",
+                        "display": "inline-block"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "terroir-0-7",
+                  "name": "果園產地餐桌與當季蔬果擺盤",
+                  "type": "image",
+                  "props": {
+                    "src": "/library/generated/gemini-dining-06.png",
+                    "alt": "果園產地餐桌與當季蔬果擺盤"
+                  },
+                  "style": {
+                    "width": "100%",
+                    "height": "325px",
+                    "objectFit": "cover",
+                    "borderRadius": "6px",
+                    "border": "1px solid #B7CCB9"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "height": "auto",
+                      "maxHeight": 430
+                    }
+                  },
+                  "motion": {
+                    "preset": "none",
+                    "name": "庭院視差回落",
+                    "trigger": "scroll",
+                    "duration": 2000,
+                    "delay": 0,
+                    "start": 10,
+                    "end": 85,
+                    "strength": 1,
+                    "easing": "smooth",
+                    "keyframes": [
+                      {
+                        "x": -95,
+                        "y": -140,
+                        "scale": 0.95,
+                        "opacity": 0.25,
+                        "rotate": -5,
+                        "blur": 6,
+                        "offset": 0
+                      },
+                      {
+                        "x": -18,
+                        "y": 16,
+                        "scale": 1,
+                        "opacity": 0.92,
+                        "rotate": 2,
+                        "blur": 1,
+                        "offset": 0.55
+                      },
+                      {
+                        "x": 0,
+                        "y": 0,
+                        "scale": 1,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 1
+                      }
+                    ]
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "terroir-0-8",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "44px 24px",
+                "background": "#E6EFE5",
+                "color": "#16261B",
+                "display": "grid",
+                "gap": "18px"
+              },
+              "children": [
+                {
+                  "id": "terroir-0-9",
+                  "name": "農園到餐桌的三段節奏",
+                  "type": "heading",
+                  "props": {
+                    "text": "農園到餐桌的三段節奏",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "24px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "terroir-0-10",
+                  "name": "首頁",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "16px",
+                    "gridTemplateColumns": "repeat(3, 1fr)"
+                  },
+                  "children": [
+                    {
+                      "id": "terroir-0-11",
+                      "name": "清晨採摘：於露水未散時採收香草與嫩葉，保留脆度與植物香氣。",
+                      "type": "text",
+                      "props": {
+                        "text": "清晨採摘：於露水未散時採收香草與嫩葉，保留脆度與植物香氣。"
+                      },
+                      "style": {
+                        "padding": "18px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #C2D6C5",
+                        "borderRadius": "4px",
+                        "fontSize": "14px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "terroir-0-12",
+                      "name": "分級保鮮：依根莖、葉菜與果實含水率分層預冷，減少運輸耗損。",
+                      "type": "text",
+                      "props": {
+                        "text": "分級保鮮：依根莖、葉菜與果實含水率分層預冷，減少運輸耗損。"
+                      },
+                      "style": {
+                        "padding": "18px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #C2D6C5",
+                        "borderRadius": "4px",
+                        "fontSize": "14px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "terroir-0-13",
+                      "name": "原野上桌：以油漬香草、海鹽結晶與山茶佐味，呈現產地輪廓。",
+                      "type": "text",
+                      "props": {
+                        "text": "原野上桌：以油漬香草、海鹽結晶與山茶佐味，呈現產地輪廓。"
+                      },
+                      "style": {
+                        "padding": "18px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #C2D6C5",
+                        "borderRadius": "4px",
+                        "fontSize": "14px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  },
+                  "motion": {
+                    "preset": "none",
+                    "name": "檢視框平緩微移循環",
+                    "trigger": "loop",
+                    "duration": 3600,
+                    "delay": 0,
+                    "start": 10,
+                    "end": 85,
+                    "strength": 1,
+                    "easing": "smooth",
+                    "keyframes": [
+                      {
+                        "x": 0,
+                        "y": 0,
+                        "scale": 1,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 0
+                      },
+                      {
+                        "x": -9,
+                        "y": -6,
+                        "scale": 1.02,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 0.35
+                      },
+                      {
+                        "x": 6,
+                        "y": 4,
+                        "scale": 0.99,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 0.7
+                      },
+                      {
+                        "x": 0,
+                        "y": 0,
+                        "scale": 1,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 1
+                      }
+                    ]
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "terroir-0-14",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#1B3B26",
+                "color": "#F4F7F2",
+                "display": "grid",
+                "gap": "14px"
+              },
+              "children": [
+                {
+                  "id": "terroir-0-15",
+                  "name": "預約季節餐桌席次或產地合作",
+                  "type": "heading",
+                  "props": {
+                    "text": "預約季節餐桌席次或產地合作",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "600",
+                    "color": "#F4F7F2"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "terroir-0-16",
+                  "name": "前往聯絡與餐桌預約",
+                  "type": "button",
+                  "props": {
+                    "text": "前往聯絡與餐桌預約",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "padding": "11px 20px",
+                    "background": "#FFFFFF",
+                    "color": "#1B3B26",
+                    "borderRadius": "4px",
+                    "fontSize": "14px",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "terroir-page-1",
+      "name": "產地菜色",
+      "slug": "discover",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "產地菜色｜TERROIR 原野餐桌",
+        "description": "展示四項產地採收、海鹽結晶、溫室花卉與山茶餐桌紀錄。"
+      },
+      "nodes": [
+        {
+          "id": "terroir-1-1",
+          "name": "產地菜色",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "terroir-1-2",
+              "name": "產地菜色",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#F4F7F2",
+                "color": "#16261B",
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "terroir-1-3",
+                  "name": "季節食材與產地風土誌",
+                  "type": "heading",
+                  "props": {
+                    "text": "季節食材與產地風土誌",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "terroir-1-4",
+                  "name": "四篇產地筆記，記錄海鹽結晶池、食用花溫室、山間茶席與冷鏈分級。",
+                  "type": "text",
+                  "props": {
+                    "text": "四篇產地筆記，記錄海鹽結晶池、食用花溫室、山間茶席與冷鏈分級。"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "color": "#334A3A"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "terroir-1-5",
+              "name": "產地菜色",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#E6EFE5",
+                "color": "#16261B",
+                "display": "grid",
+                "gap": "24px",
+                "gridTemplateColumns": "repeat(2, 1fr)"
+              },
+              "children": [
+                {
+                  "id": "terroir-1-6",
+                  "name": "產地菜色",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #C2D6C5",
+                    "borderRadius": "6px",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "terroir-1-7",
+                      "name": "鹽田採收與海鹽結晶槽日照作業",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-dining-35.jpeg",
+                        "alt": "鹽田採收與海鹽結晶槽日照作業"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover",
+                        "borderRadius": "4px"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "terroir-1-8",
+                      "name": "日記 01｜沿海結晶槽薄鹽",
+                      "type": "heading",
+                      "props": {
+                        "text": "日記 01｜沿海結晶槽薄鹽",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "600"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "terroir-1-9",
+                      "name": "採收季節：秋分海風乾燥期撈取表層鹽花，保留礦物鹹香與鬆脆顆粒。",
+                      "type": "text",
+                      "props": {
+                        "text": "採收季節：秋分海風乾燥期撈取表層鹽花，保留礦物鹹香與鬆脆顆粒。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#334A3A"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  },
+                  "motion": {
+                    "preset": "none",
+                    "name": "案例弧線逼近駐留",
+                    "trigger": "entrance",
+                    "duration": 1550,
+                    "delay": 0,
+                    "start": 10,
+                    "end": 85,
+                    "strength": 1,
+                    "easing": "smooth",
+                    "keyframes": [
+                      {
+                        "x": 140,
+                        "y": 105,
+                        "scale": 0.93,
+                        "opacity": 0,
+                        "rotate": -6,
+                        "blur": 6,
+                        "offset": 0
+                      },
+                      {
+                        "x": 24,
+                        "y": 16,
+                        "scale": 0.99,
+                        "opacity": 0.92,
+                        "rotate": -2,
+                        "blur": 1,
+                        "offset": 0.52
+                      },
+                      {
+                        "x": 24,
+                        "y": 16,
+                        "scale": 0.99,
+                        "opacity": 0.92,
+                        "rotate": -2,
+                        "blur": 1,
+                        "offset": 0.72
+                      },
+                      {
+                        "x": 0,
+                        "y": 0,
+                        "scale": 1,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 1
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "terroir-1-10",
+                  "name": "產地菜色",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #C2D6C5",
+                    "borderRadius": "6px",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "terroir-1-11",
+                      "name": "食用花溫室採摘桌與新鮮花朵籃",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-dining-37.jpeg",
+                        "alt": "食用花溫室採摘桌與新鮮花朵籃"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover",
+                        "borderRadius": "4px"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "terroir-1-12",
+                      "name": "日記 02｜高原溫室食用花",
+                      "type": "heading",
+                      "props": {
+                        "text": "日記 02｜高原溫室食用花",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "600"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "terroir-1-13",
+                      "name": "採收季節：冬末春初日照溫和時分採摘金蓮花與香蜂草，點綴冷盤。",
+                      "type": "text",
+                      "props": {
+                        "text": "採收季節：冬末春初日照溫和時分採摘金蓮花與香蜂草，點綴冷盤。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#334A3A"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "terroir-1-14",
+                  "name": "產地菜色",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #C2D6C5",
+                    "borderRadius": "6px",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "terroir-1-15",
+                      "name": "山間手沖烏龍茶席與陶壺茶器",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-dining-03.png",
+                        "alt": "山間手沖烏龍茶席與陶壺茶器"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover",
+                        "borderRadius": "4px"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "terroir-1-16",
+                      "name": "日記 03｜高海拔春茶佐餐席",
+                      "type": "heading",
+                      "props": {
+                        "text": "日記 03｜高海拔春茶佐餐席",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "600"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "terroir-1-17",
+                      "name": "採收季節：清明前後手工摘取一心二葉，以山泉水沖泡平衡油脂香氣。",
+                      "type": "text",
+                      "props": {
+                        "text": "採收季節：清明前後手工摘取一心二葉，以山泉水沖泡平衡油脂香氣。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#334A3A"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  },
+                  "motion": {
+                    "preset": "none",
+                    "name": "庭院視差回落",
+                    "trigger": "scroll",
+                    "duration": 2000,
+                    "delay": 0,
+                    "start": 10,
+                    "end": 85,
+                    "strength": 1,
+                    "easing": "smooth",
+                    "keyframes": [
+                      {
+                        "x": -95,
+                        "y": -140,
+                        "scale": 0.95,
+                        "opacity": 0.25,
+                        "rotate": -5,
+                        "blur": 6,
+                        "offset": 0
+                      },
+                      {
+                        "x": -18,
+                        "y": 16,
+                        "scale": 1,
+                        "opacity": 0.92,
+                        "rotate": 2,
+                        "blur": 1,
+                        "offset": 0.55
+                      },
+                      {
+                        "x": 0,
+                        "y": 0,
+                        "scale": 1,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 1
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "terroir-1-18",
+                  "name": "產地菜色",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #C2D6C5",
+                    "borderRadius": "6px",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "terroir-1-19",
+                      "name": "蔬果冷鏈分級工場分選輸送與品檢",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-dining-46.jpeg",
+                        "alt": "蔬果冷鏈分級工場分選輸送與品檢"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover",
+                        "borderRadius": "4px"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "terroir-1-20",
+                      "name": "日記 04｜產地冷鏈分級紀錄",
+                      "type": "heading",
+                      "props": {
+                        "text": "日記 04｜產地冷鏈分級紀錄",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "600"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "terroir-1-21",
+                      "name": "採收季節：盛夏瓜果採後即時降溫分級，維持果肉甜度與切面色澤。",
+                      "type": "text",
+                      "props": {
+                        "text": "採收季節：盛夏瓜果採後即時降溫分級，維持果肉甜度與切面色澤。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#334A3A"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "terroir-1-22",
+              "name": "產地菜色",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "36px 24px",
+                "background": "#F4F7F2",
+                "color": "#16261B",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "terroir-1-23",
+                  "name": "認識原野餐桌的農園夥伴關係",
+                  "type": "heading",
+                  "props": {
+                    "text": "認識原野餐桌的農園夥伴關係",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "terroir-1-24",
+                  "name": "閱讀原野餐桌故事",
+                  "type": "button",
+                  "props": {
+                    "text": "閱讀原野餐桌故事",
+                    "href": "/story"
+                  },
+                  "style": {
+                    "padding": "10px 18px",
+                    "background": "#2E6F40",
+                    "color": "#FFFFFF",
+                    "borderRadius": "4px",
+                    "fontSize": "14px",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "terroir-page-2",
+      "name": "餐桌故事",
+      "slug": "story",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "餐桌故事｜TERROIR 原野餐桌",
+        "description": "說明 TERROIR 原野餐桌與在地農園、鹽場及茶農的協作歷程。"
+      },
+      "nodes": [
+        {
+          "id": "terroir-2-1",
+          "name": "餐桌故事",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "terroir-2-2",
+              "name": "餐桌故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#F4F7F2",
+                "color": "#16261B",
+                "display": "grid",
+                "gap": "14px"
+              },
+              "children": [
+                {
+                  "id": "terroir-2-3",
+                  "name": "跟著風土與採收曆開菜單",
+                  "type": "heading",
+                  "props": {
+                    "text": "跟著風土與採收曆開菜單",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  },
+                  "motion": {
+                    "preset": "none",
+                    "name": "多段步進推入",
+                    "trigger": "entrance",
+                    "duration": 1400,
+                    "delay": 0,
+                    "start": 10,
+                    "end": 85,
+                    "strength": 1,
+                    "easing": "out",
+                    "keyframes": [
+                      {
+                        "x": 140,
+                        "y": 0,
+                        "scale": 0.94,
+                        "opacity": 0,
+                        "rotate": 0,
+                        "blur": 6,
+                        "offset": 0
+                      },
+                      {
+                        "x": 55,
+                        "y": 0,
+                        "scale": 0.98,
+                        "opacity": 0.85,
+                        "rotate": 0,
+                        "blur": 1,
+                        "offset": 0.45
+                      },
+                      {
+                        "x": 55,
+                        "y": 0,
+                        "scale": 0.98,
+                        "opacity": 0.85,
+                        "rotate": 0,
+                        "blur": 1,
+                        "offset": 0.65
+                      },
+                      {
+                        "x": 0,
+                        "y": 0,
+                        "scale": 1,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 1
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "terroir-2-4",
+                  "name": "TERROIR 原野餐桌與丘陵果園、沿海鹽田與山林茶區建立長期採收紀錄，讓每一季菜色反映真實氣候。",
+                  "type": "text",
+                  "props": {
+                    "text": "TERROIR 原野餐桌與丘陵果園、沿海鹽田與山林茶區建立長期採收紀錄，讓每一季菜色反映真實氣候。"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "lineHeight": "1.65",
+                    "color": "#334A3A"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "terroir-2-5",
+              "name": "餐桌故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#E6EFE5",
+                "color": "#16261B",
+                "display": "grid",
+                "gap": "16px"
+              },
+              "children": [
+                {
+                  "id": "terroir-2-6",
+                  "name": "三項產地餐桌承諾",
+                  "type": "heading",
+                  "props": {
+                    "text": "三項產地餐桌承諾",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "terroir-2-7",
+                  "name": "餐桌故事",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "14px",
+                    "gridTemplateColumns": "repeat(3, 1fr)"
+                  },
+                  "children": [
+                    {
+                      "id": "terroir-2-8",
+                      "name": "標示產地：菜單清楚註明農園位置與採收週次，不以全年同款食材掩蓋季節。",
+                      "type": "text",
+                      "props": {
+                        "text": "標示產地：菜單清楚註明農園位置與採收週次，不以全年同款食材掩蓋季節。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #C2D6C5",
+                        "borderRadius": "4px",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "terroir-2-9",
+                      "name": "全物利用：果皮、茶渣與香草莖葉轉化為油漬、高湯底或堆肥循環。",
+                      "type": "text",
+                      "props": {
+                        "text": "全物利用：果皮、茶渣與香草莖葉轉化為油漬、高湯底或堆肥循環。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #C2D6C5",
+                        "borderRadius": "4px",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "terroir-2-10",
+                      "name": "適度烹調：以低溫慢煮與輕拌取代過度調味，突顯食材本身質地。",
+                      "type": "text",
+                      "props": {
+                        "text": "適度烹調：以低溫慢煮與輕拌取代過度調味，突顯食材本身質地。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #C2D6C5",
+                        "borderRadius": "4px",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  },
+                  "motion": {
+                    "preset": "none",
+                    "name": "步驟鍵點擊回彈鎖定",
+                    "trigger": "click",
+                    "duration": 400,
+                    "delay": 0,
+                    "start": 10,
+                    "end": 85,
+                    "strength": 1,
+                    "easing": "out",
+                    "keyframes": [
+                      {
+                        "x": 0,
+                        "y": 0,
+                        "scale": 1,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 0
+                      },
+                      {
+                        "x": 12,
+                        "y": -4,
+                        "scale": 1.05,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 0.45
+                      },
+                      {
+                        "x": 6,
+                        "y": -2,
+                        "scale": 1.02,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 0.75
+                      },
+                      {
+                        "x": 8,
+                        "y": -2,
+                        "scale": 1.02,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 1
+                      }
+                    ]
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "terroir-2-11",
+              "name": "餐桌故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "36px 24px",
+                "background": "#F4F7F2",
+                "color": "#16261B",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "terroir-2-12",
+                  "name": "想預訂季節餐桌或洽談食材供應？",
+                  "type": "heading",
+                  "props": {
+                    "text": "想預訂季節餐桌或洽談食材供應？",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "terroir-2-13",
+                  "name": "前往聯絡頁面",
+                  "type": "button",
+                  "props": {
+                    "text": "前往聯絡頁面",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "padding": "10px 18px",
+                    "background": "#2E6F40",
+                    "color": "#FFFFFF",
+                    "borderRadius": "4px",
+                    "fontSize": "14px",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "terroir-page-3",
+      "name": "聯絡我們",
+      "slug": "contact",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "聯絡我們｜TERROIR 原野餐桌",
+        "description": "提供 TERROIR 原野餐桌示範地址、電子信箱與預約洽詢表單。"
+      },
+      "nodes": [
+        {
+          "id": "terroir-3-1",
+          "name": "聯絡我們",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "terroir-3-2",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#F4F7F2",
+                "color": "#16261B",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "terroir-3-3",
+                  "name": "聯絡 TERROIR 原野餐桌",
+                  "type": "heading",
+                  "props": {
+                    "text": "聯絡 TERROIR 原野餐桌",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  },
+                  "motion": {
+                    "preset": "none",
+                    "name": "標題回撤切入",
+                    "trigger": "entrance",
+                    "duration": 1100,
+                    "delay": 0,
+                    "start": 10,
+                    "end": 85,
+                    "strength": 1,
+                    "easing": "out",
+                    "keyframes": [
+                      {
+                        "x": -120,
+                        "y": 16,
+                        "scale": 0.96,
+                        "opacity": 0,
+                        "rotate": 0,
+                        "blur": 6,
+                        "offset": 0
+                      },
+                      {
+                        "x": -152,
+                        "y": 22,
+                        "scale": 0.95,
+                        "opacity": 0.4,
+                        "rotate": 0,
+                        "blur": 4,
+                        "offset": 0.26
+                      },
+                      {
+                        "x": 0,
+                        "y": 0,
+                        "scale": 1,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 1
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "terroir-3-4",
+                  "name": "示範地址：宜蘭縣員山鄉原野採收示範路 15 號｜電子郵件：table@terroir-field.example",
+                  "type": "text",
+                  "props": {
+                    "text": "示範地址：宜蘭縣員山鄉原野採收示範路 15 號｜電子郵件：table@terroir-field.example"
+                  },
+                  "style": {
+                    "fontSize": "14px",
+                    "lineHeight": "1.6",
+                    "color": "#334A3A"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "terroir-3-5",
+                  "name": "寄信至原野餐桌",
+                  "type": "button",
+                  "props": {
+                    "text": "寄信至原野餐桌",
+                    "href": "mailto:table@terroir-field.example"
+                  },
+                  "style": {
+                    "padding": "10px 16px",
+                    "background": "#FFFFFF",
+                    "color": "#2E6F40",
+                    "border": "1px solid #2E6F40",
+                    "borderRadius": "4px",
+                    "fontSize": "13px",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "terroir-3-6",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#E6EFE5",
+                "color": "#16261B",
+                "display": "grid",
+                "gap": "16px",
+                "maxWidth": "680px"
+              },
+              "children": [
+                {
+                  "id": "terroir-3-7",
+                  "name": "聯絡我們",
+                  "type": "form",
+                  "props": {
+                    "title": "季節餐桌訂位與產地合作表單",
+                    "button": "送出預約需求",
+                    "success": "需求已儲存於本機示範工作區。"
+                  },
+                  "style": {
+                    "padding": "24px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #C2D6C5",
+                    "borderRadius": "6px"
+                  },
+                  "children": [],
+                  "motion": {
+                    "preset": "none",
+                    "name": "步驟鍵點擊回彈鎖定",
+                    "trigger": "click",
+                    "duration": 400,
+                    "delay": 0,
+                    "start": 10,
+                    "end": 85,
+                    "strength": 1,
+                    "easing": "out",
+                    "keyframes": [
+                      {
+                        "x": 0,
+                        "y": 0,
+                        "scale": 1,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 0
+                      },
+                      {
+                        "x": 12,
+                        "y": -4,
+                        "scale": 1.05,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 0.45
+                      },
+                      {
+                        "x": 6,
+                        "y": -2,
+                        "scale": 1.02,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 0.75
+                      },
+                      {
+                        "x": 8,
+                        "y": -2,
+                        "scale": 1.02,
+                        "opacity": 1,
+                        "rotate": 0,
+                        "blur": 0,
+                        "offset": 1
+                      }
+                    ]
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "terroir-3-8",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "32px 24px",
+                "background": "#F4F7F2",
+                "color": "#16261B",
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "terroir-3-9",
+                  "name": "返回首頁或翻閱產地菜色",
+                  "type": "heading",
+                  "props": {
+                    "text": "返回首頁或翻閱產地菜色",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "20px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "terroir-3-10",
+                  "name": "回到 TERROIR 首頁",
+                  "type": "button",
+                  "props": {
+                    "text": "回到 TERROIR 首頁",
+                    "href": "/"
+                  },
+                  "style": {
+                    "padding": "10px 16px",
+                    "background": "#2E6F40",
+                    "color": "#FFFFFF",
+                    "borderRadius": "4px",
+                    "fontSize": "13px",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "collections": {},
+  "components": [],
+  "settings": {
+    "siteUrl": "https://orbita.example",
+    "locale": "zh-Hant",
+    "contactEmail": "hello@orbita.example",
+    "navigation": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "產地菜色",
+        "href": "/discover"
+      },
+      {
+        "label": "餐桌故事",
+        "href": "/story"
+      },
+      {
+        "label": "聯絡我們",
+        "href": "/contact"
+      }
+    ],
+    "fontCss": [
+      "/library/fonts/families/noto-serif-tc/family.css"
+    ],
+    "footerText": "TERROIR 原野餐桌 · 虛構品牌原創範本",
+    "materialAttributions": []
+  }
+}

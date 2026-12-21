@@ -1,0 +1,213 @@
+{
+  "id": "n-9469118a90c20ca3-1",
+  "name": "臨床工作流程串聯與交班效率",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "76px 24px",
+    "background": "#f0f9ff",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-9469118a90c20ca3-2",
+      "name": "順暢的臨床工作流程與資訊銜接",
+      "type": "heading",
+      "props": {
+        "text": "順暢的臨床工作流程與資訊銜接",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-9469118a90c20ca3-3",
+      "name": "減少跨科別與班別之間的重複登錄，讓醫護人員把時間留給病人照護。",
+      "type": "text",
+      "props": {
+        "text": "減少跨科別與班別之間的重複登錄，讓醫護人員把時間留給病人照護。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.65",
+        "color": "#334155",
+        "margin": "0 0 32px 0",
+        "maxWidth": "680px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-9469118a90c20ca3-4",
+      "name": "臨床工作流程串聯與交班效率",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.1fr 1fr",
+        "gap": "32px",
+        "alignItems": "center",
+        "margin": "0 0 28px 0"
+      },
+      "children": [
+        {
+          "id": "n-9469118a90c20ca3-5",
+          "name": "現代醫療診間與臨床作業環境",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-medical-01.png",
+            "alt": "現代醫療診間與臨床作業環境"
+          },
+          "style": {
+            "width": "100%",
+            "height": "330px",
+            "objectFit": "cover",
+            "borderRadius": "12px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-9469118a90c20ca3-6",
+          "name": "臨床工作流程串聯與交班效率",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-9469118a90c20ca3-7",
+              "name": "關鍵數值一目了然",
+              "type": "heading",
+              "props": {
+                "text": "關鍵數值一目了然",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#0284c7",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-9469118a90c20ca3-8",
+              "name": "整合檢驗與影像摘要，協助團隊在查房與交班時快速掌握重點。",
+              "type": "text",
+              "props": {
+                "text": "整合檢驗與影像摘要，協助團隊在查房與交班時快速掌握重點。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.65",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-9469118a90c20ca3-9",
+              "name": "標準化交班清單",
+              "type": "heading",
+              "props": {
+                "text": "標準化交班清單",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#0284c7",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-9469118a90c20ca3-10",
+              "name": "降低遺漏追蹤項目的風險，提升跨單位協作一致性。",
+              "type": "text",
+              "props": {
+                "text": "降低遺漏追蹤項目的風險，提升跨單位協作一致性。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.65",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-9469118a90c20ca3-11",
+      "name": "了解臨床資訊系統",
+      "type": "button",
+      "props": {
+        "text": "了解臨床資訊系統",
+        "href": "/software"
+      },
+      "style": {
+        "background": "#0284c7",
+        "color": "#ffffff",
+        "padding": "12px 24px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

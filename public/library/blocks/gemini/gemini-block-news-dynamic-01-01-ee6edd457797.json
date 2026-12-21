@@ -1,0 +1,257 @@
+{
+  "id": "n-28ddf9763ad7792e-1",
+  "name": "光互連封裝專題導讀",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "76px 32px",
+    "background": "#070f1e",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-28ddf9763ad7792e-2",
+      "name": "光互連封裝專題導讀",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1180px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 1fr",
+        "gap": "42px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-28ddf9763ad7792e-3",
+          "name": "光電共封裝測試平台與高密度光纖陣列",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-02.png",
+            "alt": "光電共封裝測試平台與高密度光纖陣列"
+          },
+          "style": {
+            "width": "100%",
+            "height": "370px",
+            "objectFit": "cover",
+            "borderRadius": "12px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "角隅拉回鎖定",
+            "trigger": "scroll",
+            "duration": 1650,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -160,
+                "y": -100,
+                "scale": 0.92,
+                "opacity": 0.2,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": 10,
+                "scale": 1.02,
+                "opacity": 0.98,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.66
+              },
+              {
+                "x": -5,
+                "y": -3,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-28ddf9763ad7792e-4",
+          "name": "光互連封裝專題導讀",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "16px"
+          },
+          "children": [
+            {
+              "id": "n-28ddf9763ad7792e-5",
+              "name": "專題導讀 · 01 / 03",
+              "type": "text",
+              "props": {
+                "text": "專題導讀 · 01 / 03"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "letterSpacing": "1.6px",
+                "color": "#38bdf8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-28ddf9763ad7792e-6",
+              "name": "光互連走向封裝層級：降低高頻電訊號衰減的新路徑",
+              "type": "heading",
+              "props": {
+                "text": "光互連走向封裝層級：降低高頻電訊號衰減的新路徑",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "30px",
+                "fontWeight": "700",
+                "lineHeight": "1.25",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              },
+              "motion": {
+                "preset": "none",
+                "name": "多段步進推入",
+                "trigger": "entrance",
+                "duration": 1400,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 140,
+                    "y": 0,
+                    "scale": 0.94,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 6,
+                    "offset": 0
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.45
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.65
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-28ddf9763ad7792e-7",
+              "name": "導讀重點涵蓋光波導耦合公差控制、熱膨脹匹配與機櫃間高速鏈路驗證。",
+              "type": "text",
+              "props": {
+                "text": "導讀重點涵蓋光波導耦合公差控制、熱膨脹匹配與機櫃間高速鏈路驗證。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-28ddf9763ad7792e-8",
+              "name": "探索相關軟體方案",
+              "type": "button",
+              "props": {
+                "text": "探索相關軟體方案",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "12px 22px",
+                "background": "#0284c7",
+                "color": "#ffffff",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

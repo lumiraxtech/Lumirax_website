@@ -1,0 +1,195 @@
+{
+  "id": "n-bf32d0bb6135cbc7-1",
+  "name": "光學量測材料取捨與校準誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0b1423",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-bf32d0bb6135cbc7-2",
+      "name": "光學量測材料取捨與校準誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-bf32d0bb6135cbc7-3",
+          "name": "量測底座材料取捨與隔振表現",
+          "type": "heading",
+          "props": {
+            "text": "量測底座材料取捨與隔振表現",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-bf32d0bb6135cbc7-4",
+          "name": "聯繫工程團隊",
+          "type": "button",
+          "props": {
+            "text": "聯繫工程團隊",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-bf32d0bb6135cbc7-5",
+      "name": "光學量測平台與精密儀器畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-04.png",
+        "alt": "光學量測平台與精密儀器畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "角隅拉回鎖定",
+        "trigger": "scroll",
+        "duration": 1650,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -160,
+            "y": -100,
+            "scale": 0.92,
+            "opacity": 0.2,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 16,
+            "y": 10,
+            "scale": 1.02,
+            "opacity": 0.98,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.66
+          },
+          {
+            "x": -5,
+            "y": -3,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.84
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-bf32d0bb6135cbc7-6",
+      "name": "在底座剛性與搬運重量之間取得平衡，搭配隔振支撐抑制環境微震對量測的干擾。",
+      "type": "text",
+      "props": {
+        "text": "在底座剛性與搬運重量之間取得平衡，搭配隔振支撐抑制環境微震對量測的干擾。"
+      },
+      "style": {
+        "padding": "14px 18px",
+        "margin": "0",
+        "width": "100%",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": 1.6,
+        "borderRadius": "8px",
+        "background": "#122238",
+        "color": "#cbd5e1",
+        "textAlign": "left"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

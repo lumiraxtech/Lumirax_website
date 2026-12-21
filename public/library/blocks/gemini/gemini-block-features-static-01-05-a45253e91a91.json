@@ -1,0 +1,157 @@
+{
+  "id": "n-73182ecdd3b4516e-1",
+  "name": "液冷散熱與能源效率最佳化",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "76px 24px",
+    "background": "#042f2e",
+    "color": "#f0fdfa"
+  },
+  "children": [
+    {
+      "id": "n-73182ecdd3b4516e-2",
+      "name": "液冷散熱與能源效率最佳化",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.2fr",
+        "gap": "36px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-73182ecdd3b4516e-3",
+          "name": "液冷散熱與能源效率最佳化",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "16px"
+          },
+          "children": [
+            {
+              "id": "n-73182ecdd3b4516e-4",
+              "name": "高熱密度的綠色能源解方",
+              "type": "heading",
+              "props": {
+                "text": "高熱密度的綠色能源解方",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "30px",
+                "fontWeight": "700",
+                "lineHeight": "1.25",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-73182ecdd3b4516e-5",
+              "name": "直接將晶片廢熱導入冷卻迴路，顯著減少傳統氣冷空調的額外耗電。",
+              "type": "text",
+              "props": {
+                "text": "直接將晶片廢熱導入冷卻迴路，顯著減少傳統氣冷空調的額外耗電。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#99f6e4",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-73182ecdd3b4516e-6",
+              "name": "・支援高功耗加速卡連續滿載散熱\n・依負載曲線動態調整泵浦轉速\n・全天候露點與洩漏感測聯鎖保護",
+              "type": "text",
+              "props": {
+                "text": "・支援高功耗加速卡連續滿載散熱\n・依負載曲線動態調整泵浦轉速\n・全天候露點與洩漏感測聯鎖保護"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.8",
+                "color": "#ccfbf1",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-73182ecdd3b4516e-7",
+              "name": "諮詢節能規劃",
+              "type": "button",
+              "props": {
+                "text": "諮詢節能規劃",
+                "href": "/contact"
+              },
+              "style": {
+                "background": "#14b8a6",
+                "color": "#042f2e",
+                "padding": "12px 24px",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "700"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-73182ecdd3b4516e-8",
+          "name": "液冷散熱管路與高密度運算節點",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-08.png",
+            "alt": "液冷散熱管路與高密度運算節點"
+          },
+          "style": {
+            "width": "100%",
+            "height": "360px",
+            "objectFit": "cover",
+            "borderRadius": "12px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

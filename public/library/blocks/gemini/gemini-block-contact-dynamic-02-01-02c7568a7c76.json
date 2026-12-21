@@ -1,0 +1,256 @@
+{
+  "id": "n-bf591ddd3dfc2de6-1",
+  "name": "晶圓探針台精密量測洽詢動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#0e131b",
+    "color": "#f1f5f9",
+    "padding": "72px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-bf591ddd3dfc2de6-2",
+      "name": "晶圓探針台精密量測洽詢動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "36px",
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-bf591ddd3dfc2de6-3",
+          "name": "晶圓探針台精密量測洽詢動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-bf591ddd3dfc2de6-4",
+              "name": "晶圓探針量測與測試整合",
+              "type": "heading",
+              "props": {
+                "text": "晶圓探針量測與測試整合",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-bf591ddd3dfc2de6-5",
+              "name": "針對高頻、低漏電與多站平行量測需求，提供機台配置評估與測試序列對接。",
+              "type": "text",
+              "props": {
+                "text": "針對高頻、低漏電與多站平行量測需求，提供機台配置評估與測試序列對接。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-bf591ddd3dfc2de6-6",
+              "name": "probe-eng@example-probelab.org｜(03) 6500-7102",
+              "type": "text",
+              "props": {
+                "text": "probe-eng@example-probelab.org｜(03) 6500-7102"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#38bdf8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-bf591ddd3dfc2de6-7",
+              "name": "晶圓探針台精密量測洽詢動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-bf591ddd3dfc2de6-8",
+                  "name": "預約量測評估",
+                  "type": "button",
+                  "props": {
+                    "text": "預約量測評估",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 20px",
+                    "background": "#0284c7",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-bf591ddd3dfc2de6-9",
+                  "name": "測試控制軟體",
+                  "type": "button",
+                  "props": {
+                    "text": "測試控制軟體",
+                    "href": "/software"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 18px",
+                    "background": "#1b2432",
+                    "color": "#e2e8f0",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-bf591ddd3dfc2de6-10",
+          "name": "晶圓探針量測站與光學對準模組",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-01.png",
+            "alt": "晶圓探針量測站與光學對準模組"
+          },
+          "style": {
+            "width": "100%",
+            "height": "220px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "晶圓載台步進循環",
+            "trigger": "loop",
+            "duration": 2600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 18,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.3
+              },
+              {
+                "x": 18,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.45
+              },
+              {
+                "x": 18,
+                "y": -14,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.75
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

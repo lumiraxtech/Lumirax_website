@@ -1,0 +1,271 @@
+{
+  "id": "n-2af09b901b0f69a3-1",
+  "name": "光學鏡頭組裝中心偏量測與微調鎖固",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#ffffff",
+    "color": "#0f172a",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-2af09b901b0f69a3-2",
+      "name": "鏡頭組裝中心偏量測與微調固位",
+      "type": "heading",
+      "props": {
+        "text": "鏡頭組裝中心偏量測與微調固位",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 14px 0",
+        "background": "transparent",
+        "color": "#0369a1",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-2af09b901b0f69a3-3",
+      "name": "光學鏡頭組裝中心偏量測與微調鎖固",
+      "type": "grid",
+      "props": {
+        "backgroundImage": ""
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 14px 0",
+        "background": "transparent",
+        "display": "grid",
+        "gap": "16px",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "alignItems": "start"
+      },
+      "children": [
+        {
+          "id": "n-2af09b901b0f69a3-4",
+          "name": "輸入：鏡片光學處方與鏡筒公差表（示範為虛構）。\n步驟與時間：搭載對心台調整偏心並紫外固化（示範 12 分鐘/組）。",
+          "type": "text",
+          "props": {
+            "text": "輸入：鏡片光學處方與鏡筒公差表（示範為虛構）。\n步驟與時間：搭載對心台調整偏心並紫外固化（示範 12 分鐘/組）。"
+          },
+          "style": {
+            "padding": "14px",
+            "margin": "0",
+            "background": "#f8fafc",
+            "color": "#1e293b",
+            "border": "1px solid #cbd5e1",
+            "borderRadius": "6px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "1.6",
+            "textAlign": "left"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "產品拉近回退鎖定",
+            "trigger": "entrance",
+            "duration": 1300,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -60,
+                "y": 35,
+                "scale": 0.84,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 8,
+                "offset": 0
+              },
+              {
+                "x": -10,
+                "y": 6,
+                "scale": 1.04,
+                "opacity": 0.96,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.64
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-2af09b901b0f69a3-5",
+          "name": "驗證與產出：量測像面解析度與中心偏並簽核裝配紀錄（虛構示範）。\n責任：光學裝配技師執行微調並由品檢覆核。",
+          "type": "text",
+          "props": {
+            "text": "驗證與產出：量測像面解析度與中心偏並簽核裝配紀錄（虛構示範）。\n責任：光學裝配技師執行微調並由品檢覆核。"
+          },
+          "style": {
+            "padding": "14px",
+            "margin": "0",
+            "background": "#f0f9ff",
+            "color": "#0369a1",
+            "border": "1px solid #bae6fd",
+            "borderRadius": "6px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "lineHeight": "1.6",
+            "textAlign": "left"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-2af09b901b0f69a3-6",
+      "name": "例外：中心偏超出調整行程時退回鏡片重選或拆件重組。",
+      "type": "text",
+      "props": {
+        "text": "例外：中心偏超出調整行程時退回鏡片重選或拆件重組。"
+      },
+      "style": {
+        "padding": "10px 14px",
+        "margin": "0 0 20px 0",
+        "background": "#fef2f2",
+        "color": "#991b1b",
+        "border": "1px solid #fecaca",
+        "borderRadius": "6px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-2af09b901b0f69a3-7",
+      "name": "洽詢光學裝配與量測設備",
+      "type": "button",
+      "props": {
+        "text": "洽詢光學裝配與量測設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#0284c7",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

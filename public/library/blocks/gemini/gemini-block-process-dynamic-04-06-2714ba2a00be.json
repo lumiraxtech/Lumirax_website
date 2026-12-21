@@ -1,0 +1,180 @@
+{
+  "id": "n-c6bf5d4508106de9-1",
+  "name": "容器映像漏洞掃描分頁與例外放行摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#121026",
+    "color": "#ede9fe",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-c6bf5d4508106de9-2",
+      "name": "映像漏洞掃描與放行檢核流程",
+      "type": "heading",
+      "props": {
+        "text": "映像漏洞掃描與放行檢核流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#67e8f9",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-c6bf5d4508106de9-3",
+      "name": "容器映像漏洞掃描分頁與例外放行摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "輸入與時間",
+            "body": "提交候選映像與套件清單，單次掃描耗時示範為 3 分鐘（虛構）。"
+          },
+          {
+            "title": "驗證與責任",
+            "body": "比對弱點清單並由資安與發佈負責人確認，產出簽署標籤（虛構）。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 14px 0",
+        "background": "#1d193b",
+        "color": "#ede9fe",
+        "border": "1px solid #3730a3",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "指標卡分步升起",
+        "trigger": "entrance",
+        "duration": 1600,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "linear",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 120,
+            "scale": 0.95,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 64,
+            "scale": 0.97,
+            "opacity": 0.55,
+            "rotate": 0,
+            "blur": 3,
+            "offset": 0.36
+          },
+          {
+            "x": 0,
+            "y": 64,
+            "scale": 0.97,
+            "opacity": 0.55,
+            "rotate": 0,
+            "blur": 3,
+            "offset": 0.54
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-c6bf5d4508106de9-4",
+      "name": "容器映像漏洞掃描分頁與例外放行摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外說明：高風險弱點阻擋",
+            "body": "發現高風險項目時阻擋發佈，需修補重建或完成例外審核才能放行。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 18px 0",
+        "background": "#171430",
+        "color": "#c4b5fd",
+        "border": "1px solid #4338ca",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-c6bf5d4508106de9-5",
+      "name": "查看發佈與安全軟體",
+      "type": "button",
+      "props": {
+        "text": "查看發佈與安全軟體",
+        "href": "/software"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#22d3ee",
+        "color": "#121026",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "id": "n-9c7352da6e234607-1",
+  "name": "文創紙感雜誌目錄橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.42fr 0.58fr",
+    "gap": "40px",
+    "padding": "60px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f7f3ea",
+    "color": "#1e1b18"
+  },
+  "children": [
+    {
+      "id": "n-9c7352da6e234607-2",
+      "name": "文創紙感雜誌目錄橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "24px",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "background": "#fffdf8"
+      },
+      "children": [
+        {
+          "id": "n-9c7352da6e234607-3",
+          "name": "本期特輯：敘事與媒材",
+          "type": "heading",
+          "props": {
+            "text": "本期特輯：敘事與媒材",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 20,
+            "fontWeight": 600,
+            "lineHeight": 1.3,
+            "color": "#9a3412",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-9c7352da6e234607-4",
+          "name": "01 / 跨媒材視覺實驗與數位工作流",
+          "type": "text",
+          "props": {
+            "text": "01 / 跨媒材視覺實驗與數位工作流"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.5,
+            "color": "#292524",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-9c7352da6e234607-5",
+          "name": "02 / 展演空間中的互動節奏與留白",
+          "type": "text",
+          "props": {
+            "text": "02 / 展演空間中的互動節奏與留白"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.5,
+            "color": "#292524",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-9c7352da6e234607-6",
+          "name": "探索創作工具",
+          "type": "button",
+          "props": {
+            "text": "探索創作工具",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "4px 0 0 0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "4px",
+            "background": "#1e1b18",
+            "color": "#fffdf8",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-9c7352da6e234607-7",
+      "name": "文創紙感雜誌目錄橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "16px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-9c7352da6e234607-8",
+          "name": "在紙感溫度與數位創作間展開新視野",
+          "type": "heading",
+          "props": {
+            "text": "在紙感溫度與數位創作間展開新視野",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.22,
+            "color": "#1e1b18",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-9c7352da6e234607-9",
+          "name": "文創紙感與視覺設計畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-04.png",
+            "alt": "文創紙感與視覺設計畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

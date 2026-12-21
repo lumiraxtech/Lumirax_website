@@ -1,0 +1,180 @@
+{
+  "id": "n-2cb1967be8258900-1",
+  "name": "建築照明照度分區調光分頁與眩光摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#f8fafc",
+    "color": "#0f172a",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-2cb1967be8258900-2",
+      "name": "空間照度分區量測與調光校準",
+      "type": "heading",
+      "props": {
+        "text": "空間照度分區量測與調光校準",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#334155",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-2cb1967be8258900-3",
+      "name": "建築照明照度分區調光分頁與眩光摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "輸入與時間",
+            "body": "輸入各空間目標照度與晝光感測時段，單層調校耗時示範為 2 小時（虛構）。"
+          },
+          {
+            "title": "驗證與責任",
+            "body": "多點量測工作面照度並由照明設計人員確認均勻度（虛構）。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 14px 0",
+        "background": "#ffffff",
+        "color": "#0f172a",
+        "border": "1px solid #cbd5e1",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "展館雙軸分步進場",
+        "trigger": "entrance",
+        "duration": 1600,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "linear",
+        "keyframes": [
+          {
+            "x": 160,
+            "y": 90,
+            "scale": 0.94,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 90,
+            "scale": 0.97,
+            "opacity": 0.72,
+            "rotate": 0,
+            "blur": 3,
+            "offset": 0.44
+          },
+          {
+            "x": 0,
+            "y": 18,
+            "scale": 0.99,
+            "opacity": 0.95,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.74
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-2cb1967be8258900-4",
+      "name": "建築照明照度分區調光分頁與眩光摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外說明：局部眩光或照度偏低",
+            "body": "調整燈具仰角或遮光配件，仍未達標則檢視燈具配光與間距。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 18px 0",
+        "background": "#f1f5f9",
+        "color": "#334155",
+        "border": "1px solid #cbd5e1",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-2cb1967be8258900-5",
+      "name": "查看照明與量測器材",
+      "type": "button",
+      "props": {
+        "text": "查看照明與量測器材",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#334155",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

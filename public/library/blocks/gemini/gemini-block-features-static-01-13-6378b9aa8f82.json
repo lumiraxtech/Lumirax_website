@@ -1,0 +1,158 @@
+{
+  "id": "n-63fe1d902a151aca-1",
+  "name": "BIM 協作與模組化施工精準度",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#1c1917",
+    "color": "#f5f5f4"
+  },
+  "children": [
+    {
+      "id": "n-63fe1d902a151aca-2",
+      "name": "BIM 協作與模組化施工精準度",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "36px",
+        "alignItems": "center",
+        "maxWidth": "1140px",
+        "margin": "0 auto"
+      },
+      "children": [
+        {
+          "id": "n-63fe1d902a151aca-3",
+          "name": "BIM 協作與模組化施工精準度",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-63fe1d902a151aca-4",
+              "name": "圖模整合，減少施工衝突與返工",
+              "type": "heading",
+              "props": {
+                "text": "圖模整合，減少施工衝突與返工",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.25",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-63fe1d902a151aca-5",
+              "name": "在施工前完成機電管線與結構構件整合，提升現場預鑄組裝效率。",
+              "type": "text",
+              "props": {
+                "text": "在施工前完成機電管線與結構構件整合，提升現場預鑄組裝效率。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "color": "#d6d3d1",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-63fe1d902a151aca-6",
+              "name": "・提前排查管線交錯，降低工地變更單\n・精準掌握材料數量與進場排程\n・竣工模型移交後續空間維管使用",
+              "type": "text",
+              "props": {
+                "text": "・提前排查管線交錯，降低工地變更單\n・精準掌握材料數量與進場排程\n・竣工模型移交後續空間維管使用"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.8",
+                "color": "#e7e5e4",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-63fe1d902a151aca-7",
+              "name": "了解建模與管理軟體",
+              "type": "button",
+              "props": {
+                "text": "了解建模與管理軟體",
+                "href": "/software"
+              },
+              "style": {
+                "background": "#d97706",
+                "color": "#1c1917",
+                "padding": "11px 22px",
+                "borderRadius": "4px",
+                "fontSize": "14px",
+                "fontWeight": "700"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-63fe1d902a151aca-8",
+          "name": "建築空間結構與室內幾何光影",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-05.png",
+            "alt": "建築空間結構與室內幾何光影"
+          },
+          "style": {
+            "width": "100%",
+            "height": "340px",
+            "objectFit": "cover",
+            "borderRadius": "4px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

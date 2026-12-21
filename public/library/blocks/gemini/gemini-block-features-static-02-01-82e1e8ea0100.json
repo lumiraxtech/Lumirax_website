@@ -1,0 +1,386 @@
+{
+  "id": "n-280919a3cc8f5ddd-1",
+  "name": "稀疏張量剪枝與量化加速",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "76px 24px",
+    "background": "#0f172a",
+    "color": "#f1f5f9"
+  },
+  "children": [
+    {
+      "id": "n-280919a3cc8f5ddd-2",
+      "name": "以結構化稀疏與量化釋放推論吞吐",
+      "type": "heading",
+      "props": {
+        "text": "以結構化稀疏與量化釋放推論吞吐",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 12px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-280919a3cc8f5ddd-3",
+      "name": "移除冗餘權重通道並壓縮位元寬度，讓既有硬體承載更高並發請求。",
+      "type": "text",
+      "props": {
+        "text": "移除冗餘權重通道並壓縮位元寬度，讓既有硬體承載更高並發請求。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#94a3b8",
+        "margin": "0 0 32px 0",
+        "maxWidth": "680px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-280919a3cc8f5ddd-4",
+      "name": "稀疏張量剪枝與量化加速",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 1fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "margin": "0 0 28px 0"
+      },
+      "children": [
+        {
+          "id": "n-280919a3cc8f5ddd-5",
+          "name": "稀疏張量剪枝與量化加速",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+            "gap": "16px"
+          },
+          "children": [
+            {
+              "id": "n-280919a3cc8f5ddd-6",
+              "name": "稀疏張量剪枝與量化加速",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "background": "#1e293b",
+                "padding": "20px",
+                "borderRadius": "8px",
+                "border": "1px solid #334155",
+                "display": "grid",
+                "gap": "6px"
+              },
+              "children": [
+                {
+                  "id": "n-280919a3cc8f5ddd-7",
+                  "name": "記憶體占用下降",
+                  "type": "heading",
+                  "props": {
+                    "text": "記憶體占用下降",
+                    "level": 3
+                  },
+                  "style": {
+                    "fontSize": "17px",
+                    "fontWeight": "600",
+                    "color": "#2dd4bf",
+                    "margin": "0"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "n-280919a3cc8f5ddd-8",
+                  "name": "模型權重體積大幅縮減，單卡可容納更大批次或更多實例。",
+                  "type": "text",
+                  "props": {
+                    "text": "模型權重體積大幅縮減，單卡可容納更大批次或更多實例。"
+                  },
+                  "style": {
+                    "fontSize": "13px",
+                    "lineHeight": "1.6",
+                    "color": "#cbd5e1",
+                    "margin": "0"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            },
+            {
+              "id": "n-280919a3cc8f5ddd-9",
+              "name": "稀疏張量剪枝與量化加速",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "background": "#1e293b",
+                "padding": "20px",
+                "borderRadius": "8px",
+                "border": "1px solid #334155",
+                "display": "grid",
+                "gap": "6px"
+              },
+              "children": [
+                {
+                  "id": "n-280919a3cc8f5ddd-10",
+                  "name": "校準保留精度",
+                  "type": "heading",
+                  "props": {
+                    "text": "校準保留精度",
+                    "level": 3
+                  },
+                  "style": {
+                    "fontSize": "17px",
+                    "fontWeight": "600",
+                    "color": "#2dd4bf",
+                    "margin": "0"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "n-280919a3cc8f5ddd-11",
+                  "name": "針對敏感層保留較高數值解析度，維持關鍵任務判別準確。",
+                  "type": "text",
+                  "props": {
+                    "text": "針對敏感層保留較高數值解析度，維持關鍵任務判別準確。"
+                  },
+                  "style": {
+                    "fontSize": "13px",
+                    "lineHeight": "1.6",
+                    "color": "#cbd5e1",
+                    "margin": "0"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            },
+            {
+              "id": "n-280919a3cc8f5ddd-12",
+              "name": "稀疏張量剪枝與量化加速",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "background": "#1e293b",
+                "padding": "20px",
+                "borderRadius": "8px",
+                "border": "1px solid #334155",
+                "display": "grid",
+                "gap": "6px"
+              },
+              "children": [
+                {
+                  "id": "n-280919a3cc8f5ddd-13",
+                  "name": "硬體指令對齊",
+                  "type": "heading",
+                  "props": {
+                    "text": "硬體指令對齊",
+                    "level": 3
+                  },
+                  "style": {
+                    "fontSize": "17px",
+                    "fontWeight": "600",
+                    "color": "#2dd4bf",
+                    "margin": "0"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "n-280919a3cc8f5ddd-14",
+                  "name": "產出符合向量矩陣單元的資料布局，避免執行期額外轉置。",
+                  "type": "text",
+                  "props": {
+                    "text": "產出符合向量矩陣單元的資料布局，避免執行期額外轉置。"
+                  },
+                  "style": {
+                    "fontSize": "13px",
+                    "lineHeight": "1.6",
+                    "color": "#cbd5e1",
+                    "margin": "0"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            },
+            {
+              "id": "n-280919a3cc8f5ddd-15",
+              "name": "稀疏張量剪枝與量化加速",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "background": "#1e293b",
+                "padding": "20px",
+                "borderRadius": "8px",
+                "border": "1px solid #334155",
+                "display": "grid",
+                "gap": "6px"
+              },
+              "children": [
+                {
+                  "id": "n-280919a3cc8f5ddd-16",
+                  "name": "一鍵轉換匯出",
+                  "type": "heading",
+                  "props": {
+                    "text": "一鍵轉換匯出",
+                    "level": 3
+                  },
+                  "style": {
+                    "fontSize": "17px",
+                    "fontWeight": "600",
+                    "color": "#2dd4bf",
+                    "margin": "0"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "n-280919a3cc8f5ddd-17",
+                  "name": "內建量化評估報表，上線前即可比對原始與壓縮版本差異。",
+                  "type": "text",
+                  "props": {
+                    "text": "內建量化評估報表，上線前即可比對原始與壓縮版本差異。"
+                  },
+                  "style": {
+                    "fontSize": "13px",
+                    "lineHeight": "1.6",
+                    "color": "#cbd5e1",
+                    "margin": "0"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-280919a3cc8f5ddd-18",
+          "name": "高效能運算節點與光纖互連架構",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-11.png",
+            "alt": "高效能運算節點與光纖互連架構"
+          },
+          "style": {
+            "width": "100%",
+            "height": "320px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-280919a3cc8f5ddd-19",
+      "name": "探索推論軟體工具",
+      "type": "button",
+      "props": {
+        "text": "探索推論軟體工具",
+        "href": "/software"
+      },
+      "style": {
+        "background": "#14b8a6",
+        "color": "#0f172a",
+        "padding": "12px 24px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

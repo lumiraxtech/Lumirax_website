@@ -1,0 +1,52 @@
+{
+  "id": "font-sono",
+  "name": "Sono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Sono sono 等寬 音訊協作工具、電競語音狀態與比例等寬兼具字體 英文 字體",
+  "path": "/library/fonts/families/sono/family.css",
+  "sha256": "0b9377199b94231d8c6b7171a19a5e87b1d17349613d9e1c31a15b75f6205e14",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/sono",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Sono",
+    "css": "/library/fonts/families/sono/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/sono/family.css",
+      "/library/fonts/families/sono/sono-vietnamese-400-normal.woff2",
+      "/library/fonts/families/sono/sono-vietnamese-400-normal.woff",
+      "/library/fonts/families/sono/sono-latin-ext-400-normal.woff2",
+      "/library/fonts/families/sono/sono-latin-ext-400-normal.woff",
+      "/library/fonts/families/sono/sono-latin-400-normal.woff2",
+      "/library/fonts/families/sono/sono-latin-400-normal.woff",
+      "/library/fonts/families/sono/sono-vietnamese-700-normal.woff2",
+      "/library/fonts/families/sono/sono-vietnamese-700-normal.woff",
+      "/library/fonts/families/sono/sono-latin-ext-700-normal.woff2",
+      "/library/fonts/families/sono/sono-latin-ext-700-normal.woff",
+      "/library/fonts/families/sono/sono-latin-700-normal.woff2",
+      "/library/fonts/families/sono/sono-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-sono.txt",
+    "package": "@fontsource/sono",
+    "version": "5.3.1",
+    "integrity": "sha512-h+Yw3jaCOzPxjc/uuEEgDdiWEpAnEIa1ajx52P7WOcMak+FGEEHGGnlKD24Z5GSwkm3xhhZNMMpzbp7HdjcOQg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "等寬 · 音訊協作工具、電競語音狀態與比例等寬兼具字體",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

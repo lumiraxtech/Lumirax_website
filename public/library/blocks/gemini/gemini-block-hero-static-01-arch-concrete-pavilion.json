@@ -1,0 +1,157 @@
+{
+  "id": "n-10cc14e4a27c1742-1",
+  "name": "清水混凝土空間作品集橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.85fr 1.15fr",
+    "gap": "40px",
+    "padding": "64px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f3efe6",
+    "color": "#262624"
+  },
+  "children": [
+    {
+      "id": "n-10cc14e4a27c1742-2",
+      "name": "清水混凝土空間作品集橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "16px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-10cc14e4a27c1742-3",
+          "name": "清水混凝土空間作品集橫幅",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/building-2.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-10cc14e4a27c1742-4",
+          "name": "水平尺度與自然光影的建築對話",
+          "type": "heading",
+          "props": {
+            "text": "水平尺度與自然光影的建築對話",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 500,
+            "lineHeight": 1.25,
+            "color": "#1f1f1d",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-10cc14e4a27c1742-5",
+          "name": "透過混凝土、細緻石材與木質格柵的比例安排，讓室內外空間在清晨光線中自然銜接。",
+          "type": "text",
+          "props": {
+            "text": "透過混凝土、細緻石材與木質格柵的比例安排，讓室內外空間在清晨光線中自然銜接。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.65,
+            "color": "#4a4a45",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-10cc14e4a27c1742-6",
+          "name": "了解空間系統",
+          "type": "button",
+          "props": {
+            "text": "了解空間系統",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "4px",
+            "background": "#3f4a3c",
+            "color": "#f9f7f2",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-10cc14e4a27c1742-7",
+      "name": "現代清水混凝土住宅與清晨自然光",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-01.png",
+        "alt": "現代清水混凝土住宅與清晨自然光"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

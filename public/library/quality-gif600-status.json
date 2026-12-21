@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-18T03:45:15.172Z",
+  "targetPerIndustry": 100,
+  "targetTotal": 600,
+  "total": 263,
+  "counts": {
+    "科技": 100,
+    "建築": 35,
+    "文創": 29,
+    "醫療": 30,
+    "電競": 36,
+    "餐飲": 33
+  }
+}

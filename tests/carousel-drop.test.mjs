@@ -1,0 +1,13 @@
+import test from'node:test';import assert from'node:assert/strict';import{applyMaterialAt,materialCompatibility}from'../src/shared/canvas-design.mjs';import{createSeed}from'../src/shared/seed.mjs';import{validateProject}from'../src/shared/core.mjs';
+const photo={id:'photo',type:'image',name:'設備圖片',path:'/library/photo.webp',meta:{attribution:{author:'原作者',url:'https://example.invalid/',provider:'測試'}}};
+test('圖片拖到目前顯示的輪播頁直接替換圖片，保留文字、按鈕、其他輪播頁及原始專案',()=>{
+ const p=createSeed(),before=structuredClone(p),page=p.pages[0],node=page.nodes[0],result=applyMaterialAt(p,page.id,photo,{nodeId:node.id,itemIndex:1}),slides=result.project.pages[0].nodes[0].props.slides;
+ assert.deepEqual(p,before);assert.equal(slides.length,node.props.slides.length);assert.deepEqual(slides[0],node.props.slides[0]);assert.deepEqual(slides[2],node.props.slides[2]);assert.equal(slides[1].image,photo.path);assert.equal(slides[1].imageAlt,photo.name);for(const k of['title','description','button','href','model','tone'])assert.equal(slides[1][k],node.props.slides[1][k]);assert.deepEqual(validateProject(result.project),[]);assert.match(result.message,/替換目前輪播圖片/);assert.ok(result.project.settings.materialAttributions.some(a=>a.author==='原作者'));
+});
+test('新增輪播頁須明確選擇，空輪播可加入第一張，不合法或鎖定目標保持原內容',()=>{
+ const p=createSeed(),page=p.pages[0],node=page.nodes[0],before=structuredClone(p),result=applyMaterialAt(p,page.id,photo,{nodeId:node.id,zone:'append'}),slides=result.project.pages[0].nodes[0].props.slides;
+ assert.deepEqual(slides.slice(0,-1),node.props.slides);assert.equal(slides.at(-1).image,photo.path);assert.equal(slides.at(-1).button,'了解更多');assert.deepEqual(p,before);assert.throws(()=>applyMaterialAt(p,page.id,photo,{nodeId:node.id,itemIndex:99}),/輪播頁/);node.locked=true;assert.throws(()=>applyMaterialAt(p,page.id,photo,{nodeId:node.id}),/鎖定/);node.locked=false;node.props.slides=[];assert.equal(applyMaterialAt(p,page.id,photo,{nodeId:node.id}).project.pages[0].nodes[0].props.slides[0].image,photo.path);assert.equal(materialCompatibility({type:'font'},node,'append').allowed,false);
+});
+test('動態輪播圖片保留減少動態用海報，再換靜態圖片時清除舊海報',()=>{
+ const p=createSeed(),page=p.pages[0],node=page.nodes[0],animated={...photo,type:'animated-image',path:'/library/animated.gif',meta:{staticPoster:'/library/poster.webp'}},first=applyMaterialAt(p,page.id,animated,{nodeId:node.id});assert.equal(first.project.pages[0].nodes[0].props.slides[0].imageStaticPoster,animated.meta.staticPoster);const next=applyMaterialAt(first.project,page.id,photo,{nodeId:node.id});assert.equal(next.project.pages[0].nodes[0].props.slides[0].imageStaticPoster,undefined);assert.equal(next.project.pages[0].nodes[0].props.slides[0].image,photo.path);
+});

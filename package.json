@@ -1,0 +1,54 @@
+{
+  "name": "lumirax-website-studio",
+  "version": "0.6.5",
+  "private": true,
+  "type": "module",
+  "description": "官網管理：網頁設計工作台、素材資料庫、動態與科技公司示範網站",
+  "moduleId": "website-management",
+  "scripts": {
+    "dev": "node server/index.mjs",
+    "build": "vite build && vite build --config vite.site.config.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "assets:import": "node scripts/import-assets.mjs",
+    "assets:open": "node scripts/import-open-assets.mjs",
+    "assets:demo": "node scripts/create-demo-video.mjs",
+    "assets:glb": "node scripts/create-demo-glb.mjs",
+    "assets:verify": "node scripts/verify-assets.mjs",
+    "test:delivery": "node scripts/verify-delivery.mjs",
+    "start": "node server/index.mjs --built",
+    "content:export": "node scripts/export-git-content.mjs",
+    "content:restore": "node scripts/restore-git-content.mjs",
+    "git:sync": "node scripts/sync-git.mjs"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "express": "5.3.0",
+    "fflate": "0.8.4",
+    "lucide-react": "1.92.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sharp": "0.35.6",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/noto-sans-tc": "5.3.2",
+    "@tabler/icons": "3.59.0",
+    "@types/express": "5.0.6",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "electron": "^45.7.0",
+    "ffmpeg-static": "5.3.0",
+    "lucide-static": "1.92.0",
+    "prettier": "3.10.3",
+    "typescript": "7.0.2",
+    "vite": "8.4.4"
+  },
+  "allowScripts": {
+    "ffmpeg-static@5.3.0": true
+  }
+}

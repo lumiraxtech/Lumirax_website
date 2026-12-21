@@ -1,0 +1,218 @@
+{
+  "id": "n-269042179b8d65a9-1",
+  "name": "設備借測範圍確認與申請",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#0f172a",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-269042179b8d65a9-2",
+      "name": "設備借測範圍確認",
+      "type": "heading",
+      "props": {
+        "text": "設備借測範圍確認",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 12px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-269042179b8d65a9-3",
+      "name": "借測前請先核對供電規格、空間淨高與網路介面，以便安排合適的測試機型與配件清單。",
+      "type": "text",
+      "props": {
+        "text": "借測前請先核對供電規格、空間淨高與網路介面，以便安排合適的測試機型與配件清單。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#cbd5e1",
+        "margin": "0 0 24px 0"
+      },
+      "children": []
+    },
+    {
+      "id": "n-269042179b8d65a9-4",
+      "name": "設備借測範圍確認與申請",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, 1fr)",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-269042179b8d65a9-5",
+          "name": "設備借測範圍確認與申請",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "20px",
+            "background": "#1e293b",
+            "borderRadius": "8px"
+          },
+          "children": [
+            {
+              "id": "n-269042179b8d65a9-6",
+              "name": "適用評估情境",
+              "type": "heading",
+              "props": {
+                "text": "適用評估情境",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#38bdf8",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-269042179b8d65a9-7",
+              "name": "產線樣品驗證、系統整合測試與現場環境干擾評估，借測期間提供技術支援窗口。",
+              "type": "text",
+              "props": {
+                "text": "產線樣品驗證、系統整合測試與現場環境干擾評估，借測期間提供技術支援窗口。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e2e8f0",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-269042179b8d65a9-8",
+          "name": "設備借測範圍確認與申請",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "20px",
+            "background": "#1e293b",
+            "borderRadius": "8px"
+          },
+          "children": [
+            {
+              "id": "n-269042179b8d65a9-9",
+              "name": "借測前需確認項目",
+              "type": "heading",
+              "props": {
+                "text": "借測前需確認項目",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#38bdf8",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-269042179b8d65a9-10",
+              "name": "預計測試週數、待測物尺寸或訊號格式，以及是否需要搭配特定軟體模組。",
+              "type": "text",
+              "props": {
+                "text": "預計測試週數、待測物尺寸或訊號格式，以及是否需要搭配特定軟體模組。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e2e8f0",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-269042179b8d65a9-11",
+      "name": "提交借測需求",
+      "type": "button",
+      "props": {
+        "text": "提交借測需求",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 20px",
+        "background": "#0284c7",
+        "color": "#ffffff",
+        "borderRadius": "6px",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "margin": "24px 0 0 0"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

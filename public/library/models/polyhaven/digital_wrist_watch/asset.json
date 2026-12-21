@@ -1,0 +1,47 @@
+{
+  "id": "polyhaven-model-digital_wrist_watch",
+  "name": "數位電子錶 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "數位電子錶 穿戴式裝置與時間顯示展示、極簡科技配件視覺 vintage seven segment display casio style retro digital 80s aesthetic backlit lcd scratched 三維 產品 實物",
+  "path": "/library/models/polyhaven/digital_wrist_watch/637fc8ba3f5f2430.glb",
+  "sha256": "637fc8ba3f5f2430a360230e82b3907652cdf02a9eed947b04faf8c3e2498d63",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/digital_wrist_watch",
+  "author": "Adrian C",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/digital_wrist_watch/637fc8ba3f5f2430.glb",
+    "cover": "/library/models/polyhaven/digital_wrist_watch/preview.png",
+    "countsAs": 1,
+    "description": "穿戴式裝置與時間顯示展示、極簡科技配件視覺",
+    "sourceModelId": "digital_wrist_watch",
+    "polycount": 10390,
+    "meshCount": 4,
+    "partNames": [
+      "digital_wrist_watch",
+      "digital_wrist_watch_clasp",
+      "digital_wrist_watch_strap_a",
+      "digital_wrist_watch_strap_b"
+    ],
+    "sourceHashes": {
+      "gltf": "2e3eca47617111f5a5fa585e63b1d6bd61131bf3de88ed6d97b8b7d27c396952",
+      "digital_wrist_watch.bin": "917fc86bcd8498e32298deb79cb0bf081bb83e7502003a576cb7a27be674da7c",
+      "textures/digital_wrist_watch_nor_gl_1k.jpg": "53d43c9fcfe584b6429deea1801b87b7f028907360ff17fcb7aa2484d92bed6e",
+      "textures/digital_wrist_watch_diff_1k.jpg": "37db96583c44a92a17873c9f2655b9fdfca000a4909480e5e0c2abcfdc3c7238",
+      "textures/digital_wrist_watch_arm_1k.jpg": "5c6fb2f2a4a2151a395eed34cfb234f06ebc6b8cc97167ce99ff627358106673"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "17520594d006e3bb5d50ac9ec6fffd3ba6f86196b8c169b2ce1495ecb0d82a9d",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "font-schibsted-grotesk",
+  "name": "Schibsted Grotesk",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Schibsted Grotesk schibsted-grotesk 無襯線 建築設計評論、文創期刊標題與現代感網頁排版 英文 字體",
+  "path": "/library/fonts/families/schibsted-grotesk/family.css",
+  "sha256": "dc201058550763eb90ec40a63a29e28f7427b6515834bd7a91a84ce9f9e42e73",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/schibsted-grotesk",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Schibsted Grotesk",
+    "css": "/library/fonts/families/schibsted-grotesk/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/schibsted-grotesk/family.css",
+      "/library/fonts/families/schibsted-grotesk/schibsted-grotesk-latin-ext-400-normal.woff2",
+      "/library/fonts/families/schibsted-grotesk/schibsted-grotesk-latin-ext-400-normal.woff",
+      "/library/fonts/families/schibsted-grotesk/schibsted-grotesk-latin-400-normal.woff2",
+      "/library/fonts/families/schibsted-grotesk/schibsted-grotesk-latin-400-normal.woff",
+      "/library/fonts/families/schibsted-grotesk/schibsted-grotesk-latin-ext-700-normal.woff2",
+      "/library/fonts/families/schibsted-grotesk/schibsted-grotesk-latin-ext-700-normal.woff",
+      "/library/fonts/families/schibsted-grotesk/schibsted-grotesk-latin-700-normal.woff2",
+      "/library/fonts/families/schibsted-grotesk/schibsted-grotesk-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-schibsted-grotesk.txt",
+    "package": "@fontsource/schibsted-grotesk",
+    "version": "5.3.1",
+    "integrity": "sha512-YrQIiSMt6wiMdAnYQo/rQaYHH/M7iVbM/or4V52pIVX4Ee+0gEUCEQH0ypVcr6mbzeBa9cDVuXFu4N2vJwpfJw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "無襯線 · 建築設計評論、文創期刊標題與現代感網頁排版",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

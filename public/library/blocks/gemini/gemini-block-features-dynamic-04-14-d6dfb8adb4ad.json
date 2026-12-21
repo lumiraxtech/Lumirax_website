@@ -1,0 +1,254 @@
+{
+  "id": "n-75f81770c07ef556-1",
+  "name": "材料耐候：天然漆與防潮木器表面養護",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#fffbeb",
+    "color": "#292524"
+  },
+  "children": [
+    {
+      "id": "n-75f81770c07ef556-2",
+      "name": "天然塗層守護木紋，兼顧溫潤觸感與防潮",
+      "type": "heading",
+      "props": {
+        "text": "天然塗層守護木紋，兼顧溫潤觸感與防潮",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-75f81770c07ef556-3",
+      "name": "以多層薄塗與細膩打磨保留木理質感，同時減緩日常水氣與手汗滲入。",
+      "type": "text",
+      "props": {
+        "text": "以多層薄塗與細膩打磨保留木理質感，同時減緩日常水氣與手汗滲入。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#57534e",
+        "margin": "0 0 24px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-75f81770c07ef556-4",
+      "name": "材料耐候：天然漆與防潮木器表面養護",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.15fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-75f81770c07ef556-5",
+          "name": "天然材質文創物件與細膩表面工藝",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-04.png",
+            "alt": "天然材質文創物件與細膩表面工藝"
+          },
+          "style": {
+            "width": "100%",
+            "height": "270px",
+            "objectFit": "cover",
+            "borderRadius": "12px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "產品拉近回退鎖定",
+            "trigger": "entrance",
+            "duration": 1300,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -60,
+                "y": 35,
+                "scale": 0.84,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 8,
+                "offset": 0
+              },
+              {
+                "x": -10,
+                "y": 6,
+                "scale": 1.04,
+                "opacity": 0.96,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.64
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-75f81770c07ef556-6",
+          "name": "材料耐候：天然漆與防潮木器表面養護",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-75f81770c07ef556-7",
+              "name": "・保留木質天然紋理與溫潤手感，不產生厚重塑膠感\n・減緩日常餐桌或書桌使用時的輕微水漬與摩擦\n・局部磨損可依材質進行針對性修補保養",
+              "type": "text",
+              "props": {
+                "text": "・保留木質天然紋理與溫潤手感，不產生厚重塑膠感\n・減緩日常餐桌或書桌使用時的輕微水漬與摩擦\n・局部磨損可依材質進行針對性修補保養"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.85",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-75f81770c07ef556-8",
+              "name": "查看創作與工坊設備",
+              "type": "button",
+              "props": {
+                "text": "查看創作與工坊設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "background": "#9a3412",
+                "color": "#fff7ed",
+                "padding": "11px 22px",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "600"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "按鍵觸覺點擊微壓定",
+                "trigger": "click",
+                "duration": 350,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 5,
+                    "scale": 0.95,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.35
+                  },
+                  {
+                    "x": 0,
+                    "y": -2,
+                    "scale": 1.02,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.78
+                  },
+                  {
+                    "x": 0,
+                    "y": -1,
+                    "scale": 1.01,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

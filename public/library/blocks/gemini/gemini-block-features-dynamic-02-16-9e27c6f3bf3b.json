@@ -1,0 +1,254 @@
+{
+  "id": "n-4aa0655b17f8de46-1",
+  "name": "聲學：展演空間環繞聲場與語音清晰",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#18181b",
+    "color": "#fafafa"
+  },
+  "children": [
+    {
+      "id": "n-4aa0655b17f8de46-2",
+      "name": "聲音隨空間流動，清晰而不刺耳",
+      "type": "heading",
+      "props": {
+        "text": "聲音隨空間流動，清晰而不刺耳",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-4aa0655b17f8de46-3",
+      "name": "控制聲波投射範圍與音量分布，讓不同展區彼此不干擾、觀眾聽得輕鬆。",
+      "type": "text",
+      "props": {
+        "text": "控制聲波投射範圍與音量分布，讓不同展區彼此不干擾、觀眾聽得輕鬆。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#d4d4d8",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-4aa0655b17f8de46-4",
+      "name": "聲學：展演空間環繞聲場與語音清晰",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 1fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-4aa0655b17f8de46-5",
+          "name": "文創展演與視覺設計空間",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-03.png",
+            "alt": "文創展演與視覺設計空間"
+          },
+          "style": {
+            "width": "100%",
+            "height": "280px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "展館雙軸分步進場",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 160,
+                "y": 90,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 90,
+                "scale": 0.97,
+                "opacity": 0.72,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.44
+              },
+              {
+                "x": 0,
+                "y": 18,
+                "scale": 0.99,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.74
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-4aa0655b17f8de46-6",
+          "name": "聲學：展演空間環繞聲場與語音清晰",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-4aa0655b17f8de46-7",
+              "name": "・分區音場控制，避免相鄰展區串音\n・人聲頻段清晰，導覽解說不費力\n・支援依展期時段調整音量曲線",
+              "type": "text",
+              "props": {
+                "text": "・分區音場控制，避免相鄰展區串音\n・人聲頻段清晰，導覽解說不費力\n・支援依展期時段調整音量曲線"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.85",
+                "color": "#e4e4e7",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-4aa0655b17f8de46-8",
+              "name": "了解展演與創作軟體",
+              "type": "button",
+              "props": {
+                "text": "了解展演與創作軟體",
+                "href": "/software"
+              },
+              "style": {
+                "background": "#f59e0b",
+                "color": "#18181b",
+                "padding": "11px 22px",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "700"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "按鍵觸覺點擊微壓定",
+                "trigger": "click",
+                "duration": 350,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 5,
+                    "scale": 0.95,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.35
+                  },
+                  {
+                    "x": 0,
+                    "y": -2,
+                    "scale": 1.02,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.78
+                  },
+                  {
+                    "x": 0,
+                    "y": -1,
+                    "scale": 1.01,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

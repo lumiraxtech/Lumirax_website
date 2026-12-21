@@ -1,0 +1,41 @@
+{
+  "id": "font-gravitas-one",
+  "name": "Gravitas One",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Gravitas One gravitas-one 展示 電競戰隊口號、大型活動海報與厚重高對比展示字 英文 字體",
+  "path": "/library/fonts/families/gravitas-one/family.css",
+  "sha256": "fded6465e03ef0f7c4fcce4e04185503f179f3bad952e0394d01dbf8d89e8fb9",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/gravitas-one",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Gravitas One",
+    "css": "/library/fonts/families/gravitas-one/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/gravitas-one/family.css",
+      "/library/fonts/families/gravitas-one/gravitas-one-latin-400-normal.woff2",
+      "/library/fonts/families/gravitas-one/gravitas-one-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-gravitas-one.txt",
+    "package": "@fontsource/gravitas-one",
+    "version": "5.3.1",
+    "integrity": "sha512-6uEIfc+g59McUuXxrxth2G9N0MOwRUtr67H5gam434gdxUWYI150DxNa59VlBLWP+uYE+MIhCkY2E4gn0XSP+A==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 2,
+    "countsAs": 1,
+    "description": "展示 · 電競戰隊口號、大型活動海報與厚重高對比展示字",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "id": "n-3a516e583f84d5f8-1",
+  "name": "光罩缺陷修補與電子束回填驗證敘事",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#0a111c",
+    "color": "#e2e8f0",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-3a516e583f84d5f8-2",
+      "name": "光罩瑕疵修補與電子束回填工作流",
+      "type": "heading",
+      "props": {
+        "text": "光罩瑕疵修補與電子束回填工作流",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#38bdf8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "27px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-3a516e583f84d5f8-3",
+      "name": "輸入：缺陷座標地圖與基準線圖層（示範為虛構模擬）。",
+      "type": "text",
+      "props": {
+        "text": "輸入：缺陷座標地圖與基準線圖層（示範為虛構模擬）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 16px 0",
+        "background": "transparent",
+        "color": "#94a3b8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-3a516e583f84d5f8-4",
+      "name": "光罩缺陷修補與電子束回填驗證敘事",
+      "type": "grid",
+      "props": {
+        "backgroundImage": ""
+      },
+      "style": {
+        "padding": "16px",
+        "margin": "0 0 18px 0",
+        "background": "#101b2d",
+        "color": "#e2e8f0",
+        "border": "1px solid #1e3a5f",
+        "borderRadius": "8px",
+        "display": "grid",
+        "gap": "14px",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))"
+      },
+      "children": [
+        {
+          "id": "n-3a516e583f84d5f8-5",
+          "name": "步驟與時間：對準後執行局部沉積或修削（示範 22 分鐘/片）。",
+          "type": "text",
+          "props": {
+            "text": "步驟與時間：對準後執行局部沉積或修削（示範 22 分鐘/片）。"
+          },
+          "style": {
+            "padding": "12px",
+            "margin": "0",
+            "background": "#0a111c",
+            "color": "#bae6fd",
+            "border": "1px solid #1e3a5f",
+            "borderRadius": "6px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-3a516e583f84d5f8-6",
+          "name": "驗證與產出：複測透射率與線寬並輸出修補履歷（虛構示範）。",
+          "type": "text",
+          "props": {
+            "text": "驗證與產出：複測透射率與線寬並輸出修補履歷（虛構示範）。"
+          },
+          "style": {
+            "padding": "12px",
+            "margin": "0",
+            "background": "#0a111c",
+            "color": "#7dd3fc",
+            "border": "1px solid #0284c7",
+            "borderRadius": "6px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "left"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "載台掃描回撤歸位循環",
+            "trigger": "loop",
+            "duration": 3400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 18,
+                "y": -8,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 2,
+                "blur": 0,
+                "offset": 0.38
+              },
+              {
+                "x": -7,
+                "y": 4,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": -1,
+                "blur": 0,
+                "offset": 0.68
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.88
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-3a516e583f84d5f8-7",
+          "name": "責任：光罩工程師核准修補條件並簽核放行。",
+          "type": "text",
+          "props": {
+            "text": "責任：光罩工程師核准修補條件並簽核放行。"
+          },
+          "style": {
+            "padding": "12px",
+            "margin": "0",
+            "background": "#0a111c",
+            "color": "#cbd5e1",
+            "border": "1px solid #1e3a5f",
+            "borderRadius": "6px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-3a516e583f84d5f8-8",
+          "name": "例外：修補殘餘超標時退回重工或標記報廢隔離。",
+          "type": "text",
+          "props": {
+            "text": "例外：修補殘餘超標時退回重工或標記報廢隔離。"
+          },
+          "style": {
+            "padding": "12px",
+            "margin": "0",
+            "background": "#0a111c",
+            "color": "#fbbf24",
+            "border": "1px solid #78350f",
+            "borderRadius": "6px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "500",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-3a516e583f84d5f8-9",
+      "name": "精密光罩與光學檢測示範畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-26.png",
+        "alt": "精密光罩與光學檢測示範畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#101b2d",
+        "border": "1px solid #1e3a5f",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "205px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-3a516e583f84d5f8-10",
+      "name": "查看光罩與量測設備",
+      "type": "button",
+      "props": {
+        "text": "查看光罩與量測設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#0284c7",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "按鍵觸覺點擊微壓定",
+        "trigger": "click",
+        "duration": 350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "scale": 0.95,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.35
+          },
+          {
+            "x": 0,
+            "y": -2,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.78
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

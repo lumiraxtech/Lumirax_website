@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-cardboard_box_01",
+  "name": "瓦楞紙箱 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "瓦楞紙箱 產品包裝與物流出貨展示、硬體開箱與供應鏈配送 warehouse shed storage box paper worn old broken damaged garage 三維 產品 實物",
+  "path": "/library/models/polyhaven/cardboard_box_01/e35b7b1b9918ebd9.glb",
+  "sha256": "e35b7b1b9918ebd987a751e67be3a4eedaf8d07db0aeb55e5508511875c95ac3",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/cardboard_box_01",
+  "author": "Rahul Chaudhary",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/cardboard_box_01/e35b7b1b9918ebd9.glb",
+    "cover": "/library/models/polyhaven/cardboard_box_01/preview.png",
+    "countsAs": 1,
+    "description": "產品包裝與物流出貨展示、硬體開箱與供應鏈配送",
+    "sourceModelId": "cardboard_box_01",
+    "polycount": 16952,
+    "meshCount": 1,
+    "partNames": [
+      "cardboard_box_01"
+    ],
+    "sourceHashes": {
+      "gltf": "6038bcc5bba5a08a5f6643a265977e37e3d14553e62981e144c33a89f10b78e1",
+      "cardboard_box_01.bin": "7212d43b4cb56459e46d31ab34dc7c310fcfbe170f4a588416dea07ae5628a4b",
+      "textures/cardboard_box_01_nor_gl_1k.jpg": "d2d1f529a851966b65411b5094510dd9eba03cd5c0a89921f79325c377a8e8eb",
+      "textures/cardboard_box_01_diff_1k.jpg": "122c7ba8c5935e289804a730b480677a4bffdf74a45c91970cba682df92e171c",
+      "textures/cardboard_box_01_arm_1k.jpg": "5db63828d0f904c6a8d9c83afc912260b2a27261c15a28d06360519384574d2b"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "73df209553763235e6a52962a0320d37f7e01cac74192350db8b6f456bb70826",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

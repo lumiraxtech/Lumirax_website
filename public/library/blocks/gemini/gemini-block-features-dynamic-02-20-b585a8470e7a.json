@@ -1,0 +1,263 @@
+{
+  "id": "n-3998827ae0a127bc-1",
+  "name": "校準：光學感測零漂移與精準追蹤",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#09090b",
+    "color": "#fafafa"
+  },
+  "children": [
+    {
+      "id": "n-3998827ae0a127bc-2",
+      "name": "跟手精準不飄移，每次拉槍都到位",
+      "type": "heading",
+      "props": {
+        "text": "跟手精準不飄移，每次拉槍都到位",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-3998827ae0a127bc-3",
+      "name": "針對不同鼠墊材質與抬鼠高度最佳化感測追蹤，減少高速移動時的失真。",
+      "type": "text",
+      "props": {
+        "text": "針對不同鼠墊材質與抬鼠高度最佳化感測追蹤，減少高速移動時的失真。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#a1a1aa",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-3998827ae0a127bc-4",
+      "name": "校準：光學感測零漂移與精準追蹤",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 1fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-3998827ae0a127bc-5",
+          "name": "電競桌面感測設備與競技操作環境",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-03.png",
+            "alt": "電競桌面感測設備與競技操作環境"
+          },
+          "style": {
+            "width": "100%",
+            "height": "280px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "載台掃描回撤歸位循環",
+            "trigger": "loop",
+            "duration": 3400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 18,
+                "y": -8,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 2,
+                "blur": 0,
+                "offset": 0.38
+              },
+              {
+                "x": -7,
+                "y": 4,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": -1,
+                "blur": 0,
+                "offset": 0.68
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.88
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-3998827ae0a127bc-6",
+          "name": "校準：光學感測零漂移與精準追蹤",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-3998827ae0a127bc-7",
+              "name": "・適應布面與硬質鼠墊，維持穩定追蹤\n・自訂抬鼠偵測高度，落地瞬間精準定位\n・低平滑延遲，保留原始操作手感",
+              "type": "text",
+              "props": {
+                "text": "・適應布面與硬質鼠墊，維持穩定追蹤\n・自訂抬鼠偵測高度，落地瞬間精準定位\n・低平滑延遲，保留原始操作手感"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.85",
+                "color": "#e4e4e7",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-3998827ae0a127bc-8",
+              "name": "選購競技感測裝備",
+              "type": "button",
+              "props": {
+                "text": "選購競技感測裝備",
+                "href": "/equipment"
+              },
+              "style": {
+                "background": "#9333ea",
+                "color": "#ffffff",
+                "padding": "11px 22px",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "700"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "按鍵觸覺點擊微壓定",
+                "trigger": "click",
+                "duration": 350,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 5,
+                    "scale": 0.95,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.35
+                  },
+                  {
+                    "x": 0,
+                    "y": -2,
+                    "scale": 1.02,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.78
+                  },
+                  {
+                    "x": 0,
+                    "y": -1,
+                    "scale": 1.01,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

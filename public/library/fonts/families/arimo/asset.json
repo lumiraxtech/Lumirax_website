@@ -1,0 +1,72 @@
+{
+  "id": "font-arimo",
+  "name": "Arimo",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Arimo arimo 無襯線 跨平台協作文件、醫療報告摘要與穩定替換式內文字體 英文 字體",
+  "path": "/library/fonts/families/arimo/family.css",
+  "sha256": "b26d9e3429cbd7fb87939ed295b6a81d81e5a7ee2846fcc940de84b40fac6af9",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/arimo",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Arimo",
+    "css": "/library/fonts/families/arimo/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/arimo/family.css",
+      "/library/fonts/families/arimo/arimo-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/arimo/arimo-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/arimo/arimo-cyrillic-400-normal.woff2",
+      "/library/fonts/families/arimo/arimo-cyrillic-400-normal.woff",
+      "/library/fonts/families/arimo/arimo-greek-ext-400-normal.woff2",
+      "/library/fonts/families/arimo/arimo-greek-ext-400-normal.woff",
+      "/library/fonts/families/arimo/arimo-greek-400-normal.woff2",
+      "/library/fonts/families/arimo/arimo-greek-400-normal.woff",
+      "/library/fonts/families/arimo/arimo-hebrew-400-normal.woff2",
+      "/library/fonts/families/arimo/arimo-hebrew-400-normal.woff",
+      "/library/fonts/families/arimo/arimo-vietnamese-400-normal.woff2",
+      "/library/fonts/families/arimo/arimo-vietnamese-400-normal.woff",
+      "/library/fonts/families/arimo/arimo-latin-ext-400-normal.woff2",
+      "/library/fonts/families/arimo/arimo-latin-ext-400-normal.woff",
+      "/library/fonts/families/arimo/arimo-latin-400-normal.woff2",
+      "/library/fonts/families/arimo/arimo-latin-400-normal.woff",
+      "/library/fonts/families/arimo/arimo-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/arimo/arimo-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/arimo/arimo-cyrillic-700-normal.woff2",
+      "/library/fonts/families/arimo/arimo-cyrillic-700-normal.woff",
+      "/library/fonts/families/arimo/arimo-greek-ext-700-normal.woff2",
+      "/library/fonts/families/arimo/arimo-greek-ext-700-normal.woff",
+      "/library/fonts/families/arimo/arimo-greek-700-normal.woff2",
+      "/library/fonts/families/arimo/arimo-greek-700-normal.woff",
+      "/library/fonts/families/arimo/arimo-hebrew-700-normal.woff2",
+      "/library/fonts/families/arimo/arimo-hebrew-700-normal.woff",
+      "/library/fonts/families/arimo/arimo-vietnamese-700-normal.woff2",
+      "/library/fonts/families/arimo/arimo-vietnamese-700-normal.woff",
+      "/library/fonts/families/arimo/arimo-latin-ext-700-normal.woff2",
+      "/library/fonts/families/arimo/arimo-latin-ext-700-normal.woff",
+      "/library/fonts/families/arimo/arimo-latin-700-normal.woff2",
+      "/library/fonts/families/arimo/arimo-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-arimo.txt",
+    "package": "@fontsource/arimo",
+    "version": "5.3.1",
+    "integrity": "sha512-lmRWOGRXT8x7GdxZF0OGdxVNyRdwhXWn9ovwkW5qiFacvBSbNqOdvdyaZU7T4OtTNEBctjoowK49ZNoyqWsOMA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 32,
+    "countsAs": 1,
+    "description": "無襯線 · 跨平台協作文件、醫療報告摘要與穩定替換式內文字體",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

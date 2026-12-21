@@ -1,0 +1,325 @@
+{
+  "id": "n-5cf05122a821d4a7-1",
+  "name": "晶圓光學檢測機型規格對照",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0b1526",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-5cf05122a821d4a7-2",
+      "name": "晶圓光學檢測機型規格對照",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-5cf05122a821d4a7-3",
+          "name": "晶圓光學檢測機型規格對照",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/cpu.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-5cf05122a821d4a7-4",
+          "name": "晶圓光學檢測機型對照",
+          "type": "heading",
+          "props": {
+            "text": "晶圓光學檢測機型對照",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 30,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-5cf05122a821d4a7-5",
+      "name": "晶圓光學檢測機型規格對照",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-5cf05122a821d4a7-6",
+          "name": "晶圓光學檢測機型規格對照",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#132238"
+          },
+          "children": [
+            {
+              "id": "n-5cf05122a821d4a7-7",
+              "name": "標準型光學晶圓檢測平台",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-wafer-inspection.png",
+                "alt": "標準型光學晶圓檢測平台"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-5cf05122a821d4a7-8",
+              "name": "AOI-S200 研發驗證版",
+              "type": "heading",
+              "props": {
+                "text": "AOI-S200 研發驗證版",
+                "level": 3
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 20,
+                "fontWeight": 600,
+                "lineHeight": 1.3,
+                "color": "#38bdf8",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-5cf05122a821d4a7-9",
+              "name": "支援 8 吋與 12 吋晶圓，重複精度 ±0.2 nm，適合實驗室打樣。",
+              "type": "text",
+              "props": {
+                "text": "支援 8 吋與 12 吋晶圓，重複精度 ±0.2 nm，適合實驗室打樣。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-5cf05122a821d4a7-10",
+          "name": "晶圓光學檢測機型規格對照",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#132238"
+          },
+          "children": [
+            {
+              "id": "n-5cf05122a821d4a7-11",
+              "name": "高通量精密光學量測模組",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-technology-02.png",
+                "alt": "高通量精密光學量測模組"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-5cf05122a821d4a7-12",
+              "name": "AOI-P900 產線高速版",
+              "type": "heading",
+              "props": {
+                "text": "AOI-P900 產線高速版",
+                "level": 3
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 20,
+                "fontWeight": 600,
+                "lineHeight": 1.3,
+                "color": "#38bdf8",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-5cf05122a821d4a7-13",
+              "name": "雙光路同步掃描，節拍提升 38%，支援自動缺陷分類與 MES 介接。",
+              "type": "text",
+              "props": {
+                "text": "雙光路同步掃描，節拍提升 38%，支援自動缺陷分類與 MES 介接。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-5cf05122a821d4a7-14",
+      "name": "完整機型清單",
+      "type": "button",
+      "props": {
+        "text": "完整機型清單",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "fontSize": 15,
+        "fontWeight": 600,
+        "lineHeight": 1.2,
+        "borderRadius": "6px",
+        "background": "#38bdf8",
+        "color": "#061220",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

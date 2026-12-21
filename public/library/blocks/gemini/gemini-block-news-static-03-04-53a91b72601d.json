@@ -1,0 +1,184 @@
+{
+  "id": "n-6dd295522c575daf-1",
+  "name": "介面與安全標準更新摘要",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "66px 32px",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-6dd295522c575daf-2",
+      "name": "標準修訂摘要與相容性調整",
+      "type": "heading",
+      "props": {
+        "text": "標準修訂摘要與相容性調整",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "29px",
+        "fontWeight": "700",
+        "margin": "0 0 22px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-6dd295522c575daf-3",
+      "name": "介面與安全標準更新摘要",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, 1fr)",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-6dd295522c575daf-4",
+          "name": "介面與安全標準更新摘要",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "20px",
+            "background": "#ffffff",
+            "borderRadius": "8px",
+            "border": "1px solid #cbd5e1"
+          },
+          "children": [
+            {
+              "id": "n-6dd295522c575daf-5",
+              "name": "防護等級與接地連續性要求",
+              "type": "heading",
+              "props": {
+                "text": "防護等級與接地連續性要求",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#1e3a8a",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-6dd295522c575daf-6",
+              "name": "更新機殼接縫密封測試條件與絕緣阻抗檢核紀錄格式，確保新批次全面符合。",
+              "type": "text",
+              "props": {
+                "text": "更新機殼接縫密封測試條件與絕緣阻抗檢核紀錄格式，確保新批次全面符合。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-6dd295522c575daf-7",
+          "name": "介面與安全標準更新摘要",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "20px",
+            "background": "#ffffff",
+            "borderRadius": "8px",
+            "border": "1px solid #cbd5e1"
+          },
+          "children": [
+            {
+              "id": "n-6dd295522c575daf-8",
+              "name": "診斷協定欄位與版本相容",
+              "type": "heading",
+              "props": {
+                "text": "診斷協定欄位與版本相容",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#1e3a8a",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-6dd295522c575daf-9",
+              "name": "新增錯誤碼擴充欄位並維持舊版查詢相容，協助現場維運快速定位異常。",
+              "type": "text",
+              "props": {
+                "text": "新增錯誤碼擴充欄位並維持舊版查詢相容，協助現場維運快速定位異常。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

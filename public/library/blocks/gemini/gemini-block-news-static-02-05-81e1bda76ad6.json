@@ -1,0 +1,158 @@
+{
+  "id": "n-d7a77f96cadff18c-1",
+  "name": "光學與光子實驗室開放日",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "70px 32px",
+    "background": "#f0f9ff",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-d7a77f96cadff18c-2",
+      "name": "光學與光子實驗室開放日",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 1fr",
+        "gap": "38px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-d7a77f96cadff18c-3",
+          "name": "光學實驗室雷射對準平台與精密量測設備",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-07.png",
+            "alt": "光學實驗室雷射對準平台與精密量測設備"
+          },
+          "style": {
+            "width": "100%",
+            "height": "340px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-d7a77f96cadff18c-4",
+          "name": "光學與光子實驗室開放日",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "15px"
+          },
+          "children": [
+            {
+              "id": "n-d7a77f96cadff18c-5",
+              "name": "實驗室開放日 · 實地導覽",
+              "type": "text",
+              "props": {
+                "text": "實驗室開放日 · 實地導覽"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#0369a1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-d7a77f96cadff18c-6",
+              "name": "走進微米級光路對準實驗室，近距離觀摩高速光調變量測",
+              "type": "heading",
+              "props": {
+                "text": "走進微米級光路對準實驗室，近距離觀摩高速光調變量測",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#0c4a6e"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-d7a77f96cadff18c-7",
+              "name": "開放日規劃防震光學桌導覽、封裝熱阻測試解說與研究員座談，採分梯次實名預約進場。",
+              "type": "text",
+              "props": {
+                "text": "開放日規劃防震光學桌導覽、封裝熱阻測試解說與研究員座談，採分梯次實名預約進場。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#334155"
+              },
+              "children": []
+            },
+            {
+              "id": "n-d7a77f96cadff18c-8",
+              "name": "預約開放日參訪",
+              "type": "button",
+              "props": {
+                "text": "預約開放日參訪",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "12px 20px",
+                "background": "#0369a1",
+                "color": "#ffffff",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "display": "inline-block",
+                "maxWidth": "190px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

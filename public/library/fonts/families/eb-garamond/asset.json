@@ -1,0 +1,68 @@
+{
+  "id": "font-eb-garamond",
+  "name": "EB Garamond",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "EB Garamond eb-garamond 襯線 建築歷史專欄、獨立出版文創與古典書卷感長文閱讀 英文 字體",
+  "path": "/library/fonts/families/eb-garamond/family.css",
+  "sha256": "7051dfd91034dc12410f037b7ca9a809276d340ea83f4a62f294022b2bad8563",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/eb-garamond",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "EB Garamond",
+    "css": "/library/fonts/families/eb-garamond/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/eb-garamond/family.css",
+      "/library/fonts/families/eb-garamond/eb-garamond-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/eb-garamond/eb-garamond-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/eb-garamond/eb-garamond-cyrillic-400-normal.woff2",
+      "/library/fonts/families/eb-garamond/eb-garamond-cyrillic-400-normal.woff",
+      "/library/fonts/families/eb-garamond/eb-garamond-greek-ext-400-normal.woff2",
+      "/library/fonts/families/eb-garamond/eb-garamond-greek-ext-400-normal.woff",
+      "/library/fonts/families/eb-garamond/eb-garamond-greek-400-normal.woff2",
+      "/library/fonts/families/eb-garamond/eb-garamond-greek-400-normal.woff",
+      "/library/fonts/families/eb-garamond/eb-garamond-vietnamese-400-normal.woff2",
+      "/library/fonts/families/eb-garamond/eb-garamond-vietnamese-400-normal.woff",
+      "/library/fonts/families/eb-garamond/eb-garamond-latin-ext-400-normal.woff2",
+      "/library/fonts/families/eb-garamond/eb-garamond-latin-ext-400-normal.woff",
+      "/library/fonts/families/eb-garamond/eb-garamond-latin-400-normal.woff2",
+      "/library/fonts/families/eb-garamond/eb-garamond-latin-400-normal.woff",
+      "/library/fonts/families/eb-garamond/eb-garamond-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/eb-garamond/eb-garamond-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/eb-garamond/eb-garamond-cyrillic-700-normal.woff2",
+      "/library/fonts/families/eb-garamond/eb-garamond-cyrillic-700-normal.woff",
+      "/library/fonts/families/eb-garamond/eb-garamond-greek-ext-700-normal.woff2",
+      "/library/fonts/families/eb-garamond/eb-garamond-greek-ext-700-normal.woff",
+      "/library/fonts/families/eb-garamond/eb-garamond-greek-700-normal.woff2",
+      "/library/fonts/families/eb-garamond/eb-garamond-greek-700-normal.woff",
+      "/library/fonts/families/eb-garamond/eb-garamond-vietnamese-700-normal.woff2",
+      "/library/fonts/families/eb-garamond/eb-garamond-vietnamese-700-normal.woff",
+      "/library/fonts/families/eb-garamond/eb-garamond-latin-ext-700-normal.woff2",
+      "/library/fonts/families/eb-garamond/eb-garamond-latin-ext-700-normal.woff",
+      "/library/fonts/families/eb-garamond/eb-garamond-latin-700-normal.woff2",
+      "/library/fonts/families/eb-garamond/eb-garamond-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-eb-garamond.txt",
+    "package": "@fontsource/eb-garamond",
+    "version": "5.3.1",
+    "integrity": "sha512-rKimc2/mIGE1pYiEr9AlORAUh53rpw1xFcbE98BDNnFo8b8J6mofOwxO+fdtTxmCQEX2Kj6JI5vRCMAhLZjdog==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 28,
+    "countsAs": 1,
+    "description": "襯線 · 建築歷史專欄、獨立出版文創與古典書卷感長文閱讀",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

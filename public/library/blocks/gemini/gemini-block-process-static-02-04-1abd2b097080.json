@@ -1,0 +1,115 @@
+{
+  "id": "n-cd783b35d4b6dadf-1",
+  "name": "產線機台排程指派與換線準備順序",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "52px 28px",
+    "margin": "0",
+    "background": "#eef2ff",
+    "color": "#1e1b4b",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-cd783b35d4b6dadf-2",
+      "name": "製程排程指派與換線準備順序",
+      "type": "heading",
+      "props": {
+        "text": "製程排程指派與換線準備順序",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#4338ca",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-cd783b35d4b6dadf-3",
+      "name": "核對交期與瓶頸站點 → 執行換線參數載入 → 完成首件量測放行（排程時數為虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "核對交期與瓶頸站點 → 執行換線參數載入 → 完成首件量測放行（排程時數為虛構示範）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 18px 0",
+        "background": "transparent",
+        "color": "#3730a3",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-cd783b35d4b6dadf-4",
+      "name": "產線機台排程指派與換線準備順序",
+      "type": "spacer",
+      "props": {},
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "background": "transparent",
+        "display": "block",
+        "height": "10px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-cd783b35d4b6dadf-5",
+      "name": "探索排程與產線軟體",
+      "type": "button",
+      "props": {
+        "text": "探索排程與產線軟體",
+        "href": "/software"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#4338ca",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

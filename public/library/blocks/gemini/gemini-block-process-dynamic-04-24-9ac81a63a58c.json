@@ -1,0 +1,180 @@
+{
+  "id": "n-a57eda07e3e9527f-1",
+  "name": "餐飲備料過敏原分區分頁與交叉汙染摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#fdf6ee",
+    "color": "#291d18",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-a57eda07e3e9527f-2",
+      "name": "過敏原分區備料與器具清潔流程",
+      "type": "heading",
+      "props": {
+        "text": "過敏原分區備料與器具清潔流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#9a3412",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-a57eda07e3e9527f-3",
+      "name": "餐飲備料過敏原分區分頁與交叉汙染摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "輸入與時間",
+            "body": "核對菜單過敏原標示與獨立砧板容器，備料時段示範為供餐前 90 分鐘（虛構）。"
+          },
+          {
+            "title": "驗證與責任",
+            "body": "確認標示顏色與獨立存放位置，由備餐組長核對出餐單（虛構）。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 14px 0",
+        "background": "#ffffff",
+        "color": "#291d18",
+        "border": "1px solid #e7e5e4",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "多段步進推入",
+        "trigger": "entrance",
+        "duration": 1400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 140,
+            "y": 0,
+            "scale": 0.94,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.45
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.65
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-a57eda07e3e9527f-4",
+      "name": "餐飲備料過敏原分區分頁與交叉汙染摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外說明：器具混用疑慮",
+            "body": "發生器具混用疑慮時立即替換全套刀具砧板並重新備製該份餐點。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 18px 0",
+        "background": "#ffedd5",
+        "color": "#9a3412",
+        "border": "1px solid #fdba74",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-a57eda07e3e9527f-5",
+      "name": "查看廚房與製備設備",
+      "type": "button",
+      "props": {
+        "text": "查看廚房與製備設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#9a3412",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

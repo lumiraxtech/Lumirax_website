@@ -1,0 +1,143 @@
+{
+  "id": "n-47c840ab80efbdda-1",
+  "name": "遠距照護與健康追蹤服務",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.9fr 1.1fr",
+    "gap": "32px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f4f7f5",
+    "color": "#1f2d27"
+  },
+  "children": [
+    {
+      "id": "n-47c840ab80efbdda-2",
+      "name": "遠距照護與健康追蹤服務",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-47c840ab80efbdda-3",
+          "name": "日常健康追蹤與照護支援",
+          "type": "heading",
+          "props": {
+            "text": "日常健康追蹤與照護支援",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#1f2d27",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-47c840ab80efbdda-4",
+          "name": "以清楚易讀的摘要呈現日常量測變化，協助照護團隊及早介入。",
+          "type": "text",
+          "props": {
+            "text": "以清楚易讀的摘要呈現日常量測變化，協助照護團隊及早介入。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#475c52",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-47c840ab80efbdda-5",
+          "name": "預約專業諮詢",
+          "type": "button",
+          "props": {
+            "text": "預約專業諮詢",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#2d6a4f",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-47c840ab80efbdda-6",
+      "name": "健康照護與醫療科技應用畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-medical-03.png",
+        "alt": "健康照護與醫療科技應用畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

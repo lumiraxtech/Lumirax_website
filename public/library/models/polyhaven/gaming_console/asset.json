@@ -1,0 +1,46 @@
+{
+  "id": "polyhaven-model-gaming_console",
+  "name": "遊戲主機 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "遊戲主機 電競場景與娛樂硬體展示、次世代主機與遊戲體驗 game gaming console playstation entertainment video games xbox 三維 產品 實物",
+  "path": "/library/models/polyhaven/gaming_console/b860d87e32c5e212.glb",
+  "sha256": "b860d87e32c5e2124313672f0f3c3d78e93332e09ac442fdb6328d4aa43b7673",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/gaming_console",
+  "author": "Sean Buckley",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/gaming_console/b860d87e32c5e212.glb",
+    "cover": "/library/models/polyhaven/gaming_console/preview.png",
+    "countsAs": 1,
+    "description": "電競場景與娛樂硬體展示、次世代主機與遊戲體驗",
+    "sourceModelId": "gaming_console",
+    "polycount": 31710,
+    "meshCount": 2,
+    "partNames": [
+      "gaming_console",
+      "gaming_console_lid"
+    ],
+    "sourceHashes": {
+      "gltf": "66266eb600e227efb31bae36ea7587c000fcae3dd0955847a91089eb612eb2f9",
+      "gaming_console.bin": "7118be3268cac74fd6f4d4e0f678599b34b94d9c9853f8a0b23dac54b311cbfc",
+      "textures/gaming_console_emissive_1k.jpg": "916e9fbe1886c2d92cafdc6df2b38a5a29d5b95e732d7d8c78b784f1218b9c5a",
+      "textures/gaming_console_nor_gl_1k.jpg": "efdc99e1f54f449f1d385c74525dd517185e3c84b4e1c64550215d7d380e5ee7",
+      "textures/gaming_console_diff_1k.jpg": "f065d27c1efcfff72fa37d450eb612d1c1142c2726c1433e75c4d03066c228cf",
+      "textures/gaming_console_arm_1k.jpg": "548b7da2ca9945cf213f16b24f484522f92481d3540f48600017e92739200b4a"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "0cb1f45424ee52b0be57e46e9a70dab8d31765d6598cc5ab539682515dce8629",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

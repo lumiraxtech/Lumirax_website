@@ -1,0 +1,315 @@
+{
+  "id": "n-352fc7e851dc4f16-1",
+  "name": "食材批次品管：現製與備料溫控留存",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#fefce8",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-352fc7e851dc4f16-2",
+      "name": "食材批次品管：控溫與時限雙軌守住新鮮",
+      "type": "heading",
+      "props": {
+        "text": "食材批次品管：控溫與時限雙軌守住新鮮",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-352fc7e851dc4f16-3",
+      "name": "從冷藏保存、前置備料到熱食上桌掌握溫度與時間，減少風味流失與浪費。",
+      "type": "text",
+      "props": {
+        "text": "從冷藏保存、前置備料到熱食上桌掌握溫度與時間，減少風味流失與浪費。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#57534e",
+        "margin": "0 0 24px 0",
+        "maxWidth": "680px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-352fc7e851dc4f16-4",
+      "name": "食材批次品管：現製與備料溫控留存",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "20px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-352fc7e851dc4f16-5",
+          "name": "食材批次品管：現製與備料溫控留存",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "20px",
+            "borderRadius": "12px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-352fc7e851dc4f16-6",
+              "name": "品質證據與情境",
+              "type": "heading",
+              "props": {
+                "text": "品質證據與情境",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#4d7c0f",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-352fc7e851dc4f16-7",
+              "name": "分批備料搭配先進先出，適合早午餐、主廚餐館與烘焙坊。",
+              "type": "text",
+              "props": {
+                "text": "分批備料搭配先進先出，適合早午餐、主廚餐館與烘焙坊。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "產品拉近回退鎖定",
+            "trigger": "entrance",
+            "duration": 1300,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -60,
+                "y": 35,
+                "scale": 0.84,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 8,
+                "offset": 0
+              },
+              {
+                "x": -10,
+                "y": 6,
+                "scale": 1.04,
+                "opacity": 0.96,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.64
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-352fc7e851dc4f16-8",
+          "name": "食材批次品管：現製與備料溫控留存",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "20px",
+            "borderRadius": "12px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-352fc7e851dc4f16-9",
+              "name": "限制條件",
+              "type": "heading",
+              "props": {
+                "text": "限制條件",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#b45309",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-352fc7e851dc4f16-10",
+              "name": "生鮮與現製品項具最佳賞味時限，尖峰時段需依備料上限控單。",
+              "type": "text",
+              "props": {
+                "text": "生鮮與現製品項具最佳賞味時限，尖峰時段需依備料上限控單。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-352fc7e851dc4f16-11",
+      "name": "了解餐飲營運軟體",
+      "type": "button",
+      "props": {
+        "text": "了解餐飲營運軟體",
+        "href": "/software"
+      },
+      "style": {
+        "background": "#4d7c0f",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

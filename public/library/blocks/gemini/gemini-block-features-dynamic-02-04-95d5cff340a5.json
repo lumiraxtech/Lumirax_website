@@ -1,0 +1,263 @@
+{
+  "id": "n-b1aa380459221754-1",
+  "name": "光譜量測：寬波段解析與快速掃描",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#0f172a",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-b1aa380459221754-2",
+      "name": "寬波段快速擷取，捕捉細微光譜特徵",
+      "type": "heading",
+      "props": {
+        "text": "寬波段快速擷取，捕捉細微光譜特徵",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-b1aa380459221754-3",
+      "name": "結合高靈敏探測與穩定光路定位，縮短單次量測時間並維持波峰準確度。",
+      "type": "text",
+      "props": {
+        "text": "結合高靈敏探測與穩定光路定位，縮短單次量測時間並維持波峰準確度。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#94a3b8",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-b1aa380459221754-4",
+      "name": "光譜量測：寬波段解析與快速掃描",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 1fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-b1aa380459221754-5",
+          "name": "光學量測儀器與光譜分析設備",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-23.png",
+            "alt": "光學量測儀器與光譜分析設備"
+          },
+          "style": {
+            "width": "100%",
+            "height": "290px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "光柵分度步進循環",
+            "trigger": "loop",
+            "duration": 3000,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": -6,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.28
+              },
+              {
+                "x": 16,
+                "y": -6,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.48
+              },
+              {
+                "x": -8,
+                "y": 4,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-b1aa380459221754-6",
+          "name": "光譜量測：寬波段解析與快速掃描",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-b1aa380459221754-7",
+              "name": "・高重複性波長定位，方便批次比對\n・低暗電流設計，改善微弱訊號信噪比\n・支援連續取樣追蹤製程變化",
+              "type": "text",
+              "props": {
+                "text": "・高重複性波長定位，方便批次比對\n・低暗電流設計，改善微弱訊號信噪比\n・支援連續取樣追蹤製程變化"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.85",
+                "color": "#e2e8f0",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-b1aa380459221754-8",
+              "name": "查看光學量測設備",
+              "type": "button",
+              "props": {
+                "text": "查看光學量測設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "background": "#38bdf8",
+                "color": "#0f172a",
+                "padding": "11px 22px",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "700"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "按鍵觸覺點擊微壓定",
+                "trigger": "click",
+                "duration": 350,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 5,
+                    "scale": 0.95,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.35
+                  },
+                  {
+                    "x": 0,
+                    "y": -2,
+                    "scale": 1.02,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.78
+                  },
+                  {
+                    "x": 0,
+                    "y": -1,
+                    "scale": 1.01,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

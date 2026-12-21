@@ -1,0 +1,43 @@
+{
+  "id": "font-quicksand",
+  "name": "Quicksand",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Quicksand quicksand 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/quicksand/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/quicksand",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "b906847e20372b9ca49c94380ed5f0c9407c08712c3339f92a4caac5640ff9f4",
+  "meta": {
+    "family": "Quicksand",
+    "css": "/library/fonts/families/quicksand/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/quicksand/family.css",
+      "/library/fonts/families/quicksand/quicksand-vietnamese-400-normal.woff2",
+      "/library/fonts/families/quicksand/quicksand-vietnamese-400-normal.woff",
+      "/library/fonts/families/quicksand/quicksand-latin-ext-400-normal.woff2",
+      "/library/fonts/families/quicksand/quicksand-latin-ext-400-normal.woff",
+      "/library/fonts/families/quicksand/quicksand-latin-400-normal.woff2",
+      "/library/fonts/families/quicksand/quicksand-latin-400-normal.woff",
+      "/library/fonts/families/quicksand/quicksand-vietnamese-700-normal.woff2",
+      "/library/fonts/families/quicksand/quicksand-vietnamese-700-normal.woff",
+      "/library/fonts/families/quicksand/quicksand-latin-ext-700-normal.woff2",
+      "/library/fonts/families/quicksand/quicksand-latin-ext-700-normal.woff",
+      "/library/fonts/families/quicksand/quicksand-latin-700-normal.woff2",
+      "/library/fonts/families/quicksand/quicksand-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-quicksand.txt",
+    "package": "@fontsource/quicksand",
+    "version": "5.3.1",
+    "integrity": "sha512-F8a4vSpx7CSpdvo/mMDs8cw3fki45Na0/SuEM8nctk2vz2Q1DtrYCZW9lnEONMD4AL8Kbfd29Q2zSnJ4VTlDRg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12
+  }
+}

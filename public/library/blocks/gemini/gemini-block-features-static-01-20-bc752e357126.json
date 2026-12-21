@@ -1,0 +1,281 @@
+{
+  "id": "n-d2ecd82938999e90-1",
+  "name": "毫秒級按鍵觸發與極低輸入延遲",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "76px 24px",
+    "background": "#09090b",
+    "color": "#fafafa"
+  },
+  "children": [
+    {
+      "id": "n-d2ecd82938999e90-2",
+      "name": "快一步觸發，決勝毫秒之間",
+      "type": "heading",
+      "props": {
+        "text": "快一步觸發，決勝毫秒之間",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "34px",
+        "fontWeight": "700",
+        "letterSpacing": "-0.02em",
+        "margin": "0 0 12px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-d2ecd82938999e90-3",
+      "name": "針對高強度競技操作調校訊號掃描與按鍵回彈，讓每一次微操精準到位。",
+      "type": "text",
+      "props": {
+        "text": "針對高強度競技操作調校訊號掃描與按鍵回彈，讓每一次微操精準到位。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#a1a1aa",
+        "margin": "0 0 36px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-d2ecd82938999e90-4",
+      "name": "毫秒級按鍵觸發與極低輸入延遲",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "20px",
+        "margin": "0 0 32px 0"
+      },
+      "children": [
+        {
+          "id": "n-d2ecd82938999e90-5",
+          "name": "毫秒級按鍵觸發與極低輸入延遲",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#18181b",
+            "border": "1px solid #a855f7",
+            "borderRadius": "10px",
+            "padding": "22px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-d2ecd82938999e90-6",
+              "name": "超快訊號回報",
+              "type": "heading",
+              "props": {
+                "text": "超快訊號回報",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "19px",
+                "fontWeight": "700",
+                "color": "#c084fc",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-d2ecd82938999e90-7",
+              "name": "高頻率輪詢縮短輸入等待時間，高速連擊依然俐落不黏滯。",
+              "type": "text",
+              "props": {
+                "text": "高頻率輪詢縮短輸入等待時間，高速連擊依然俐落不黏滯。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e4e4e7",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-d2ecd82938999e90-8",
+          "name": "毫秒級按鍵觸發與極低輸入延遲",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#18181b",
+            "border": "1px solid #ef4444",
+            "borderRadius": "10px",
+            "padding": "22px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-d2ecd82938999e90-9",
+              "name": "清脆觸覺回饋",
+              "type": "heading",
+              "props": {
+                "text": "清脆觸覺回饋",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "19px",
+                "fontWeight": "700",
+                "color": "#f87171",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-d2ecd82938999e90-10",
+              "name": "明確段落感與快速復位行程，長時間對戰仍保持手感一致。",
+              "type": "text",
+              "props": {
+                "text": "明確段落感與快速復位行程，長時間對戰仍保持手感一致。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e4e4e7",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-d2ecd82938999e90-11",
+          "name": "毫秒級按鍵觸發與極低輸入延遲",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#18181b",
+            "border": "1px solid #a855f7",
+            "borderRadius": "10px",
+            "padding": "22px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-d2ecd82938999e90-12",
+              "name": "低干擾抗抖動",
+              "type": "heading",
+              "props": {
+                "text": "低干擾抗抖動",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "19px",
+                "fontWeight": "700",
+                "color": "#c084fc",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-d2ecd82938999e90-13",
+              "name": "智慧去抖演算法濾除誤觸雜訊，兼顧速度與準確度。",
+              "type": "text",
+              "props": {
+                "text": "智慧去抖演算法濾除誤觸雜訊，兼顧速度與準確度。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e4e4e7",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-d2ecd82938999e90-14",
+      "name": "選購電競裝備",
+      "type": "button",
+      "props": {
+        "text": "選購電競裝備",
+        "href": "/equipment"
+      },
+      "style": {
+        "background": "#9333ea",
+        "color": "#ffffff",
+        "padding": "12px 26px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

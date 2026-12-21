@@ -1,0 +1,152 @@
+{
+  "id": "n-04849c87192521b1-1",
+  "name": "電競外設反應與握持疲勞測試專題",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#0c0a14",
+    "color": "#f5f3ff"
+  },
+  "children": [
+    {
+      "id": "n-04849c87192521b1-2",
+      "name": "效能實測專題",
+      "type": "text",
+      "props": {
+        "text": "效能實測專題"
+      },
+      "style": {
+        "fontSize": "13px",
+        "fontWeight": "700",
+        "color": "#c084fc",
+        "margin": "0 0 8px 0"
+      },
+      "children": []
+    },
+    {
+      "id": "n-04849c87192521b1-3",
+      "name": "高速動態清晰度與長時間握持穩定度",
+      "type": "heading",
+      "props": {
+        "text": "高速動態清晰度與長時間握持穩定度",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 22px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-04849c87192521b1-4",
+      "name": "電競外設反應與握持疲勞測試專題",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "24px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-04849c87192521b1-5",
+          "name": "電競顯示設備與高速輸入裝置實測環境",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-05.png",
+            "alt": "電競顯示設備與高速輸入裝置實測環境"
+          },
+          "style": {
+            "width": "100%",
+            "height": "260px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-04849c87192521b1-6",
+          "name": "電競外設反應與握持疲勞測試專題",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-04849c87192521b1-7",
+              "name": "在快速平移與多目標追蹤測試中，像素反應一致性與重心分布直接影響準星停駐與手腕負擔。",
+              "type": "text",
+              "props": {
+                "text": "在快速平移與多目標追蹤測試中，像素反應一致性與重心分布直接影響準星停駐與手腕負擔。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#ddd6fe",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-04849c87192521b1-8",
+              "name": "建議選手依手型與握法挑選重心配置，避免單純追求極輕外殼而犧牲按鍵回饋穩定度。",
+              "type": "text",
+              "props": {
+                "text": "建議選手依手型與握法挑選重心配置，避免單純追求極輕外殼而犧牲按鍵回饋穩定度。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#a78bfa",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

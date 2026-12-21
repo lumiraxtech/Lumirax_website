@@ -1,0 +1,143 @@
+{
+  "id": "n-5ccea5f20e01b513-1",
+  "name": "電競場域與客製整合服務",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.9fr 1.1fr",
+    "gap": "32px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#120f1d",
+    "color": "#f5f3ff"
+  },
+  "children": [
+    {
+      "id": "n-5ccea5f20e01b513-2",
+      "name": "電競場域與客製整合服務",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-5ccea5f20e01b513-3",
+          "name": "高負載環境部署與支援服務",
+          "type": "heading",
+          "props": {
+            "text": "高負載環境部署與支援服務",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.22,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-5ccea5f20e01b513-4",
+          "name": "提供硬體配置建議、散熱氣流檢視與穩定維運支援。",
+          "type": "text",
+          "props": {
+            "text": "提供硬體配置建議、散熱氣流檢視與穩定維運支援。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#ddd6fe",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-5ccea5f20e01b513-5",
+          "name": "聯繫技術合作",
+          "type": "button",
+          "props": {
+            "text": "聯繫技術合作",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#a855f7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-5ccea5f20e01b513-6",
+      "name": "電競與即時光影渲染畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-03.png",
+        "alt": "電競與即時光影渲染畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

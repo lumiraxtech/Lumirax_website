@@ -1,0 +1,48 @@
+{
+  "id": "polyhaven-model-cassette_player",
+  "name": "卡帶播放機 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "卡帶播放機 消費性電子與復古科技展示、音訊設備演進視覺 walkman vintage device audio retro music gadget nostalgia portable cassette tape analog old school classic 三維 產品 實物",
+  "path": "/library/models/polyhaven/cassette_player/50dbe9cc431f1b82.glb",
+  "sha256": "50dbe9cc431f1b8279322300b613f4117c1886b67d1362050c3d43ad2f669d8b",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/cassette_player",
+  "author": "Oday Abuzaeed",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/cassette_player/50dbe9cc431f1b82.glb",
+    "cover": "/library/models/polyhaven/cassette_player/preview.png",
+    "countsAs": 1,
+    "description": "消費性電子與復古科技展示、音訊設備演進視覺",
+    "sourceModelId": "cassette_player",
+    "polycount": 4830,
+    "meshCount": 2,
+    "partNames": [
+      "cassette_player_body",
+      "cassette_player_tape"
+    ],
+    "sourceHashes": {
+      "gltf": "3501d41d15249c78d0dec2adf6518b3bdfe691ca24b16d0f0c1f0f0ca57824e8",
+      "cassette_player.bin": "5ebf8d2361d54fa9640b50c28f38a516135a39e0030e513a8cd3fd3096b335f8",
+      "textures/cassette_player_body_nor_gl_1k.jpg": "1fad4388095f157a57f47b02788f24e75bd7eef236ffb3c8d07632e073079d63",
+      "textures/cassette_player_body_diff_1k.jpg": "2ba804ff09613f4e4fda13e0c5fa0aba6bb0d771febe093c60623f53149c4061",
+      "textures/cassette_player_body_arm_1k.jpg": "2bfc0ee4521354c8bb8ea6a132dec90d6e4ff2425c7a6ac71d6ecfe24ac6a941",
+      "textures/cassette_player_tape_nor_gl_1k.jpg": "99a5c90fdc8d3bfa8c73f506d51a2ed047bc12322f2e3239b8bf33a261007d6f",
+      "textures/cassette_player_tape_orangeblue_diff_1k.jpg": "17dc2f98a700e2e2e6e753c148aff10d5e7ec792fbc5b75aaeaab8a55810b5ae",
+      "textures/cassette_player_tape_arm_1k.jpg": "ac1c67cc2871ff3ffb3d31d673dc2707723822674fd587f48070c5536dca66e3"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "a031b87aa2b43a2d33bd28c9504a22f09074c9e14c3d443652e2ad8ec9c1b79c",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

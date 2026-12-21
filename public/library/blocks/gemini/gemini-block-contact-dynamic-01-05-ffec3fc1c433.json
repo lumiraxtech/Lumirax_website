@@ -1,0 +1,247 @@
+{
+  "id": "n-901394d0e160de62-1",
+  "name": "高效運算機櫃整合與採購動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#0e1525",
+    "color": "#f8fafc",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-901394d0e160de62-2",
+      "name": "高效運算機櫃整合與採購動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-901394d0e160de62-3",
+          "name": "高效運算機櫃整合與採購動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-901394d0e160de62-4",
+              "name": "高效運算機櫃部署與採購",
+              "type": "heading",
+              "props": {
+                "text": "高效運算機櫃部署與採購",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-901394d0e160de62-5",
+              "name": "針對 AI 訓練與模擬叢集提供機櫃電力、網路拓撲與叢集管理軟體諮詢。",
+              "type": "text",
+              "props": {
+                "text": "針對 AI 訓練與模擬叢集提供機櫃電力、網路拓撲與叢集管理軟體諮詢。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-901394d0e160de62-6",
+              "name": "部署信箱：rack-deploy@example-compute.org｜(02) 7700-2740",
+              "type": "text",
+              "props": {
+                "text": "部署信箱：rack-deploy@example-compute.org｜(02) 7700-2740"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#93c5fd"
+              },
+              "children": []
+            },
+            {
+              "id": "n-901394d0e160de62-7",
+              "name": "高效運算機櫃整合與採購動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "n-901394d0e160de62-8",
+                  "name": "洽詢機櫃方案",
+                  "type": "button",
+                  "props": {
+                    "text": "洽詢機櫃方案",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 18px",
+                    "background": "#3b82f6",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-901394d0e160de62-9",
+                  "name": "叢集管理軟體",
+                  "type": "button",
+                  "props": {
+                    "text": "叢集管理軟體",
+                    "href": "/software"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 18px",
+                    "background": "#1e293b",
+                    "color": "#e2e8f0",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "角隅拉回鎖定",
+            "trigger": "scroll",
+            "duration": 1650,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -160,
+                "y": -100,
+                "scale": 0.92,
+                "opacity": 0.2,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": 10,
+                "scale": 1.02,
+                "opacity": 0.98,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.66
+              },
+              {
+                "x": -5,
+                "y": -3,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-901394d0e160de62-10",
+          "name": "高密度運算伺服器機櫃陣列",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-13.png",
+            "alt": "高密度運算伺服器機櫃陣列"
+          },
+          "style": {
+            "width": "100%",
+            "height": "210px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

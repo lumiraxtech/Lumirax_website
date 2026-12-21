@@ -1,0 +1,43 @@
+{
+  "id": "community-font-mantou-sans",
+  "name": "饅頭黑體（Mantou Sans）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "饅頭黑體（Mantou Sans） 厚重扁平展示黑體（基於 Dela Gothic One 補齊繁體與注音） 中文 字體 開源 zh-TW",
+  "path": "/library/fonts/community/mantou-sans/family.css",
+  "sha256": "c333b5745e984a062984f47c652e1341045306b74885ab47c22f31e5a3757728",
+  "license": "OFL-1.1",
+  "source": "https://github.com/mant0u0/MantouSans",
+  "author": "mant0u0",
+  "meta": {
+    "family": "WebsiteFont-mantou-sans",
+    "css": "/library/fonts/community/mantou-sans/family.css",
+    "folder": "中文",
+    "languageLabel": "繁體中文",
+    "verifiedHanCharacters": 8661,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/mantou-sans/family.css",
+      "/library/fonts/community/mantou-sans/9ffe52b861b1b5f1.ttf"
+    ],
+    "licensePath": "/library/licenses/community-mantou-sans-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "厚重扁平展示黑體（基於 Dela Gothic One 補齊繁體與注音）",
+    "sourceFile": "Font/MantouSans-Regular.ttf",
+    "fontSha256": "9ffe52b861b1b5f175c4aadf25dfcb95aff949e956f658b3072b1e2c6ff714bc",
+    "licenseFile": "OFL.txt",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-002.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

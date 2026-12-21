@@ -1,0 +1,44 @@
+{
+  "id": "font-monaspace-xenon",
+  "name": "Monaspace Xenon",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Monaspace Xenon monaspace-xenon 等寬 技術文件參數說明、襯線等寬程式碼與結構化標記 英文 字體",
+  "path": "/library/fonts/families/monaspace-xenon/family.css",
+  "sha256": "81b7a68b92e7fa5edcca23bc1741a6a1e9f8e667267d3069709b5ad0ff9ee7fa",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/monaspace-xenon",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Monaspace Xenon",
+    "css": "/library/fonts/families/monaspace-xenon/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/monaspace-xenon/family.css",
+      "/library/fonts/families/monaspace-xenon/monaspace-xenon-latin-400-normal.woff2",
+      "/library/fonts/families/monaspace-xenon/monaspace-xenon-latin-400-normal.woff",
+      "/library/fonts/families/monaspace-xenon/monaspace-xenon-latin-700-normal.woff2",
+      "/library/fonts/families/monaspace-xenon/monaspace-xenon-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-monaspace-xenon.txt",
+    "package": "@fontsource/monaspace-xenon",
+    "version": "5.3.1",
+    "integrity": "sha512-grNbwfmNctqlJSvuiUmPhjmFSlLUM6eu9C/M66vUsQExnvAu+eazmmcWG+YVw4uEnx9fIGPMkJARf5PGuWnkdg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 4,
+    "countsAs": 1,
+    "description": "等寬 · 技術文件參數說明、襯線等寬程式碼與結構化標記",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

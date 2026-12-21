@@ -1,0 +1,183 @@
+{
+  "id": "n-8e0f0da3a916cce6-1",
+  "name": "山林木構場域與微氣候誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f2f0ea",
+    "color": "#222922"
+  },
+  "children": [
+    {
+      "id": "n-8e0f0da3a916cce6-2",
+      "name": "山林木構的微氣候與通風實錄",
+      "type": "heading",
+      "props": {
+        "text": "山林木構的微氣候與通風實錄",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 500,
+        "lineHeight": 1.25,
+        "color": "#222922",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-8e0f0da3a916cce6-3",
+      "name": "山間湖畔木質現代小屋與晨霧景觀",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-03.png",
+        "alt": "山間湖畔木質現代小屋與晨霧景觀"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "中庭斜滑調平",
+        "trigger": "scroll",
+        "duration": 2050,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 165,
+            "y": -90,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 6,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 36,
+            "y": -18,
+            "scale": 0.99,
+            "opacity": 0.88,
+            "rotate": 2,
+            "blur": 2,
+            "offset": 0.56
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-8e0f0da3a916cce6-4",
+      "name": "山林木構場域與微氣候誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "20px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-8e0f0da3a916cce6-5",
+          "name": "利用坡地風向與架高底部通風，降低山霧高溼對木構的積氣影響。",
+          "type": "text",
+          "props": {
+            "text": "利用坡地風向與架高底部通風，降低山霧高溼對木構的積氣影響。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.65,
+            "color": "#455046",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-8e0f0da3a916cce6-6",
+          "name": "洽詢空間規劃",
+          "type": "button",
+          "props": {
+            "text": "洽詢空間規劃",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#3b5242",
+            "color": "#f7f6f2",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "font-vollkorn",
+  "name": "Vollkorn",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Vollkorn vollkorn 襯線 手作烘焙品牌、溫馨餐飲官網與厚實柔和的段落內文 英文 字體",
+  "path": "/library/fonts/families/vollkorn/family.css",
+  "sha256": "4b5a8678cb1c27ef30e0379118963810af0aeb00de6b171ab9e86aaa930866b2",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/vollkorn",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Vollkorn",
+    "css": "/library/fonts/families/vollkorn/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/vollkorn/family.css",
+      "/library/fonts/families/vollkorn/vollkorn-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/vollkorn/vollkorn-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/vollkorn/vollkorn-cyrillic-400-normal.woff2",
+      "/library/fonts/families/vollkorn/vollkorn-cyrillic-400-normal.woff",
+      "/library/fonts/families/vollkorn/vollkorn-greek-400-normal.woff2",
+      "/library/fonts/families/vollkorn/vollkorn-greek-400-normal.woff",
+      "/library/fonts/families/vollkorn/vollkorn-vietnamese-400-normal.woff2",
+      "/library/fonts/families/vollkorn/vollkorn-vietnamese-400-normal.woff",
+      "/library/fonts/families/vollkorn/vollkorn-latin-ext-400-normal.woff2",
+      "/library/fonts/families/vollkorn/vollkorn-latin-ext-400-normal.woff",
+      "/library/fonts/families/vollkorn/vollkorn-latin-400-normal.woff2",
+      "/library/fonts/families/vollkorn/vollkorn-latin-400-normal.woff",
+      "/library/fonts/families/vollkorn/vollkorn-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/vollkorn/vollkorn-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/vollkorn/vollkorn-cyrillic-700-normal.woff2",
+      "/library/fonts/families/vollkorn/vollkorn-cyrillic-700-normal.woff",
+      "/library/fonts/families/vollkorn/vollkorn-greek-700-normal.woff2",
+      "/library/fonts/families/vollkorn/vollkorn-greek-700-normal.woff",
+      "/library/fonts/families/vollkorn/vollkorn-vietnamese-700-normal.woff2",
+      "/library/fonts/families/vollkorn/vollkorn-vietnamese-700-normal.woff",
+      "/library/fonts/families/vollkorn/vollkorn-latin-ext-700-normal.woff2",
+      "/library/fonts/families/vollkorn/vollkorn-latin-ext-700-normal.woff",
+      "/library/fonts/families/vollkorn/vollkorn-latin-700-normal.woff2",
+      "/library/fonts/families/vollkorn/vollkorn-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-vollkorn.txt",
+    "package": "@fontsource/vollkorn",
+    "version": "5.3.1",
+    "integrity": "sha512-JrP8ZactvzETtjPNyHRTAnA4gKXl7hwwjA+DrP8RyZHX1F1diN2/TzxvVJwyDOYW+zaiHgG6801k8O03TZvErQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 24,
+    "countsAs": 1,
+    "description": "襯線 · 手作烘焙品牌、溫馨餐飲官網與厚實柔和的段落內文",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

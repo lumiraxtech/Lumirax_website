@@ -1,0 +1,158 @@
+{
+  "id": "n-9437d58c7b38e39a-1",
+  "name": "烘焙與特色飲品原料合作頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#f5f1e8",
+    "color": "#26211d",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-9437d58c7b38e39a-2",
+      "name": "烘焙與特色飲品原料合作頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "32px",
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-9437d58c7b38e39a-3",
+          "name": "烘焙點心與飲品備料桌面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-dining-08.png",
+            "alt": "烘焙點心與飲品備料桌面"
+          },
+          "style": {
+            "width": "100%",
+            "height": "205px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-9437d58c7b38e39a-4",
+          "name": "烘焙與特色飲品原料合作頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-9437d58c7b38e39a-5",
+              "name": "烘焙與飲品原料合作洽詢",
+              "type": "heading",
+              "props": {
+                "text": "烘焙與飲品原料合作洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "24px",
+                "fontWeight": "600",
+                "color": "#1c1815"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-9437d58c7b38e39a-6",
+              "name": "提供風味測試樣品、穩定供貨條件與配方搭配建議，歡迎餐飲研發團隊聯繫。",
+              "type": "text",
+              "props": {
+                "text": "提供風味測試樣品、穩定供貨條件與配方搭配建議，歡迎餐飲研發團隊聯繫。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#4f463f"
+              },
+              "children": []
+            },
+            {
+              "id": "n-9437d58c7b38e39a-7",
+              "name": "原料合作信箱：ingredients@example-roastery.org｜台中市南屯區文心南路 150 號",
+              "type": "text",
+              "props": {
+                "text": "原料合作信箱：ingredients@example-roastery.org｜台中市南屯區文心南路 150 號"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#6b4423"
+              },
+              "children": []
+            },
+            {
+              "id": "n-9437d58c7b38e39a-8",
+              "name": "申請原料試樣",
+              "type": "button",
+              "props": {
+                "text": "申請原料試樣",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "10px 20px",
+                "background": "#6b4423",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

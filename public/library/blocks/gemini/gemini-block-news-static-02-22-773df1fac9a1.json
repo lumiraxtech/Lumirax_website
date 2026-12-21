@@ -1,0 +1,113 @@
+{
+  "id": "n-159a2e0c42c5f958-1",
+  "name": "競技耳機聲場與腳步定位測評",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "62px 32px",
+    "background": "#18181b",
+    "color": "#f4f4f5"
+  },
+  "children": [
+    {
+      "id": "n-159a2e0c42c5f958-2",
+      "name": "競技耳機聲場與腳步定位測評",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "980px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-159a2e0c42c5f958-3",
+          "name": "電競測評 · 音訊體驗",
+          "type": "text",
+          "props": {
+            "text": "電競測評 · 音訊體驗"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#fbbf24"
+          },
+          "children": []
+        },
+        {
+          "id": "n-159a2e0c42c5f958-4",
+          "name": "中頻解析度與低頻量感平衡，有助分辨多層脚步聲距",
+          "type": "heading",
+          "props": {
+            "text": "中頻解析度與低頻量感平衡，有助分辨多層脚步聲距",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "27px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#ffffff"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-159a2e0c42c5f958-5",
+          "name": "過度強調轟鳴低頻容易掩蓋細微換彈與轉角腳步聲，適度中頻清晰度更能協助判斷上下層方位。",
+          "type": "text",
+          "props": {
+            "text": "過度強調轟鳴低頻容易掩蓋細微換彈與轉角腳步聲，適度中頻清晰度更能協助判斷上下層方位。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#d4d4d8"
+          },
+          "children": []
+        },
+        {
+          "id": "n-159a2e0c42c5f958-6",
+          "name": "查看音訊軟體與設備",
+          "type": "button",
+          "props": {
+            "text": "查看音訊軟體與設備",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#f59e0b",
+            "color": "#18181b",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

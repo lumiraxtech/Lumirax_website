@@ -1,0 +1,64 @@
+{
+  "id": "font-geist-mono",
+  "name": "Geist Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Geist Mono geist-mono 等寬 終端機指令輸出、開發者工具介面與等寬數據對齊 英文 字體",
+  "path": "/library/fonts/families/geist-mono/family.css",
+  "sha256": "7e517f89bada042cedf7dfd0b8f005df294b9acbac042f37cc3e3d4f3e27f058",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/geist-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Geist Mono",
+    "css": "/library/fonts/families/geist-mono/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/geist-mono/family.css",
+      "/library/fonts/families/geist-mono/geist-mono-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/geist-mono/geist-mono-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/geist-mono/geist-mono-cyrillic-400-normal.woff2",
+      "/library/fonts/families/geist-mono/geist-mono-cyrillic-400-normal.woff",
+      "/library/fonts/families/geist-mono/geist-mono-symbols2-400-normal.woff2",
+      "/library/fonts/families/geist-mono/geist-mono-symbols2-400-normal.woff",
+      "/library/fonts/families/geist-mono/geist-mono-vietnamese-400-normal.woff2",
+      "/library/fonts/families/geist-mono/geist-mono-vietnamese-400-normal.woff",
+      "/library/fonts/families/geist-mono/geist-mono-latin-ext-400-normal.woff2",
+      "/library/fonts/families/geist-mono/geist-mono-latin-ext-400-normal.woff",
+      "/library/fonts/families/geist-mono/geist-mono-latin-400-normal.woff2",
+      "/library/fonts/families/geist-mono/geist-mono-latin-400-normal.woff",
+      "/library/fonts/families/geist-mono/geist-mono-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/geist-mono/geist-mono-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/geist-mono/geist-mono-cyrillic-700-normal.woff2",
+      "/library/fonts/families/geist-mono/geist-mono-cyrillic-700-normal.woff",
+      "/library/fonts/families/geist-mono/geist-mono-symbols2-700-normal.woff2",
+      "/library/fonts/families/geist-mono/geist-mono-symbols2-700-normal.woff",
+      "/library/fonts/families/geist-mono/geist-mono-vietnamese-700-normal.woff2",
+      "/library/fonts/families/geist-mono/geist-mono-vietnamese-700-normal.woff",
+      "/library/fonts/families/geist-mono/geist-mono-latin-ext-700-normal.woff2",
+      "/library/fonts/families/geist-mono/geist-mono-latin-ext-700-normal.woff",
+      "/library/fonts/families/geist-mono/geist-mono-latin-700-normal.woff2",
+      "/library/fonts/families/geist-mono/geist-mono-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-geist-mono.txt",
+    "package": "@fontsource/geist-mono",
+    "version": "5.3.1",
+    "integrity": "sha512-Zln23k+Zpo++dJfjTYZ0rJ9fBmWoNBP2b2F60kkeViwTzx1J0EmpEvSMpP4IBrpxJvNTnp3AVCCjgZA4hffS5g==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 24,
+    "countsAs": 1,
+    "description": "等寬 · 終端機指令輸出、開發者工具介面與等寬數據對齊",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "n-180bd4dca7062d07-1",
+  "name": "手作器物修坯成型與窯溫曲線追蹤",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#faf5ef",
+    "color": "#2c1e16",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-180bd4dca7062d07-2",
+      "name": "坯體修整與窯燒升溫記錄",
+      "type": "heading",
+      "props": {
+        "text": "坯體修整與窯燒升溫記錄",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#7c3f1d",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-180bd4dca7062d07-3",
+      "name": "修整器壁厚度與足圈 → 控制陰乾速度避免龜裂 → 依段溫升溫並記錄出窯狀態（示範為虛構）。",
+      "type": "text",
+      "props": {
+        "text": "修整器壁厚度與足圈 → 控制陰乾速度避免龜裂 → 依段溫升溫並記錄出窯狀態（示範為虛構）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#4a3525",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "指標卡分步升起",
+        "trigger": "entrance",
+        "duration": 1600,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "linear",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 120,
+            "scale": 0.95,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 64,
+            "scale": 0.97,
+            "opacity": 0.55,
+            "rotate": 0,
+            "blur": 3,
+            "offset": 0.36
+          },
+          {
+            "x": 0,
+            "y": 64,
+            "scale": 0.97,
+            "opacity": 0.55,
+            "rotate": 0,
+            "blur": 3,
+            "offset": 0.54
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-180bd4dca7062d07-4",
+      "name": "手工陶瓷與文創器物製作示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-05.png",
+        "alt": "手工陶瓷與文創器物製作示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#efe6da",
+        "border": "1px solid #d6c5b3",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "210px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-180bd4dca7062d07-5",
+      "name": "洽詢工藝製作與聯名",
+      "type": "button",
+      "props": {
+        "text": "洽詢工藝製作與聯名",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#7c3f1d",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

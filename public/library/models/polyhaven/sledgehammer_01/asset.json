@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-sledgehammer_01",
+  "name": "大鐵鎚 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "大鐵鎚 重型拆除與工業敲擊工具展示、工地施工與五金設備 outdoor construction hammer nails heavy shed 三維 產品 實物",
+  "path": "/library/models/polyhaven/sledgehammer_01/79cd963bfe4a9dc4.glb",
+  "sha256": "79cd963bfe4a9dc48193a6fcd5313290be46697ab49f0c5e4c682910a0a54acb",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/sledgehammer_01",
+  "author": "Dylan Guzman",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/sledgehammer_01/79cd963bfe4a9dc4.glb",
+    "cover": "/library/models/polyhaven/sledgehammer_01/preview.png",
+    "countsAs": 1,
+    "description": "重型拆除與工業敲擊工具展示、工地施工與五金設備",
+    "sourceModelId": "sledgehammer_01",
+    "polycount": 2596,
+    "meshCount": 1,
+    "partNames": [
+      "sledgehammer_01"
+    ],
+    "sourceHashes": {
+      "gltf": "ff0a88b9e5d9a708e582e646d86d35654254a2fc73b9af4fe5d25393a7268e2a",
+      "sledgehammer_01.bin": "9194d3f758bdb9ad93742345a7cc67742f8a1711ceefcae53a4934cbefcd5d3e",
+      "textures/sledgehammer_01_nor_gl_1k.jpg": "876cb4773511179ce459e73ea85fbdaf2639c7edab0bb56220650c50156ecfb9",
+      "textures/sledgehammer_01_diff_1k.jpg": "7da22edba16c2bc18d4ff82b475adf016714e5780c119fa79245bb64aa728c52",
+      "textures/sledgehammer_01_arm_1k.jpg": "4b232405acdf35d8b2fa9a498d10df8f159c4f88f4c0ec8931b045a39ceea385"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "c35f3c142c1e28bd9b928b93a54c21fb61b8683d398c97cbb5590f6be4144de6",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

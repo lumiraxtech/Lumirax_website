@@ -1,0 +1,188 @@
+{
+  "id": "n-bfa3e51bd5c1b738-1",
+  "name": "現場感測預警與合作分工誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-bfa3e51bd5c1b738-2",
+      "name": "現場感測預警與團隊分工",
+      "type": "heading",
+      "props": {
+        "text": "現場感測預警與團隊分工",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-bfa3e51bd5c1b738-3",
+      "name": "現場感測預警與合作分工誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-bfa3e51bd5c1b738-4",
+          "name": "現場感測器與設備監測畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-07.png",
+            "alt": "現場感測器與設備監測畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-bfa3e51bd5c1b738-5",
+          "name": "現場感測預警與合作分工誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#ffffff"
+          },
+          "children": [
+            {
+              "id": "n-bfa3e51bd5c1b738-6",
+              "name": "前端感測：即時擷取振動與溫升訊號，標記偏離常態的時段。",
+              "type": "text",
+              "props": {
+                "text": "前端感測：即時擷取振動與溫升訊號，標記偏離常態的時段。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "color": "#0f172a",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-bfa3e51bd5c1b738-7",
+              "name": "後端維運：依預警等級安排排休檢查，避免突發停機。",
+              "type": "text",
+              "props": {
+                "text": "後端維運：依預警等級安排排休檢查，避免突發停機。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "color": "#475569",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-bfa3e51bd5c1b738-8",
+              "name": "洽詢導入方案",
+              "type": "button",
+              "props": {
+                "text": "洽詢導入方案",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0284c7",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

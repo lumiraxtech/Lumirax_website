@@ -1,0 +1,208 @@
+{
+  "id": "n-f97eea36b9fe358e-1",
+  "name": "電競戰隊教練人物訪談",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 32px",
+    "background": "#090d16",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-f97eea36b9fe358e-2",
+      "name": "電競戰隊教練人物訪談",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 1fr",
+        "gap": "40px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-f97eea36b9fe358e-3",
+          "name": "電競選手與教練團賽前準備與戰術討論畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-04.png",
+            "alt": "電競選手與教練團賽前準備與戰術討論畫面"
+          },
+          "style": {
+            "width": "100%",
+            "height": "350px",
+            "objectFit": "cover",
+            "borderRadius": "12px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-f97eea36b9fe358e-4",
+          "name": "電競戰隊教練人物訪談",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "15px"
+          },
+          "children": [
+            {
+              "id": "n-f97eea36b9fe358e-5",
+              "name": "人物訪談 · 戰術與團隊",
+              "type": "text",
+              "props": {
+                "text": "人物訪談 · 戰術與團隊"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "letterSpacing": "1.4px",
+                "color": "#22d3ee"
+              },
+              "children": []
+            },
+            {
+              "id": "n-f97eea36b9fe358e-6",
+              "name": "「逆風局最考驗的不是操作，而是語音頻道裡是否還聽得見冷靜判斷」",
+              "type": "heading",
+              "props": {
+                "text": "「逆風局最考驗的不是操作，而是語音頻道裡是否還聽得見冷靜判斷」",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              },
+              "motion": {
+                "preset": "none",
+                "name": "多段步進推入",
+                "trigger": "entrance",
+                "duration": 1400,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 140,
+                    "y": 0,
+                    "scale": 0.94,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 6,
+                    "offset": 0
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.45
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.65
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-f97eea36b9fe358e-7",
+              "name": "教練分享如何透過短局復盤與明確分工，讓五人在關鍵回合做出一致決策。",
+              "type": "text",
+              "props": {
+                "text": "教練分享如何透過短局復盤與明確分工，讓五人在關鍵回合做出一致決策。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-f97eea36b9fe358e-8",
+              "name": "查看戰術分析軟體",
+              "type": "button",
+              "props": {
+                "text": "查看戰術分析軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "12px 22px",
+                "background": "#06b6d4",
+                "color": "#042f2e",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "700",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

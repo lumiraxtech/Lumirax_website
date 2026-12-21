@@ -1,0 +1,219 @@
+{
+  "id": "n-7f06f79b88b40f17-1",
+  "name": "日常照護與監測協作動態誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f4f7f5",
+    "color": "#1f2d27"
+  },
+  "children": [
+    {
+      "id": "n-7f06f79b88b40f17-2",
+      "name": "日常健康監測與照護團隊協作",
+      "type": "heading",
+      "props": {
+        "text": "日常健康監測與照護團隊協作",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#1f2d27",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-7f06f79b88b40f17-3",
+      "name": "日常照護與監測協作動態誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-7f06f79b88b40f17-4",
+          "name": "健康照護與醫療科技應用畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-medical-03.png",
+            "alt": "健康照護與醫療科技應用畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-7f06f79b88b40f17-5",
+          "name": "日常照護與監測協作動態誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#e6f0ec"
+          },
+          "children": [
+            {
+              "id": "n-7f06f79b88b40f17-6",
+              "name": "將日常量測變化轉為清晰摘要，協助照護人員及早掌握關鍵趨勢。",
+              "type": "text",
+              "props": {
+                "text": "將日常量測變化轉為清晰摘要，協助照護人員及早掌握關鍵趨勢。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#2b3b34",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-7f06f79b88b40f17-7",
+              "name": "預約專業諮詢",
+              "type": "button",
+              "props": {
+                "text": "預約專業諮詢",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#2d6a4f",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "劑量面板滑入早停",
+            "trigger": "entrance",
+            "duration": 1350,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 165,
+                "y": -35,
+                "scale": 0.97,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": 32,
+                "y": -6,
+                "scale": 0.99,
+                "opacity": 0.9,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.52
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

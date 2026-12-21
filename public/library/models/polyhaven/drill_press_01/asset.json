@@ -1,0 +1,56 @@
+{
+  "id": "polyhaven-model-drill_press_01",
+  "name": "落地式鑽床 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "落地式鑽床 精密加工與工廠設備展示、金屬鑽孔與製造產線視覺 machinery workshop chuck garage construction 三維 產品 實物",
+  "path": "/library/models/polyhaven/drill_press_01/9ccac21ae2e659e5.glb",
+  "sha256": "9ccac21ae2e659e589b0d804f51b0af357bdc39024c1b38a6285f8ec60b539e5",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/drill_press_01",
+  "author": "Viktor",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/drill_press_01/9ccac21ae2e659e5.glb",
+    "cover": "/library/models/polyhaven/drill_press_01/preview.png",
+    "countsAs": 1,
+    "description": "精密加工與工廠設備展示、金屬鑽孔與製造產線視覺",
+    "sourceModelId": "drill_press_01",
+    "polycount": 58526,
+    "meshCount": 13,
+    "partNames": [
+      "drill_press_01",
+      "drill_press_01_plate",
+      "drill_press_01_catch",
+      "drill_press_01_lid",
+      "drill_press_01_belt",
+      "drill_press_01_gear_b",
+      "drill_press_01_gear_a",
+      "drill_press_01_handle",
+      "drill_press_01_button_a",
+      "drill_press_01_limiter",
+      "drill_press_01_bit",
+      "drill_press_01_plug",
+      "drill_press_01_button_b"
+    ],
+    "sourceHashes": {
+      "gltf": "36f27d2d25c748b9d6a7ecbad1603435c23d2b08e66a33daf6ed70b06a9f6e93",
+      "drill_press_01.bin": "3c786cf21c206d1edb7df970067421fa692bbc1a941b279cd21605c33057f9ad",
+      "textures/drill_press_01_nor_gl_1k.jpg": "2d835501d523e299d9503389465a4c528ce8442efafa26d38fba3c6abc44bee8",
+      "textures/drill_press_01_diff_1k.jpg": "bc0971499313e295fa25279a41c3f0891df644c1d09bdefee0c7bbe9407c5aaf",
+      "textures/drill_press_01_arm_1k.jpg": "fd35ad618059e8e253ca832828ad781850e93d98ce41fcab490648b62645065f"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "c7d768399f56b95ea5c72ee9dc23f64ec69d762919c3eea095651728751cbdf6",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

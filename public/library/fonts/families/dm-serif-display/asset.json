@@ -1,0 +1,43 @@
+{
+  "id": "font-dm-serif-display",
+  "name": "DM Serif Display",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "DM Serif Display dm-serif-display 展示 文創品牌形象主標、精品餐廳視覺海報與高對比封面大字 英文 字體",
+  "path": "/library/fonts/families/dm-serif-display/family.css",
+  "sha256": "68488ff5ed28123d18d4bd738afc9f8a29ec168771a2e15ef7cc0817da97a755",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/dm-serif-display",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "DM Serif Display",
+    "css": "/library/fonts/families/dm-serif-display/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/dm-serif-display/family.css",
+      "/library/fonts/families/dm-serif-display/dm-serif-display-latin-ext-400-normal.woff2",
+      "/library/fonts/families/dm-serif-display/dm-serif-display-latin-ext-400-normal.woff",
+      "/library/fonts/families/dm-serif-display/dm-serif-display-latin-400-normal.woff2",
+      "/library/fonts/families/dm-serif-display/dm-serif-display-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-dm-serif-display.txt",
+    "package": "@fontsource/dm-serif-display",
+    "version": "5.3.1",
+    "integrity": "sha512-+Vq8Hb+npY4D/b2kgYMCBFuaMYHM0zfZy/rAdZ032qbt/RHCuvXfEYVbyF7OgK3oq2WaO5ZPf6lnxZUahZnG0w==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 4,
+    "countsAs": 1,
+    "description": "展示 · 文創品牌形象主標、精品餐廳視覺海報與高對比封面大字",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

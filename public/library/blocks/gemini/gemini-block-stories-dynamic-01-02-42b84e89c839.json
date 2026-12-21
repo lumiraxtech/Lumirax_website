@@ -1,0 +1,290 @@
+{
+  "id": "n-ea5a0e491085e184-1",
+  "name": "光學鏡座工程取捨對照動態誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-ea5a0e491085e184-2",
+      "name": "光學鏡座工程取捨：剛性與熱穩定",
+      "type": "heading",
+      "props": {
+        "text": "光學鏡座工程取捨：剛性與熱穩定",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-ea5a0e491085e184-3",
+      "name": "光學鏡座工程取捨對照動態誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-ea5a0e491085e184-4",
+          "name": "精密光學元件與鏡座結構畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-02.png",
+            "alt": "精密光學元件與鏡座結構畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "角隅拉回鎖定",
+            "trigger": "scroll",
+            "duration": 1650,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -160,
+                "y": -100,
+                "scale": 0.92,
+                "opacity": 0.2,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": 10,
+                "scale": 1.02,
+                "opacity": 0.98,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.66
+              },
+              {
+                "x": -5,
+                "y": -3,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-ea5a0e491085e184-5",
+          "name": "光學鏡座工程取捨對照動態誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-ea5a0e491085e184-6",
+              "name": "取捨一：提高結構肋條密度以抑制振動，同時控制移動質量避免定位過衝。",
+              "type": "text",
+              "props": {
+                "text": "取捨一：提高結構肋條密度以抑制振動，同時控制移動質量避免定位過衝。"
+              },
+              "style": {
+                "padding": "14px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#ffffff",
+                "color": "#0f172a",
+                "textAlign": "left"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "腔門側滑卡合",
+                "trigger": "entrance",
+                "duration": 1300,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 240,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 4,
+                    "offset": 0
+                  },
+                  {
+                    "x": -14,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 0.98,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.68
+                  },
+                  {
+                    "x": 6,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.85
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-ea5a0e491085e184-7",
+              "name": "取捨二：以低膨脹材料鎖定光軸基準，減少環境溫度波動造成的焦點漂移。",
+              "type": "text",
+              "props": {
+                "text": "取捨二：以低膨脹材料鎖定光軸基準，減少環境溫度波動造成的焦點漂移。"
+              },
+              "style": {
+                "padding": "14px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#ffffff",
+                "color": "#0369a1",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-ea5a0e491085e184-8",
+              "name": "查看光學設備",
+              "type": "button",
+              "props": {
+                "text": "查看光學設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

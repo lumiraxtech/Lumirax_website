@@ -1,0 +1,315 @@
+{
+  "id": "n-6eb5dc446804d433-1",
+  "name": "熱交換監測：進出水溫差與流量預警",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#042f2e",
+    "color": "#f0fdfa"
+  },
+  "children": [
+    {
+      "id": "n-6eb5dc446804d433-2",
+      "name": "熱交換監測：即時掌握溫差與冷卻裕度",
+      "type": "heading",
+      "props": {
+        "text": "熱交換監測：即時掌握溫差與冷卻裕度",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-6eb5dc446804d433-3",
+      "name": "比對供回水溫度與流速變化，提早察覺濾網堵塞或熱交換效率衰退。",
+      "type": "text",
+      "props": {
+        "text": "比對供回水溫度與流速變化，提早察覺濾網堵塞或熱交換效率衰退。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#99f6e4",
+        "margin": "0 0 24px 0",
+        "maxWidth": "680px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-6eb5dc446804d433-4",
+      "name": "熱交換監測：進出水溫差與流量預警",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "20px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-6eb5dc446804d433-5",
+          "name": "熱交換監測：進出水溫差與流量預警",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#115e59",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-6eb5dc446804d433-6",
+              "name": "證據與適用情境",
+              "type": "heading",
+              "props": {
+                "text": "證據與適用情境",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#5eead4",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-6eb5dc446804d433-7",
+              "name": "滿載測試下溫差曲線平穩，適合高密度 AI 機櫃與連續推論節點。",
+              "type": "text",
+              "props": {
+                "text": "滿載測試下溫差曲線平穩，適合高密度 AI 機櫃與連續推論節點。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#ccfbf1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "角隅拉回鎖定",
+            "trigger": "scroll",
+            "duration": 1650,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -160,
+                "y": -100,
+                "scale": 0.92,
+                "opacity": 0.2,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": 10,
+                "scale": 1.02,
+                "opacity": 0.98,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.66
+              },
+              {
+                "x": -5,
+                "y": -3,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-6eb5dc446804d433-8",
+          "name": "熱交換監測：進出水溫差與流量預警",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#115e59",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-6eb5dc446804d433-9",
+              "name": "限制條件",
+              "type": "heading",
+              "props": {
+                "text": "限制條件",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-6eb5dc446804d433-10",
+              "name": "需維持足夠進水流量與最低露點裕度，避免管路結露或散熱受限。",
+              "type": "text",
+              "props": {
+                "text": "需維持足夠進水流量與最低露點裕度，避免管路結露或散熱受限。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#ccfbf1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "角隅拉回鎖定",
+            "trigger": "scroll",
+            "duration": 1650,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -160,
+                "y": -100,
+                "scale": 0.92,
+                "opacity": 0.2,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": 10,
+                "scale": 1.02,
+                "opacity": 0.98,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.66
+              },
+              {
+                "x": -5,
+                "y": -3,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-6eb5dc446804d433-11",
+      "name": "查看散熱與監測設備",
+      "type": "button",
+      "props": {
+        "text": "查看散熱與監測設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "background": "#2dd4bf",
+        "color": "#042f2e",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

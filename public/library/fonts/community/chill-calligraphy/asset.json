@@ -1,0 +1,43 @@
+{
+  "id": "community-font-chill-calligraphy",
+  "name": "寒蟬書體拓展（ChillCalligraphy）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "寒蟬書體拓展（ChillCalligraphy） 開源書法字體拓展（涵蓋龍藏、春秋、春風、秋鴻等書法衍生） 中文 字體 開源 zh-CN",
+  "path": "/library/fonts/community/chill-calligraphy/family.css",
+  "sha256": "b650c684f1f02e09902bf8f53abb6bb5b58ca98529e82a1c4cabec24022b18e2",
+  "license": "OFL-1.1",
+  "source": "https://github.com/Warren2060/ChillCalligraphy",
+  "author": "Warren2060",
+  "meta": {
+    "family": "WebsiteFont-chill-calligraphy",
+    "css": "/library/fonts/community/chill-calligraphy/family.css",
+    "folder": "中文",
+    "languageLabel": "簡體中文",
+    "verifiedHanCharacters": 6767,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/chill-calligraphy/family.css",
+      "/library/fonts/community/chill-calligraphy/802d7717c2999c99.otf"
+    ],
+    "licensePath": "/library/licenses/community-chill-calligraphy-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "開源書法字體拓展（涵蓋龍藏、春秋、春風、秋鴻等書法衍生）",
+    "sourceFile": "ChillCalligraphyChunQiu_v1.650/ChillCalligraphyChunQiu_ChenFeng.otf",
+    "fontSha256": "802d7717c2999c995ea07b46d0eeae02a950c4805a011e8bd412c817184f97fa",
+    "licenseFile": "LICENSE",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-002.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

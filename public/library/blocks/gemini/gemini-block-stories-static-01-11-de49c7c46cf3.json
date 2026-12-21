@@ -1,0 +1,157 @@
+{
+  "id": "n-9c194fe86e160bde-1",
+  "name": "清水混凝土住宅光影解析",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.88fr 1.12fr",
+    "gap": "36px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f3efe6",
+    "color": "#232321"
+  },
+  "children": [
+    {
+      "id": "n-9c194fe86e160bde-2",
+      "name": "清水混凝土住宅光影解析",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-9c194fe86e160bde-3",
+          "name": "清水混凝土住宅光影解析",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/building-2.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-9c194fe86e160bde-4",
+          "name": "作品解析：晨光與混凝土立面",
+          "type": "heading",
+          "props": {
+            "text": "作品解析：晨光與混凝土立面",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 500,
+            "lineHeight": 1.25,
+            "color": "#1e1e1c",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-9c194fe86e160bde-5",
+          "name": "低矮水平屋簷與退縮開窗削弱強光直射，讓室內空間隨日照呈現柔和漸層。",
+          "type": "text",
+          "props": {
+            "text": "低矮水平屋簷與退縮開窗削弱強光直射，讓室內空間隨日照呈現柔和漸層。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.65,
+            "color": "#454845",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-9c194fe86e160bde-6",
+          "name": "了解空間系統",
+          "type": "button",
+          "props": {
+            "text": "了解空間系統",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "4px",
+            "background": "#3f4a3c",
+            "color": "#f9f7f2",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-9c194fe86e160bde-7",
+      "name": "現代清水混凝土住宅與自然光影",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-01.png",
+        "alt": "現代清水混凝土住宅與自然光影"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

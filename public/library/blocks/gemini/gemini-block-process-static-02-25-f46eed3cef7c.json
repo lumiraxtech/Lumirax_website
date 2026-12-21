@@ -1,0 +1,128 @@
+{
+  "id": "n-56695a4bbdad4acf-1",
+  "name": "餐飲外帶批次打包與保溫核對流程",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#ffffff",
+    "color": "#1c1917",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-56695a4bbdad4acf-2",
+      "name": "外帶批次核單與打包確認流程",
+      "type": "heading",
+      "props": {
+        "text": "外帶批次核單與打包確認流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#b45309",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-56695a4bbdad4acf-3",
+      "name": "核對餐點明細與特殊備註 → 冷熱分區裝袋 → 貼上封口標示並完成批次交接（時間為虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "核對餐點明細與特殊備註 → 冷熱分區裝袋 → 貼上封口標示並完成批次交接（時間為虛構示範）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#57534e",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-56695a4bbdad4acf-4",
+      "name": "餐飲出餐與料理展示示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-dining-04.png",
+        "alt": "餐飲出餐與料理展示示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#fffbeb",
+        "border": "1px solid #fde68a",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "210px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-56695a4bbdad4acf-5",
+      "name": "聯繫餐飲營運團隊",
+      "type": "button",
+      "props": {
+        "text": "聯繫餐飲營運團隊",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#b45309",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

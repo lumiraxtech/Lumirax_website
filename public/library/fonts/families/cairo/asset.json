@@ -1,0 +1,52 @@
+{
+  "id": "font-cairo",
+  "name": "Cairo",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Cairo cairo 無襯線 國際化協作平台、現代建築與品牌視覺標題 英文 字體",
+  "path": "/library/fonts/families/cairo/family.css",
+  "sha256": "a05cc3c958760e2b36207197fe2aa6916c252f6965d1fb6331ad01081b45327a",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/cairo",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Cairo",
+    "css": "/library/fonts/families/cairo/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/cairo/family.css",
+      "/library/fonts/families/cairo/cairo-arabic-400-normal.woff2",
+      "/library/fonts/families/cairo/cairo-arabic-400-normal.woff",
+      "/library/fonts/families/cairo/cairo-latin-ext-400-normal.woff2",
+      "/library/fonts/families/cairo/cairo-latin-ext-400-normal.woff",
+      "/library/fonts/families/cairo/cairo-latin-400-normal.woff2",
+      "/library/fonts/families/cairo/cairo-latin-400-normal.woff",
+      "/library/fonts/families/cairo/cairo-arabic-700-normal.woff2",
+      "/library/fonts/families/cairo/cairo-arabic-700-normal.woff",
+      "/library/fonts/families/cairo/cairo-latin-ext-700-normal.woff2",
+      "/library/fonts/families/cairo/cairo-latin-ext-700-normal.woff",
+      "/library/fonts/families/cairo/cairo-latin-700-normal.woff2",
+      "/library/fonts/families/cairo/cairo-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-cairo.txt",
+    "package": "@fontsource/cairo",
+    "version": "5.3.1",
+    "integrity": "sha512-cjV/QYOluvnLPCMma+gsMsHvNCnz++q9sEZrJlm0BMKT0JY+2MMr6AaaWOufVQxKxLQD4oXwvxEg/g2gGPilRg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "無襯線 · 國際化協作平台、現代建築與品牌視覺標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

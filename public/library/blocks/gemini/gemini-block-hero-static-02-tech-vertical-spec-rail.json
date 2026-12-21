@@ -1,0 +1,212 @@
+{
+  "id": "n-064dbce7f3d414ee-1",
+  "name": "垂直資料條與檢測設備橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.34fr 0.66fr",
+    "gap": "36px",
+    "padding": "56px 52px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "stretch",
+    "background": "#0d1522",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-064dbce7f3d414ee-2",
+      "name": "垂直資料條與檢測設備橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "18px",
+        "padding": "24px",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "background": "#152238"
+      },
+      "children": [
+        {
+          "id": "n-064dbce7f3d414ee-3",
+          "name": "核心效能指標",
+          "type": "heading",
+          "props": {
+            "text": "核心效能指標",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 18,
+            "fontWeight": 600,
+            "lineHeight": 1.3,
+            "color": "#38bdf8",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-064dbce7f3d414ee-4",
+          "name": "24/7 連續運轉穩定度達 99.94%，支援多工佇列與即時資料串流。",
+          "type": "text",
+          "props": {
+            "text": "24/7 連續運轉穩定度達 99.94%，支援多工佇列與即時資料串流。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.55,
+            "color": "#e2e8f0",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-064dbce7f3d414ee-5",
+          "name": "低延遲控制迴路讓感測回饋與機構動作同步，降低製程變異。",
+          "type": "text",
+          "props": {
+            "text": "低延遲控制迴路讓感測回饋與機構動作同步，降低製程變異。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.55,
+            "color": "#94a3b8",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-064dbce7f3d414ee-6",
+          "name": "聯繫系統整合",
+          "type": "button",
+          "props": {
+            "text": "聯繫系統整合",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-064dbce7f3d414ee-7",
+      "name": "垂直資料條與檢測設備橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "18px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-064dbce7f3d414ee-8",
+          "name": "高精準自動化量測與運算解決方案",
+          "type": "heading",
+          "props": {
+            "text": "高精準自動化量測與運算解決方案",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-064dbce7f3d414ee-9",
+          "name": "精密科技設備與實驗室量測配置",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-13.png",
+            "alt": "精密科技設備與實驗室量測配置"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

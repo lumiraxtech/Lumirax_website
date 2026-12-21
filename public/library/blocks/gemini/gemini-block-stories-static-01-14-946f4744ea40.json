@@ -1,0 +1,159 @@
+{
+  "id": "n-2251d3e5c17b12a2-1",
+  "name": "臨床影像判讀一致性研究",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.1fr 0.9fr",
+    "gap": "32px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f0f7fa",
+    "color": "#0c2d48"
+  },
+  "children": [
+    {
+      "id": "n-2251d3e5c17b12a2-2",
+      "name": "醫療影像與精密檢測設備畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-medical-01.png",
+        "alt": "醫療影像與精密檢測設備畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-2251d3e5c17b12a2-3",
+      "name": "臨床影像判讀一致性研究",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "22px",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "background": "#ffffff"
+      },
+      "children": [
+        {
+          "id": "n-2251d3e5c17b12a2-4",
+          "name": "臨床影像判讀一致性研究",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/microscope.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-2251d3e5c17b12a2-5",
+          "name": "影像判讀一致性研究觀察",
+          "type": "heading",
+          "props": {
+            "text": "影像判讀一致性研究觀察",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 26,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#0c2d48",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-2251d3e5c17b12a2-6",
+          "name": "標準化影像重建與歷次比對輔助，有助減少跨時段判讀差異並提升追蹤效率。",
+          "type": "text",
+          "props": {
+            "text": "標準化影像重建與歷次比對輔助，有助減少跨時段判讀差異並提升追蹤效率。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#335c67",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-2251d3e5c17b12a2-7",
+          "name": "了解分析軟體",
+          "type": "button",
+          "props": {
+            "text": "了解分析軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "4px 0 0 0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

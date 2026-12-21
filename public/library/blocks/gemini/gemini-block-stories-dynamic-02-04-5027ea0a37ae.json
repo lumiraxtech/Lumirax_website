@@ -1,0 +1,211 @@
+{
+  "id": "n-550d569415c095d1-1",
+  "name": "無塵室搬運路徑跨域協作誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#eef2f6",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-550d569415c095d1-2",
+      "name": "製程與搬運團隊的跨域協作",
+      "type": "heading",
+      "props": {
+        "text": "製程與搬運團隊的跨域協作",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-550d569415c095d1-3",
+      "name": "無塵室搬運路徑跨域協作誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-550d569415c095d1-4",
+          "name": "無塵室搬運路徑跨域協作誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-550d569415c095d1-5",
+              "name": "同步機台加工週期與搬運可用性，減少站口排隊與空載移動。",
+              "type": "text",
+              "props": {
+                "text": "同步機台加工週期與搬運可用性，減少站口排隊與空載移動。"
+              },
+              "style": {
+                "padding": "14px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#ffffff",
+                "color": "#1e293b",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-550d569415c095d1-6",
+              "name": "了解控制軟體",
+              "type": "button",
+              "props": {
+                "text": "了解控制軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0284c7",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-550d569415c095d1-7",
+          "name": "無塵室自動化設備與產線畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-03.png",
+            "alt": "無塵室自動化設備與產線畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "龍門架回撤推進",
+            "trigger": "scroll",
+            "duration": 1800,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 80,
+                "y": -35,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": 130,
+                "y": -55,
+                "scale": 0.93,
+                "opacity": 0.5,
+                "rotate": 0,
+                "blur": 4,
+                "offset": 0.24
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

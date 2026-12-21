@@ -1,0 +1,45 @@
+{
+  "id": "polyhaven-model-bunsen_burner",
+  "name": "本生燈 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "本生燈 科技研發與實驗室設備展示、材料測試與科學儀器場景 chemistry lab equipment gas science testing laboratory 三維 產品 實物",
+  "path": "/library/models/polyhaven/bunsen_burner/6984beb0f86eec05.glb",
+  "sha256": "6984beb0f86eec05d1c901896871e79f5015949c6dc0fccca0ad496b00668639",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/bunsen_burner",
+  "author": "BKS",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/bunsen_burner/6984beb0f86eec05.glb",
+    "cover": "/library/models/polyhaven/bunsen_burner/preview.png",
+    "countsAs": 1,
+    "description": "科技研發與實驗室設備展示、材料測試與科學儀器場景",
+    "sourceModelId": "bunsen_burner",
+    "polycount": 8434,
+    "meshCount": 2,
+    "partNames": [
+      "bunsen_burner",
+      "burner_stand"
+    ],
+    "sourceHashes": {
+      "gltf": "7c65775950cc7070513c4ce96d3d5f0035a3be5086f83cdba651a0ffc03b8a73",
+      "bunsen_burner.bin": "088fb944f12617341aa521359e1655df10d07643b584ee6dc808eb3df01a6e06",
+      "textures/bunsen_burner_nor_gl_1k.jpg": "2b02cefc52e30c8f6d946f9f804e87d2b33dbb4a42499f22956f48283491a5f8",
+      "textures/bunsen_burner_diff_1k.jpg": "fd12b3ef7c6904b1675e26f15bb06acddefb8aa380a0a151f59cf1b1f6f3a474",
+      "textures/bunsen_burner_arm_1k.jpg": "5d6cb8b08cefa4588f778fd843ad7cfd97246d3919e447b6213f9356f59dfa4c"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "55dc7249d38acbac559d36dad1a758754857e1191847a7252db5107f2bfbaf40",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

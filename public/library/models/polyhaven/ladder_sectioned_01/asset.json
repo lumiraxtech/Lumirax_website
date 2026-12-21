@@ -1,0 +1,47 @@
+{
+  "id": "polyhaven-model-ladder_sectioned_01",
+  "name": "分段式鋁梯 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "分段式鋁梯 機房高空維運與倉儲取物展示、設施巡檢與工程登高 scaffolding foldable folding steps metal building construction workshop garage shed 三維 產品 實物",
+  "path": "/library/models/polyhaven/ladder_sectioned_01/75cbca65326657ee.glb",
+  "sha256": "75cbca65326657ee5ca5c7ac8251a7ce817e8de54a59c4b443474ad2927480d4",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/ladder_sectioned_01",
+  "author": "MP",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/ladder_sectioned_01/75cbca65326657ee.glb",
+    "cover": "/library/models/polyhaven/ladder_sectioned_01/preview.png",
+    "countsAs": 1,
+    "description": "機房高空維運與倉儲取物展示、設施巡檢與工程登高",
+    "sourceModelId": "ladder_sectioned_01",
+    "polycount": 29140,
+    "meshCount": 4,
+    "partNames": [
+      "ladder_section_01",
+      "ladder_section_02",
+      "ladder_section_03",
+      "ladder_ribbon"
+    ],
+    "sourceHashes": {
+      "gltf": "68df434461bc1ed2dff4ec10bd34c14a3b319706da512a520f4291abe6fb5132",
+      "ladder_sectioned_01.bin": "e5d5265fa87cec63bb60a5ec54b787235d257b4e6c45ab7edcc68e7cbb515206",
+      "textures/ladder_sectioned_01_nor_gl_1k.jpg": "e8dc89873db016f78d585747aa7f2bb253ce4f620269ad4aeac2eba42d9e4ebd",
+      "textures/ladder_sectioned_01_diff_1k.jpg": "3154595e9a43befafb994f7faf60f084cb929bbdf4b29be24d7d3cee62fa6a34",
+      "textures/ladder_sectioned_01_arm_1k.jpg": "40cd96307107f0fc068b174c496d2f5611495160f915a4c293f55e2109235b13"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "510c6675335bf37725e6ee6218e82f4f1bca4294031351121f1d6d50ef026835",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

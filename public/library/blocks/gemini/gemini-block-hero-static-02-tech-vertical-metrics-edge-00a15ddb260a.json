@@ -1,0 +1,194 @@
+{
+  "id": "n-1f351581f9f20792-1",
+  "name": "邊緣運算垂直指標橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.32fr 0.68fr",
+    "gap": "36px",
+    "padding": "56px 52px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#091322",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-1f351581f9f20792-2",
+      "name": "邊緣運算垂直指標橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "16px",
+        "padding": "24px",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "background": "#122138"
+      },
+      "children": [
+        {
+          "id": "n-1f351581f9f20792-3",
+          "name": "即時推論延遲 < 2 ms",
+          "type": "heading",
+          "props": {
+            "text": "即時推論延遲 < 2 ms",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 22,
+            "fontWeight": 600,
+            "lineHeight": 1.3,
+            "color": "#38bdf8",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-1f351581f9f20792-4",
+          "name": "本地端完成影像比對與缺陷分類，確保高節拍產線不受網路波動影響。",
+          "type": "text",
+          "props": {
+            "text": "本地端完成影像比對與缺陷分類，確保高節拍產線不受網路波動影響。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.55,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-1f351581f9f20792-5",
+          "name": "了解設備規格",
+          "type": "button",
+          "props": {
+            "text": "了解設備規格",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-1f351581f9f20792-6",
+      "name": "邊緣運算垂直指標橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "16px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-1f351581f9f20792-7",
+          "name": "精準光學檢測與邊緣運算協同",
+          "type": "heading",
+          "props": {
+            "text": "精準光學檢測與邊緣運算協同",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-1f351581f9f20792-8",
+          "name": "精密光學晶圓檢測與矽晶圓畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-wafer-inspection.png",
+            "alt": "精密光學晶圓檢測與矽晶圓畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

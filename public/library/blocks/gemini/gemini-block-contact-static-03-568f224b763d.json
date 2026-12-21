@@ -1,0 +1,343 @@
+{
+  "id": "n-fe374ccfd291d0c4-1",
+  "name": "全球晶片與雲端據點索引頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#0b1120",
+    "color": "#e2e8f0",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-fe374ccfd291d0c4-2",
+      "name": "全球晶片與雲端據點索引頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gap": "28px",
+        "maxWidth": "1200px",
+        "margin": "0 auto"
+      },
+      "children": [
+        {
+          "id": "n-fe374ccfd291d0c4-3",
+          "name": "全球晶片與雲端據點索引頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr auto",
+            "gap": "16px",
+            "alignItems": "center"
+          },
+          "children": [
+            {
+              "id": "n-fe374ccfd291d0c4-4",
+              "name": "全球技術支援與區域據點索引",
+              "type": "heading",
+              "props": {
+                "text": "全球技術支援與區域據點索引",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "24px",
+                "fontWeight": "600",
+                "color": "#f8fafc"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-fe374ccfd291d0c4-5",
+              "name": "全球聯絡窗口",
+              "type": "button",
+              "props": {
+                "text": "全球聯絡窗口",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "10px 18px",
+                "background": "#1e293b",
+                "color": "#f8fafc",
+                "border": "1px solid #475569",
+                "borderRadius": "6px",
+                "fontSize": "14px"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-fe374ccfd291d0c4-6",
+          "name": "全球晶片與雲端據點索引頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "repeat(3, 1fr)",
+            "gap": "20px"
+          },
+          "children": [
+            {
+              "id": "n-fe374ccfd291d0c4-7",
+              "name": "全球晶片與雲端據點索引頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "6px",
+                "padding": "18px",
+                "background": "#111827",
+                "border": "1px solid #1f2937",
+                "borderRadius": "8px"
+              },
+              "children": [
+                {
+                  "id": "n-fe374ccfd291d0c4-8",
+                  "name": "亞太製程中心（新竹）",
+                  "type": "heading",
+                  "props": {
+                    "text": "亞太製程中心（新竹）",
+                    "level": 3
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "color": "#93c5fd"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "n-fe374ccfd291d0c4-9",
+                  "name": "新竹縣寶山鄉研發二路 42 號",
+                  "type": "text",
+                  "props": {
+                    "text": "新竹縣寶山鄉研發二路 42 號"
+                  },
+                  "style": {
+                    "fontSize": "13px",
+                    "color": "#cbd5e1"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-fe374ccfd291d0c4-10",
+                  "name": "apac-hub@example-compute.org",
+                  "type": "text",
+                  "props": {
+                    "text": "apac-hub@example-compute.org"
+                  },
+                  "style": {
+                    "fontSize": "13px",
+                    "color": "#94a3b8"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            },
+            {
+              "id": "n-fe374ccfd291d0c4-11",
+              "name": "全球晶片與雲端據點索引頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "6px",
+                "padding": "18px",
+                "background": "#111827",
+                "border": "1px solid #1f2937",
+                "borderRadius": "8px"
+              },
+              "children": [
+                {
+                  "id": "n-fe374ccfd291d0c4-12",
+                  "name": "北美系統實驗室（聖荷西）",
+                  "type": "heading",
+                  "props": {
+                    "text": "北美系統實驗室（聖荷西）",
+                    "level": 3
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "color": "#93c5fd"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "n-fe374ccfd291d0c4-13",
+                  "name": "1450 Tasman Drive, Suite 210",
+                  "type": "text",
+                  "props": {
+                    "text": "1450 Tasman Drive, Suite 210"
+                  },
+                  "style": {
+                    "fontSize": "13px",
+                    "color": "#cbd5e1"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-fe374ccfd291d0c4-14",
+                  "name": "na-systems@example-compute.org",
+                  "type": "text",
+                  "props": {
+                    "text": "na-systems@example-compute.org"
+                  },
+                  "style": {
+                    "fontSize": "13px",
+                    "color": "#94a3b8"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            },
+            {
+              "id": "n-fe374ccfd291d0c4-15",
+              "name": "全球晶片與雲端據點索引頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "6px",
+                "padding": "18px",
+                "background": "#111827",
+                "border": "1px solid #1f2937",
+                "borderRadius": "8px"
+              },
+              "children": [
+                {
+                  "id": "n-fe374ccfd291d0c4-16",
+                  "name": "歐洲校準據點（慕尼黑）",
+                  "type": "heading",
+                  "props": {
+                    "text": "歐洲校準據點（慕尼黑）",
+                    "level": 3
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "color": "#93c5fd"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "n-fe374ccfd291d0c4-17",
+                  "name": "Otto-Hahn-Ring 18, 81739 München",
+                  "type": "text",
+                  "props": {
+                    "text": "Otto-Hahn-Ring 18, 81739 München"
+                  },
+                  "style": {
+                    "fontSize": "13px",
+                    "color": "#cbd5e1"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-fe374ccfd291d0c4-18",
+                  "name": "eu-cal@example-compute.org",
+                  "type": "text",
+                  "props": {
+                    "text": "eu-cal@example-compute.org"
+                  },
+                  "style": {
+                    "fontSize": "13px",
+                    "color": "#94a3b8"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

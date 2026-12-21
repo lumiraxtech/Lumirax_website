@@ -1,0 +1,195 @@
+{
+  "id": "n-a7238058cdc85c41-1",
+  "name": "健康管理平台維護公告範圍",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "64px 32px",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-a7238058cdc85c41-2",
+      "name": "健康管理平台維護公告範圍",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1040px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-a7238058cdc85c41-3",
+          "name": "公告適用範圍 · 照護平台維運",
+          "type": "text",
+          "props": {
+            "text": "公告適用範圍 · 照護平台維運"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#0284c7"
+          },
+          "children": []
+        },
+        {
+          "id": "n-a7238058cdc85c41-4",
+          "name": "批次報表匯出服務升級：適用功能、維護時段與暫緩項目",
+          "type": "heading",
+          "props": {
+            "text": "批次報表匯出服務升級：適用功能、維護時段與暫緩項目",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "27px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#0f172a"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-a7238058cdc85c41-5",
+          "name": "公告適用範圍：升級期間暫停跨年度大量報表批次下載；即時量測紀錄檢視與單筆查詢維持正常運作。",
+          "type": "text",
+          "props": {
+            "text": "公告適用範圍：升級期間暫停跨年度大量報表批次下載；即時量測紀錄檢視與單筆查詢維持正常運作。"
+          },
+          "style": {
+            "padding": "16px 20px",
+            "background": "#e0f2fe",
+            "border": "1px solid #7dd3fc",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "1.65",
+            "color": "#0c4a6e"
+          },
+          "children": []
+        },
+        {
+          "id": "n-a7238058cdc85c41-6",
+          "name": "旁註：建議於維護時段前完成當日追蹤紀錄匯出，以免影響後續整理作業。",
+          "type": "text",
+          "props": {
+            "text": "旁註：建議於維護時段前完成當日追蹤紀錄匯出，以免影響後續整理作業。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#334155"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "卡規滑入對齊",
+            "trigger": "scroll",
+            "duration": 1650,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -150,
+                "y": 95,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": -22,
+                "y": 14,
+                "scale": 0.99,
+                "opacity": 0.92,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.52
+              },
+              {
+                "x": -22,
+                "y": 14,
+                "scale": 0.99,
+                "opacity": 0.92,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.68
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-a7238058cdc85c41-7",
+          "name": "資料註解：所有既有歷史紀錄皆完整留存，升級完成後即可恢復批次匯出。",
+          "type": "text",
+          "props": {
+            "text": "資料註解：所有既有歷史紀錄皆完整留存，升級完成後即可恢復批次匯出。"
+          },
+          "style": {
+            "fontSize": "13px",
+            "lineHeight": "1.55",
+            "color": "#0369a1"
+          },
+          "children": []
+        },
+        {
+          "id": "n-a7238058cdc85c41-8",
+          "name": "聯繫平台支援團隊",
+          "type": "button",
+          "props": {
+            "text": "聯繫平台支援團隊",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

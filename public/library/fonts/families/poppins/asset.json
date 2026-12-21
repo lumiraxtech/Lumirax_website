@@ -1,0 +1,43 @@
+{
+  "id": "font-poppins",
+  "name": "Poppins",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Poppins poppins 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/poppins/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/poppins",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "36da4d8f3257ac13da473b25b89e8fa2fec2c233a9ee06468c11d8563efc58da",
+  "meta": {
+    "family": "Poppins",
+    "css": "/library/fonts/families/poppins/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/poppins/family.css",
+      "/library/fonts/families/poppins/poppins-devanagari-400-normal.woff2",
+      "/library/fonts/families/poppins/poppins-devanagari-400-normal.woff",
+      "/library/fonts/families/poppins/poppins-latin-ext-400-normal.woff2",
+      "/library/fonts/families/poppins/poppins-latin-ext-400-normal.woff",
+      "/library/fonts/families/poppins/poppins-latin-400-normal.woff2",
+      "/library/fonts/families/poppins/poppins-latin-400-normal.woff",
+      "/library/fonts/families/poppins/poppins-devanagari-700-normal.woff2",
+      "/library/fonts/families/poppins/poppins-devanagari-700-normal.woff",
+      "/library/fonts/families/poppins/poppins-latin-ext-700-normal.woff2",
+      "/library/fonts/families/poppins/poppins-latin-ext-700-normal.woff",
+      "/library/fonts/families/poppins/poppins-latin-700-normal.woff2",
+      "/library/fonts/families/poppins/poppins-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-poppins.txt",
+    "package": "@fontsource/poppins",
+    "version": "5.3.1",
+    "integrity": "sha512-sH7ktN6Hs8VatX6SgvQCVDXk3HonZZNMPhjJT3PaY/4qhzDWKDcqydQG/550sqbjiSLrEqHTsr0EnAT+zcgq/A==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12
+  }
+}

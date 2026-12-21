@@ -1,0 +1,207 @@
+{
+  "id": "n-c26977a933e05d4e-1",
+  "name": "餐飲外燴與團體訂席洽詢動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#211915",
+    "color": "#faf5ef",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-c26977a933e05d4e-2",
+      "name": "餐飲外燴與團體訂席洽詢動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-c26977a933e05d4e-3",
+          "name": "餐飲外燴與團體訂席洽詢動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-c26977a933e05d4e-4",
+              "name": "團體餐敘與活動外燴洽詢",
+              "type": "heading",
+              "props": {
+                "text": "團體餐敘與活動外燴洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "500",
+                "color": "#fffaf5"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-c26977a933e05d4e-5",
+              "name": "協助規劃企業餐會、活動外燴與包場席次，提供彈性菜單建議。",
+              "type": "text",
+              "props": {
+                "text": "協助規劃企業餐會、活動外燴與包場席次，提供彈性菜單建議。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.7",
+                "color": "#e5d9cb"
+              },
+              "children": []
+            },
+            {
+              "id": "n-c26977a933e05d4e-6",
+              "name": "event-dining@example-diningroom.org｜(02) 7700-1195",
+              "type": "text",
+              "props": {
+                "text": "event-dining@example-diningroom.org｜(02) 7700-1195"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#f3c68f"
+              },
+              "children": []
+            },
+            {
+              "id": "n-c26977a933e05d4e-7",
+              "name": "洽詢外燴與訂席",
+              "type": "button",
+              "props": {
+                "text": "洽詢外燴與訂席",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 22px",
+                "background": "#d99b52",
+                "color": "#1c140e",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-c26977a933e05d4e-8",
+          "name": "餐廳餐桌擺盤與溫暖燈光",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-dining-07.png",
+            "alt": "餐廳餐桌擺盤與溫暖燈光"
+          },
+          "style": {
+            "width": "100%",
+            "height": "210px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

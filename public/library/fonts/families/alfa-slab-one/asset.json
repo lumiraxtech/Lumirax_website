@@ -1,0 +1,45 @@
+{
+  "id": "font-alfa-slab-one",
+  "name": "Alfa Slab One",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Alfa Slab One alfa-slab-one 展示 美式漢堡餐飲招牌、強力促銷海報與超粗黑體視覺重點 英文 字體",
+  "path": "/library/fonts/families/alfa-slab-one/family.css",
+  "sha256": "a73c7f24879bc7cc1358be94f0eae418a6023397e503850d80130988b9f88d0e",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/alfa-slab-one",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Alfa Slab One",
+    "css": "/library/fonts/families/alfa-slab-one/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/alfa-slab-one/family.css",
+      "/library/fonts/families/alfa-slab-one/alfa-slab-one-vietnamese-400-normal.woff2",
+      "/library/fonts/families/alfa-slab-one/alfa-slab-one-vietnamese-400-normal.woff",
+      "/library/fonts/families/alfa-slab-one/alfa-slab-one-latin-ext-400-normal.woff2",
+      "/library/fonts/families/alfa-slab-one/alfa-slab-one-latin-ext-400-normal.woff",
+      "/library/fonts/families/alfa-slab-one/alfa-slab-one-latin-400-normal.woff2",
+      "/library/fonts/families/alfa-slab-one/alfa-slab-one-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-alfa-slab-one.txt",
+    "package": "@fontsource/alfa-slab-one",
+    "version": "5.3.1",
+    "integrity": "sha512-AlL+zOtjrykuaWlHPSFcyS3ULHhqc4FzoQCCfz/DqJ7gM9VzgGK16jt3jT8aG48nggLgyg+Ve71jXeQjWxdkdg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 6,
+    "countsAs": 1,
+    "description": "展示 · 美式漢堡餐飲招牌、強力促銷海報與超粗黑體視覺重點",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

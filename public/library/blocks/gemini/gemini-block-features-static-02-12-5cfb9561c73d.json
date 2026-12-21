@@ -1,0 +1,298 @@
+{
+  "id": "n-17e2b75785d92a70-1",
+  "name": "雨水回收與建築水資源循環",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#f0fdf4",
+    "color": "#14532d"
+  },
+  "children": [
+    {
+      "id": "n-17e2b75785d92a70-2",
+      "name": "讓每一滴雨水在基地內發揮循環價值",
+      "type": "heading",
+      "props": {
+        "text": "讓每一滴雨水在基地內發揮循環價值",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-17e2b75785d92a70-3",
+      "name": "結合透水鋪面、蓄水池與過濾系統，減緩暴雨逕流並供應植栽與沖廁用水。",
+      "type": "text",
+      "props": {
+        "text": "結合透水鋪面、蓄水池與過濾系統，減緩暴雨逕流並供應植栽與沖廁用水。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#166534",
+        "margin": "0 auto 32px auto",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-17e2b75785d92a70-4",
+      "name": "雨水回收與建築水資源循環",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "20px",
+        "maxWidth": "1040px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-17e2b75785d92a70-5",
+          "name": "雨水回收與建築水資源循環",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "20px",
+            "borderRadius": "8px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-17e2b75785d92a70-6",
+              "name": "初期逕流截留",
+              "type": "heading",
+              "props": {
+                "text": "初期逕流截留",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-17e2b75785d92a70-7",
+              "name": "分流初期夾帶落塵與雜質的雨水，提升後續儲存水質。",
+              "type": "text",
+              "props": {
+                "text": "分流初期夾帶落塵與雜質的雨水，提升後續儲存水質。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#374151",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-17e2b75785d92a70-8",
+          "name": "雨水回收與建築水資源循環",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "20px",
+            "borderRadius": "8px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-17e2b75785d92a70-9",
+              "name": "生態滯留與滲透",
+              "type": "heading",
+              "props": {
+                "text": "生態滯留與滲透",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-17e2b75785d92a70-10",
+              "name": "減輕瞬間排水管線負荷，涵養基地土壤與微氣候濕度。",
+              "type": "text",
+              "props": {
+                "text": "減輕瞬間排水管線負荷，涵養基地土壤與微氣候濕度。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#374151",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-17e2b75785d92a70-11",
+          "name": "雨水回收與建築水資源循環",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "20px",
+            "borderRadius": "8px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-17e2b75785d92a70-12",
+              "name": "分質供水與監測",
+              "type": "heading",
+              "props": {
+                "text": "分質供水與監測",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-17e2b75785d92a70-13",
+              "name": "依用途匹配水質標準，並掌握水位與回用比例。",
+              "type": "text",
+              "props": {
+                "text": "依用途匹配水質標準，並掌握水位與回用比例。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#374151",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-17e2b75785d92a70-14",
+      "name": "雨水回收與建築水資源循環",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-17e2b75785d92a70-15",
+          "name": "查看永續建築設備",
+          "type": "button",
+          "props": {
+            "text": "查看永續建築設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "background": "#16a34a",
+            "color": "#ffffff",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

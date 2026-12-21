@@ -1,0 +1,1343 @@
+{
+  "id": "orbita",
+  "schemaVersion": 1,
+  "name": "CHROMA 映構工坊 · 靜態精選",
+  "brand": "CHROMA 映構工坊",
+  "tagline": "以聲音空間、定格影像與展演結構編排當代場域。",
+  "theme": {
+    "dark": "#18181B",
+    "accent": "#E11D48",
+    "background": "#FAF9F6",
+    "font": "\"Noto Sans TC Variable\",sans-serif",
+    "radius": 8
+  },
+  "pages": [
+    {
+      "id": "chroma-page-0",
+      "name": "首頁",
+      "slug": "",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "首頁｜CHROMA 映構工坊",
+        "description": "CHROMA 映構工坊非對稱展覽導讀首頁，呈現展演空間、聲音裝置與定格影像。"
+      },
+      "nodes": [
+        {
+          "id": "chroma-0-1",
+          "name": "首頁",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "chroma-0-2",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "56px 24px",
+                "background": "#FAF9F6",
+                "color": "#18181B",
+                "display": "grid",
+                "gap": "28px",
+                "gridTemplateColumns": "0.85fr 1.15fr",
+                "alignItems": "center"
+              },
+              "children": [
+                {
+                  "id": "chroma-0-3",
+                  "name": "首頁",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "14px",
+                    "maxWidth": "520px"
+                  },
+                  "children": [
+                    {
+                      "id": "chroma-0-4",
+                      "name": "聲場、定格與非對稱展演",
+                      "type": "heading",
+                      "props": {
+                        "text": "聲場、定格與非對稱展演",
+                        "level": 1
+                      },
+                      "style": {
+                        "fontSize": "38px",
+                        "fontWeight": "700",
+                        "lineHeight": "1.18",
+                        "color": "#18181B"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 38
+                        }
+                      }
+                    },
+                    {
+                      "id": "chroma-0-5",
+                      "name": "導讀標籤 [STAGE / SOUND / STOP-MOTION]｜跨媒材展演與現場聲景工作室。",
+                      "type": "text",
+                      "props": {
+                        "text": "導讀標籤 [STAGE / SOUND / STOP-MOTION]｜跨媒材展演與現場聲景工作室。"
+                      },
+                      "style": {
+                        "fontSize": "15px",
+                        "lineHeight": "1.6",
+                        "color": "#3F3F46"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "chroma-0-6",
+                      "name": "探索展演與影像作品",
+                      "type": "button",
+                      "props": {
+                        "text": "探索展演與影像作品",
+                        "href": "/discover"
+                      },
+                      "style": {
+                        "padding": "12px 20px",
+                        "background": "#E11D48",
+                        "color": "#FFFFFF",
+                        "borderRadius": "2px",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "display": "inline-block"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "chroma-0-7",
+                  "name": "數位投影映射劇場光影與空間展演",
+                  "type": "image",
+                  "props": {
+                    "src": "/library/generated/gemini-creative-36.jpeg",
+                    "alt": "數位投影映射劇場光影與空間展演"
+                  },
+                  "style": {
+                    "width": "100%",
+                    "height": "330px",
+                    "objectFit": "cover",
+                    "border": "3px solid #E11D48"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "height": "auto",
+                      "maxHeight": 430
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "chroma-0-8",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "44px 24px",
+                "background": "#FFE4E6",
+                "color": "#18181B",
+                "display": "grid",
+                "gap": "18px"
+              },
+              "children": [
+                {
+                  "id": "chroma-0-9",
+                  "name": "非對稱展覽導讀單元",
+                  "type": "heading",
+                  "props": {
+                    "text": "非對稱展覽導讀單元",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "24px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "chroma-0-10",
+                  "name": "首頁",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "16px",
+                    "gridTemplateColumns": "1.3fr 0.7fr 1fr"
+                  },
+                  "children": [
+                    {
+                      "id": "chroma-0-11",
+                      "name": "單元 A｜多聲道聲場：八聲道喇叭陣列依觀眾移動軌跡切換殘響層次。",
+                      "type": "text",
+                      "props": {
+                        "text": "單元 A｜多聲道聲場：八聲道喇叭陣列依觀眾移動軌跡切換殘響層次。"
+                      },
+                      "style": {
+                        "padding": "18px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #18181B",
+                        "fontSize": "14px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "chroma-0-12",
+                      "name": "單元 B｜定格影格：每秒 12 格逐格拍攝，保留黏土與紙材手觸痕跡。",
+                      "type": "text",
+                      "props": {
+                        "text": "單元 B｜定格影格：每秒 12 格逐格拍攝，保留黏土與紙材手觸痕跡。"
+                      },
+                      "style": {
+                        "padding": "18px",
+                        "background": "#18181B",
+                        "color": "#FFFFFF",
+                        "fontSize": "14px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "chroma-0-13",
+                      "name": "單元 C｜展演動線：以高彩隔屏引導視線，刻意打破傳統白盒子對稱軸。",
+                      "type": "text",
+                      "props": {
+                        "text": "單元 C｜展演動線：以高彩隔屏引導視線，刻意打破傳統白盒子對稱軸。"
+                      },
+                      "style": {
+                        "padding": "18px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #18181B",
+                        "fontSize": "14px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "chroma-0-14",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#18181B",
+                "color": "#FAF9F6",
+                "display": "grid",
+                "gap": "14px"
+              },
+              "children": [
+                {
+                  "id": "chroma-0-15",
+                  "name": "策展合作與巡演製作洽詢",
+                  "type": "heading",
+                  "props": {
+                    "text": "策展合作與巡演製作洽詢",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "24px",
+                    "fontWeight": "700",
+                    "color": "#FAF9F6"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "chroma-0-16",
+                  "name": "前往聯絡與製作表單",
+                  "type": "button",
+                  "props": {
+                    "text": "前往聯絡與製作表單",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "padding": "11px 20px",
+                    "background": "#E11D48",
+                    "color": "#FFFFFF",
+                    "borderRadius": "2px",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chroma-page-1",
+      "name": "展演作品",
+      "slug": "discover",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "展演作品｜CHROMA 映構工坊",
+        "description": "呈現四項定格影像、聲音裝置與展演空間創作。"
+      },
+      "nodes": [
+        {
+          "id": "chroma-1-1",
+          "name": "展演作品",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "chroma-1-2",
+              "name": "展演作品",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#FAF9F6",
+                "color": "#18181B",
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "chroma-1-3",
+                  "name": "展演、聲音與定格作品集",
+                  "type": "heading",
+                  "props": {
+                    "text": "展演、聲音與定格作品集",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "chroma-1-4",
+                  "name": "四組現場製作檔案，涵蓋逐格動畫片場、聲學空間與聲音裝置策展。",
+                  "type": "text",
+                  "props": {
+                    "text": "四組現場製作檔案，涵蓋逐格動畫片場、聲學空間與聲音裝置策展。"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "color": "#3F3F46"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "chroma-1-5",
+              "name": "展演作品",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#FEF3C7",
+                "color": "#18181B",
+                "display": "grid",
+                "gap": "24px",
+                "gridTemplateColumns": "1.2fr 0.8fr"
+              },
+              "children": [
+                {
+                  "id": "chroma-1-6",
+                  "name": "展演作品",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#FFFFFF",
+                    "border": "2px solid #18181B",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "chroma-1-7",
+                      "name": "定格動畫微型片場微縮場景與燈光架設",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-creative-16.jpeg",
+                        "alt": "定格動畫微型片場微縮場景與燈光架設"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "220px",
+                        "objectFit": "cover"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "chroma-1-8",
+                      "name": "01｜《潮汐微縮》定格影像",
+                      "type": "heading",
+                      "props": {
+                        "text": "01｜《潮汐微縮》定格影像",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "chroma-1-9",
+                      "name": "標籤 [STOP-MOTION]：於微型片場逐格調整光影，紀錄港灣潮落節奏。",
+                      "type": "text",
+                      "props": {
+                        "text": "標籤 [STOP-MOTION]：於微型片場逐格調整光影，紀錄港灣潮落節奏。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#3F3F46"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "chroma-1-10",
+                  "name": "展演作品",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#FFFFFF",
+                    "border": "2px solid #18181B",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "chroma-1-11",
+                      "name": "類比錄音與聲學空間監聽設備",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-creative-06.png",
+                        "alt": "類比錄音與聲學空間監聽設備"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "220px",
+                        "objectFit": "cover"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "chroma-1-12",
+                      "name": "02｜《磁帶迴聲室》聲學作品",
+                      "type": "heading",
+                      "props": {
+                        "text": "02｜《磁帶迴聲室》聲學作品",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "chroma-1-13",
+                      "name": "標籤 [SOUND]：結合類比錄音與吸音牆面，建構低頻共振演出場域。",
+                      "type": "text",
+                      "props": {
+                        "text": "標籤 [SOUND]：結合類比錄音與吸音牆面，建構低頻共振演出場域。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#3F3F46"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "chroma-1-14",
+                  "name": "展演作品",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#FFFFFF",
+                    "border": "2px solid #18181B",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "chroma-1-15",
+                      "name": "聲音裝置策展空間展品與動線",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-creative-35.jpeg",
+                        "alt": "聲音裝置策展空間展品與動線"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "220px",
+                        "objectFit": "cover"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "chroma-1-16",
+                      "name": "03｜《共鳴柱廊》聲音策展",
+                      "type": "heading",
+                      "props": {
+                        "text": "03｜《共鳴柱廊》聲音策展",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "chroma-1-17",
+                      "name": "標籤 [STAGE]：於策展廳布設感測觸發音軌，隨觀眾步伐生成聲響。",
+                      "type": "text",
+                      "props": {
+                        "text": "標籤 [STAGE]：於策展廳布設感測觸發音軌，隨觀眾步伐生成聲響。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#3F3F46"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "chroma-1-18",
+                  "name": "展演作品",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#FFFFFF",
+                    "border": "2px solid #18181B",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "chroma-1-19",
+                      "name": "劇場布景與道具工坊製作現場",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-creative-02.png",
+                        "alt": "劇場布景與道具工坊製作現場"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "220px",
+                        "objectFit": "cover"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "chroma-1-20",
+                      "name": "04｜《拆解舞台》布景裝置",
+                      "type": "heading",
+                      "props": {
+                        "text": "04｜《拆解舞台》布景裝置",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "chroma-1-21",
+                      "name": "標籤 [STAGE]：以模組化木架與活動布景組件，快速轉換演出視角。",
+                      "type": "text",
+                      "props": {
+                        "text": "標籤 [STAGE]：以模組化木架與活動布景組件，快速轉換演出視角。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#3F3F46"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "chroma-1-22",
+              "name": "展演作品",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "36px 24px",
+                "background": "#FAF9F6",
+                "color": "#18181B",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "chroma-1-23",
+                  "name": "認識映構工坊的創作方法",
+                  "type": "heading",
+                  "props": {
+                    "text": "認識映構工坊的創作方法",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "chroma-1-24",
+                  "name": "閱讀映構工坊故事",
+                  "type": "button",
+                  "props": {
+                    "text": "閱讀映構工坊故事",
+                    "href": "/story"
+                  },
+                  "style": {
+                    "padding": "10px 18px",
+                    "background": "#E11D48",
+                    "color": "#FFFFFF",
+                    "borderRadius": "2px",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chroma-page-2",
+      "name": "工坊故事",
+      "slug": "story",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "工坊故事｜CHROMA 映構工坊",
+        "description": "說明 CHROMA 映構工坊如何結合聲響實驗、逐格攝影與空間展演。"
+      },
+      "nodes": [
+        {
+          "id": "chroma-2-1",
+          "name": "工坊故事",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "chroma-2-2",
+              "name": "工坊故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#FAF9F6",
+                "color": "#18181B",
+                "display": "grid",
+                "gap": "14px"
+              },
+              "children": [
+                {
+                  "id": "chroma-2-3",
+                  "name": "在色塊與聲響之間建立現場張力",
+                  "type": "heading",
+                  "props": {
+                    "text": "在色塊與聲響之間建立現場張力",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "chroma-2-4",
+                  "name": "CHROMA 映構工坊聚集聲音設計師、逐格動畫師與舞台結構技師，在實體空間測試影像節奏。",
+                  "type": "text",
+                  "props": {
+                    "text": "CHROMA 映構工坊聚集聲音設計師、逐格動畫師與舞台結構技師，在實體空間測試影像節奏。"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "lineHeight": "1.65",
+                    "color": "#3F3F46"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "chroma-2-5",
+              "name": "工坊故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#E0E7FF",
+                "color": "#18181B",
+                "display": "grid",
+                "gap": "16px"
+              },
+              "children": [
+                {
+                  "id": "chroma-2-6",
+                  "name": "三項工坊製作準則",
+                  "type": "heading",
+                  "props": {
+                    "text": "三項工坊製作準則",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "chroma-2-7",
+                  "name": "工坊故事",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "14px",
+                    "gridTemplateColumns": "repeat(3, 1fr)"
+                  },
+                  "children": [
+                    {
+                      "id": "chroma-2-8",
+                      "name": "逐格校準：每段定格序列先以低彩度草模測試停頓時值與重心。",
+                      "type": "text",
+                      "props": {
+                        "text": "逐格校準：每段定格序列先以低彩度草模測試停頓時值與重心。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #18181B",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "chroma-2-9",
+                      "name": "聲場實測：依展廳吸音材質調整低音分配，避免音像糊成一片。",
+                      "type": "text",
+                      "props": {
+                        "text": "聲場實測：依展廳吸音材質調整低音分配，避免音像糊成一片。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #18181B",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "chroma-2-10",
+                      "name": "模組拆裝：舞台與展架採用標準螺栓接口，便於巡迴重組。",
+                      "type": "text",
+                      "props": {
+                        "text": "模組拆裝：舞台與展架採用標準螺栓接口，便於巡迴重組。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #18181B",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "chroma-2-11",
+              "name": "工坊故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "36px 24px",
+                "background": "#FAF9F6",
+                "color": "#18181B",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "chroma-2-12",
+                  "name": "規劃下一檔展演或聲音裝置",
+                  "type": "heading",
+                  "props": {
+                    "text": "規劃下一檔展演或聲音裝置",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "chroma-2-13",
+                  "name": "聯絡映構工坊團隊",
+                  "type": "button",
+                  "props": {
+                    "text": "聯絡映構工坊團隊",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "padding": "10px 18px",
+                    "background": "#E11D48",
+                    "color": "#FFFFFF",
+                    "borderRadius": "2px",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "chroma-page-3",
+      "name": "聯絡我們",
+      "slug": "contact",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "聯絡我們｜CHROMA 映構工坊",
+        "description": "提供 CHROMA 映構工坊示範工作室地址、電子信箱與合作表單。"
+      },
+      "nodes": [
+        {
+          "id": "chroma-3-1",
+          "name": "聯絡我們",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "chroma-3-2",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#FAF9F6",
+                "color": "#18181B",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "chroma-3-3",
+                  "name": "聯絡 CHROMA 映構工坊",
+                  "type": "heading",
+                  "props": {
+                    "text": "聯絡 CHROMA 映構工坊",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "chroma-3-4",
+                  "name": "示範地址：高雄市鹽埕區駁二色塊示範路 11 號 3 樓｜電子郵件：hello@chroma-stage.example",
+                  "type": "text",
+                  "props": {
+                    "text": "示範地址：高雄市鹽埕區駁二色塊示範路 11 號 3 樓｜電子郵件：hello@chroma-stage.example"
+                  },
+                  "style": {
+                    "fontSize": "14px",
+                    "lineHeight": "1.6",
+                    "color": "#3F3F46"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "chroma-3-5",
+                  "name": "寄信至映構工坊",
+                  "type": "button",
+                  "props": {
+                    "text": "寄信至映構工坊",
+                    "href": "mailto:hello@chroma-stage.example"
+                  },
+                  "style": {
+                    "padding": "10px 16px",
+                    "background": "#FFFFFF",
+                    "color": "#E11D48",
+                    "border": "2px solid #E11D48",
+                    "borderRadius": "2px",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "chroma-3-6",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#FFE4E6",
+                "color": "#18181B",
+                "display": "grid",
+                "gap": "16px",
+                "maxWidth": "680px"
+              },
+              "children": [
+                {
+                  "id": "chroma-3-7",
+                  "name": "聯絡我們",
+                  "type": "form",
+                  "props": {
+                    "title": "展演製作與聲音裝置洽詢單",
+                    "button": "送出洽詢需求",
+                    "success": "需求已儲存於本機示範工作區。"
+                  },
+                  "style": {
+                    "padding": "24px",
+                    "background": "#FFFFFF",
+                    "border": "2px solid #18181B"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "chroma-3-8",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "32px 24px",
+                "background": "#FAF9F6",
+                "color": "#18181B",
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "chroma-3-9",
+                  "name": "返回首頁或瀏覽作品集",
+                  "type": "heading",
+                  "props": {
+                    "text": "返回首頁或瀏覽作品集",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "20px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "chroma-3-10",
+                  "name": "回到 CHROMA 首頁",
+                  "type": "button",
+                  "props": {
+                    "text": "回到 CHROMA 首頁",
+                    "href": "/"
+                  },
+                  "style": {
+                    "padding": "10px 16px",
+                    "background": "#E11D48",
+                    "color": "#FFFFFF",
+                    "borderRadius": "2px",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "collections": {},
+  "components": [],
+  "settings": {
+    "siteUrl": "https://orbita.example",
+    "locale": "zh-Hant",
+    "contactEmail": "hello@orbita.example",
+    "navigation": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "展演作品",
+        "href": "/discover"
+      },
+      {
+        "label": "工坊故事",
+        "href": "/story"
+      },
+      {
+        "label": "聯絡我們",
+        "href": "/contact"
+      }
+    ],
+    "fontCss": [],
+    "footerText": "CHROMA 映構工坊 · 虛構品牌原創範本",
+    "materialAttributions": []
+  }
+}

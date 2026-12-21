@@ -1,0 +1,207 @@
+{
+  "id": "n-6de263f82d62faf9-1",
+  "name": "建築立面構造與材料取樣動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#f4f1ea",
+    "color": "#262421",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-6de263f82d62faf9-2",
+      "name": "建築立面構造與材料取樣動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "32px",
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-6de263f82d62faf9-3",
+          "name": "建築外牆石材與金屬細部構造",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-03.png",
+            "alt": "建築外牆石材與金屬細部構造"
+          },
+          "style": {
+            "width": "100%",
+            "height": "205px",
+            "objectFit": "cover",
+            "borderRadius": "4px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "展館雙軸分步進場",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 160,
+                "y": 90,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 90,
+                "scale": 0.97,
+                "opacity": 0.72,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.44
+              },
+              {
+                "x": 0,
+                "y": 18,
+                "scale": 0.99,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.74
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-6de263f82d62faf9-4",
+          "name": "建築立面構造與材料取樣動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-6de263f82d62faf9-5",
+              "name": "立面材料樣本與構造洽詢",
+              "type": "heading",
+              "props": {
+                "text": "立面材料樣本與構造洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "24px",
+                "fontWeight": "600",
+                "color": "#1c1a17"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-6de263f82d62faf9-6",
+              "name": "提供建築師與設計團隊索取表面處理樣本、節點大樣與耐候測試資訊。",
+              "type": "text",
+              "props": {
+                "text": "提供建築師與設計團隊索取表面處理樣本、節點大樣與耐候測試資訊。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#4c473f"
+              },
+              "children": []
+            },
+            {
+              "id": "n-6de263f82d62faf9-7",
+              "name": "材料信箱：material-desk@example-civicarch.org｜(04) 2350-3890",
+              "type": "text",
+              "props": {
+                "text": "材料信箱：material-desk@example-civicarch.org｜(04) 2350-3890"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#5c5346"
+              },
+              "children": []
+            },
+            {
+              "id": "n-6de263f82d62faf9-8",
+              "name": "索取材料樣本",
+              "type": "button",
+              "props": {
+                "text": "索取材料樣本",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 20px",
+                "background": "#262421",
+                "color": "#f4f1ea",
+                "borderRadius": "4px",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

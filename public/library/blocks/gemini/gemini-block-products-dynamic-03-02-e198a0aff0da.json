@@ -1,0 +1,298 @@
+{
+  "id": "n-9c20520fc225de57-1",
+  "name": "相機鏡頭焦段前置比較",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-9c20520fc225de57-2",
+      "name": "相機鏡頭焦段前置比較",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr auto",
+        "gap": "20px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-9c20520fc225de57-3",
+          "name": "光學鏡頭焦段前置比較",
+          "type": "heading",
+          "props": {
+            "text": "光學鏡頭焦段前置比較",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.25,
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-9c20520fc225de57-4",
+          "name": "查看光學設備",
+          "type": "button",
+          "props": {
+            "text": "查看光學設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0f172a",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-9c20520fc225de57-5",
+      "name": "相機鏡頭焦段前置比較",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.1fr 0.9fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-9c20520fc225de57-6",
+          "name": "精密光學鏡頭與量測模組",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-02.png",
+            "alt": "精密光學鏡頭與量測模組"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "探針卡微傾放大",
+            "trigger": "scroll",
+            "duration": 1850,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 75,
+                "y": 45,
+                "scale": 0.9,
+                "opacity": 0.25,
+                "rotate": 8,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 15,
+                "y": 8,
+                "scale": 1.1,
+                "opacity": 0.96,
+                "rotate": 2,
+                "blur": 0,
+                "offset": 0.52
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-9c20520fc225de57-7",
+          "name": "相機鏡頭焦段前置比較",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-9c20520fc225de57-8",
+              "name": "短焦廣視場：適合整片載台掃描與快速定位，減少拼接次數。",
+              "type": "text",
+              "props": {
+                "text": "短焦廣視場：適合整片載台掃描與快速定位，減少拼接次數。"
+              },
+              "style": {
+                "padding": "14px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#ffffff",
+                "color": "#1e293b",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-9c20520fc225de57-9",
+              "name": "長焦微距段：適合細微線寬與表面紋理判讀，需搭配穩定隔振。",
+              "type": "text",
+              "props": {
+                "text": "長焦微距段：適合細微線寬與表面紋理判讀，需搭配穩定隔振。"
+              },
+              "style": {
+                "padding": "14px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#ffffff",
+                "color": "#334155",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "層次展開靠攏",
+            "trigger": "entrance",
+            "duration": 1200,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 95,
+                "y": 40,
+                "scale": 0.85,
+                "opacity": 0,
+                "rotate": -4,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": 18,
+                "y": 8,
+                "scale": 0.97,
+                "opacity": 0.9,
+                "rotate": -1,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

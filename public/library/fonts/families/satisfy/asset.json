@@ -1,0 +1,41 @@
+{
+  "id": "font-satisfy",
+  "name": "Satisfy",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Satisfy satisfy 手寫 精品甜點品牌標誌、文創邀請函與流暢草寫簽名感 英文 字體",
+  "path": "/library/fonts/families/satisfy/family.css",
+  "sha256": "ac2617ffc7333b21dba53b86cca97e3bd5f3be48d76404ac1192d7b98eacbb0e",
+  "license": "Apache-2.0",
+  "source": "https://fontsource.org/fonts/satisfy",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Satisfy",
+    "css": "/library/fonts/families/satisfy/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/satisfy/family.css",
+      "/library/fonts/families/satisfy/satisfy-latin-400-normal.woff2",
+      "/library/fonts/families/satisfy/satisfy-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-satisfy.txt",
+    "package": "@fontsource/satisfy",
+    "version": "5.3.1",
+    "integrity": "sha512-cLohgqlxUpQFOnMAFgV8y700M82qcnDxCIqJfY/LgzlTKuqksV+jgs1pYarUv77SfL8sDMVTAVbvHIa1oIs8sg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 2,
+    "countsAs": 1,
+    "description": "手寫 · 精品甜點品牌標誌、文創邀請函與流暢草寫簽名感",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

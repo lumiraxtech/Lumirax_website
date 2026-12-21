@@ -1,0 +1,183 @@
+{
+  "id": "n-00a379869555523b-1",
+  "name": "空間光影與日常動線演進誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f3efe6",
+    "color": "#232321"
+  },
+  "children": [
+    {
+      "id": "n-00a379869555523b-2",
+      "name": "空間動線與採光層次演進",
+      "type": "heading",
+      "props": {
+        "text": "空間動線與採光層次演進",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 500,
+        "lineHeight": 1.25,
+        "color": "#1e1e1c",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-00a379869555523b-3",
+      "name": "現代建築空間與自然採光場景",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-04.png",
+        "alt": "現代建築空間與自然採光場景"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "中庭斜滑調平",
+        "trigger": "scroll",
+        "duration": 2050,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 165,
+            "y": -90,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 6,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 36,
+            "y": -18,
+            "scale": 0.99,
+            "opacity": 0.88,
+            "rotate": 2,
+            "blur": 2,
+            "offset": 0.56
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-00a379869555523b-4",
+      "name": "空間光影與日常動線演進誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "20px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-00a379869555523b-5",
+          "name": "透過開窗與動線分區調整，讓工作與休憩區域各自保有安靜與明亮。",
+          "type": "text",
+          "props": {
+            "text": "透過開窗與動線分區調整，讓工作與休憩區域各自保有安靜與明亮。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#454845",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-00a379869555523b-6",
+          "name": "了解空間系統",
+          "type": "button",
+          "props": {
+            "text": "了解空間系統",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "4px",
+            "background": "#3f4a3c",
+            "color": "#f9f7f2",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

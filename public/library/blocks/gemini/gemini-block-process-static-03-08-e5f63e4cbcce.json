@@ -1,0 +1,245 @@
+{
+  "id": "n-c788b07f982f2ff8-1",
+  "name": "中央廚房與出餐品管流程",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#fefce8",
+    "color": "#1f2937"
+  },
+  "children": [
+    {
+      "id": "n-c788b07f982f2ff8-2",
+      "name": "出餐溫度與風味品管五步驟",
+      "type": "heading",
+      "props": {
+        "text": "出餐溫度與風味品管五步驟",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-c788b07f982f2ff8-3",
+      "name": "中央廚房與出餐品管流程",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, 1fr)",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-c788b07f982f2ff8-4",
+          "name": "中央廚房與出餐品管流程",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "18px",
+            "background": "#ffffff",
+            "borderRadius": "8px",
+            "border": "1px solid #e5e7eb"
+          },
+          "children": [
+            {
+              "id": "n-c788b07f982f2ff8-5",
+              "name": "收貨溫控與批次登記",
+              "type": "heading",
+              "props": {
+                "text": "收貨溫控與批次登記",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#3f6212",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-c788b07f982f2ff8-6",
+              "name": "冷藏與冷凍食材進貨即刻量測中心溫度，登錄供應批次與保存期限。",
+              "type": "text",
+              "props": {
+                "text": "冷藏與冷凍食材進貨即刻量測中心溫度，登錄供應批次與保存期限。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-c788b07f982f2ff8-7",
+          "name": "中央廚房與出餐品管流程",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "18px",
+            "background": "#ffffff",
+            "borderRadius": "8px",
+            "border": "1px solid #e5e7eb"
+          },
+          "children": [
+            {
+              "id": "n-c788b07f982f2ff8-8",
+              "name": "熟製中心溫度達標",
+              "type": "heading",
+              "props": {
+                "text": "熟製中心溫度達標",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#3f6212",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-c788b07f982f2ff8-9",
+              "name": "肉類與醬汁依烹調基準完成熟化，並控制出餐前保溫時段。",
+              "type": "text",
+              "props": {
+                "text": "肉類與醬汁依烹調基準完成熟化，並控制出餐前保溫時段。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-c788b07f982f2ff8-10",
+          "name": "中央廚房與出餐品管流程",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "18px",
+            "background": "#ffffff",
+            "borderRadius": "8px",
+            "border": "1px solid #e5e7eb"
+          },
+          "children": [
+            {
+              "id": "n-c788b07f982f2ff8-11",
+              "name": "出餐擺盤與風味抽檢",
+              "type": "heading",
+              "props": {
+                "text": "出餐擺盤與風味抽檢",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#3f6212",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-c788b07f982f2ff8-12",
+              "name": "核對客製忌口標示，由主廚抽測鹹度、熟度與脆度一致性。",
+              "type": "text",
+              "props": {
+                "text": "核對客製忌口標示，由主廚抽測鹹度、熟度與脆度一致性。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "id": "n-f2baee369b535606-1",
+  "name": "精密減速機背隙量測分頁與潤滑摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#121316",
+    "color": "#f4f4f5",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-f2baee369b535606-2",
+      "name": "減速機背隙量測與潤滑檢核",
+      "type": "heading",
+      "props": {
+        "text": "減速機背隙量測與潤滑檢核",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#fbbf24",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-f2baee369b535606-3",
+      "name": "精密減速機背隙量測分頁與潤滑摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "輸入與時間",
+            "body": "固定輸出端並施加正反扭矩，單台量測時間示範為 10 分鐘（虛構）。"
+          },
+          {
+            "title": "驗證與責任",
+            "body": "記錄角位移回差並由機械工程師核對潤滑油脂批次（虛構）。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 14px 0",
+        "background": "#1c1e24",
+        "color": "#f4f4f5",
+        "border": "1px solid #3f3f46",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "多段步進推入",
+        "trigger": "entrance",
+        "duration": 1400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 140,
+            "y": 0,
+            "scale": 0.94,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.45
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.65
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-f2baee369b535606-4",
+      "name": "精密減速機背隙量測分頁與潤滑摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外說明：背隙超出公差",
+            "body": "回差超出示範上限時退回裝配調整或更換齒輪組件並重測。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 16px 0",
+        "background": "#18191d",
+        "color": "#fde68a",
+        "border": "1px solid #78350f",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-f2baee369b535606-5",
+      "name": "精密機械與系統模組證據示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-05.png",
+        "alt": "精密機械與系統模組證據示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 18px 0",
+        "background": "#1c1e24",
+        "border": "1px solid #3f3f46",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "180px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-f2baee369b535606-6",
+      "name": "查看精密機電設備",
+      "type": "button",
+      "props": {
+        "text": "查看精密機電設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#f59e0b",
+        "color": "#121316",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

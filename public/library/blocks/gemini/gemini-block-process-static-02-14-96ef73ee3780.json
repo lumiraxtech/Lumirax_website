@@ -1,0 +1,128 @@
+{
+  "id": "n-8e00098d216329ac-1",
+  "name": "植物染布料固色洗滌與色牢度對照",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#f7f5ee",
+    "color": "#1e2923",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-8e00098d216329ac-2",
+      "name": "天然植物染固色與漂洗步驟",
+      "type": "heading",
+      "props": {
+        "text": "天然植物染固色與漂洗步驟",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#365314",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-8e00098d216329ac-3",
+      "name": "染液萃取過濾 → 浸染與媒染固色 → 清水漂洗至水色清澈（色牢度標籤為虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "染液萃取過濾 → 浸染與媒染固色 → 清水漂洗至水色清澈（色牢度標籤為虛構示範）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#3f6212",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-8e00098d216329ac-4",
+      "name": "手工織品與文創工作室示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-03.png",
+        "alt": "手工織品與文創工作室示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#ecfccb",
+        "border": "1px solid #bef264",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "215px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-8e00098d216329ac-5",
+      "name": "洽詢手作工坊與策展合作",
+      "type": "button",
+      "props": {
+        "text": "洽詢手作工坊與策展合作",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#365314",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

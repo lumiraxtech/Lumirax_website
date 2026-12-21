@@ -1,0 +1,157 @@
+{
+  "id": "n-f3d20fd870e2ff6e-1",
+  "name": "職人咖啡與智慧營運橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.95fr 1.05fr",
+    "gap": "40px",
+    "padding": "60px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f6f2ea",
+    "color": "#2b2118"
+  },
+  "children": [
+    {
+      "id": "n-f3d20fd870e2ff6e-2",
+      "name": "職人咖啡與智慧營運橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-f3d20fd870e2ff6e-3",
+          "name": "職人咖啡與智慧營運橫幅",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/utensils.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-f3d20fd870e2ff6e-4",
+          "name": "以細膩風味與穩定節奏款待每一刻",
+          "type": "heading",
+          "props": {
+            "text": "以細膩風味與穩定節奏款待每一刻",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#2b2118",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-f3d20fd870e2ff6e-5",
+          "name": "結合職人手作溫度與智慧門市管理，讓原料品質、出杯節奏與空間體驗始終一致。",
+          "type": "text",
+          "props": {
+            "text": "結合職人手作溫度與智慧門市管理，讓原料品質、出杯節奏與空間體驗始終一致。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.65,
+            "color": "#5c4b3b",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-f3d20fd870e2ff6e-6",
+          "name": "了解營運系統",
+          "type": "button",
+          "props": {
+            "text": "了解營運系統",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#4a6b53",
+            "color": "#fdfcf9",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-f3d20fd870e2ff6e-7",
+      "name": "手工陶杯黑咖啡、咖啡豆與亞麻布木桌場景",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-dining-01.png",
+        "alt": "手工陶杯黑咖啡、咖啡豆與亞麻布木桌場景"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

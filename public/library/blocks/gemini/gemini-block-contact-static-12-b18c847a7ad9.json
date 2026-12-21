@@ -1,0 +1,158 @@
+{
+  "id": "n-0d365293294d97d7-1",
+  "name": "建築外牆材料取樣與測試聯繫區",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#f4f1ea",
+    "color": "#262421",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-0d365293294d97d7-2",
+      "name": "建築外牆材料取樣與測試聯繫區",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.8fr 1.2fr",
+        "gap": "32px",
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-0d365293294d97d7-3",
+          "name": "建築外牆石材與格柵構造細節",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-03.png",
+            "alt": "建築外牆石材與格柵構造細節"
+          },
+          "style": {
+            "width": "100%",
+            "height": "210px",
+            "objectFit": "cover",
+            "borderRadius": "4px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-0d365293294d97d7-4",
+          "name": "建築外牆材料取樣與測試聯繫區",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-0d365293294d97d7-5",
+              "name": "建築立面材料樣品索取",
+              "type": "heading",
+              "props": {
+                "text": "建築立面材料樣品索取",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "24px",
+                "fontWeight": "600",
+                "color": "#1f1d1a"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-0d365293294d97d7-6",
+              "name": "提供預鑄構件、清水模表面處理與遮陽格柵樣品借用，協助設計團隊進行日照與質感比對。",
+              "type": "text",
+              "props": {
+                "text": "提供預鑄構件、清水模表面處理與遮陽格柵樣品借用，協助設計團隊進行日照與質感比對。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#4a463f"
+              },
+              "children": []
+            },
+            {
+              "id": "n-0d365293294d97d7-7",
+              "name": "材料室信箱：facade-samples@example-atelier.org｜台中市西區公益路 310 號",
+              "type": "text",
+              "props": {
+                "text": "材料室信箱：facade-samples@example-atelier.org｜台中市西區公益路 310 號"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#5c5346"
+              },
+              "children": []
+            },
+            {
+              "id": "n-0d365293294d97d7-8",
+              "name": "申請材料樣品",
+              "type": "button",
+              "props": {
+                "text": "申請材料樣品",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 20px",
+                "background": "#262421",
+                "color": "#f4f1ea",
+                "borderRadius": "4px",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

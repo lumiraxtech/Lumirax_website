@@ -1,0 +1,341 @@
+{
+  "id": "n-7f3862c165abcd8c-1",
+  "name": "節能：智慧休眠與 RGB 燈效自動降耗",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#18181b",
+    "color": "#fafafa"
+  },
+  "children": [
+    {
+      "id": "n-7f3862c165abcd8c-2",
+      "name": "智慧休眠與燈效調控，延長無線續航",
+      "type": "heading",
+      "props": {
+        "text": "智慧休眠與燈效調控，延長無線續航",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-7f3862c165abcd8c-3",
+      "name": "暫離戰局時自動降低燈光與輪詢耗電，喚醒即刻回到競技狀態。",
+      "type": "text",
+      "props": {
+        "text": "暫離戰局時自動降低燈光與輪詢耗電，喚醒即刻回到競技狀態。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#a1a1aa",
+        "margin": "0 auto 28px auto",
+        "maxWidth": "640px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-7f3862c165abcd8c-4",
+      "name": "節能：智慧休眠與 RGB 燈效自動降耗",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px",
+        "maxWidth": "960px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-7f3862c165abcd8c-5",
+          "name": "節能：智慧休眠與 RGB 燈效自動降耗",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#27272a",
+            "padding": "20px",
+            "borderRadius": "8px",
+            "border": "1px solid #3f3f46",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-7f3862c165abcd8c-6",
+              "name": "暫離自動休眠",
+              "type": "heading",
+              "props": {
+                "text": "暫離自動休眠",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#34d399",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-7f3862c165abcd8c-7",
+              "name": "偵測無操作後逐步降低功耗，減少待機電量流失。",
+              "type": "text",
+              "props": {
+                "text": "偵測無操作後逐步降低功耗，減少待機電量流失。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d8",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-7f3862c165abcd8c-8",
+          "name": "節能：智慧休眠與 RGB 燈效自動降耗",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#27272a",
+            "padding": "20px",
+            "borderRadius": "8px",
+            "border": "1px solid #3f3f46",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-7f3862c165abcd8c-9",
+              "name": "自訂亮度與續航模式",
+              "type": "heading",
+              "props": {
+                "text": "自訂亮度與續航模式",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#34d399",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-7f3862c165abcd8c-10",
+              "name": "依賽事或日常使用情境切換燈效亮度，平衡視覺與續航。",
+              "type": "text",
+              "props": {
+                "text": "依賽事或日常使用情境切換燈效亮度，平衡視覺與續航。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d8",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-7f3862c165abcd8c-11",
+      "name": "節能：智慧休眠與 RGB 燈效自動降耗",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-7f3862c165abcd8c-12",
+          "name": "探索電競控制軟體",
+          "type": "button",
+          "props": {
+            "text": "探索電競控制軟體",
+            "href": "/software"
+          },
+          "style": {
+            "background": "#10b981",
+            "color": "#064e3b",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "700"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

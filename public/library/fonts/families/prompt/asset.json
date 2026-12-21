@@ -1,0 +1,56 @@
+{
+  "id": "font-prompt",
+  "name": "Prompt",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Prompt prompt 無襯線 智慧硬體產品頁、未來感科技活動與幾何線條標題 英文 字體",
+  "path": "/library/fonts/families/prompt/family.css",
+  "sha256": "d15488c0eed804bfa006db1d19168483225da567a132891cf25cb05f71873c8b",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/prompt",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Prompt",
+    "css": "/library/fonts/families/prompt/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/prompt/family.css",
+      "/library/fonts/families/prompt/prompt-thai-400-normal.woff2",
+      "/library/fonts/families/prompt/prompt-thai-400-normal.woff",
+      "/library/fonts/families/prompt/prompt-vietnamese-400-normal.woff2",
+      "/library/fonts/families/prompt/prompt-vietnamese-400-normal.woff",
+      "/library/fonts/families/prompt/prompt-latin-ext-400-normal.woff2",
+      "/library/fonts/families/prompt/prompt-latin-ext-400-normal.woff",
+      "/library/fonts/families/prompt/prompt-latin-400-normal.woff2",
+      "/library/fonts/families/prompt/prompt-latin-400-normal.woff",
+      "/library/fonts/families/prompt/prompt-thai-700-normal.woff2",
+      "/library/fonts/families/prompt/prompt-thai-700-normal.woff",
+      "/library/fonts/families/prompt/prompt-vietnamese-700-normal.woff2",
+      "/library/fonts/families/prompt/prompt-vietnamese-700-normal.woff",
+      "/library/fonts/families/prompt/prompt-latin-ext-700-normal.woff2",
+      "/library/fonts/families/prompt/prompt-latin-ext-700-normal.woff",
+      "/library/fonts/families/prompt/prompt-latin-700-normal.woff2",
+      "/library/fonts/families/prompt/prompt-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-prompt.txt",
+    "package": "@fontsource/prompt",
+    "version": "5.3.1",
+    "integrity": "sha512-vPbjkYuCyFJi9yJx4O8YHcFn1PDi1rkmzE2G9ROAN9cMdlozXBntA6Mc7E8yM7PnRe12PL/Skael7LQUNr4Oqw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 16,
+    "countsAs": 1,
+    "description": "無襯線 · 智慧硬體產品頁、未來感科技活動與幾何線條標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

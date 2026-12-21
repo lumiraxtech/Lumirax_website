@@ -1,0 +1,44 @@
+{
+  "id": "font-monaspace-radon",
+  "name": "Monaspace Radon",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Monaspace Radon monaspace-radon 等寬 程式碼註解裝飾、創意科技展示與手寫感等寬字體 英文 字體",
+  "path": "/library/fonts/families/monaspace-radon/family.css",
+  "sha256": "5d077371a637f2c0839510ddf661d11d14525810f0b2d798bea189862ea6066d",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/monaspace-radon",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Monaspace Radon",
+    "css": "/library/fonts/families/monaspace-radon/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/monaspace-radon/family.css",
+      "/library/fonts/families/monaspace-radon/monaspace-radon-latin-400-normal.woff2",
+      "/library/fonts/families/monaspace-radon/monaspace-radon-latin-400-normal.woff",
+      "/library/fonts/families/monaspace-radon/monaspace-radon-latin-700-normal.woff2",
+      "/library/fonts/families/monaspace-radon/monaspace-radon-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-monaspace-radon.txt",
+    "package": "@fontsource/monaspace-radon",
+    "version": "5.3.1",
+    "integrity": "sha512-Fb8FUHB4YcQW/X0wK9WjwzWAJraVy0Z92rLBw8syeUIVkXlkUfEir/E+NJYSZIEz4fDN4Ux9mr03DuK2oKgmug==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 4,
+    "countsAs": 1,
+    "description": "等寬 · 程式碼註解裝飾、創意科技展示與手寫感等寬字體",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

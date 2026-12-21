@@ -1,0 +1,182 @@
+{
+  "id": "n-df51d913c51d7f77-1",
+  "name": "環境感測器多點校準流程",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "64px 32px",
+    "background": "#eef2f6",
+    "color": "#111827"
+  },
+  "children": [
+    {
+      "id": "n-df51d913c51d7f77-2",
+      "name": "感測器多點校準與漂移補償",
+      "type": "heading",
+      "props": {
+        "text": "感測器多點校準與漂移補償",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-df51d913c51d7f77-3",
+      "name": "每顆感測器皆經過恆溫腔體五段溫階與三段濕度基準比對，寫入專屬校正係數表。",
+      "type": "text",
+      "props": {
+        "text": "每顆感測器皆經過恆溫腔體五段溫階與三段濕度基準比對，寫入專屬校正係數表。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#4b5563",
+        "margin": "0 0 28px 0"
+      },
+      "children": []
+    },
+    {
+      "id": "n-df51d913c51d7f77-4",
+      "name": "環境感測器多點校準流程",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "24px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-df51d913c51d7f77-5",
+          "name": "感測器校準艙與精密測試探針",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-18.png",
+            "alt": "感測器校準艙與精密測試探針"
+          },
+          "style": {
+            "width": "100%",
+            "height": "280px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-df51d913c51d7f77-6",
+          "name": "環境感測器多點校準流程",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "14px",
+            "background": "#ffffff",
+            "padding": "22px",
+            "borderRadius": "8px"
+          },
+          "children": [
+            {
+              "id": "n-df51d913c51d7f77-7",
+              "name": "基準誤差容許值：溫度 ±0.15°C｜相對濕度 ±1.2% RH",
+              "type": "text",
+              "props": {
+                "text": "基準誤差容許值：溫度 ±0.15°C｜相對濕度 ±1.2% RH"
+              },
+              "style": {
+                "fontSize": "15px",
+                "fontWeight": "700",
+                "color": "#1d4ed8",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-df51d913c51d7f77-8",
+              "name": "步驟一：靜置熱平衡 45 分鐘，排除機殼熱傳導干擾。",
+              "type": "text",
+              "props": {
+                "text": "步驟一：靜置熱平衡 45 分鐘，排除機殼熱傳導干擾。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.55",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-df51d913c51d7f77-9",
+              "name": "步驟二：擷取 200 筆取樣均值，擬合二階線性補償曲線。",
+              "type": "text",
+              "props": {
+                "text": "步驟二：擷取 200 筆取樣均值，擬合二階線性補償曲線。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.55",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-df51d913c51d7f77-10",
+              "name": "步驟三：鎖定非揮發記憶體參數並產出追溯校準證書。",
+              "type": "text",
+              "props": {
+                "text": "步驟三：鎖定非揮發記憶體參數並產出追溯校準證書。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.55",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

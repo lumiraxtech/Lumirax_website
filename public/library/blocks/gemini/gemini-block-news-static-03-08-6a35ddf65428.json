@@ -1,0 +1,199 @@
+{
+  "id": "n-cd7527cffc7ac468-1",
+  "name": "智慧病房床邊監測研究摘要",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#f0fdf4",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-cd7527cffc7ac468-2",
+      "name": "照護研究摘要",
+      "type": "text",
+      "props": {
+        "text": "照護研究摘要"
+      },
+      "style": {
+        "fontSize": "13px",
+        "fontWeight": "700",
+        "color": "#0f766e",
+        "margin": "0 0 8px 0"
+      },
+      "children": []
+    },
+    {
+      "id": "n-cd7527cffc7ac468-3",
+      "name": "非接觸感測如何協助夜間照護與警報分級",
+      "type": "heading",
+      "props": {
+        "text": "非接觸感測如何協助夜間照護與警報分級",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "29px",
+        "fontWeight": "700",
+        "margin": "0 0 22px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-cd7527cffc7ac468-4",
+      "name": "智慧病房床邊監測研究摘要",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, 1fr)",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-cd7527cffc7ac468-5",
+          "name": "智慧病房床邊監測研究摘要",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "20px",
+            "background": "#ffffff",
+            "borderRadius": "8px",
+            "border": "1px solid #bbf7d0"
+          },
+          "children": [
+            {
+              "id": "n-cd7527cffc7ac468-6",
+              "name": "減少夜間干擾與穿戴負擔",
+              "type": "heading",
+              "props": {
+                "text": "減少夜間干擾與穿戴負擔",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#0f766e",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-cd7527cffc7ac468-7",
+              "name": "透過床墊下或非接觸感測連續追蹤呼吸與翻身頻率，降低病患睡眠中斷。",
+              "type": "text",
+              "props": {
+                "text": "透過床墊下或非接觸感測連續追蹤呼吸與翻身頻率，降低病患睡眠中斷。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-cd7527cffc7ac468-8",
+          "name": "智慧病房床邊監測研究摘要",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "20px",
+            "background": "#ffffff",
+            "borderRadius": "8px",
+            "border": "1px solid #bbf7d0"
+          },
+          "children": [
+            {
+              "id": "n-cd7527cffc7ac468-9",
+              "name": "趨勢門檻與分級提示",
+              "type": "heading",
+              "props": {
+                "text": "趨勢門檻與分級提示",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#0f766e",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-cd7527cffc7ac468-10",
+              "name": "結合短暫移動濾波與趨勢變化提示，協助護理人員優先處理真正需要介入的狀況。",
+              "type": "text",
+              "props": {
+                "text": "結合短暫移動濾波與趨勢變化提示，協助護理人員優先處理真正需要介入的狀況。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

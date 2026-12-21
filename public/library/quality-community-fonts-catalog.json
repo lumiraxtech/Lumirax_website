@@ -1,0 +1,722 @@
+[
+  {
+    "id": "community-font-iansui",
+    "name": "芫荽（Iansui）",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "芫荽（Iansui） 台灣繁體學習楷體（含注音與台客語支援） 中文 字體 開源 zh-TW",
+    "path": "/library/fonts/community/iansui/family.css",
+    "sha256": "8a8391a3ff9f6c92bb856a20373aef8b77855b43fcde84dba292847ef1b66d97",
+    "license": "OFL-1.1",
+    "source": "https://github.com/ButTaiwan/iansui",
+    "author": "ButTaiwan",
+    "meta": {
+      "family": "WebsiteFont-iansui",
+      "css": "/library/fonts/community/iansui/family.css",
+      "folder": "中文",
+      "languageLabel": "繁體中文",
+      "verifiedHanCharacters": 10144,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/iansui/family.css",
+        "/library/fonts/community/iansui/7f1aa62e9dcbf40d.ttf"
+      ],
+      "licensePath": "/library/licenses/community-iansui-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "台灣繁體學習楷體（含注音與台客語支援）",
+      "sourceFile": "fonts/ttf/Iansui-Regular.ttf",
+      "fontSha256": "7f1aa62e9dcbf40d0ce41a5d3f1e5ea602e66c295778ac6fefb6b84d8ed08bd5",
+      "licenseFile": "OFL.txt",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-001.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/526ab44032ade381"
+      },
+      "familyKey": "font-family:iansui"
+    }
+  },
+  {
+    "id": "community-font-lxgw-marker-gothic",
+    "name": "霞鶩漫黑（LXGW Marker Gothic）",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "霞鶩漫黑（LXGW Marker Gothic） 麥克筆手寫感黑體 中文 字體 開源 both",
+    "path": "/library/fonts/community/lxgw-marker-gothic/family.css",
+    "sha256": "c49ea837dd8d0f9ad21072e5d7bf4426b650dff1106d0b07947607d1cd9abd59",
+    "license": "OFL-1.1",
+    "source": "https://github.com/lxgw/LxgwMarkerGothic",
+    "author": "lxgw",
+    "meta": {
+      "family": "WebsiteFont-lxgw-marker-gothic",
+      "css": "/library/fonts/community/lxgw-marker-gothic/family.css",
+      "folder": "中文",
+      "languageLabel": "中文／漢字",
+      "verifiedHanCharacters": 12915,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/lxgw-marker-gothic/family.css",
+        "/library/fonts/community/lxgw-marker-gothic/13108dcc44134076.ttf"
+      ],
+      "licensePath": "/library/licenses/community-lxgw-marker-gothic-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "麥克筆手寫感黑體",
+      "sourceFile": "fonts/gf/LXGWMarkerGothic-Regular.ttf",
+      "fontSha256": "13108dcc4413407616ea4dc97be4b213755391e654bcc69276873919ad39d376",
+      "licenseFile": "OFL.txt",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-001.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/526ab44032ade381"
+      },
+      "familyKey": "font-family:lxgwmarkergothic"
+    }
+  },
+  {
+    "id": "community-font-chenyuluoyan",
+    "name": "辰宇落雁體（ChenYuluoyan）",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "辰宇落雁體（ChenYuluoyan） 細筆手寫日記風格字體 中文 字體 開源 zh-TW",
+    "path": "/library/fonts/community/chenyuluoyan/family.css",
+    "sha256": "24f3b926bbcf7cf008a7b2293881c822e72787bf107ea1131267c3be990ad032",
+    "license": "OFL-1.1",
+    "source": "https://github.com/Chenyu-otf/chenyuluoyan_thin",
+    "author": "Chenyu-otf",
+    "meta": {
+      "family": "WebsiteFont-chenyuluoyan",
+      "css": "/library/fonts/community/chenyuluoyan/family.css",
+      "folder": "中文",
+      "languageLabel": "繁體中文",
+      "verifiedHanCharacters": 9215,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/chenyuluoyan/family.css",
+        "/library/fonts/community/chenyuluoyan/1289e42a6d1ec995.ttf"
+      ],
+      "licensePath": "/library/licenses/community-chenyuluoyan-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "細筆手寫日記風格字體",
+      "sourceFile": "ChenYuluoyan-2.0-Thin.ttf",
+      "fontSha256": "1289e42a6d1ec995d0cb23aee89efc69fc95749fbd54a610057a3e992dc453db",
+      "licenseFile": "license.txt",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-001.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/526ab44032ade381"
+      },
+      "familyKey": "font-family:chenyuluoyan"
+    }
+  },
+  {
+    "id": "community-font-chill-round-gothic",
+    "name": "寒蟬圓黑體（ChillRoundGothic）",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "寒蟬圓黑體（ChillRoundGothic） 圓角化黑體（思源黑體衍生） 中文 字體 開源 both",
+    "path": "/library/fonts/community/chill-round-gothic/family.css",
+    "sha256": "387dec60c1b0a550ba9c188ab537186e9ea90aafd70d05a5bc3fc53a31541437",
+    "license": "OFL-1.1",
+    "source": "https://github.com/Warren2060/ChillRoundGothic",
+    "author": "Warren2060",
+    "meta": {
+      "family": "WebsiteFont-chill-round-gothic",
+      "css": "/library/fonts/community/chill-round-gothic/family.css",
+      "folder": "中文",
+      "languageLabel": "中文／漢字",
+      "verifiedHanCharacters": 21059,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/chill-round-gothic/family.css",
+        "/library/fonts/community/chill-round-gothic/7f9972b3b052ef12.otf"
+      ],
+      "licensePath": "/library/licenses/community-chill-round-gothic-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "圓角化黑體（思源黑體衍生）",
+      "sourceFile": "ChillRoundGothic/ChillRoundGothic_Normal.otf",
+      "fontSha256": "7f9972b3b052ef12811415fd8e3370ae4df2adf2979d91c8ce5dbcc2890f0003",
+      "licenseFile": "License.txt",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-001.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/526ab44032ade381"
+      },
+      "familyKey": "font-family:chillroundgothic"
+    }
+  },
+  {
+    "id": "community-font-boutique-bitmap-7x7",
+    "name": "精品點陣體 7×7（BoutiqueBitmap7x7）",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "精品點陣體 7×7（BoutiqueBitmap7x7） 7×7 像素點陣體（支援繁簡與港字編碼） 中文 字體 開源 both",
+    "path": "/library/fonts/community/boutique-bitmap-7x7/family.css",
+    "sha256": "644ac9108ab516ea3f6c0b04b13c76c9408f11876b541a67cf5d9fdd58872573",
+    "license": "OFL-1.1",
+    "source": "https://github.com/scott0107000/BoutiqueBitmap7x7",
+    "author": "scott0107000",
+    "meta": {
+      "family": "WebsiteFont-boutique-bitmap-7x7",
+      "css": "/library/fonts/community/boutique-bitmap-7x7/family.css",
+      "folder": "中文",
+      "languageLabel": "中文／漢字",
+      "verifiedHanCharacters": 13233,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/boutique-bitmap-7x7/family.css",
+        "/library/fonts/community/boutique-bitmap-7x7/a8efd9c347d93eb4.ttf"
+      ],
+      "licensePath": "/library/licenses/community-boutique-bitmap-7x7-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "7×7 像素點陣體（支援繁簡與港字編碼）",
+      "sourceFile": "BoutiqueBitmap7x7_1.5.ttf",
+      "fontSha256": "a8efd9c347d93eb4295656a07b29c96613a294f9b13851fd07c8d81a89bb55d9",
+      "licenseFile": "OFL.txt",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-001.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/526ab44032ade381"
+      },
+      "familyKey": "font-family:boutiquebitmap7x7"
+    }
+  },
+  {
+    "id": "community-font-boutique-bitmap-9x9",
+    "name": "精品點陣體 9×9（BoutiqueBitmap9x9）",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "精品點陣體 9×9（BoutiqueBitmap9x9） 9×9 像素點陣體（支援繁簡、台客閩粵與港字編碼） 中文 字體 開源 both",
+    "path": "/library/fonts/community/boutique-bitmap-9x9/family.css",
+    "sha256": "55b600845d2e8473ea6f9406b39860ab2741682a4f5c078d2b5044b69fbccaaa",
+    "license": "OFL-1.1",
+    "source": "https://github.com/scott0107000/BoutiqueBitmap9x9",
+    "author": "scott0107000",
+    "meta": {
+      "family": "WebsiteFont-boutique-bitmap-9x9",
+      "css": "/library/fonts/community/boutique-bitmap-9x9/family.css",
+      "folder": "中文",
+      "languageLabel": "中文／漢字",
+      "verifiedHanCharacters": 10351,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/boutique-bitmap-9x9/family.css",
+        "/library/fonts/community/boutique-bitmap-9x9/39442f4341b2af5e.ttf"
+      ],
+      "licensePath": "/library/licenses/community-boutique-bitmap-9x9-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "9×9 像素點陣體（支援繁簡、台客閩粵與港字編碼）",
+      "sourceFile": "Bold_Add_Spacing/BoutiqueBitmap9x9_Bold_1.9.ttf",
+      "fontSha256": "39442f4341b2af5e2d95391dcba4483161bcadce63d3484c8c94ecdebd51a05a",
+      "licenseFile": "OFL.txt",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-001.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/526ab44032ade381"
+      },
+      "familyKey": "font-family:boutiquebitmap9x9"
+    }
+  },
+  {
+    "id": "community-font-mantou-sans",
+    "name": "饅頭黑體（Mantou Sans）",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "饅頭黑體（Mantou Sans） 厚重扁平展示黑體（基於 Dela Gothic One 補齊繁體與注音） 中文 字體 開源 zh-TW",
+    "path": "/library/fonts/community/mantou-sans/family.css",
+    "sha256": "c333b5745e984a062984f47c652e1341045306b74885ab47c22f31e5a3757728",
+    "license": "OFL-1.1",
+    "source": "https://github.com/mant0u0/MantouSans",
+    "author": "mant0u0",
+    "meta": {
+      "family": "WebsiteFont-mantou-sans",
+      "css": "/library/fonts/community/mantou-sans/family.css",
+      "folder": "中文",
+      "languageLabel": "繁體中文",
+      "verifiedHanCharacters": 8661,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/mantou-sans/family.css",
+        "/library/fonts/community/mantou-sans/9ffe52b861b1b5f1.ttf"
+      ],
+      "licensePath": "/library/licenses/community-mantou-sans-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "厚重扁平展示黑體（基於 Dela Gothic One 補齊繁體與注音）",
+      "sourceFile": "Font/MantouSans-Regular.ttf",
+      "fontSha256": "9ffe52b861b1b5f175c4aadf25dfcb95aff949e956f658b3072b1e2c6ff714bc",
+      "licenseFile": "OFL.txt",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-002.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/526ab44032ade381"
+      },
+      "familyKey": "font-family:mantousans"
+    }
+  },
+  {
+    "id": "community-font-unbounded-sans",
+    "name": "無界黑（Unbounded Sans / 标小智无界黑）",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "無界黑（Unbounded Sans / 标小智无界黑） 厚重寬扁展示黑體（基於 Dela Gothic One 補齊簡體與 GB/T 2312） 中文 字體 開源 zh-CN",
+    "path": "/library/fonts/community/unbounded-sans/family.css",
+    "sha256": "84c3e6d7e5539142c0d80311c687ee097d8e1c5c9b83177fd3c77c15ffa8b347",
+    "license": "OFL-1.1",
+    "source": "https://github.com/maoken-fonts/unbounded-sans",
+    "author": "maoken-fonts",
+    "meta": {
+      "family": "WebsiteFont-unbounded-sans",
+      "css": "/library/fonts/community/unbounded-sans/family.css",
+      "folder": "中文",
+      "languageLabel": "簡體中文",
+      "verifiedHanCharacters": 11775,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/unbounded-sans/family.css",
+        "/library/fonts/community/unbounded-sans/f24018e8dce1e726.otf"
+      ],
+      "licensePath": "/library/licenses/community-unbounded-sans-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "厚重寬扁展示黑體（基於 Dela Gothic One 補齊簡體與 GB/T 2312）",
+      "sourceFile": "fonts/UnboundedSans-Regular.otf",
+      "fontSha256": "f24018e8dce1e7260da9a15f5232adf8e9f4149eaa82c1dc8f80ee71438d9629",
+      "licenseFile": "OFL.txt",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-002.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/526ab44032ade381"
+      },
+      "familyKey": "font-family:unboundedsans"
+    }
+  },
+  {
+    "id": "community-font-chill-din-gothic",
+    "name": "寒蟬德黑體（ChillDIN Gothic）",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "寒蟬德黑體（ChillDIN Gothic） 工業風德體搭配中文字體標點與排版整合 中文 字體 開源 both",
+    "path": "/library/fonts/community/chill-din-gothic/family.css",
+    "sha256": "dc5740416cd8642f18a3892401eb4f863ffef914ccb8108b7e1f76d6d131754a",
+    "license": "OFL-1.1",
+    "source": "https://github.com/Warren2060/ChillDIN-ChillDINGothic",
+    "author": "Warren2060",
+    "meta": {
+      "family": "WebsiteFont-chill-din-gothic",
+      "css": "/library/fonts/community/chill-din-gothic/family.css",
+      "folder": "中文",
+      "languageLabel": "中文／漢字",
+      "verifiedHanCharacters": 27558,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/chill-din-gothic/family.css",
+        "/library/fonts/community/chill-din-gothic/b65c47c4807e30c0.otf"
+      ],
+      "licensePath": "/library/licenses/community-chill-din-gothic-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "工業風德體搭配中文字體標點與排版整合",
+      "sourceFile": "ChillDINGothic v1.300_Std/ChillDINGothic_Std.otf",
+      "fontSha256": "b65c47c4807e30c0821f8bee0fee5f7ff7d17322bf556c8487cbfaf8ea773682",
+      "licenseFile": "license",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-002.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/526ab44032ade381"
+      },
+      "familyKey": "font-family:chilldingothic"
+    }
+  },
+  {
+    "id": "community-font-chill-calligraphy",
+    "name": "寒蟬書體拓展（ChillCalligraphy）",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "寒蟬書體拓展（ChillCalligraphy） 開源書法字體拓展（涵蓋龍藏、春秋、春風、秋鴻等書法衍生） 中文 字體 開源 zh-CN",
+    "path": "/library/fonts/community/chill-calligraphy/family.css",
+    "sha256": "b650c684f1f02e09902bf8f53abb6bb5b58ca98529e82a1c4cabec24022b18e2",
+    "license": "OFL-1.1",
+    "source": "https://github.com/Warren2060/ChillCalligraphy",
+    "author": "Warren2060",
+    "meta": {
+      "family": "WebsiteFont-chill-calligraphy",
+      "css": "/library/fonts/community/chill-calligraphy/family.css",
+      "folder": "中文",
+      "languageLabel": "簡體中文",
+      "verifiedHanCharacters": 6767,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/chill-calligraphy/family.css",
+        "/library/fonts/community/chill-calligraphy/802d7717c2999c99.otf"
+      ],
+      "licensePath": "/library/licenses/community-chill-calligraphy-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "開源書法字體拓展（涵蓋龍藏、春秋、春風、秋鴻等書法衍生）",
+      "sourceFile": "ChillCalligraphyChunQiu_v1.650/ChillCalligraphyChunQiu_ChenFeng.otf",
+      "fontSha256": "802d7717c2999c995ea07b46d0eeae02a950c4805a011e8bd412c817184f97fa",
+      "licenseFile": "LICENSE",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-002.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/526ab44032ade381"
+      },
+      "familyKey": "font-family:chillcalligraphy"
+    }
+  },
+  {
+    "id": "community-font-black-sugar-plum-candy",
+    "name": "黑糖話梅（BlackSugarPlumCandy）",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "黑糖話梅（BlackSugarPlumCandy） 可愛手寫感融合字體（基於 Rounded Mgen+、思源黑體／源泉圓體與 Jua 改作） 中文 字體 開源 both",
+    "path": "/library/fonts/community/black-sugar-plum-candy/family.css",
+    "sha256": "ddd6ebcdfa606c3d3ad871b94dc9670b9d00832263c52182fdbb657faee76bae",
+    "license": "OFL-1.1",
+    "source": "https://github.com/lxgw/BlackSugarPlumCandy",
+    "author": "lxgw",
+    "meta": {
+      "family": "WebsiteFont-black-sugar-plum-candy",
+      "familyKey": "font-family:blacksugarplumcandy",
+      "css": "/library/fonts/community/black-sugar-plum-candy/family.css",
+      "folder": "中文",
+      "languageLabel": "中文／漢字",
+      "verifiedHanCharacters": 27558,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/black-sugar-plum-candy/family.css",
+        "/library/fonts/community/black-sugar-plum-candy/1bb8b16ed335c5dc.ttf"
+      ],
+      "licensePath": "/library/licenses/community-black-sugar-plum-candy-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "可愛手寫感融合字體（基於 Rounded Mgen+、思源黑體／源泉圓體與 Jua 改作）",
+      "sourceFile": "TTF/BlackSugarPlumCandy-Bold.ttf",
+      "fontSha256": "1bb8b16ed335c5dce857c2353adaa9bdece4e522a2c8952001a2524ec17df676",
+      "licenseFile": "OFL.txt",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-003.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/526ab44032ade381"
+      }
+    }
+  },
+  {
+    "id": "community-font-child-fun-sans-tc",
+    "name": "遊趣體繁（Child Fun Sans TC）",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "遊趣體繁（Child Fun Sans TC） 童趣圓潤繁體字型（基於 Child Fun Sans 衍生補字） 中文 字體 開源 zh-TW",
+    "path": "/library/fonts/community/child-fun-sans-tc/family.css",
+    "sha256": "30de0d9224745ab9026059d3f2e21f524caa383008660f020fd0c68d200453d6",
+    "license": "OFL-1.1",
+    "source": "https://github.com/Des-Magmeta/ChildFunSans-TC",
+    "author": "Des-Magmeta",
+    "meta": {
+      "family": "WebsiteFont-child-fun-sans-tc",
+      "familyKey": "font-family:childfunsanstc",
+      "css": "/library/fonts/community/child-fun-sans-tc/family.css",
+      "folder": "中文",
+      "languageLabel": "繁體中文",
+      "verifiedHanCharacters": 10153,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/child-fun-sans-tc/family.css",
+        "/library/fonts/community/child-fun-sans-tc/25f72c10b4f410d5.ttf"
+      ],
+      "licensePath": "/library/licenses/community-child-fun-sans-tc-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "童趣圓潤繁體字型（基於 Child Fun Sans 衍生補字）",
+      "sourceFile": "Fonts/ChildFunSansTC-Alt.ttf",
+      "fontSha256": "25f72c10b4f410d5b0f4ae6904902ed75e9532a78ee52ff03cc032e2e260e5a5",
+      "licenseFile": "OFL.txt",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-003.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/526ab44032ade381"
+      }
+    }
+  },
+  {
+    "id": "community-font-abbr-fes-font",
+    "name": "簡語生活體（AbbrFesFont）",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "簡語生活體（AbbrFesFont） 流行簡語與生活標語向展示字體（由 justfont 團隊釋出） 中文 字體 開源 zh-TW",
+    "path": "/library/fonts/community/abbr-fes-font/family.css",
+    "sha256": "a5de36bb8a1e16064c09ca232f53a8798e049cdc5d918288c0965f1a42b10a13",
+    "license": "OFL-1.1",
+    "source": "https://github.com/justfont/AbbrFesFont",
+    "author": "justfont",
+    "meta": {
+      "family": "WebsiteFont-abbr-fes-font",
+      "familyKey": "font-family:abbrfesfont",
+      "css": "/library/fonts/community/abbr-fes-font/family.css",
+      "folder": "中文",
+      "languageLabel": "繁體中文",
+      "verifiedHanCharacters": 9215,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/abbr-fes-font/family.css",
+        "/library/fonts/community/abbr-fes-font/aafbb0d683a8fc68.ttf"
+      ],
+      "licensePath": "/library/licenses/community-abbr-fes-font-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "流行簡語與生活標語向展示字體（由 justfont 團隊釋出）",
+      "sourceFile": "font/AbbrFesFont.ttf",
+      "fontSha256": "aafbb0d683a8fc6805bb873889e902ad590e2f56bf3f05bf6e362f40e8b53e55",
+      "licenseFile": "LICENSE",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-003.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/526ab44032ade381"
+      }
+    }
+  },
+  {
+    "id": "community-font-qiji-font",
+    "name": "齊伋體 · 古籍刻本",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "齊伋體 · 古籍刻本 古籍刻本漢字部分支援；原刻字形，非完整繁簡字集 中文 字體 開源 zh-partial",
+    "path": "/library/fonts/community/qiji-font/family.css",
+    "sha256": "4423569d43d31b7fd6fb199ff3c7e2baa052d48aa2cddbfa15729f4a9bead89b",
+    "license": "OFL-1.1",
+    "source": "https://github.com/LingDong-/qiji-font",
+    "author": "LingDong-",
+    "meta": {
+      "family": "WebsiteFont-qiji-font",
+      "familyKey": "font-family:qijifont",
+      "css": "/library/fonts/community/qiji-font/family.css",
+      "folder": "中文",
+      "languageLabel": "古籍漢字部分支援",
+      "verifiedHanCharacters": 5902,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/qiji-font/family.css",
+        "/library/fonts/community/qiji-font/2ee30738d37b102b.ttf"
+      ],
+      "licensePath": "/library/licenses/community-qiji-font-OFL.txt",
+      "languages": [
+        "zh-partial",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "古籍刻本漢字部分支援；原刻字形，非完整繁簡字集",
+      "sourceFile": "qiji.ttf",
+      "fontSha256": "2ee30738d37b102bfa90e56cd04fde2620ccef012b44390b77b0703cf995cf5b",
+      "licenseFile": "LICENSE",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-005.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/6bca0ebf31486c4a"
+      }
+    }
+  },
+  {
+    "id": "community-font-smiley-sans",
+    "name": "得意黑 Smiley Sans",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "得意黑 Smiley Sans 窄斜人文幾何黑體；官方發布成品 中文 字體 開源 zh-CN",
+    "path": "/library/fonts/community/smiley-sans/family.css",
+    "sha256": "a15c589e370c6f2d6907fc7f2c6024da05df663aa3a05073316f2a8dba689560",
+    "license": "OFL-1.1",
+    "source": "https://github.com/atelier-anchor/smiley-sans",
+    "author": "atelier-anchor",
+    "meta": {
+      "family": "WebsiteFont-smiley-sans",
+      "familyKey": "font-family:smileysans",
+      "css": "/library/fonts/community/smiley-sans/family.css",
+      "folder": "中文",
+      "languageLabel": "簡體中文",
+      "verifiedHanCharacters": 8136,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/smiley-sans/family.css",
+        "/library/fonts/community/smiley-sans/139b5dcbe70d6d52.otf"
+      ],
+      "licensePath": "/library/licenses/community-smiley-sans-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "窄斜人文幾何黑體；官方發布成品",
+      "sourceFile": "SmileySans-Oblique.otf",
+      "fontSha256": "139b5dcbe70d6d52de85a62d148784c6af4bd161e38fdb62ba0c1e7e5065fca6",
+      "licenseFile": "LICENSE",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-005.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/6bca0ebf31486c4a"
+      }
+    }
+  },
+  {
+    "id": "community-font-glow-sans",
+    "name": "未來熒黑 Wêlai Glow Sans",
+    "type": "font",
+    "category": "中文字型",
+    "tags": "未來熒黑 Wêlai Glow Sans 字形重新建模的現代黑體；繁中標準寬度 中文 字體 開源 zh-TW",
+    "path": "/library/fonts/community/glow-sans/family.css",
+    "sha256": "868d0cf801dd532bf4c8cc3ed22a4b5bc1334f2b249c6e103b3596366ed089cb",
+    "license": "OFL-1.1",
+    "source": "https://github.com/welai/glow-sans",
+    "author": "welai",
+    "meta": {
+      "family": "WebsiteFont-glow-sans",
+      "familyKey": "font-family:glowsans",
+      "css": "/library/fonts/community/glow-sans/family.css",
+      "folder": "中文",
+      "languageLabel": "繁體中文",
+      "verifiedHanCharacters": 27501,
+      "weights": [
+        400
+      ],
+      "files": [
+        "/library/fonts/community/glow-sans/family.css",
+        "/library/fonts/community/glow-sans/8005c40f3777c540.otf"
+      ],
+      "licensePath": "/library/licenses/community-glow-sans-OFL.txt",
+      "languages": [
+        "zh",
+        "en"
+      ],
+      "fileCount": 1,
+      "countsAs": 1,
+      "description": "字形重新建模的現代黑體；繁中標準寬度",
+      "sourceFile": "GlowSansTC-Normal-Bold.otf",
+      "fontSha256": "8005c40f3777c540ec10ed352793f2a53363a13ec41bc0eeaf18d28e9c8c4312",
+      "licenseFile": "OFL.txt",
+      "productionEvidence": {
+        "reviewed": true,
+        "reference": "gemini-chinese-fonts-005.json",
+        "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+        "date": "2026-12-17",
+        "collaboration": "https://gemini.google.com/app/6bca0ebf31486c4a"
+      }
+    }
+  }
+]

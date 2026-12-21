@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-Ukulele_01",
+  "name": "烏克麗麗 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "烏克麗麗 文創品牌與創意工作室展示、音樂休閒與生活風格 instrument wood prop guitar ukulele music 三維 產品 實物",
+  "path": "/library/models/polyhaven/Ukulele_01/f417d0cc82b25e80.glb",
+  "sha256": "f417d0cc82b25e8079c89d1d5a6b600ce1967f385d26138cc940e6829d15dfe7",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/Ukulele_01",
+  "author": "Joseph Burgan",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/Ukulele_01/f417d0cc82b25e80.glb",
+    "cover": "/library/models/polyhaven/Ukulele_01/preview.png",
+    "countsAs": 1,
+    "description": "文創品牌與創意工作室展示、音樂休閒與生活風格",
+    "sourceModelId": "Ukulele_01",
+    "polycount": 8912,
+    "meshCount": 1,
+    "partNames": [
+      "Ukulele_01"
+    ],
+    "sourceHashes": {
+      "gltf": "e0cd6068b9c6b59e716a9ec084a9104664375431d5dcd26c5a82d0567774e7f4",
+      "Ukulele_01.bin": "438fc03ff1a454e0063dd8c377629572e429920d0e03aba99799c17bdc1c0a0b",
+      "textures/Ukulele_01_nor_gl_1k.jpg": "314205982fc41422ed6ec9d35667716a6a1e1a395dd93f0c9c6b6932947c42c2",
+      "textures/Ukulele_01_diff_1k.jpg": "d13bfdbbbbaa4821a17098d52ac915e3a2eb1fc384374c919df174ce92ad5477",
+      "textures/Ukulele_01_arm_1k.jpg": "b6959977b2df720c09592db3e138366067421c93ff29c8d3acd352bd6e91fb47"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "02682b5633aa21027d71a0bc947118c43812f1bd7fcc3786a0a3ad16f67c6c6f",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

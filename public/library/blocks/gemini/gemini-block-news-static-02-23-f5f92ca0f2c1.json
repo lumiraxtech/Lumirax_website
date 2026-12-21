@@ -1,0 +1,158 @@
+{
+  "id": "n-37d4fbafa4d1a359-1",
+  "name": "冬季柑橘與根莖食材季報",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "70px 32px",
+    "background": "#fffbeb",
+    "color": "#292524"
+  },
+  "children": [
+    {
+      "id": "n-37d4fbafa4d1a359-2",
+      "name": "冬季柑橘與根莖食材季報",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 1fr",
+        "gap": "38px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-37d4fbafa4d1a359-3",
+          "name": "當季柑橘與新鮮食材料理備料桌面呈現",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-dining-03.png",
+            "alt": "當季柑橘與新鮮食材料理備料桌面呈現"
+          },
+          "style": {
+            "width": "100%",
+            "height": "340px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-37d4fbafa4d1a359-4",
+          "name": "冬季柑橘與根莖食材季報",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "15px"
+          },
+          "children": [
+            {
+              "id": "n-37d4fbafa4d1a359-5",
+              "name": "食材季報 · 冬季產季",
+              "type": "text",
+              "props": {
+                "text": "食材季報 · 冬季產季"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#c2410c"
+              },
+              "children": []
+            },
+            {
+              "id": "n-37d4fbafa4d1a359-6",
+              "name": "酸甜平衡度攀升，冬日柑橘皮油與果肉成為醬汁亮點",
+              "type": "heading",
+              "props": {
+                "text": "酸甜平衡度攀升，冬日柑橘皮油與果肉成為醬汁亮點",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#7c2d12"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-37d4fbafa4d1a359-7",
+              "name": "本季產地日照充足，果皮香氣濃郁，適合搭配烤禽肉、油封蔬菜或溫熱甜點平衡油脂。",
+              "type": "text",
+              "props": {
+                "text": "本季產地日照充足，果皮香氣濃郁，適合搭配烤禽肉、油封蔬菜或溫熱甜點平衡油脂。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#44403c"
+              },
+              "children": []
+            },
+            {
+              "id": "n-37d4fbafa4d1a359-8",
+              "name": "洽詢季節食材採購",
+              "type": "button",
+              "props": {
+                "text": "洽詢季節食材採購",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "12px 22px",
+                "background": "#c2410c",
+                "color": "#ffffff",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

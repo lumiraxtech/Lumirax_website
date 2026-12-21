@@ -1,0 +1,143 @@
+{
+  "id": "n-3dd3d4ecf465eb3a-1",
+  "name": "效能調校與監測軟體介紹",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.1fr 0.9fr",
+    "gap": "32px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#131722",
+    "color": "#f1f5f9"
+  },
+  "children": [
+    {
+      "id": "n-3dd3d4ecf465eb3a-2",
+      "name": "電競硬體與散熱結構特寫",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-02.png",
+        "alt": "電競硬體與散熱結構特寫"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-3dd3d4ecf465eb3a-3",
+      "name": "效能調校與監測軟體介紹",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-3dd3d4ecf465eb3a-4",
+          "name": "智慧效能與溫控調校軟體",
+          "type": "heading",
+          "props": {
+            "text": "智慧效能與溫控調校軟體",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.22,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-3dd3d4ecf465eb3a-5",
+          "name": "即時檢視核心負載與散熱狀態，快速切換靜音或高效模式。",
+          "type": "text",
+          "props": {
+            "text": "即時檢視核心負載與散熱狀態，快速切換靜音或高效模式。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-3dd3d4ecf465eb3a-6",
+          "name": "查看調校軟體",
+          "type": "button",
+          "props": {
+            "text": "查看調校軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#06b6d4",
+            "color": "#041c24",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

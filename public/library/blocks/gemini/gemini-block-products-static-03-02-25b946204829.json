@@ -1,0 +1,350 @@
+{
+  "id": "n-1d9d01124d2b213f-1",
+  "name": "三層可編輯產品選配說明",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f6f2e9",
+    "color": "#1e1b18"
+  },
+  "children": [
+    {
+      "id": "n-1d9d01124d2b213f-2",
+      "name": "三層可編輯產品選配說明",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr",
+        "gap": "12px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-1d9d01124d2b213f-3",
+          "name": "三層可編輯產品選配說明",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/palette.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-1d9d01124d2b213f-4",
+          "name": "三層可編輯選配架構",
+          "type": "heading",
+          "props": {
+            "text": "三層可編輯選配架構",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#1e1e1c",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-1d9d01124d2b213f-5",
+      "name": "三層可編輯產品選配說明",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.38fr 1.62fr",
+        "gap": "24px",
+        "padding": "18px 22px",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "background": "#fffdf8",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-1d9d01124d2b213f-6",
+          "name": "第一層：紙材與版面",
+          "type": "heading",
+          "props": {
+            "text": "第一層：紙材與版面",
+            "level": 3
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 18,
+            "fontWeight": 600,
+            "lineHeight": 1.3,
+            "color": "#9a3412",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-1d9d01124d2b213f-7",
+          "name": "可選棉紙、再生道林紙或霧面塗佈紙，搭配雙欄或單欄跨頁節奏。",
+          "type": "text",
+          "props": {
+            "text": "可選棉紙、再生道林紙或霧面塗佈紙，搭配雙欄或單欄跨頁節奏。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.55,
+            "color": "#44403c",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-1d9d01124d2b213f-8",
+      "name": "三層可編輯產品選配說明",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "28px",
+        "padding": "18px 22px",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "background": "#fffdf8",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-1d9d01124d2b213f-9",
+          "name": "三層可編輯產品選配說明",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-1d9d01124d2b213f-10",
+              "name": "第二層：色彩與印製工藝",
+              "type": "heading",
+              "props": {
+                "text": "第二層：色彩與印製工藝",
+                "level": 3
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 18,
+                "fontWeight": 600,
+                "lineHeight": 1.3,
+                "color": "#9a3412",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-1d9d01124d2b213f-11",
+              "name": "支援專色調配、打樣校色與局部壓紋，兼顧出版品與展演視覺一致性。",
+              "type": "text",
+              "props": {
+                "text": "支援專色調配、打樣校色與局部壓紋，兼顧出版品與展演視覺一致性。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#44403c",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-1d9d01124d2b213f-12",
+          "name": "文創紙感與版面選配示意",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-04.png",
+            "alt": "文創紙感與版面選配示意"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "6px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-1d9d01124d2b213f-13",
+      "name": "三層可編輯產品選配說明",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.4fr 0.6fr",
+        "gap": "24px",
+        "padding": "18px 22px",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "background": "#fffdf8",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-1d9d01124d2b213f-14",
+          "name": "第三層：數位延伸與展演輸出 — 將版面與影像同步轉化為線上檔案或展場播放清單。",
+          "type": "text",
+          "props": {
+            "text": "第三層：數位延伸與展演輸出 — 將版面與影像同步轉化為線上檔案或展場播放清單。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.55,
+            "color": "#292524",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-1d9d01124d2b213f-15",
+          "name": "查看創作平台",
+          "type": "button",
+          "props": {
+            "text": "查看創作平台",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "10px 18px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#9a3412",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

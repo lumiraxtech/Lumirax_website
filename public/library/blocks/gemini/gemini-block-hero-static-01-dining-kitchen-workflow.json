@@ -1,0 +1,143 @@
+{
+  "id": "n-e9e914043f98873d-1",
+  "name": "現代餐飲設備與備餐橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.1fr 0.9fr",
+    "gap": "36px",
+    "padding": "56px 52px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#faf8f5",
+    "color": "#231f1e"
+  },
+  "children": [
+    {
+      "id": "n-e9e914043f98873d-2",
+      "name": "現代餐飲設備與備餐橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-e9e914043f98873d-3",
+          "name": "精準溫控與順暢動線的餐飲設備",
+          "type": "heading",
+          "props": {
+            "text": "精準溫控與順暢動線的餐飲設備",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 37,
+            "fontWeight": 600,
+            "lineHeight": 1.22,
+            "color": "#231f1e",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-e9e914043f98873d-4",
+          "name": "協助門市維持穩定火候與備餐效率，讓尖峰時段也能從容應對。",
+          "type": "text",
+          "props": {
+            "text": "協助門市維持穩定火候與備餐效率，讓尖峰時段也能從容應對。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#524a46",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-e9e914043f98873d-5",
+          "name": "查看餐飲設備",
+          "type": "button",
+          "props": {
+            "text": "查看餐飲設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#7c2d12",
+            "color": "#fffaf5",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-e9e914043f98873d-6",
+      "name": "餐飲空間與美食擺盤攝影",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-dining-02.png",
+        "alt": "餐飲空間與美食擺盤攝影"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "id": "n-998b165c7fe9750c-1",
+  "name": "模組協作：熱插拔軸體與磁吸鍵帽更換",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#111111",
+    "color": "#f5f5f5"
+  },
+  "children": [
+    {
+      "id": "n-998b165c7fe9750c-2",
+      "name": "自由混搭按鍵手感，損壞單顆免整組更換",
+      "type": "heading",
+      "props": {
+        "text": "自由混搭按鍵手感，損壞單顆免整組更換",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-998b165c7fe9750c-3",
+      "name": "依不同按鍵角色搭配不同觸發手感，遇到單顆異常也能快速抽換。",
+      "type": "text",
+      "props": {
+        "text": "依不同按鍵角色搭配不同觸發手感，遇到單顆異常也能快速抽換。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#a3a3a3",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-998b165c7fe9750c-4",
+      "name": "模組協作：熱插拔軸體與磁吸鍵帽更換",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 1fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-998b165c7fe9750c-5",
+          "name": "電競桌面鍵盤與競技設備配置",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-01.png",
+            "alt": "電競桌面鍵盤與競技設備配置"
+          },
+          "style": {
+            "width": "100%",
+            "height": "290px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-998b165c7fe9750c-6",
+          "name": "模組協作：熱插拔軸體與磁吸鍵帽更換",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-998b165c7fe9750c-7",
+              "name": "分區手感客製",
+              "type": "heading",
+              "props": {
+                "text": "分區手感客製",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#fb923c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              },
+              "motion": {
+                "preset": "none",
+                "name": "按鍵觸覺點擊微壓定",
+                "trigger": "click",
+                "duration": 350,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 5,
+                    "scale": 0.95,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.35
+                  },
+                  {
+                    "x": 0,
+                    "y": -2,
+                    "scale": 1.02,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.78
+                  },
+                  {
+                    "x": 0,
+                    "y": -1,
+                    "scale": 1.01,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-998b165c7fe9750c-8",
+              "name": "常用移動鍵與技能鍵可依個人習慣調整觸發力度。",
+              "type": "text",
+              "props": {
+                "text": "常用移動鍵與技能鍵可依個人習慣調整觸發力度。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d4",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-998b165c7fe9750c-9",
+              "name": "快速維護延壽",
+              "type": "heading",
+              "props": {
+                "text": "快速維護延壽",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#fb923c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-998b165c7fe9750c-10",
+              "name": "單顆軸體老化即可單獨替換，延長整把鍵盤服役年限。",
+              "type": "text",
+              "props": {
+                "text": "單顆軸體老化即可單獨替換，延長整把鍵盤服役年限。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d4",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-998b165c7fe9750c-11",
+      "name": "查看鍵盤與外設裝備",
+      "type": "button",
+      "props": {
+        "text": "查看鍵盤與外設裝備",
+        "href": "/equipment"
+      },
+      "style": {
+        "background": "#ea580c",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "按鍵觸覺點擊微壓定",
+        "trigger": "click",
+        "duration": 350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "scale": 0.95,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.35
+          },
+          {
+            "x": 0,
+            "y": -2,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.78
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

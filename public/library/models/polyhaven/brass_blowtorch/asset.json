@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-brass_blowtorch",
+  "name": "黃銅噴燈 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "黃銅噴燈 加熱焊接與實驗室熱處理展示、高溫作業與工坊工具 blowtorch industrial workshop garage weld welding automotive repair shop 三維 產品 實物",
+  "path": "/library/models/polyhaven/brass_blowtorch/361fa7a4f10a940a.glb",
+  "sha256": "361fa7a4f10a940a35f203af101d6da782e86bb4ea3ed230537b3968d2482a35",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/brass_blowtorch",
+  "author": "Ulan Cabanilla",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/brass_blowtorch/361fa7a4f10a940a.glb",
+    "cover": "/library/models/polyhaven/brass_blowtorch/preview.png",
+    "countsAs": 1,
+    "description": "加熱焊接與實驗室熱處理展示、高溫作業與工坊工具",
+    "sourceModelId": "brass_blowtorch",
+    "polycount": 11750,
+    "meshCount": 1,
+    "partNames": [
+      "brass_blowtorch"
+    ],
+    "sourceHashes": {
+      "gltf": "0803abca52c936635f3719da5608ca63113c62b4919f533d85ecc99b7ab6bce6",
+      "brass_blowtorch.bin": "c788d94d011abafba648d5a92fe57652f2f8d166f2bfb4f9bbba7f25db9145ad",
+      "textures/brass_blowtorch_nor_gl_1k.jpg": "ca22543ea7c9aee66a4ea48dfcdaa80df0f0c542cede427c31e9ead70bb0cc3e",
+      "textures/brass_blowtorch_diff_1k.jpg": "028b6cda7dc2c32d120eb25ac95bc30575d72a3ee575a61db2cf548c6513be94",
+      "textures/brass_blowtorch_arm_1k.jpg": "56e29e1880bc49b18b92242e0f62b7e9ff798a3dc7615d27e22cf53d308e0130"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "6927596e6773747bd325a3c2ae6614b228f1f60f98de6f9a22904d1a17c8c320",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

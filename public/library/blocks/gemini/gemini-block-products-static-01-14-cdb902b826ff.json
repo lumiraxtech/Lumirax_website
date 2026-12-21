@@ -1,0 +1,348 @@
+{
+  "id": "n-222c85ef354276a4-1",
+  "name": "臨床影像分析功能級距",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f0f7fa",
+    "color": "#0c2d48"
+  },
+  "children": [
+    {
+      "id": "n-222c85ef354276a4-2",
+      "name": "臨床影像分析功能級距",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr",
+        "gap": "12px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-222c85ef354276a4-3",
+          "name": "臨床影像分析功能級距",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/microscope.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-222c85ef354276a4-4",
+          "name": "臨床影像分析功能級距",
+          "type": "heading",
+          "props": {
+            "text": "臨床影像分析功能級距",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#0c2d48",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-222c85ef354276a4-5",
+      "name": "臨床影像分析功能級距",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr 1fr",
+        "gap": "20px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-222c85ef354276a4-6",
+          "name": "臨床影像分析功能級距",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "18px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#ffffff"
+          },
+          "children": [
+            {
+              "id": "n-222c85ef354276a4-7",
+              "name": "標準檢視",
+              "type": "heading",
+              "props": {
+                "text": "標準檢視",
+                "level": 3
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 18,
+                "fontWeight": 600,
+                "lineHeight": 1.3,
+                "color": "#0284c7",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-222c85ef354276a4-8",
+              "name": "高解析影像瀏覽、窗寬調整與基礎量測標記。",
+              "type": "text",
+              "props": {
+                "text": "高解析影像瀏覽、窗寬調整與基礎量測標記。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#335c67",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-222c85ef354276a4-9",
+          "name": "臨床影像分析功能級距",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "18px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#ffffff"
+          },
+          "children": [
+            {
+              "id": "n-222c85ef354276a4-10",
+              "name": "進階量化",
+              "type": "heading",
+              "props": {
+                "text": "進階量化",
+                "level": 3
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 18,
+                "fontWeight": 600,
+                "lineHeight": 1.3,
+                "color": "#0284c7",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-222c85ef354276a4-11",
+              "name": "歷次影像對齊、區域體積計算與趨勢報表。",
+              "type": "text",
+              "props": {
+                "text": "歷次影像對齊、區域體積計算與趨勢報表。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#335c67",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-222c85ef354276a4-12",
+          "name": "臨床影像分析功能級距",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "18px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#ffffff"
+          },
+          "children": [
+            {
+              "id": "n-222c85ef354276a4-13",
+              "name": "院區協作",
+              "type": "heading",
+              "props": {
+                "text": "院區協作",
+                "level": 3
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 18,
+                "fontWeight": 600,
+                "lineHeight": 1.3,
+                "color": "#0284c7",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-222c85ef354276a4-14",
+              "name": "支援跨科別會診紀錄、權限稽核與院內系統介接。",
+              "type": "text",
+              "props": {
+                "text": "支援跨科別會診紀錄、權限稽核與院內系統介接。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#335c67",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-222c85ef354276a4-15",
+      "name": "了解分析軟體",
+      "type": "button",
+      "props": {
+        "text": "了解分析軟體",
+        "href": "/software"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "fontSize": 15,
+        "fontWeight": 600,
+        "lineHeight": 1.2,
+        "borderRadius": "6px",
+        "background": "#0284c7",
+        "color": "#ffffff",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

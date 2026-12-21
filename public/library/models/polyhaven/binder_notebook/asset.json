@@ -1,0 +1,45 @@
+{
+  "id": "polyhaven-model-binder_notebook",
+  "name": "活頁筆記本 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "活頁筆記本 企業會議與專案記錄展示、辦公文具與知識管理 old leather vintage worn paper pencil pen journal 三維 產品 實物",
+  "path": "/library/models/polyhaven/binder_notebook/d427bfa5b0c580a1.glb",
+  "sha256": "d427bfa5b0c580a1dc0e3c8a635c89e6783e1e84da8eb66ac4556d767ff4d10f",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/binder_notebook",
+  "author": "DaDrood",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/binder_notebook/d427bfa5b0c580a1.glb",
+    "cover": "/library/models/polyhaven/binder_notebook/preview.png",
+    "countsAs": 1,
+    "description": "企業會議與專案記錄展示、辦公文具與知識管理",
+    "sourceModelId": "binder_notebook",
+    "polycount": 18077,
+    "meshCount": 2,
+    "partNames": [
+      "binder_notebook",
+      "binder_notebook_closed"
+    ],
+    "sourceHashes": {
+      "gltf": "714596552fad383ae3ca76d42038b03a20b6864d6ef5bc6d12620ac21fef1b1e",
+      "binder_notebook.bin": "68e28e6fac708a6e172230c42debd990e48819566fa07f222415467b1034b9c0",
+      "textures/binder_notebook_nor_gl_1k.jpg": "24b18d9792c3816337d7d09b30aed400a887747ea6beb04b23612b6e1210a29e",
+      "textures/binder_notebook_diff_1k.jpg": "8591cce815138bd737c252dc12a4d9bf41bceb499ace7dbfef0725e64dadda2d",
+      "textures/binder_notebook_arm_1k.jpg": "c0bc38cd13e5ada9552c3a9b60f88c36acf9e672011d97d066a6c0148f01898a"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "55ddaf9ceaece9525575e0bc1df16208636b4fca6ccf1489cfef347b5e34e030",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

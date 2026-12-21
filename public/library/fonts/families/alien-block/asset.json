@@ -1,0 +1,43 @@
+{
+  "id": "font-alien-block",
+  "name": "Alien Block",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Alien Block alien-block 展示 電競賽事主視覺、科幻主題遊戲活動與前衛實驗性標語 英文 字體",
+  "path": "/library/fonts/families/alien-block/family.css",
+  "sha256": "6aa8d2573921cb70909e0e672f8ed3d10d2f402290dfcda1bf325c7a514130f8",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/alien-block",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Alien Block",
+    "css": "/library/fonts/families/alien-block/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/alien-block/family.css",
+      "/library/fonts/families/alien-block/alien-block-latin-ext-400-normal.woff2",
+      "/library/fonts/families/alien-block/alien-block-latin-ext-400-normal.woff",
+      "/library/fonts/families/alien-block/alien-block-latin-400-normal.woff2",
+      "/library/fonts/families/alien-block/alien-block-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-alien-block.txt",
+    "package": "@fontsource/alien-block",
+    "version": "5.3.1",
+    "integrity": "sha512-b59sYDo+gc76aEIGWKWLQtrdrMLODJiLuZANtb++tGBi7BpX5krDNyJtUIta4pFHsKCksEEg81r5j8dkQFTYTg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 4,
+    "countsAs": 1,
+    "description": "展示 · 電競賽事主視覺、科幻主題遊戲活動與前衛實驗性標語",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

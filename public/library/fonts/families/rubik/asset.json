@@ -1,0 +1,55 @@
+{
+  "id": "font-rubik",
+  "name": "Rubik",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Rubik rubik 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/rubik/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/rubik",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "a592c57ae56188707d17b264d005e3d25a6daf7470785b4028676a72ca16f69d",
+  "meta": {
+    "family": "Rubik",
+    "css": "/library/fonts/families/rubik/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/rubik/family.css",
+      "/library/fonts/families/rubik/rubik-arabic-400-normal.woff2",
+      "/library/fonts/families/rubik/rubik-arabic-400-normal.woff",
+      "/library/fonts/families/rubik/rubik-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/rubik/rubik-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/rubik/rubik-cyrillic-400-normal.woff2",
+      "/library/fonts/families/rubik/rubik-cyrillic-400-normal.woff",
+      "/library/fonts/families/rubik/rubik-hebrew-400-normal.woff2",
+      "/library/fonts/families/rubik/rubik-hebrew-400-normal.woff",
+      "/library/fonts/families/rubik/rubik-latin-ext-400-normal.woff2",
+      "/library/fonts/families/rubik/rubik-latin-ext-400-normal.woff",
+      "/library/fonts/families/rubik/rubik-latin-400-normal.woff2",
+      "/library/fonts/families/rubik/rubik-latin-400-normal.woff",
+      "/library/fonts/families/rubik/rubik-arabic-700-normal.woff2",
+      "/library/fonts/families/rubik/rubik-arabic-700-normal.woff",
+      "/library/fonts/families/rubik/rubik-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/rubik/rubik-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/rubik/rubik-cyrillic-700-normal.woff2",
+      "/library/fonts/families/rubik/rubik-cyrillic-700-normal.woff",
+      "/library/fonts/families/rubik/rubik-hebrew-700-normal.woff2",
+      "/library/fonts/families/rubik/rubik-hebrew-700-normal.woff",
+      "/library/fonts/families/rubik/rubik-latin-ext-700-normal.woff2",
+      "/library/fonts/families/rubik/rubik-latin-ext-700-normal.woff",
+      "/library/fonts/families/rubik/rubik-latin-700-normal.woff2",
+      "/library/fonts/families/rubik/rubik-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-rubik.txt",
+    "package": "@fontsource/rubik",
+    "version": "5.3.1",
+    "integrity": "sha512-QU6umDA1tqXYF9ryLhGa7VzA2BIV6fsALfEICmj4B89N+x4cT9utW07gm1JE0raPl3FqPfbnrXoLUGEKNaiksA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 24
+  }
+}

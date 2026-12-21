@@ -1,0 +1,143 @@
+{
+  "id": "n-36da9165fd251038-1",
+  "name": "光學量測平台靜謐橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr 1.15fr",
+    "gap": "36px",
+    "padding": "64px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#0e1726",
+    "color": "#e2e8f0"
+  },
+  "children": [
+    {
+      "id": "n-36da9165fd251038-2",
+      "name": "光學量測平台靜謐橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "16px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-36da9165fd251038-3",
+          "name": "高穩定光學量測與訊號分析",
+          "type": "heading",
+          "props": {
+            "text": "高穩定光學量測與訊號分析",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 39,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-36da9165fd251038-4",
+          "name": "整合光學鏡頭組件與自動化校準演算法，協助研發與品保團隊快速掌握細微偏差。",
+          "type": "text",
+          "props": {
+            "text": "整合光學鏡頭組件與自動化校準演算法，協助研發與品保團隊快速掌握細微偏差。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-36da9165fd251038-5",
+          "name": "預約技術洽詢",
+          "type": "button",
+          "props": {
+            "text": "預約技術洽詢",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#f8fafc",
+            "color": "#0e1726",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-36da9165fd251038-6",
+      "name": "光學量測與精密科技儀器場景",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-04.png",
+        "alt": "光學量測與精密科技儀器場景"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

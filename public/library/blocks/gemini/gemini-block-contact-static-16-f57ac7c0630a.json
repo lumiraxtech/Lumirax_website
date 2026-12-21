@@ -1,0 +1,178 @@
+{
+  "id": "n-f598db29f31fdd68-1",
+  "name": "文創商品採購與通路合作頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#21201f",
+    "color": "#f5f5f4",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-f598db29f31fdd68-2",
+      "name": "文創商品採購與通路合作頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-f598db29f31fdd68-3",
+          "name": "文創商品採購與通路合作頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-f598db29f31fdd68-4",
+              "name": "通路採購與聯名企劃合作",
+              "type": "heading",
+              "props": {
+                "text": "通路採購與聯名企劃合作",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-f598db29f31fdd68-5",
+              "name": "歡迎選品店、藝文館舍與企業專案窗口洽詢最小訂購量、包裝客製與檔期配送。",
+              "type": "text",
+              "props": {
+                "text": "歡迎選品店、藝文館舍與企業專案窗口洽詢最小訂購量、包裝客製與檔期配送。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "color": "#d6d3d1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-f598db29f31fdd68-6",
+              "name": "批發信箱：wholesale@example-craftstudio.org｜(02) 7700-1724",
+              "type": "text",
+              "props": {
+                "text": "批發信箱：wholesale@example-craftstudio.org｜(02) 7700-1724"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#fdba74"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-f598db29f31fdd68-7",
+          "name": "文創商品採購與通路合作頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-f598db29f31fdd68-8",
+              "name": "文創設計商品陳列與包裝細節",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-creative-06.png",
+                "alt": "文創設計商品陳列與包裝細節"
+              },
+              "style": {
+                "width": "100%",
+                "height": "135px",
+                "objectFit": "cover",
+                "borderRadius": "6px"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-f598db29f31fdd68-9",
+              "name": "洽詢通路採購",
+              "type": "button",
+              "props": {
+                "text": "洽詢通路採購",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 18px",
+                "background": "#ea580c",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

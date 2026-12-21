@@ -1,0 +1,346 @@
+{
+  "id": "n-2fcfbb76529b4a3a-1",
+  "name": "超精密蝕刻均勻性與電漿穩定",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#1e1b4b",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-2fcfbb76529b4a3a-2",
+      "name": "跨晶圓一致的蝕刻剖面與選擇比",
+      "type": "heading",
+      "props": {
+        "text": "跨晶圓一致的蝕刻剖面與選擇比",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-2fcfbb76529b4a3a-3",
+      "name": "精密射頻匹配與氣流分佈設計，使邊緣與中心區域維持相近刻蝕深度。",
+      "type": "text",
+      "props": {
+        "text": "精密射頻匹配與氣流分佈設計，使邊緣與中心區域維持相近刻蝕深度。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#c7d2fe",
+        "margin": "0 auto 32px auto",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-2fcfbb76529b4a3a-4",
+      "name": "超精密蝕刻均勻性與電漿穩定",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "20px",
+        "maxWidth": "1080px",
+        "margin": "0 auto 32px auto"
+      },
+      "children": [
+        {
+          "id": "n-2fcfbb76529b4a3a-5",
+          "name": "超精密蝕刻均勻性與電漿穩定",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#312e81",
+            "padding": "22px",
+            "borderRadius": "8px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-2fcfbb76529b4a3a-6",
+              "name": "電漿場均勻性圖示",
+              "type": "icon",
+              "props": {
+                "src": "/library/generated/gemini-technology-12.png",
+                "size": 36,
+                "alt": "電漿場均勻性圖示"
+              },
+              "style": {
+                "borderRadius": "6px",
+                "objectFit": "cover"
+              },
+              "children": []
+            },
+            {
+              "id": "n-2fcfbb76529b4a3a-7",
+              "name": "電漿密度均勻分布",
+              "type": "heading",
+              "props": {
+                "text": "電漿密度均勻分布",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-2fcfbb76529b4a3a-8",
+              "name": "減少局部過刻或殘留，提升高深寬比結構良率。",
+              "type": "text",
+              "props": {
+                "text": "減少局部過刻或殘留，提升高深寬比結構良率。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e0e7ff",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-2fcfbb76529b4a3a-9",
+          "name": "超精密蝕刻均勻性與電漿穩定",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#312e81",
+            "padding": "22px",
+            "borderRadius": "8px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-2fcfbb76529b4a3a-10",
+              "name": "晶圓承載盤溫控圖示",
+              "type": "icon",
+              "props": {
+                "src": "/library/generated/gemini-technology-13.png",
+                "size": 36,
+                "alt": "晶圓承載盤溫控圖示"
+              },
+              "style": {
+                "borderRadius": "6px",
+                "objectFit": "cover"
+              },
+              "children": []
+            },
+            {
+              "id": "n-2fcfbb76529b4a3a-11",
+              "name": "晶圓台多區控溫",
+              "type": "heading",
+              "props": {
+                "text": "晶圓台多區控溫",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-2fcfbb76529b4a3a-12",
+              "name": "快速穩定基座溫度，降低化學反應速率隨溫度漂移。",
+              "type": "text",
+              "props": {
+                "text": "快速穩定基座溫度，降低化學反應速率隨溫度漂移。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e0e7ff",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-2fcfbb76529b4a3a-13",
+          "name": "超精密蝕刻均勻性與電漿穩定",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#312e81",
+            "padding": "22px",
+            "borderRadius": "8px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-2fcfbb76529b4a3a-14",
+              "name": "腔體潔淨度監測圖示",
+              "type": "icon",
+              "props": {
+                "src": "/library/generated/gemini-technology-14.png",
+                "size": 36,
+                "alt": "腔體潔淨度監測圖示"
+              },
+              "style": {
+                "borderRadius": "6px",
+                "objectFit": "cover"
+              },
+              "children": []
+            },
+            {
+              "id": "n-2fcfbb76529b4a3a-15",
+              "name": "低微粒腔體設計",
+              "type": "heading",
+              "props": {
+                "text": "低微粒腔體設計",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-2fcfbb76529b4a3a-16",
+              "name": "優化內壁表面處理與排氣路徑，抑制聚合物剝落微粒。",
+              "type": "text",
+              "props": {
+                "text": "優化內壁表面處理與排氣路徑，抑制聚合物剝落微粒。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e0e7ff",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-2fcfbb76529b4a3a-17",
+      "name": "超精密蝕刻均勻性與電漿穩定",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-2fcfbb76529b4a3a-18",
+          "name": "檢視蝕刻設備方案",
+          "type": "button",
+          "props": {
+            "text": "檢視蝕刻設備方案",
+            "href": "/equipment"
+          },
+          "style": {
+            "background": "#f59e0b",
+            "color": "#1e1b4b",
+            "padding": "12px 26px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "700"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

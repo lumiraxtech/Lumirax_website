@@ -1,0 +1,113 @@
+{
+  "id": "n-c2db1c785eaabaf6-1",
+  "name": "戰術回放分析工具更新公告",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "60px 32px",
+    "background": "#141418",
+    "color": "#f4f4f6"
+  },
+  "children": [
+    {
+      "id": "n-c2db1c785eaabaf6-2",
+      "name": "戰術回放分析工具更新公告",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "980px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-c2db1c785eaabaf6-3",
+          "name": "系統與賽事工具公告",
+          "type": "text",
+          "props": {
+            "text": "系統與賽事工具公告"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#fb7185"
+          },
+          "children": []
+        },
+        {
+          "id": "n-c2db1c785eaabaf6-4",
+          "name": "賽後數據回放系統支援關鍵回合事件快速跳轉",
+          "type": "heading",
+          "props": {
+            "text": "賽後數據回放系統支援關鍵回合事件快速跳轉",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "26px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#ffffff"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-c2db1c785eaabaf6-5",
+          "name": "教練與分析師可批次匯出道具使用時機與走位軌跡，縮短賽後檢討會議準備時間。",
+          "type": "text",
+          "props": {
+            "text": "教練與分析師可批次匯出道具使用時機與走位軌跡，縮短賽後檢討會議準備時間。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#d4d4d8"
+          },
+          "children": []
+        },
+        {
+          "id": "n-c2db1c785eaabaf6-6",
+          "name": "查看分析軟體功能",
+          "type": "button",
+          "props": {
+            "text": "查看分析軟體功能",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#e11d48",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

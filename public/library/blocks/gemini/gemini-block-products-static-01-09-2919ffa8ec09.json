@@ -1,0 +1,170 @@
+{
+  "id": "n-001a35711e937ac9-1",
+  "name": "光學微影校準模組介紹",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0b1628",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-001a35711e937ac9-2",
+      "name": "光學對準與補償選配模組",
+      "type": "heading",
+      "props": {
+        "text": "光學對準與補償選配模組",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 30,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-001a35711e937ac9-3",
+      "name": "光學微影校準模組介紹",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-001a35711e937ac9-4",
+          "name": "光學量測與精密對準裝置",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-11.png",
+            "alt": "光學量測與精密對準裝置"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-001a35711e937ac9-5",
+          "name": "光學微影校準模組介紹",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "14px",
+            "padding": "22px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#12233d"
+          },
+          "children": [
+            {
+              "id": "n-001a35711e937ac9-6",
+              "name": "支援即時位置回饋與像差補償，協助維持高密度圖形對準精準度。",
+              "type": "text",
+              "props": {
+                "text": "支援即時位置回饋與像差補償，協助維持高密度圖形對準精準度。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-001a35711e937ac9-7",
+              "name": "探索設備規格",
+              "type": "button",
+              "props": {
+                "text": "探索設備規格",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#38bdf8",
+                "color": "#061220",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

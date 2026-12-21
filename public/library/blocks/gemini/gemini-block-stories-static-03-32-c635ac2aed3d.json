@@ -1,0 +1,168 @@
+{
+  "id": "n-9eb609705e062046-1",
+  "name": "散熱結構比較與溫控實錄誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#131722",
+    "color": "#f1f5f9"
+  },
+  "children": [
+    {
+      "id": "n-9eb609705e062046-2",
+      "name": "散熱氣流與溫控調校實錄",
+      "type": "heading",
+      "props": {
+        "text": "散熱氣流與溫控調校實錄",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.22,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-9eb609705e062046-3",
+      "name": "散熱結構比較與溫控實錄誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-9eb609705e062046-4",
+          "name": "電競硬體與散熱結構特寫",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-02.png",
+            "alt": "電競硬體與散熱結構特寫"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-9eb609705e062046-5",
+          "name": "散熱結構比較與溫控實錄誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-9eb609705e062046-6",
+              "name": "透過鰭片排列與風扇曲線連動，在長時間渲染與對戰中維持穩定溫度。",
+              "type": "text",
+              "props": {
+                "text": "透過鰭片排列與風扇曲線連動，在長時間渲染與對戰中維持穩定溫度。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-9eb609705e062046-7",
+              "name": "查看調校軟體",
+              "type": "button",
+              "props": {
+                "text": "查看調校軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#06b6d4",
+                "color": "#041c24",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "polyhaven-model-vintage_crutches_01",
+  "name": "復古拐杖 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "復古拐杖 復健輔具與醫療器材展示、行動輔助與照護場景 vintage war old antique wood hospital medical 三維 產品 實物",
+  "path": "/library/models/polyhaven/vintage_crutches_01/fd7ddada07e7d1dd.glb",
+  "sha256": "fd7ddada07e7d1dd0d560b0f8bd5e21fbf38b3c109d913f3fc874503c48405de",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/vintage_crutches_01",
+  "author": "James Ray Cock",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/vintage_crutches_01/fd7ddada07e7d1dd.glb",
+    "cover": "/library/models/polyhaven/vintage_crutches_01/preview.png",
+    "countsAs": 1,
+    "description": "復健輔具與醫療器材展示、行動輔助與照護場景",
+    "sourceModelId": "vintage_crutches_01",
+    "polycount": 10628,
+    "meshCount": 2,
+    "partNames": [
+      "vintage_crutches_01_crutch01",
+      "vintage_crutches_01_crutch02"
+    ],
+    "sourceHashes": {
+      "gltf": "1f63263b83d9984ba5f2bafd7792758c551a306a5c905fdf25d76ebc45431889",
+      "vintage_crutches_01.bin": "36b9bc2ff50d6a5e56927b49b5eee3c03a1e8ef7679476e772c79d747c2978ae",
+      "textures/vintage_crutches_01_nor_gl_1k.jpg": "6944c1775255c840d361b630d88c6525a59a68742403bf1173ebeee7f26f7746",
+      "textures/vintage_crutches_01_diff_1k.jpg": "1faf3f099e69b7ca1387462177c9c10df94fbea55491118de53f0be271db6fe3",
+      "textures/vintage_crutches_01_arm_1k.jpg": "fd4c7143a94690696814d948ff25b3242a3907874cf2a195d74414ee6e20308b"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "c4769f9ac31394fb54df44f54a8820a3d9b0d768a991cdb0f2ee089bec1e9bea",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

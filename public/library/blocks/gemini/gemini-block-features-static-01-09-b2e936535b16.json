@@ -1,0 +1,304 @@
+{
+  "id": "n-cb73a41d3727e8d2-1",
+  "name": "高強度壓力與老化測試保證",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#18181b",
+    "color": "#fafafa"
+  },
+  "children": [
+    {
+      "id": "n-cb73a41d3727e8d2-2",
+      "name": "嚴格出廠測試，降低早期失效風險",
+      "type": "heading",
+      "props": {
+        "text": "嚴格出廠測試，降低早期失效風險",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-cb73a41d3727e8d2-3",
+      "name": "每套系統出廠前皆經過多階段負載與溫循驗證，確保交付品質一致。",
+      "type": "text",
+      "props": {
+        "text": "每套系統出廠前皆經過多階段負載與溫循驗證，確保交付品質一致。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#a1a1aa",
+        "margin": "0 auto 36px auto",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-cb73a41d3727e8d2-4",
+      "name": "高強度壓力與老化測試保證",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "20px",
+        "maxWidth": "1080px",
+        "margin": "0 auto 32px auto"
+      },
+      "children": [
+        {
+          "id": "n-cb73a41d3727e8d2-5",
+          "name": "高強度壓力與老化測試保證",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#27272a",
+            "padding": "22px",
+            "borderRadius": "8px",
+            "border": "1px solid #3f3f46",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-cb73a41d3727e8d2-6",
+              "name": "連續滿載燒機",
+              "type": "heading",
+              "props": {
+                "text": "連續滿載燒機",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#fb923c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-cb73a41d3727e8d2-7",
+              "name": "模擬高強度運算負載，篩除潛在早期元件瑕疵。",
+              "type": "text",
+              "props": {
+                "text": "模擬高強度運算負載，篩除潛在早期元件瑕疵。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d8",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-cb73a41d3727e8d2-8",
+          "name": "高強度壓力與老化測試保證",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#27272a",
+            "padding": "22px",
+            "borderRadius": "8px",
+            "border": "1px solid #3f3f46",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-cb73a41d3727e8d2-9",
+              "name": "溫濕度循環驗證",
+              "type": "heading",
+              "props": {
+                "text": "溫濕度循環驗證",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#fb923c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-cb73a41d3727e8d2-10",
+              "name": "檢驗不同環境條件下的結構穩定性與訊號完整性。",
+              "type": "text",
+              "props": {
+                "text": "檢驗不同環境條件下的結構穩定性與訊號完整性。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d8",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-cb73a41d3727e8d2-11",
+          "name": "高強度壓力與老化測試保證",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#27272a",
+            "padding": "22px",
+            "borderRadius": "8px",
+            "border": "1px solid #3f3f46",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-cb73a41d3727e8d2-12",
+              "name": "可追溯測試履歷",
+              "type": "heading",
+              "props": {
+                "text": "可追溯測試履歷",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#fb923c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-cb73a41d3727e8d2-13",
+              "name": "序號對應完整量測紀錄，方便後續稽核與維護比對。",
+              "type": "text",
+              "props": {
+                "text": "序號對應完整量測紀錄，方便後續稽核與維護比對。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d8",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-cb73a41d3727e8d2-14",
+      "name": "高強度壓力與老化測試保證",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-cb73a41d3727e8d2-15",
+          "name": "查看測試設備",
+          "type": "button",
+          "props": {
+            "text": "查看測試設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "background": "#ea580c",
+            "color": "#ffffff",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

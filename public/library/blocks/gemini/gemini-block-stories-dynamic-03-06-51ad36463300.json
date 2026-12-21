@@ -1,0 +1,286 @@
+{
+  "id": "n-1403361ac0f6096f-1",
+  "name": "感測器早期預警與分工誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-1403361ac0f6096f-2",
+      "name": "原始問題：軸承與散熱衰減缺乏早期提示",
+      "type": "heading",
+      "props": {
+        "text": "原始問題：軸承與散熱衰減缺乏早期提示",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-1403361ac0f6096f-3",
+      "name": "感測器早期預警與分工誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-1403361ac0f6096f-4",
+          "name": "感測器早期預警與分工誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "10px",
+            "padding": "18px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#ffffff"
+          },
+          "children": [
+            {
+              "id": "n-1403361ac0f6096f-5",
+              "name": "材料與感測取捨：在高頻振動與溫度訊號中篩選關鍵特徵，避免閾值過敏。",
+              "type": "text",
+              "props": {
+                "text": "材料與感測取捨：在高頻振動與溫度訊號中篩選關鍵特徵，避免閾值過敏。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "color": "#0284c7",
+                "textAlign": "left"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "感測臂弧線掃入",
+                "trigger": "entrance",
+                "duration": 1500,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "smooth",
+                "keyframes": [
+                  {
+                    "x": -135,
+                    "y": 95,
+                    "scale": 0.94,
+                    "opacity": 0,
+                    "rotate": 8,
+                    "blur": 5,
+                    "offset": 0
+                  },
+                  {
+                    "x": -80,
+                    "y": -18,
+                    "scale": 0.97,
+                    "opacity": 0.68,
+                    "rotate": 3,
+                    "blur": 2,
+                    "offset": 0.45
+                  },
+                  {
+                    "x": -18,
+                    "y": -4,
+                    "scale": 1,
+                    "opacity": 0.96,
+                    "rotate": -1,
+                    "blur": 0,
+                    "offset": 0.78
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-1403361ac0f6096f-6",
+              "name": "合作分工與反思：感測團隊定義特徵，維運團隊安排排休更換，非預期停機減少。",
+              "type": "text",
+              "props": {
+                "text": "合作分工與反思：感測團隊定義特徵，維運團隊安排排休更換，非預期停機減少。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#334155",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-1403361ac0f6096f-7",
+              "name": "了解分析軟體",
+              "type": "button",
+              "props": {
+                "text": "了解分析軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-1403361ac0f6096f-8",
+          "name": "現場感測器與設備監測畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-07.png",
+            "alt": "現場感測器與設備監測畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "推軌放大後撤",
+            "trigger": "scroll",
+            "duration": 1950,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 40,
+                "y": 50,
+                "scale": 0.88,
+                "opacity": 0.3,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 8,
+                "y": 8,
+                "scale": 1.15,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.52
+              },
+              {
+                "x": 2,
+                "y": 2,
+                "scale": 1.04,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.8
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

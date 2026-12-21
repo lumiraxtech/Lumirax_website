@@ -1,0 +1,282 @@
+{
+  "id": "n-838236b2631ff727-1",
+  "name": "實驗室資料溯源與稽核鏈",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#fafaf9",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-838236b2631ff727-2",
+      "name": "量測資料溯源與不可竄改紀錄",
+      "type": "heading",
+      "props": {
+        "text": "量測資料溯源與不可竄改紀錄",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "29px",
+        "fontWeight": "700",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-838236b2631ff727-3",
+      "name": "實驗室資料溯源與稽核鏈",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(4, 1fr)",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-838236b2631ff727-4",
+          "name": "實驗室資料溯源與稽核鏈",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "18px",
+            "background": "#ffffff",
+            "border": "1px solid #e7e5e4",
+            "borderRadius": "6px"
+          },
+          "children": [
+            {
+              "id": "n-838236b2631ff727-5",
+              "name": "01 原始擷取",
+              "type": "text",
+              "props": {
+                "text": "01 原始擷取"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-838236b2631ff727-6",
+              "name": "封存儀器時間戳記、機台序號與原始訊號檔。",
+              "type": "text",
+              "props": {
+                "text": "封存儀器時間戳記、機台序號與原始訊號檔。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-838236b2631ff727-7",
+          "name": "實驗室資料溯源與稽核鏈",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "18px",
+            "background": "#ffffff",
+            "border": "1px solid #e7e5e4",
+            "borderRadius": "6px"
+          },
+          "children": [
+            {
+              "id": "n-838236b2631ff727-8",
+              "name": "02 校準綁定",
+              "type": "text",
+              "props": {
+                "text": "02 校準綁定"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-838236b2631ff727-9",
+              "name": "自動關聯當日有效校準曲線與室溫紀錄。",
+              "type": "text",
+              "props": {
+                "text": "自動關聯當日有效校準曲線與室溫紀錄。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-838236b2631ff727-10",
+          "name": "實驗室資料溯源與稽核鏈",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "18px",
+            "background": "#ffffff",
+            "border": "1px solid #e7e5e4",
+            "borderRadius": "6px"
+          },
+          "children": [
+            {
+              "id": "n-838236b2631ff727-11",
+              "name": "03 腳本重現",
+              "type": "text",
+              "props": {
+                "text": "03 腳本重現"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-838236b2631ff727-12",
+              "name": "記錄計算程式雜湊值與參數快照，確保可重現。",
+              "type": "text",
+              "props": {
+                "text": "記錄計算程式雜湊值與參數快照，確保可重現。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-838236b2631ff727-13",
+          "name": "實驗室資料溯源與稽核鏈",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "18px",
+            "background": "#ffffff",
+            "border": "1px solid #e7e5e4",
+            "borderRadius": "6px"
+          },
+          "children": [
+            {
+              "id": "n-838236b2631ff727-14",
+              "name": "04 報表簽核",
+              "type": "text",
+              "props": {
+                "text": "04 報表簽核"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-838236b2631ff727-15",
+              "name": "生成完整血統摘要，方便跨部門稽核與複查。",
+              "type": "text",
+              "props": {
+                "text": "生成完整血統摘要，方便跨部門稽核與複查。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "polyhaven-model-tea_set_01",
+  "name": "茶具組 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "茶具組 餐飲器皿與茶歇招待展示、東方美學與品茗場景 antique tea cup english ornate vintage floral decorative ceramic food coffee victorian 三維 產品 實物",
+  "path": "/library/models/polyhaven/tea_set_01/bf7c644dd27e34d5.glb",
+  "sha256": "bf7c644dd27e34d53966e227633a9817f5cb48be884b03a05c2931d2784d60ca",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/tea_set_01",
+  "author": "James Ray Cock、Rico Cilliers、Jurita Burger",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/tea_set_01/bf7c644dd27e34d5.glb",
+    "cover": "/library/models/polyhaven/tea_set_01/preview.png",
+    "countsAs": 1,
+    "description": "餐飲器皿與茶歇招待展示、東方美學與品茗場景",
+    "sourceModelId": "tea_set_01",
+    "polycount": 40296,
+    "meshCount": 10,
+    "partNames": [
+      "tea_set_01_plate_large_square_01",
+      "tea_set_01_cup_small_01",
+      "tea_set_01_saucer_circular_03",
+      "tea_set_01_plate_large_circular_03",
+      "tea_set_01_sugar_cup_01",
+      "tea_set_01_teapot_01",
+      "tea_set_01_cup_small_02",
+      "tea_set_01_saucer_circular_04",
+      "tea_set_01_sugar_cup_01_lid",
+      "tea_set_01_teapot_01_lid"
+    ],
+    "sourceHashes": {
+      "gltf": "479b93c5e5f121994a5582b329132c70c2076b2990673f9169721541e5c389a2",
+      "tea_set_01.bin": "5ddd90f031a71832842f9030c2f7f0aa07b2c96f3d3cc4aa5cfaa5dbb14aa7b0",
+      "textures/tea_set_01_nor_gl_1k.jpg": "0b3d5998d1d60a46a9807ccdbc8245464de4ba479bbca3eda6257575dc25b342",
+      "textures/tea_set_01_diff_1k.jpg": "110eb0aa11b6f532792e8b161cbe8e7a9a2b94694f217b4d9745fe32f3945ed8",
+      "textures/tea_set_01_arm_1k.jpg": "160661eccada2ab02a78d4957ca804921d31633489433517f20f34f0db7ef502"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "c72809f33faacd46d58d4d4a173cb1623fe607e696bbdb89d7b49a27813b38d8",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

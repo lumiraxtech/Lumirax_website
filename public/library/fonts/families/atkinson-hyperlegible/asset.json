@@ -1,0 +1,48 @@
+{
+  "id": "font-atkinson-hyperlegible",
+  "name": "Atkinson Hyperlegible",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Atkinson Hyperlegible atkinson-hyperlegible 無襯線 醫療診斷說明、高可讀性輔助介面與年長者友善網站內文 英文 字體",
+  "path": "/library/fonts/families/atkinson-hyperlegible/family.css",
+  "sha256": "694426f86dbcf708fb5c785605c5f3fc90b2bdd836223e00f4744ff9d426eb0b",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/atkinson-hyperlegible",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Atkinson Hyperlegible",
+    "css": "/library/fonts/families/atkinson-hyperlegible/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/atkinson-hyperlegible/family.css",
+      "/library/fonts/families/atkinson-hyperlegible/atkinson-hyperlegible-latin-ext-400-normal.woff2",
+      "/library/fonts/families/atkinson-hyperlegible/atkinson-hyperlegible-latin-ext-400-normal.woff",
+      "/library/fonts/families/atkinson-hyperlegible/atkinson-hyperlegible-latin-400-normal.woff2",
+      "/library/fonts/families/atkinson-hyperlegible/atkinson-hyperlegible-latin-400-normal.woff",
+      "/library/fonts/families/atkinson-hyperlegible/atkinson-hyperlegible-latin-ext-700-normal.woff2",
+      "/library/fonts/families/atkinson-hyperlegible/atkinson-hyperlegible-latin-ext-700-normal.woff",
+      "/library/fonts/families/atkinson-hyperlegible/atkinson-hyperlegible-latin-700-normal.woff2",
+      "/library/fonts/families/atkinson-hyperlegible/atkinson-hyperlegible-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-atkinson-hyperlegible.txt",
+    "package": "@fontsource/atkinson-hyperlegible",
+    "version": "5.3.1",
+    "integrity": "sha512-esxZKkqE3WrZbMCaOnuFD4wJQZAfB53M2q9KRgAKrE1lQl6ZOyLwfK7sl6Jw/ZWwRnCOF65SY4NksVCAhRXA9Q==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "無襯線 · 醫療診斷說明、高可讀性輔助介面與年長者友善網站內文",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

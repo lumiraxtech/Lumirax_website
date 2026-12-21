@@ -1,0 +1,48 @@
+{
+  "id": "font-sen",
+  "name": "Sen",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Sen sen 無襯線 建築模型說明、極簡設計工作室與幾何感產品標題 英文 字體",
+  "path": "/library/fonts/families/sen/family.css",
+  "sha256": "23eec777de7379ea30ef6fa889f362605e5a2b4cc044da825af45a80d86fb51f",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/sen",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Sen",
+    "css": "/library/fonts/families/sen/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/sen/family.css",
+      "/library/fonts/families/sen/sen-latin-ext-400-normal.woff2",
+      "/library/fonts/families/sen/sen-latin-ext-400-normal.woff",
+      "/library/fonts/families/sen/sen-latin-400-normal.woff2",
+      "/library/fonts/families/sen/sen-latin-400-normal.woff",
+      "/library/fonts/families/sen/sen-latin-ext-700-normal.woff2",
+      "/library/fonts/families/sen/sen-latin-ext-700-normal.woff",
+      "/library/fonts/families/sen/sen-latin-700-normal.woff2",
+      "/library/fonts/families/sen/sen-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-sen.txt",
+    "package": "@fontsource/sen",
+    "version": "5.3.1",
+    "integrity": "sha512-SlkZixlSMztwcxWbdpNZxMaYhEfsIH+CDkRbxZizRbHVZ7MgdBI/Ep1ozw4QU55wriv7LpG9LFMHDN7dATY1Wg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "無襯線 · 建築模型說明、極簡設計工作室與幾何感產品標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

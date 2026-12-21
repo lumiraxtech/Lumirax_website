@@ -1,0 +1,199 @@
+{
+  "id": "n-1443fabc25957ff9-1",
+  "name": "半導體量測技術支援分流頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#10141a",
+    "color": "#f1f5f9",
+    "padding": "72px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-1443fabc25957ff9-2",
+      "name": "半導體量測技術支援分流頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "36px",
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-1443fabc25957ff9-3",
+          "name": "半導體量測技術支援分流頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-1443fabc25957ff9-4",
+              "name": "技術支援分流與排障中心",
+              "type": "heading",
+              "props": {
+                "text": "技術支援分流與排障中心",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "27px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-1443fabc25957ff9-5",
+              "name": "線上產線停機請優先走緊急排障通道；一般配方調校與軟體參數問題可由技術信箱分派專責工程師。",
+              "type": "text",
+              "props": {
+                "text": "線上產線停機請優先走緊急排障通道；一般配方調校與軟體參數問題可由技術信箱分派專責工程師。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-1443fabc25957ff9-6",
+              "name": "分流信箱：triage-eng@example-wafertech.org｜支援專線：(03) 6500-1120",
+              "type": "text",
+              "props": {
+                "text": "分流信箱：triage-eng@example-wafertech.org｜支援專線：(03) 6500-1120"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#60a5fa"
+              },
+              "children": []
+            },
+            {
+              "id": "n-1443fabc25957ff9-7",
+              "name": "半導體量測技術支援分流頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-1443fabc25957ff9-8",
+                  "name": "提交支援工單",
+                  "type": "button",
+                  "props": {
+                    "text": "提交支援工單",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 20px",
+                    "background": "#2563eb",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-1443fabc25957ff9-9",
+                  "name": "診斷軟體工具",
+                  "type": "button",
+                  "props": {
+                    "text": "診斷軟體工具",
+                    "href": "/software"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 20px",
+                    "background": "#1e293b",
+                    "color": "#e2e8f0",
+                    "border": "1px solid #334155",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-1443fabc25957ff9-10",
+          "name": "半導體量測實驗室主機與狀態指示燈",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-02.png",
+            "alt": "半導體量測實驗室主機與狀態指示燈"
+          },
+          "style": {
+            "width": "100%",
+            "height": "230px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

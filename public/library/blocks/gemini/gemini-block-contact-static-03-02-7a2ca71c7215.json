@@ -1,0 +1,309 @@
+{
+  "id": "n-3d9c33b30dd45948-1",
+  "name": "跨國工程聯繫分流與時區指引",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-3d9c33b30dd45948-2",
+      "name": "跨國工程聯繫分流與時區指引",
+      "type": "heading",
+      "props": {
+        "text": "跨國工程聯繫分流與時區指引",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-3d9c33b30dd45948-3",
+      "name": "跨國工程聯繫分流與時區指引",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, 1fr)",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-3d9c33b30dd45948-4",
+          "name": "跨國工程聯繫分流與時區指引",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "20px",
+            "background": "#ffffff",
+            "border": "1px solid #cbd5e1",
+            "borderRadius": "8px"
+          },
+          "children": [
+            {
+              "id": "n-3d9c33b30dd45948-5",
+              "name": "亞太工程中心（UTC+8）",
+              "type": "text",
+              "props": {
+                "text": "亞太工程中心（UTC+8）"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#0369a1",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-3d9c33b30dd45948-6",
+              "name": "硬體整合與打樣支援",
+              "type": "heading",
+              "props": {
+                "text": "硬體整合與打樣支援",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-3d9c33b30dd45948-7",
+              "name": "負責機構打樣、量測驗證與區域產線導入排程。",
+              "type": "text",
+              "props": {
+                "text": "負責機構打樣、量測驗證與區域產線導入排程。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-3d9c33b30dd45948-8",
+          "name": "跨國工程聯繫分流與時區指引",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "20px",
+            "background": "#ffffff",
+            "border": "1px solid #cbd5e1",
+            "borderRadius": "8px"
+          },
+          "children": [
+            {
+              "id": "n-3d9c33b30dd45948-9",
+              "name": "歐洲與中東協作窗口",
+              "type": "text",
+              "props": {
+                "text": "歐洲與中東協作窗口"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#0369a1",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-3d9c33b30dd45948-10",
+              "name": "合規測試與系統對接",
+              "type": "heading",
+              "props": {
+                "text": "合規測試與系統對接",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-3d9c33b30dd45948-11",
+              "name": "協助標準文件比對、現場測試排程與客戶技術會議。",
+              "type": "text",
+              "props": {
+                "text": "協助標準文件比對、現場測試排程與客戶技術會議。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-3d9c33b30dd45948-12",
+          "name": "跨國工程聯繫分流與時區指引",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "20px",
+            "background": "#ffffff",
+            "border": "1px solid #cbd5e1",
+            "borderRadius": "8px"
+          },
+          "children": [
+            {
+              "id": "n-3d9c33b30dd45948-13",
+              "name": "美洲技術支援窗口",
+              "type": "text",
+              "props": {
+                "text": "美洲技術支援窗口"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#0369a1",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-3d9c33b30dd45948-14",
+              "name": "軟體部署與效能調校",
+              "type": "heading",
+              "props": {
+                "text": "軟體部署與效能調校",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-3d9c33b30dd45948-15",
+              "name": "處理遠端除錯、介面串接與多站點版本同步。",
+              "type": "text",
+              "props": {
+                "text": "處理遠端除錯、介面串接與多站點版本同步。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-3d9c33b30dd45948-16",
+      "name": "前往聯絡窗口",
+      "type": "button",
+      "props": {
+        "text": "前往聯絡窗口",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "10px 18px",
+        "background": "#0f172a",
+        "color": "#ffffff",
+        "borderRadius": "6px",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "margin": "22px 0 0 0"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "n-ba14d7fe8cd2fb25-1",
+  "name": "自動化光學 AOI 缺陷分類與複判管線",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#18181b",
+    "color": "#fafafa",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-ba14d7fe8cd2fb25-2",
+      "name": "AOI 影像判讀與複判資料流",
+      "type": "heading",
+      "props": {
+        "text": "AOI 影像判讀與複判資料流",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#facc15",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "27px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-ba14d7fe8cd2fb25-3",
+      "name": "高解析掃描影像進入推論引擎後，高信心樣本自動歸檔，邊界樣本送入複判佇列（虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "高解析掃描影像進入推論引擎後，高信心樣本自動歸檔，邊界樣本送入複判佇列（虛構示範）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#d4d4d8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-ba14d7fe8cd2fb25-4",
+      "name": "工業視覺檢測與自動化產線畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-07.png",
+        "alt": "工業視覺檢測與自動化產線畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#27272a",
+        "border": "1px solid #3f3f46",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "220px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-ba14d7fe8cd2fb25-5",
+      "name": "查看視覺檢測軟體",
+      "type": "button",
+      "props": {
+        "text": "查看視覺檢測軟體",
+        "href": "/software"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#eab308",
+        "color": "#18181b",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "polyhaven-model-classic_laptop",
+  "name": "經典筆記型電腦 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "經典筆記型電腦 科技公司工作站展示、軟體介面與企業數位辦公場景 old vintage beige notebook lcd trackball 三維 產品 實物",
+  "path": "/library/models/polyhaven/classic_laptop/d6b854aff5c1b24c.glb",
+  "sha256": "d6b854aff5c1b24cad8917e035a23ac60fdf986ec61c61c080825d79f103abfb",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/classic_laptop",
+  "author": "Arrangemonk",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/classic_laptop/d6b854aff5c1b24c.glb",
+    "cover": "/library/models/polyhaven/classic_laptop/preview.png",
+    "countsAs": 1,
+    "description": "科技公司工作站展示、軟體介面與企業數位辦公場景",
+    "sourceModelId": "classic_laptop",
+    "polycount": 14450,
+    "meshCount": 3,
+    "partNames": [
+      "classic_laptop_stand",
+      "classic_laptop",
+      "classic_laptop_screen"
+    ],
+    "sourceHashes": {
+      "gltf": "c78867ed92356fe03fd90b56438f3b141b5f8654672da52c6df7868eb820cf78",
+      "classic_laptop.bin": "0f1602f2fe856fd330e95df44af0fd9986aeac873343307c70e036041e789fb9",
+      "textures/classic_laptop_nor_gl_1k.jpg": "9e47604dc75d7ffe4f1e2265b76f9b5c4cb1c7e98d72e16e4656fecc44e5d1dd",
+      "textures/classic_laptop_diff_1k.jpg": "0b0d4a2a991f8ee45effdb0c038af7348c6c731bc9a251e09095abde6cd34974",
+      "textures/classic_laptop_arm_1k.jpg": "e7d74932e0d40bf91fa9ef11f441cc94d9597b5c72721572b49b03109d0fe171"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "df121d6f324d63319b3ec5a79220bbf02604ecb96cfae0d7337ebf9ac9692cc8",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

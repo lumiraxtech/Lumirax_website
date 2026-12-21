@@ -1,0 +1,64 @@
+{
+  "id": "polyhaven-model-modular_airduct_rectangular_01",
+  "name": "矩形模組化風管 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "矩形模組化風管 廠房通風與空調管線展示、建築機電系統視覺 vent airduct modular pieces workshop warehouse rectangular metal airvent utility infrastructure 三維 產品 實物",
+  "path": "/library/models/polyhaven/modular_airduct_rectangular_01/ce6c9bed76bb31cd.glb",
+  "sha256": "ce6c9bed76bb31cdbda9ec264c7d00b6cf271bc4ed1ab30454305f0d755b50cb",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/modular_airduct_rectangular_01",
+  "author": "James Ray Cock",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/modular_airduct_rectangular_01/ce6c9bed76bb31cd.glb",
+    "cover": "/library/models/polyhaven/modular_airduct_rectangular_01/preview.png",
+    "countsAs": 1,
+    "description": "廠房通風與空調管線展示、建築機電系統視覺",
+    "sourceModelId": "modular_airduct_rectangular_01",
+    "polycount": 45090,
+    "meshCount": 18,
+    "partNames": [
+      "modular_airduct_rectangular_01_single_01",
+      "modular_airduct_rectangular_01_double_01",
+      "modular_airduct_rectangular_01_tripple_01",
+      "modular_airduct_rectangular_01_corner_01",
+      "modular_airduct_rectangular_01_corner_02",
+      "modular_airduct_rectangular_01_bend_02",
+      "modular_airduct_rectangular_01_bend_01",
+      "modular_airduct_rectangular_01_transition_double_01",
+      "modular_airduct_rectangular_01_transition_double_02",
+      "modular_airduct_rectangular_01_splitter_01",
+      "modular_airduct_rectangular_01_half_01",
+      "modular_airduct_rectangular_01_connector_01",
+      "modular_airduct_rectangular_01_vent_01",
+      "modular_airduct_rectangular_01_vent_02",
+      "modular_airduct_rectangular_01_vent_closed_01",
+      "modular_airduct_rectangular_01_brace_01",
+      "modular_airduct_rectangular_01_brace_wire_01",
+      "modular_airduct_rectangular_01_fastener_01.025"
+    ],
+    "sourceHashes": {
+      "gltf": "61468e734df89c1a84f6aa5f2f60ea2d1486d927f640d1912bdc929be7673643",
+      "modular_airduct_rectangular_01.bin": "9cd2aef6a787922571a9b4830dd3fd57ba5b535db88b9980ecf9a255a59aa2a6",
+      "textures/modular_airduct_rectangular_01_parts02_nor_gl_1k.jpg": "b41b75e92307d9c37433dd27766eb3328aa09394bf4bf501e6a42da80bbf3010",
+      "textures/modular_airduct_rectangular_01_parts02_diff_1k.jpg": "e17a732494acf18dc4f1d9518a1297758d1437acad7d98110a4550a537428b17",
+      "textures/modular_airduct_rectangular_01_parts02_arm_1k.jpg": "718ee754ffb882cff87d3470b641b94d6c09ed62a51fe81575149321cf104278",
+      "textures/modular_airduct_rectangular_01_parts01_nor_gl_1k.jpg": "e659e0dbe8ec88e33d2578fdb59af3b5aec308957914a6847ce076fe16e8c3c5",
+      "textures/modular_airduct_rectangular_01_parts01_diff_1k.jpg": "b86936922be53c2a4591bbdd88a0d63fcc7583bb534ce9fc569d5be3fb9306c0",
+      "textures/modular_airduct_rectangular_01_parts01_arm_1k.jpg": "8225a69b7a5cb20e0e091899955b5765c82cdea781ffd28da51d7a5cc3d12ddd"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "524424581f6f4840ae7335f75c0f969e632b43c57e3f9dca0b783f5097ad005d",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

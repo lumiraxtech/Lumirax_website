@@ -1,0 +1,163 @@
+{
+  "id": "n-a08b307cdbb35578-1",
+  "name": "寬能隙功率元件材料筆記",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#141311",
+    "color": "#fef3c7"
+  },
+  "children": [
+    {
+      "id": "n-a08b307cdbb35578-2",
+      "name": "寬能隙功率元件材料筆記",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1040px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-a08b307cdbb35578-3",
+          "name": "材料筆記 · 功率半導體",
+          "type": "text",
+          "props": {
+            "text": "材料筆記 · 功率半導體"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "letterSpacing": "1.4px",
+            "color": "#fbbf24"
+          },
+          "children": []
+        },
+        {
+          "id": "n-a08b307cdbb35578-4",
+          "name": "閘極氧化層介面缺陷控制對高壓開關壽命的關鍵影響",
+          "type": "heading",
+          "props": {
+            "text": "閘極氧化層介面缺陷控制對高壓開關壽命的關鍵影響",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#ffffff"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "階台升起駐留",
+            "trigger": "scroll",
+            "duration": 1950,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 150,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.58
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.76
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-a08b307cdbb35578-5",
+          "name": "筆記歸納退火製程與磊晶品質檢驗要點，協助提升電動車與工業電源模組的耐壓餘裕。",
+          "type": "text",
+          "props": {
+            "text": "筆記歸納退火製程與磊晶品質檢驗要點，協助提升電動車與工業電源模組的耐壓餘裕。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#fde68a"
+          },
+          "children": []
+        },
+        {
+          "id": "n-a08b307cdbb35578-6",
+          "name": "檢視材料分析設備",
+          "type": "button",
+          "props": {
+            "text": "檢視材料分析設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "background": "#f59e0b",
+            "color": "#141311",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

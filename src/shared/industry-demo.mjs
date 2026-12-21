@@ -1,0 +1,34 @@
+import {clone,uid,validateProject,walk}from'./core.mjs';
+import {node}from'./seed.mjs';
+import {motionFromMaterial}from'./motion-material.mjs';
+export function appendIndustryDemo(original,assets){
+ if(original.pages.some(p=>p.slug==='material-design-lab'))return {project:clone(original),added:false};
+ const p=clone(original),pick=id=>{const a=assets.find(a=>a.id===id);if(!a)throw Error('示範缺少素材：'+id);return a;};
+ const photo=pick('gemini-industry-wafer-inspection'),metal=pick('ambientcg-Metal064'),stone=assets.find(a=>a.type==='surface'&&a.meta.folder==='石材與建築'),fabric=assets.find(a=>a.type==='surface'&&a.meta.folder==='織物與皮革');
+ const lights=['棚拍與室內','城市與建築','自然與戶外'].map(folder=>assets.find(a=>a.type==='hdri'&&a.meta.folder===folder));
+ if(!stone||!fabric||lights.some(a=>!a))throw Error('示範環境光或材質未備齊');
+ const heading=(text,level=2)=>({...node('heading',text,{text,level},{fontSize:level===1?64:40,lineHeight:1.2,fontWeight:500}),responsive:{mobile:{fontSize:level===1?38:30}}});
+ const text=value=>node('text',value.slice(0,25),{text:value},{fontSize:17,lineHeight:1.85});
+ const section=(name,children,style={})=>node('section',name,{}, {padding:'76px 6%',...style},children);
+ const grid=children=>({...node('grid','展示列',{}, {display:'grid',gridTemplateColumns:'repeat('+Math.min(3,children.length)+', minmax(0,1fr))',gap:24},children),responsive:{mobile:{gridTemplateColumns:'1fr'}}});
+ const hero=section('精密量測主視覺',[text('ORBITA / MATERIAL & MOTION'),heading('讓細節，帶動設計。',1),text('以實際設備影像、材質與光照，探索產品的不同面貌。'),node('image','晶圓光學檢測',{src:photo.path,alt:photo.name},{width:'100%',height:480,objectFit:'cover',borderRadius:18})],{background:'#0d2032',color:'#edf6ff'});
+ const entrance=assets.find(a=>a.type==='motion'&&a.meta.folder==='進場與揭露'),scroll=assets.find(a=>a.type==='motion'&&a.meta.folder==='滾動與視差');
+ if(entrance)hero.children[1].motion=motionFromMaterial(entrance);
+ const videoSection=section('設備動作',[heading('看見設備的運作。'),text('光學掃描與晶圓盒搬運，呈現兩種不同的工作動作。'),grid(['wafer-scan','overhead-transport'].map(id=>{const a=pick('gemini-video-'+id);return section(a.name,[node('video',a.name,{src:a.path,controls:true,height:260},{borderRadius:14}),heading(a.name,3)],{padding:0});}))]);
+ const probe=assets.find(a=>a.id==='gemini-probe-operation');if(probe)videoSection.children.push(heading('觀察探針的量測節拍。',3),node('image',probe.name,{src:probe.path,staticPoster:probe.meta.staticPoster,alt:probe.name},{width:'100%',maxWidth:960,height:'auto',objectFit:'contain',borderRadius:14}));
+ const models=section('材質與光源對照',[heading('同一產品，不同表面。'),text('金屬、石材與織物搭配三種實際環境光，查看反射與表面細節。'),grid([metal,stone,fabric].map((a,i)=>section(a.name,[node('product',a.name,{model:'edge',rotate:true,pbr:{...a.meta.pbr,name:a.name},environment:lights[i].path,height:330},{}),heading(a.name,3),text(lights[i].meta.folder)],{padding:'20px',background:'#edf1f4',borderRadius:16})))]);
+ if(scroll)models.children[0].motion=motionFromMaterial(scroll);
+ const free=node('section','自由設計展示',{layout:'free',designWidth:1200,freeHeight:680},{background:'#e8f0f3',borderRadius:18},[]);
+ const title=heading('把構想，\n放在對的位置。',2);delete title.responsive;title.style.fontSize=72;title.props.frame={x:48,y:60,width:630,height:190,rotation:0};
+ const caption=text('選取文字、圖示或照片，自由移動、縮放與對齊。');caption.style.fontSize=40;caption.props.frame={x:52,y:290,width:580,height:180,rotation:0};
+ const picture=node('image','雷射干涉量測平台',{src:'/library/generated/gemini-technology-05.png',alt:'精密量測光學實驗台',frame:{x:690,y:70,width:450,height:510,rotation:0}},{objectFit:'cover',borderRadius:20});
+ const glyph=assets.find(a=>a.type==='icon'&&a.meta.folder==='科技與設備'&&a.meta.dynamic);
+ if(glyph)free.children.push(node('icon',glyph.name,{src:glyph.path,staticPoster:glyph.meta.staticPoster,alt:glyph.name,size:96,frame:{x:60,y:500,width:96,height:96,rotation:0}},{}));
+ free.children.push(title,caption,picture);
+ const freeSection=section('自由構圖',[heading('自由編排，清楚呈現。'),text('可在工作台直接編輯這個設計區，拖入素材、調整位置及對齊。'),free]);
+ const interactions=['loop','hover','click'].map(trigger=>assets.find(a=>a.type==='motion'&&a.meta.motion?.trigger===trigger));
+ const interactionSection=section('互動測試',[heading('把回饋放在細節裡。'),grid(interactions.filter(Boolean).map((a,i)=>{const n=section(a.name,[heading(['持續循環','滑鼠懸停','點擊回饋'][i],3),text(a.meta.description),node('button','查看設備',{text:'查看設備',href:'#'},{})],{padding:'30px',background:'#e9f3f3',borderRadius:16});n.motion=motionFromMaterial(a);return n;}))]);
+ const page={id:uid('page'),name:'素材與自由設計',slug:'material-design-lab',seo:{title:'素材與自由設計｜ORBITA 晶序科技',description:'精密影像、設備影片、表面材質、環境光與自由編排的操作展示。'},nodes:[hero,videoSection,models,freeSection,interactionSection,section('聯絡',[heading('一起打磨下一個細節。'),node('button','聯絡晶序',{text:'聯絡我們',href:'/contact'},{})])]};
+ p.pages.push(page);if(Array.isArray(p.settings.navigation))p.settings.navigation.push({label:'素材與設計',href:'/material-design-lab'});
+ const errors=validateProject(p);if(errors.length)throw Error(errors.join('；'));return {project:p,page,added:true};
+}

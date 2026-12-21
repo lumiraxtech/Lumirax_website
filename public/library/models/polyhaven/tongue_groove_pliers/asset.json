@@ -1,0 +1,45 @@
+{
+  "id": "polyhaven-model-tongue_groove_pliers",
+  "name": "鯉魚鉗／水泵鉗 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "鯉魚鉗／水泵鉗 機電管件夾持與維護展示、多段調節工具視覺 wrench adjustable wrench serrated jaws black grips rubber grips scratched 三維 產品 實物",
+  "path": "/library/models/polyhaven/tongue_groove_pliers/ee8581dac1c43361.glb",
+  "sha256": "ee8581dac1c433611d88dcc9dddfa2418d2e63ab695243782a6a68d8691f2f76",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/tongue_groove_pliers",
+  "author": "BKS",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/tongue_groove_pliers/ee8581dac1c43361.glb",
+    "cover": "/library/models/polyhaven/tongue_groove_pliers/preview.png",
+    "countsAs": 1,
+    "description": "機電管件夾持與維護展示、多段調節工具視覺",
+    "sourceModelId": "tongue_groove_pliers",
+    "polycount": 2694,
+    "meshCount": 2,
+    "partNames": [
+      "tongue_groove_pliers_l",
+      "tongue_groove_pliers_r"
+    ],
+    "sourceHashes": {
+      "gltf": "c39782eb7fa9d49999f9649a492963952f65b5cd3367486b1405cc44a94e501e",
+      "tongue_groove_pliers.bin": "04827e97353d28a6667e8700760395e71661ef0d1ac7afd9287aa8d17c7d33c4",
+      "textures/tongue_groove_pliers_nor_gl_1k.jpg": "000ca9095c0570e873b269c16f594af22af405b95ca7727ed4b5def5b0dddc02",
+      "textures/tongue_groove_pliers_diff_1k.jpg": "f2db001ba82e1cdc0a0f21e50d7a41bed15580ba51862fe9cd62d35d547e3a53",
+      "textures/tongue_groove_pliers_arm_1k.jpg": "2546f5084774ebdb9d4552117c3a6d35a2bf04feb915dcf104563e35b53c15a0"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "ca2983da26394a751abbc4ef01f9bd4b0358018bb444359e28319ffb325cf2ff",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

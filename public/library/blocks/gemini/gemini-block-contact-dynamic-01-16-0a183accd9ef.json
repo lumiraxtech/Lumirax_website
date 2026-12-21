@@ -1,0 +1,207 @@
+{
+  "id": "n-2310c6ffbb9a04d4-1",
+  "name": "文創通路採購與聯名洽詢動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#21201f",
+    "color": "#f5f5f4",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-2310c6ffbb9a04d4-2",
+      "name": "文創通路採購與聯名洽詢動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-2310c6ffbb9a04d4-3",
+          "name": "文創通路採購與聯名洽詢動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-2310c6ffbb9a04d4-4",
+              "name": "文創通路採購與聯名合作",
+              "type": "heading",
+              "props": {
+                "text": "文創通路採購與聯名合作",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-2310c6ffbb9a04d4-5",
+              "name": "歡迎選品店與品牌夥伴洽詢聯名開發、鋪貨排程與訂購條件。",
+              "type": "text",
+              "props": {
+                "text": "歡迎選品店與品牌夥伴洽詢聯名開發、鋪貨排程與訂購條件。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "color": "#d6d3d1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-2310c6ffbb9a04d4-6",
+              "name": "採購信箱：partner@example-craftstudio.org｜(02) 7700-4480",
+              "type": "text",
+              "props": {
+                "text": "採購信箱：partner@example-craftstudio.org｜(02) 7700-4480"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#fdba74"
+              },
+              "children": []
+            },
+            {
+              "id": "n-2310c6ffbb9a04d4-7",
+              "name": "洽詢通路合作",
+              "type": "button",
+              "props": {
+                "text": "洽詢通路合作",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 20px",
+                "background": "#ea580c",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-2310c6ffbb9a04d4-8",
+          "name": "文創器物與包裝設計陳列",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-06.png",
+            "alt": "文創器物與包裝設計陳列"
+          },
+          "style": {
+            "width": "100%",
+            "height": "200px",
+            "objectFit": "cover",
+            "borderRadius": "6px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

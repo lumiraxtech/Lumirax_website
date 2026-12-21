@@ -1,0 +1,173 @@
+{
+  "id": "n-6f6ab20c804bd98b-1",
+  "name": "版畫印製分色套印與乾燥排程",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#fdfcf7",
+    "color": "#1e293b",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-6f6ab20c804bd98b-2",
+      "name": "手工版畫分色套印與晾乾排程",
+      "type": "heading",
+      "props": {
+        "text": "手工版畫分色套印與晾乾排程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#1e3a8a",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-6f6ab20c804bd98b-3",
+      "name": "每色版次皆待油墨表乾後再進行下一層套印（示範乾燥天數為虛構模擬，僅供排程參考）。",
+      "type": "text",
+      "props": {
+        "text": "每色版次皆待油墨表乾後再進行下一層套印（示範乾燥天數為虛構模擬，僅供排程參考）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#475569",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-6f6ab20c804bd98b-4",
+      "name": "版畫印製分色套印與乾燥排程",
+      "type": "grid",
+      "props": {
+        "backgroundImage": ""
+      },
+      "style": {
+        "padding": "14px",
+        "margin": "0 0 20px 0",
+        "background": "#f1f5f9",
+        "color": "#1e293b",
+        "border": "1px solid #cbd5e1",
+        "borderRadius": "6px",
+        "display": "grid",
+        "gap": "12px",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))"
+      },
+      "children": [
+        {
+          "id": "n-6f6ab20c804bd98b-5",
+          "name": "印次 A：底色平塗與定位規矩確認",
+          "type": "text",
+          "props": {
+            "text": "印次 A：底色平塗與定位規矩確認"
+          },
+          "style": {
+            "padding": "10px",
+            "margin": "0",
+            "background": "#ffffff",
+            "color": "#1e3a8a",
+            "border": "1px solid #cbd5e1",
+            "borderRadius": "4px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-6f6ab20c804bd98b-6",
+          "name": "印次 B：線條版套印與版次簽署",
+          "type": "text",
+          "props": {
+            "text": "印次 B：線條版套印與版次簽署"
+          },
+          "style": {
+            "padding": "10px",
+            "margin": "0",
+            "background": "#ffffff",
+            "color": "#1e3a8a",
+            "border": "1px solid #cbd5e1",
+            "borderRadius": "4px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-6f6ab20c804bd98b-7",
+      "name": "查看工作室印製設備",
+      "type": "button",
+      "props": {
+        "text": "查看工作室印製設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#1e3a8a",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

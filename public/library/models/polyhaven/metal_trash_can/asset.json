@@ -1,0 +1,54 @@
+{
+  "id": "polyhaven-model-metal_trash_can",
+  "name": "金屬垃圾桶 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "金屬垃圾桶 辦公室與公共區域環境展示、清潔與廢棄物管理 bin rubbish garbage disposal litter dumpster outdoor trash can  urban utility 三維 產品 實物",
+  "path": "/library/models/polyhaven/metal_trash_can/25be1aec9c00e1c8.glb",
+  "sha256": "25be1aec9c00e1c87cac8bc33b6e609698d9ae6b5d5d99811454b7f5f1448f1c",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/metal_trash_can",
+  "author": "GurJas Studios",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/metal_trash_can/25be1aec9c00e1c8.glb",
+    "cover": "/library/models/polyhaven/metal_trash_can/preview.png",
+    "countsAs": 1,
+    "description": "辦公室與公共區域環境展示、清潔與廢棄物管理",
+    "sourceModelId": "metal_trash_can",
+    "polycount": 13960,
+    "meshCount": 8,
+    "partNames": [
+      "metal_trash_can_handle_left",
+      "metal_trash_can_lid",
+      "metal_trash_can",
+      "metal_trash_can_handle_right",
+      "metal_trash_can_rust",
+      "metal_trash_can_rust_handle_left",
+      "metal_trash_can_rust_handle_right",
+      "metal_trash_can_rust_lid"
+    ],
+    "sourceHashes": {
+      "gltf": "ccdc55ecfe43db2174c9257891e92551882a874564bb9a7908cafc5268b46c0c",
+      "metal_trash_can.bin": "a9b9f526b655bef865933335f2cfc8c8f0bd1a35fda05b290a93e3061f2b6c8a",
+      "textures/metal_trash_can_nor_gl_1k.jpg": "b977f17aa9d4718ffc91a62868b7171b4479578b8cffd1d32001d92552af81a4",
+      "textures/metal_trash_can_diff_1k.jpg": "920c895a31b1cd2c000123c0592c70c33d46562752987da98070e7e0eebb662f",
+      "textures/metal_trash_can_arm_1k.jpg": "b23dcdb2ed40c1c6cfbd2d2779c6f075025b7269bfbbed2a70c6bdb7167e47fb",
+      "textures/metal_trash_can_rust_nor_gl_1k.jpg": "a5497588e00e5e56db72e701457fc8a46d3a1fa7d9dd7bf9d79e02cada09e84b",
+      "textures/metal_trash_can_rust_diff_1k.jpg": "51c44248305b111d978f7e0cbfe4a71ab7f49549968ce37c54b635d74c2cfba1",
+      "textures/metal_trash_can_rust_arm_1k.jpg": "31a6269e98a3a8b2a2d6db8f58724e0151d5312b5137e6d59b5a2ba873989159"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "95f9231331b980e07f8c0f0520843ce4da5885cdfd3f43387009c80a943f6803",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

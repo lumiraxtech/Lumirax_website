@@ -1,0 +1,210 @@
+{
+  "id": "n-300867cdd8f0c35e-1",
+  "name": "材料耐候：抗紫外線與海風鹽霧立面防護",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#e7e5e4",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-300867cdd8f0c35e-2",
+      "name": "面對烈日、豪雨與海風，立面依然穩健",
+      "type": "heading",
+      "props": {
+        "text": "面對烈日、豪雨與海風，立面依然穩健",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-300867cdd8f0c35e-3",
+      "name": "依基地氣候挑選耐候表面與抗蝕扣件，減少早期粉化、鏽蝕與修繕頻率。",
+      "type": "text",
+      "props": {
+        "text": "依基地氣候挑選耐候表面與抗蝕扣件，減少早期粉化、鏽蝕與修繕頻率。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#44403c",
+        "margin": "0 0 24px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-300867cdd8f0c35e-4",
+      "name": "耐候建築外牆材料與立面構造",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-04.png",
+        "alt": "耐候建築外牆材料與立面構造"
+      },
+      "style": {
+        "width": "100%",
+        "height": "260px",
+        "objectFit": "cover",
+        "borderRadius": "4px",
+        "margin": "0 0 22px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "展館雙軸分步進場",
+        "trigger": "entrance",
+        "duration": 1600,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "linear",
+        "keyframes": [
+          {
+            "x": 160,
+            "y": 90,
+            "scale": 0.94,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 90,
+            "scale": 0.97,
+            "opacity": 0.72,
+            "rotate": 0,
+            "blur": 3,
+            "offset": 0.44
+          },
+          {
+            "x": 0,
+            "y": 18,
+            "scale": 0.99,
+            "opacity": 0.95,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.74
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-300867cdd8f0c35e-5",
+      "name": "・耐候表面配方減緩長期日照造成的色澤衰退\n・抗腐蝕五金與預埋件降低潮濕與鹽分侵蝕\n・接縫防水與排氣設計兼顧熱脹冷縮",
+      "type": "text",
+      "props": {
+        "text": "・耐候表面配方減緩長期日照造成的色澤衰退\n・抗腐蝕五金與預埋件降低潮濕與鹽分侵蝕\n・接縫防水與排氣設計兼顧熱脹冷縮"
+      },
+      "style": {
+        "fontSize": "14px",
+        "lineHeight": "1.85",
+        "color": "#292524",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "階台升起駐留",
+        "trigger": "scroll",
+        "duration": 1950,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 150,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 16,
+            "scale": 1,
+            "opacity": 0.95,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.58
+          },
+          {
+            "x": 0,
+            "y": 16,
+            "scale": 1,
+            "opacity": 0.95,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.76
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-300867cdd8f0c35e-6",
+      "name": "查看耐候建材與系統",
+      "type": "button",
+      "props": {
+        "text": "查看耐候建材與系統",
+        "href": "/equipment"
+      },
+      "style": {
+        "background": "#292524",
+        "color": "#fafaf9",
+        "padding": "11px 22px",
+        "borderRadius": "4px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

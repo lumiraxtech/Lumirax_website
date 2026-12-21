@@ -1,0 +1,295 @@
+{
+  "id": "n-b87c21739da2b3db-1",
+  "name": "光學鏡座材料取捨與合作分工誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-b87c21739da2b3db-2",
+      "name": "原始問題：環境溫差導致焦點緩慢偏移",
+      "type": "heading",
+      "props": {
+        "text": "原始問題：環境溫差導致焦點緩慢偏移",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-b87c21739da2b3db-3",
+      "name": "光學鏡座材料取捨與合作分工誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-b87c21739da2b3db-4",
+          "name": "精密光學元件與鏡座結構畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-02.png",
+            "alt": "精密光學元件與鏡座結構畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "探針卡微傾放大",
+            "trigger": "scroll",
+            "duration": 1850,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 75,
+                "y": 45,
+                "scale": 0.9,
+                "opacity": 0.25,
+                "rotate": 8,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 15,
+                "y": 8,
+                "scale": 1.1,
+                "opacity": 0.96,
+                "rotate": 2,
+                "blur": 0,
+                "offset": 0.52
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-b87c21739da2b3db-5",
+          "name": "光學鏡座材料取捨與合作分工誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "10px",
+            "padding": "18px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#ffffff"
+          },
+          "children": [
+            {
+              "id": "n-b87c21739da2b3db-6",
+              "name": "材料取捨：光軸主座改採低膨脹材質，非承光外殼保留輕量合金以控管負載。",
+              "type": "text",
+              "props": {
+                "text": "材料取捨：光軸主座改採低膨脹材質，非承光外殼保留輕量合金以控管負載。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "color": "#0f172a",
+                "textAlign": "left"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "腔門側滑卡合",
+                "trigger": "entrance",
+                "duration": 1300,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 240,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 4,
+                    "offset": 0
+                  },
+                  {
+                    "x": -14,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 0.98,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.68
+                  },
+                  {
+                    "x": 6,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.85
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-b87c21739da2b3db-7",
+              "name": "合作分工：光學組定義公差容許窗，機構組完成熱應力模擬與裝配夾具。",
+              "type": "text",
+              "props": {
+                "text": "合作分工：光學組定義公差容許窗，機構組完成熱應力模擬與裝配夾具。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#334155",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-b87c21739da2b3db-8",
+              "name": "結果反思與延伸線索：長時漂移下降後，下一步驗證多波長切換時的像差補償。",
+              "type": "text",
+              "props": {
+                "text": "結果反思與延伸線索：長時漂移下降後，下一步驗證多波長切換時的像差補償。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#0284c7",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-b87c21739da2b3db-9",
+              "name": "查看光學設備",
+              "type": "button",
+              "props": {
+                "text": "查看光學設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "font-outfit",
+  "name": "Outfit",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Outfit outfit 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/outfit/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/outfit",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "9f188af4a98d12c4b5b18261a2626b9f999325de5890a1f1dff57ebba6ac597d",
+  "meta": {
+    "family": "Outfit",
+    "css": "/library/fonts/families/outfit/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/outfit/family.css",
+      "/library/fonts/families/outfit/outfit-latin-ext-400-normal.woff2",
+      "/library/fonts/families/outfit/outfit-latin-ext-400-normal.woff",
+      "/library/fonts/families/outfit/outfit-latin-400-normal.woff2",
+      "/library/fonts/families/outfit/outfit-latin-400-normal.woff",
+      "/library/fonts/families/outfit/outfit-latin-ext-700-normal.woff2",
+      "/library/fonts/families/outfit/outfit-latin-ext-700-normal.woff",
+      "/library/fonts/families/outfit/outfit-latin-700-normal.woff2",
+      "/library/fonts/families/outfit/outfit-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-outfit.txt",
+    "package": "@fontsource/outfit",
+    "version": "5.3.1",
+    "integrity": "sha512-lawNhYEgHNDe6Bm99TPkCOa/rzVN19NAbU5NlM4wo04xpNBI1tguR2kdlRR0v8AldQbgBPyZN5Z9DequdfbVxA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8
+  }
+}

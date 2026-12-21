@@ -1,0 +1,162 @@
+{
+  "id": "n-11570a0cb925c067-1",
+  "name": "社區公園更新公告分流",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "62px 32px",
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-11570a0cb925c067-2",
+      "name": "社區公園更新公告分流",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1020px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-11570a0cb925c067-3",
+          "name": "公告分流 · 公共景觀",
+          "type": "text",
+          "props": {
+            "text": "公告分流 · 公共景觀"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#15803d"
+          },
+          "children": []
+        },
+        {
+          "id": "n-11570a0cb925c067-4",
+          "name": "北側林蔭步道改善工程公告：居民繞行與完工開放說明",
+          "type": "heading",
+          "props": {
+            "text": "北側林蔭步道改善工程公告：居民繞行與完工開放說明",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "27px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#0f172a"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-11570a0cb925c067-5",
+          "name": "南側兒童遊戲區與草坪維持正常開放；北側步道施工期間將分區圍設並於完工後辦理驗收巡檢。",
+          "type": "text",
+          "props": {
+            "text": "南側兒童遊戲區與草坪維持正常開放；北側步道施工期間將分區圍設並於完工後辦理驗收巡檢。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#334155"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-11570a0cb925c067-6",
+          "name": "聯繫景觀規劃窗口",
+          "type": "button",
+          "props": {
+            "text": "聯繫景觀規劃窗口",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#15803d",
+            "color": "#ffffff",
+            "borderRadius": "6px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "polyhaven-model-vintage_radio_transceiver",
+  "name": "復古無線電收發機 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "復古無線電收發機 通訊設備與硬體工程展示、訊號傳輸與儀器設計視覺 military army communications frequency dial field radio radio ww2 telegraph handset microphone 三維 產品 實物",
+  "path": "/library/models/polyhaven/vintage_radio_transceiver/e617518a9d231402.glb",
+  "sha256": "e617518a9d2314021d696dd30f365b3d0ddf2cd7ca667b13f05c56b73b9a622e",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/vintage_radio_transceiver",
+  "author": "Mateusz Sadek",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/vintage_radio_transceiver/e617518a9d231402.glb",
+    "cover": "/library/models/polyhaven/vintage_radio_transceiver/preview.png",
+    "countsAs": 1,
+    "description": "通訊設備與硬體工程展示、訊號傳輸與儀器設計視覺",
+    "sourceModelId": "vintage_radio_transceiver",
+    "polycount": 42350,
+    "meshCount": 14,
+    "partNames": [
+      "vintage_radio_transceiver",
+      "vintage_radio_transceiver_dial",
+      "vintage_radio_transceiver_cable",
+      "vintage_radio_transceiver_antenna",
+      "vintage_radio_transceiver_antenna_plug_a",
+      "vintage_radio_transceiver_antenna_plug_b",
+      "vintage_radio_transceiver_microphone",
+      "vintage_radio_transceiver_microphone_plug",
+      "vintage_radio_transceiver_morse_key_arm",
+      "vintage_radio_transceiver_morse_key_base",
+      "vintage_radio_transceiver_morse_key_plug",
+      "vintage_radio_transceiver_speaker",
+      "vintage_radio_transceiver_speaker_plug",
+      "vintage_radio_transceiver_cables"
+    ],
+    "sourceHashes": {
+      "gltf": "556b668305968576b00d9f809070cb6b193b62d30c39e46b8c05cc34911757c3",
+      "vintage_radio_transceiver.bin": "392976de8f78517141a42c8a4685463c8db508d3ce4ac04e7235d6a5374c0de1",
+      "textures/vintage_radio_transceiver_nor_gl_1k.jpg": "2f8136500d3a82cdab92efb12f6871656b4f6f920aa85f639156ba22c97b2ce4",
+      "textures/vintage_radio_transceiver_diff_1k.jpg": "a730d1fa041bdead966ed04d501638de839ebde0163a64becac2132d9268bfe6",
+      "textures/vintage_radio_transceiver_arm_1k.jpg": "86e404440f9ccea0d6d554810bb5d98d4d7c6052271a97c82180238f1d0b6450",
+      "textures/vintage_radio_transceiver_accessories_nor_gl_1k.jpg": "0d64ee0718c78f49ad5ef9a13c4eddb92afa9a9dd0f52da1c5bd5778e1367d6b",
+      "textures/vintage_radio_transceiver_accessories_diff_1k.jpg": "54b544c6fd2e478ae75e1e5ac0361d95c423b6be393819e6df8965e119d53c3a",
+      "textures/vintage_radio_transceiver_accessories_arm_1k.jpg": "c3aa2b5f4bfe0fbc7409556b400b2159edb14d6b77cd14e501c6b875144db362"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "c02ec7cabc2b456e10b80eb405d23c3e99702daf56e89ccd81d852f7f22659f3",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

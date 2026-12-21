@@ -1,0 +1,307 @@
+{
+  "id": "n-ccc7fb6c345de743-1",
+  "name": "晶圓表面粗糙度奈米量測與掃描回撤序列",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#0b1220",
+    "color": "#e2e8f0",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "20px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-ccc7fb6c345de743-2",
+      "name": "表面輪廓量測與掃描校準序列",
+      "type": "heading",
+      "props": {
+        "text": "表面輪廓量測與掃描校準序列",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#38bdf8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-ccc7fb6c345de743-3",
+      "name": "先鎖定量測起點並完成單點掃描，再比對粗糙度示範標籤（Ra 0.24 nm 屬虛構模擬）。",
+      "type": "text",
+      "props": {
+        "text": "先鎖定量測起點並完成單點掃描，再比對粗糙度示範標籤（Ra 0.24 nm 屬虛構模擬）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 22px 0",
+        "background": "transparent",
+        "color": "#94a3b8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-ccc7fb6c345de743-4",
+      "name": "晶圓表面粗糙度奈米量測與掃描回撤序列",
+      "type": "grid",
+      "props": {
+        "backgroundImage": ""
+      },
+      "style": {
+        "padding": "16px",
+        "margin": "0 0 22px 0",
+        "background": "#111c33",
+        "color": "#e2e8f0",
+        "border": "1px solid #1e3a5f",
+        "borderRadius": "8px",
+        "display": "grid",
+        "gap": "14px",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))"
+      },
+      "children": [
+        {
+          "id": "n-ccc7fb6c345de743-5",
+          "name": "掃描段：探針沿設定路徑移動並取樣（示範）",
+          "type": "text",
+          "props": {
+            "text": "掃描段：探針沿設定路徑移動並取樣（示範）"
+          },
+          "style": {
+            "padding": "12px",
+            "margin": "0",
+            "background": "#0b1220",
+            "color": "#7dd3fc",
+            "border": "1px solid #0284c7",
+            "borderRadius": "6px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "left"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "載台掃描回撤歸位循環",
+            "trigger": "loop",
+            "duration": 3400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 18,
+                "y": -8,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 2,
+                "blur": 0,
+                "offset": 0.38
+              },
+              {
+                "x": -7,
+                "y": 4,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": -1,
+                "blur": 0,
+                "offset": 0.68
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.88
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-ccc7fb6c345de743-6",
+          "name": "基線段：濾波擬合與波峰波谷統計（示範）",
+          "type": "text",
+          "props": {
+            "text": "基線段：濾波擬合與波峰波谷統計（示範）"
+          },
+          "style": {
+            "padding": "12px",
+            "margin": "0",
+            "background": "#0b1220",
+            "color": "#bae6fd",
+            "border": "1px solid #1e3a5f",
+            "borderRadius": "6px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-ccc7fb6c345de743-7",
+      "name": "奈米量測與精密光學檢測機台示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-14.png",
+        "alt": "奈米量測與精密光學檢測機台示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 22px 0",
+        "background": "#111c33",
+        "border": "1px solid #1e3a5f",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "210px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-ccc7fb6c345de743-8",
+      "name": "檢視表面量測設備",
+      "type": "button",
+      "props": {
+        "text": "檢視表面量測設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#0ea5e9",
+        "color": "#082f49",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "按鍵觸覺點擊微壓定",
+        "trigger": "click",
+        "duration": 350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "scale": 0.95,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.35
+          },
+          {
+            "x": 0,
+            "y": -2,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.78
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "n-ece3a645ca18e4ca-1",
+  "name": "老屋結構補強與活化公告",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "60px 32px",
+    "background": "#e7e5e4",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-ece3a645ca18e4ca-2",
+      "name": "老屋結構補強與活化公告",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "960px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-ece3a645ca18e4ca-3",
+          "name": "工程與保存公告",
+          "type": "text",
+          "props": {
+            "text": "工程與保存公告"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#991b1b"
+          },
+          "children": []
+        },
+        {
+          "id": "n-ece3a645ca18e4ca-4",
+          "name": "磚造街屋耐震補強第一階段進場，側巷人行通道改道說明",
+          "type": "heading",
+          "props": {
+            "text": "磚造街屋耐震補強第一階段進場，側巷人行通道改道說明",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "26px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#1c1917"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-ece3a645ca18e4ca-5",
+          "name": "施工期間保留原有立面磚飾與騎樓尺度，並於鄰側設置安全護欄與指引標示，確保行人通行安全。",
+          "type": "text",
+          "props": {
+            "text": "施工期間保留原有立面磚飾與騎樓尺度，並於鄰側設置安全護欄與指引標示，確保行人通行安全。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#292524"
+          },
+          "children": []
+        },
+        {
+          "id": "n-ece3a645ca18e4ca-6",
+          "name": "聯絡工程協調窗口",
+          "type": "button",
+          "props": {
+            "text": "聯絡工程協調窗口",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#991b1b",
+            "color": "#ffffff",
+            "borderRadius": "6px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

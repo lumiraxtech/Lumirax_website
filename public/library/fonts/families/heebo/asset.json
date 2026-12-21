@@ -1,0 +1,60 @@
+{
+  "id": "font-heebo",
+  "name": "Heebo",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Heebo heebo 無襯線 多語系科技產品介面、現代品牌官網與清晰列表文字 英文 字體",
+  "path": "/library/fonts/families/heebo/family.css",
+  "sha256": "1f2df827204d27a2033e73b9d3157bcca9835d7cd9217ed924b77ba86d1c55b0",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/heebo",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Heebo",
+    "css": "/library/fonts/families/heebo/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/heebo/family.css",
+      "/library/fonts/families/heebo/heebo-hebrew-400-normal.woff2",
+      "/library/fonts/families/heebo/heebo-hebrew-400-normal.woff",
+      "/library/fonts/families/heebo/heebo-math-400-normal.woff2",
+      "/library/fonts/families/heebo/heebo-math-400-normal.woff",
+      "/library/fonts/families/heebo/heebo-symbols-400-normal.woff2",
+      "/library/fonts/families/heebo/heebo-symbols-400-normal.woff",
+      "/library/fonts/families/heebo/heebo-latin-ext-400-normal.woff2",
+      "/library/fonts/families/heebo/heebo-latin-ext-400-normal.woff",
+      "/library/fonts/families/heebo/heebo-latin-400-normal.woff2",
+      "/library/fonts/families/heebo/heebo-latin-400-normal.woff",
+      "/library/fonts/families/heebo/heebo-hebrew-700-normal.woff2",
+      "/library/fonts/families/heebo/heebo-hebrew-700-normal.woff",
+      "/library/fonts/families/heebo/heebo-math-700-normal.woff2",
+      "/library/fonts/families/heebo/heebo-math-700-normal.woff",
+      "/library/fonts/families/heebo/heebo-symbols-700-normal.woff2",
+      "/library/fonts/families/heebo/heebo-symbols-700-normal.woff",
+      "/library/fonts/families/heebo/heebo-latin-ext-700-normal.woff2",
+      "/library/fonts/families/heebo/heebo-latin-ext-700-normal.woff",
+      "/library/fonts/families/heebo/heebo-latin-700-normal.woff2",
+      "/library/fonts/families/heebo/heebo-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-heebo.txt",
+    "package": "@fontsource/heebo",
+    "version": "5.3.1",
+    "integrity": "sha512-DkXw9EP3R1Uv5i0q97VNigodA+aN9Wk7ksCcGeIC5hj5ykbUaKHHbXLg/YFEl47bdh7Y31eVHA5hol7lUiX45w==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 20,
+    "countsAs": 1,
+    "description": "無襯線 · 多語系科技產品介面、現代品牌官網與清晰列表文字",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

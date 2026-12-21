@@ -1,0 +1,352 @@
+{
+  "id": "n-fc481ce630691a7a-1",
+  "name": "低延遲推理引擎效能矩陣",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#0b1120",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-fc481ce630691a7a-2",
+      "name": "核心演算法效能與低延遲表現",
+      "type": "heading",
+      "props": {
+        "text": "核心演算法效能與低延遲表現",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "lineHeight": "1.25",
+        "textAlign": "center",
+        "margin": "0 0 12px 0",
+        "color": "#f8fafc"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-fc481ce630691a7a-3",
+      "name": "針對高頻推論管線調校的張量排程架構，兼顧即時反應與算力密度。",
+      "type": "text",
+      "props": {
+        "text": "針對高頻推論管線調校的張量排程架構，兼顧即時反應與算力密度。"
+      },
+      "style": {
+        "fontSize": "16px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#94a3b8",
+        "maxWidth": "680px",
+        "margin": "0 auto 40px auto"
+      },
+      "children": []
+    },
+    {
+      "id": "n-fc481ce630691a7a-4",
+      "name": "低延遲推理引擎效能矩陣",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "24px",
+        "maxWidth": "1120px",
+        "margin": "0 auto 36px auto"
+      },
+      "children": [
+        {
+          "id": "n-fc481ce630691a7a-5",
+          "name": "低延遲推理引擎效能矩陣",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#111827",
+            "border": "1px solid #1e293b",
+            "borderRadius": "12px",
+            "padding": "24px",
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-fc481ce630691a7a-6",
+              "name": "算力晶片圖示",
+              "type": "icon",
+              "props": {
+                "src": "/library/generated/gemini-technology-01.png",
+                "size": 40,
+                "alt": "算力晶片圖示"
+              },
+              "style": {
+                "borderRadius": "8px",
+                "objectFit": "cover"
+              },
+              "children": []
+            },
+            {
+              "id": "n-fc481ce630691a7a-7",
+              "name": "P99 延遲低於 4.2 毫秒",
+              "type": "heading",
+              "props": {
+                "text": "P99 延遲低於 4.2 毫秒",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "20px",
+                "fontWeight": "600",
+                "color": "#38bdf8",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-fc481ce630691a7a-8",
+              "name": "動態記憶體池減少頻繁配置開銷，維持連續串流時的穩定回應。",
+              "type": "text",
+              "props": {
+                "text": "動態記憶體池減少頻繁配置開銷，維持連續串流時的穩定回應。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-fc481ce630691a7a-9",
+          "name": "低延遲推理引擎效能矩陣",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#111827",
+            "border": "1px solid #1e293b",
+            "borderRadius": "12px",
+            "padding": "24px",
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-fc481ce630691a7a-10",
+              "name": "資料流節點圖示",
+              "type": "icon",
+              "props": {
+                "src": "/library/generated/gemini-technology-02.png",
+                "size": 40,
+                "alt": "資料流節點圖示"
+              },
+              "style": {
+                "borderRadius": "8px",
+                "objectFit": "cover"
+              },
+              "children": []
+            },
+            {
+              "id": "n-fc481ce630691a7a-11",
+              "name": "混合精度自動路由",
+              "type": "heading",
+              "props": {
+                "text": "混合精度自動路由",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "20px",
+                "fontWeight": "600",
+                "color": "#38bdf8",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-fc481ce630691a7a-12",
+              "name": "依算子敏感度動態切換計算精度，在幾乎無損準確度下提升吞吐量。",
+              "type": "text",
+              "props": {
+                "text": "依算子敏感度動態切換計算精度，在幾乎無損準確度下提升吞吐量。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-fc481ce630691a7a-13",
+          "name": "低延遲推理引擎效能矩陣",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#111827",
+            "border": "1px solid #1e293b",
+            "borderRadius": "12px",
+            "padding": "24px",
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-fc481ce630691a7a-14",
+              "name": "平行運算矩陣圖示",
+              "type": "icon",
+              "props": {
+                "src": "/library/generated/gemini-technology-03.png",
+                "size": 40,
+                "alt": "平行運算矩陣圖示"
+              },
+              "style": {
+                "borderRadius": "8px",
+                "objectFit": "cover"
+              },
+              "children": []
+            },
+            {
+              "id": "n-fc481ce630691a7a-15",
+              "name": "多核心零拷貝管線",
+              "type": "heading",
+              "props": {
+                "text": "多核心零拷貝管線",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "20px",
+                "fontWeight": "600",
+                "color": "#38bdf8",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-fc481ce630691a7a-16",
+              "name": "前處理與推論共用共享緩衝區，降低 CPU 與加速器之間的搬運瓶頸。",
+              "type": "text",
+              "props": {
+                "text": "前處理與推論共用共享緩衝區，降低 CPU 與加速器之間的搬運瓶頸。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-fc481ce630691a7a-17",
+      "name": "低延遲推理引擎效能矩陣",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center",
+        "padding": "8px 0 0 0"
+      },
+      "children": [
+        {
+          "id": "n-fc481ce630691a7a-18",
+          "name": "檢視軟體架構",
+          "type": "button",
+          "props": {
+            "text": "檢視軟體架構",
+            "href": "/software"
+          },
+          "style": {
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "padding": "12px 28px",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

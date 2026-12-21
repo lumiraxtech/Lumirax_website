@@ -1,0 +1,49 @@
+{
+  "id": "font-pacifico",
+  "name": "Pacifico",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Pacifico pacifico 手寫 休閒餐飲品牌、夏日文創活動與圓潤刷子手寫標語 英文 字體",
+  "path": "/library/fonts/families/pacifico/family.css",
+  "sha256": "d06388a10a194924a591f44dd7ded037673638e6b2759da9bcbcb48da8e187af",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/pacifico",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Pacifico",
+    "css": "/library/fonts/families/pacifico/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/pacifico/family.css",
+      "/library/fonts/families/pacifico/pacifico-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/pacifico/pacifico-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/pacifico/pacifico-cyrillic-400-normal.woff2",
+      "/library/fonts/families/pacifico/pacifico-cyrillic-400-normal.woff",
+      "/library/fonts/families/pacifico/pacifico-vietnamese-400-normal.woff2",
+      "/library/fonts/families/pacifico/pacifico-vietnamese-400-normal.woff",
+      "/library/fonts/families/pacifico/pacifico-latin-ext-400-normal.woff2",
+      "/library/fonts/families/pacifico/pacifico-latin-ext-400-normal.woff",
+      "/library/fonts/families/pacifico/pacifico-latin-400-normal.woff2",
+      "/library/fonts/families/pacifico/pacifico-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-pacifico.txt",
+    "package": "@fontsource/pacifico",
+    "version": "5.3.1",
+    "integrity": "sha512-t6Eh849ji8bdklgZONk3s2ycykL5cBwzFInPBtAgoEOBZDwzRxj44xw93nP8FfORqc5k3GNIJe/8N1rMNVKPuQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 10,
+    "countsAs": 1,
+    "description": "手寫 · 休閒餐飲品牌、夏日文創活動與圓潤刷子手寫標語",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

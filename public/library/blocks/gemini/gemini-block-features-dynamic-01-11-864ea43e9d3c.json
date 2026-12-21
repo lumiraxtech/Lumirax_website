@@ -1,0 +1,311 @@
+{
+  "id": "n-d7099a88f96cf915-1",
+  "name": "聲學：空間吸音與混響控制建築",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "76px 24px",
+    "background": "#f5f0e8",
+    "color": "#292524"
+  },
+  "children": [
+    {
+      "id": "n-d7099a88f96cf915-2",
+      "name": "雕塑室內聲場，讓每一句話都聽得清楚",
+      "type": "heading",
+      "props": {
+        "text": "雕塑室內聲場，讓每一句話都聽得清楚",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-d7099a88f96cf915-3",
+      "name": "透過吸音與擴散材質配置，抑制多餘回音，打造舒適的展演與交談空間。",
+      "type": "text",
+      "props": {
+        "text": "透過吸音與擴散材質配置，抑制多餘回音，打造舒適的展演與交談空間。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.65",
+        "color": "#57534e",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-d7099a88f96cf915-4",
+      "name": "聲學：空間吸音與混響控制建築",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 1fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-d7099a88f96cf915-5",
+          "name": "建築室內聲學牆面與空間幾何設計",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-01.png",
+            "alt": "建築室內聲學牆面與空間幾何設計"
+          },
+          "style": {
+            "width": "100%",
+            "height": "300px",
+            "objectFit": "cover",
+            "borderRadius": "6px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "展館雙軸分步進場",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 160,
+                "y": 90,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 90,
+                "scale": 0.97,
+                "opacity": 0.72,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.44
+              },
+              {
+                "x": 0,
+                "y": 18,
+                "scale": 0.99,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.74
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-d7099a88f96cf915-6",
+          "name": "聲學：空間吸音與混響控制建築",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-d7099a88f96cf915-7",
+              "name": "適當混響時間",
+              "type": "heading",
+              "props": {
+                "text": "適當混響時間",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#92400e",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              },
+              "motion": {
+                "preset": "none",
+                "name": "階台升起駐留",
+                "trigger": "scroll",
+                "duration": 1950,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 0,
+                    "y": 150,
+                    "scale": 0.95,
+                    "opacity": 0.25,
+                    "rotate": 0,
+                    "blur": 7,
+                    "offset": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 16,
+                    "scale": 1,
+                    "opacity": 0.95,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.58
+                  },
+                  {
+                    "x": 0,
+                    "y": 16,
+                    "scale": 1,
+                    "opacity": 0.95,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.76
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-d7099a88f96cf915-8",
+              "name": "避免過長尾音造成語音模糊，維持空間自然臨場感。",
+              "type": "text",
+              "props": {
+                "text": "避免過長尾音造成語音模糊，維持空間自然臨場感。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-d7099a88f96cf915-9",
+              "name": "分頻吸音配置",
+              "type": "heading",
+              "props": {
+                "text": "分頻吸音配置",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#92400e",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-d7099a88f96cf915-10",
+              "name": "針對中高頻反射與低頻駐波分別處理，聽感更均衡。",
+              "type": "text",
+              "props": {
+                "text": "針對中高頻反射與低頻駐波分別處理，聽感更均衡。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-d7099a88f96cf915-11",
+      "name": "洽詢建築聲學設計",
+      "type": "button",
+      "props": {
+        "text": "洽詢建築聲學設計",
+        "href": "/contact"
+      },
+      "style": {
+        "background": "#92400e",
+        "color": "#fffbeb",
+        "padding": "12px 24px",
+        "borderRadius": "6px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "id": "n-a61b360a78a0bf41-1",
+  "name": "機房與測試設備維護公告",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "64px 32px",
+    "background": "#111827",
+    "color": "#f9fafb"
+  },
+  "children": [
+    {
+      "id": "n-a61b360a78a0bf41-2",
+      "name": "測試平台與機房維護公告",
+      "type": "heading",
+      "props": {
+        "text": "測試平台與機房維護公告",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "29px",
+        "fontWeight": "700",
+        "margin": "0 0 18px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-a61b360a78a0bf41-3",
+      "name": "機房與測試設備維護公告",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "22px",
+        "padding": "22px",
+        "background": "#1f2937",
+        "borderRadius": "8px",
+        "border": "1px solid #374151"
+      },
+      "children": [
+        {
+          "id": "n-a61b360a78a0bf41-4",
+          "name": "機房與測試設備維護公告",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-a61b360a78a0bf41-5",
+              "name": "維護時段：本週六 01:00 至 05:00（進行 UPS 電池組巡檢與核心交換器韌體更新）",
+              "type": "text",
+              "props": {
+                "text": "維護時段：本週六 01:00 至 05:00（進行 UPS 電池組巡檢與核心交換器韌體更新）"
+              },
+              "style": {
+                "fontSize": "15px",
+                "fontWeight": "600",
+                "color": "#fcd34d",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-a61b360a78a0bf41-6",
+              "name": "影響範圍：遠端遙測沙箱與批次驗證佇列將短暫中斷，既有已完成報表與本機快取不受影響。",
+              "type": "text",
+              "props": {
+                "text": "影響範圍：遠端遙測沙箱與批次驗證佇列將短暫中斷，既有已完成報表與本機快取不受影響。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d1d5db",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-a61b360a78a0bf41-7",
+          "name": "機房與測試設備維護公告",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "10px",
+            "alignItems": "center"
+          },
+          "children": [
+            {
+              "id": "n-a61b360a78a0bf41-8",
+              "name": "若需調整測試排程或緊急支援，請提前聯繫服務窗口。",
+              "type": "text",
+              "props": {
+                "text": "若需調整測試排程或緊急支援，請提前聯繫服務窗口。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "color": "#e5e7eb",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-a61b360a78a0bf41-9",
+              "name": "聯繫維運窗口",
+              "type": "button",
+              "props": {
+                "text": "聯繫維運窗口",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "10px 16px",
+                "background": "#f59e0b",
+                "color": "#111827",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "700"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

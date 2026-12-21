@@ -1,0 +1,219 @@
+{
+  "id": "n-2e4ce41a05421f2e-1",
+  "name": "賽事部署：選手設定檔一鍵同步與快速換機",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#09090b",
+    "color": "#fafafa"
+  },
+  "children": [
+    {
+      "id": "n-2e4ce41a05421f2e-2",
+      "name": "登台即套用熟悉手感，換機也能快速進入狀態",
+      "type": "heading",
+      "props": {
+        "text": "登台即套用熟悉手感，換機也能快速進入狀態",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-2e4ce41a05421f2e-3",
+      "name": "集中管理選手設定檔與備用配置，縮短賽前調校與突發換機的準備時間。",
+      "type": "text",
+      "props": {
+        "text": "集中管理選手設定檔與備用配置，縮短賽前調校與突發換機的準備時間。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#a1a1aa",
+        "margin": "0 0 24px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-2e4ce41a05421f2e-4",
+      "name": "電競賽事主機與競技選手桌面配置",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-04.png",
+        "alt": "電競賽事主機與競技選手桌面配置"
+      },
+      "style": {
+        "width": "100%",
+        "height": "260px",
+        "objectFit": "cover",
+        "borderRadius": "10px",
+        "margin": "0 0 22px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "載台掃描回撤歸位循環",
+        "trigger": "loop",
+        "duration": 3400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 18,
+            "y": -8,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 2,
+            "blur": 0,
+            "offset": 0.38
+          },
+          {
+            "x": -7,
+            "y": 4,
+            "scale": 0.99,
+            "opacity": 1,
+            "rotate": -1,
+            "blur": 0,
+            "offset": 0.68
+          },
+          {
+            "x": -3,
+            "y": 2,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.88
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-2e4ce41a05421f2e-5",
+      "name": "・完整保存鍵位、靈敏度與音效參數，減少賽前重複設定\n・備用機台可快速載入同組設定，降低突發狀況干擾\n・支援本地與雲端雙備份，降低遺失風險",
+      "type": "text",
+      "props": {
+        "text": "・完整保存鍵位、靈敏度與音效參數，減少賽前重複設定\n・備用機台可快速載入同組設定，降低突發狀況干擾\n・支援本地與雲端雙備份，降低遺失風險"
+      },
+      "style": {
+        "fontSize": "14px",
+        "lineHeight": "1.85",
+        "color": "#e4e4e7",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "按鍵觸覺點擊微壓定",
+        "trigger": "click",
+        "duration": 350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "scale": 0.95,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.35
+          },
+          {
+            "x": 0,
+            "y": -2,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.78
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-2e4ce41a05421f2e-6",
+      "name": "探索電競控制軟體",
+      "type": "button",
+      "props": {
+        "text": "探索電競控制軟體",
+        "href": "/software"
+      },
+      "style": {
+        "background": "#9333ea",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

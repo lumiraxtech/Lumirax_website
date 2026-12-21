@@ -1,0 +1,290 @@
+{
+  "id": "n-da3b09b9b60f4b3f-1",
+  "name": "實驗室開放日議程與實作時段",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#ffffff",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-da3b09b9b60f4b3f-2",
+      "name": "實驗室開放日議程公告",
+      "type": "heading",
+      "props": {
+        "text": "實驗室開放日議程公告",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-da3b09b9b60f4b3f-3",
+      "name": "實驗室開放日議程與實作時段",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, 1fr)",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-da3b09b9b60f4b3f-4",
+          "name": "實驗室開放日議程與實作時段",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "18px",
+            "background": "#f8fafc",
+            "border": "1px solid #e2e8f0",
+            "borderRadius": "8px"
+          },
+          "children": [
+            {
+              "id": "n-da3b09b9b60f4b3f-5",
+              "name": "09:30 - 11:00",
+              "type": "text",
+              "props": {
+                "text": "09:30 - 11:00"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#4338ca",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-da3b09b9b60f4b3f-6",
+              "name": "光學暗房與量測平台導覽",
+              "type": "heading",
+              "props": {
+                "text": "光學暗房與量測平台導覽",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-da3b09b9b60f4b3f-7",
+              "name": "實地觀察防振隔音結構與高解析成像校正流程。",
+              "type": "text",
+              "props": {
+                "text": "實地觀察防振隔音結構與高解析成像校正流程。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "color": "#475569",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-da3b09b9b60f4b3f-8",
+          "name": "實驗室開放日議程與實作時段",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "18px",
+            "background": "#f8fafc",
+            "border": "1px solid #e2e8f0",
+            "borderRadius": "8px"
+          },
+          "children": [
+            {
+              "id": "n-da3b09b9b60f4b3f-9",
+              "name": "13:30 - 15:00",
+              "type": "text",
+              "props": {
+                "text": "13:30 - 15:00"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#4338ca",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-da3b09b9b60f4b3f-10",
+              "name": "即時遙測與診斷工具實作",
+              "type": "heading",
+              "props": {
+                "text": "即時遙測與診斷工具實作",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-da3b09b9b60f4b3f-11",
+              "name": "示範異常波形擷取、日誌比對與參數調整操作。",
+              "type": "text",
+              "props": {
+                "text": "示範異常波形擷取、日誌比對與參數調整操作。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "color": "#475569",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-da3b09b9b60f4b3f-12",
+          "name": "實驗室開放日議程與實作時段",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "18px",
+            "background": "#f8fafc",
+            "border": "1px solid #e2e8f0",
+            "borderRadius": "8px"
+          },
+          "children": [
+            {
+              "id": "n-da3b09b9b60f4b3f-13",
+              "name": "15:30 - 17:00",
+              "type": "text",
+              "props": {
+                "text": "15:30 - 17:00"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#4338ca",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-da3b09b9b60f4b3f-14",
+              "name": "系統整合與落地問答",
+              "type": "heading",
+              "props": {
+                "text": "系統整合與落地問答",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-da3b09b9b60f4b3f-15",
+              "name": "與研發工程師交流導入評估、介面相容與維運規劃。",
+              "type": "text",
+              "props": {
+                "text": "與研發工程師交流導入評估、介面相容與維運規劃。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "color": "#475569",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

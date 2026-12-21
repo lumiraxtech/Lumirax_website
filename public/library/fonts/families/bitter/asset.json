@@ -1,0 +1,51 @@
+{
+  "id": "font-bitter",
+  "name": "Bitter",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Bitter bitter 英文 字體 英文字型 serif",
+  "path": "/library/fonts/families/bitter/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/bitter",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "a9e3c962ffa50b6430e82c5b99c9ae0c09885a8427b2e7c919f1ccd6db79ce7e",
+  "meta": {
+    "family": "Bitter",
+    "css": "/library/fonts/families/bitter/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/bitter/family.css",
+      "/library/fonts/families/bitter/bitter-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/bitter/bitter-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/bitter/bitter-cyrillic-400-normal.woff2",
+      "/library/fonts/families/bitter/bitter-cyrillic-400-normal.woff",
+      "/library/fonts/families/bitter/bitter-vietnamese-400-normal.woff2",
+      "/library/fonts/families/bitter/bitter-vietnamese-400-normal.woff",
+      "/library/fonts/families/bitter/bitter-latin-ext-400-normal.woff2",
+      "/library/fonts/families/bitter/bitter-latin-ext-400-normal.woff",
+      "/library/fonts/families/bitter/bitter-latin-400-normal.woff2",
+      "/library/fonts/families/bitter/bitter-latin-400-normal.woff",
+      "/library/fonts/families/bitter/bitter-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/bitter/bitter-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/bitter/bitter-cyrillic-700-normal.woff2",
+      "/library/fonts/families/bitter/bitter-cyrillic-700-normal.woff",
+      "/library/fonts/families/bitter/bitter-vietnamese-700-normal.woff2",
+      "/library/fonts/families/bitter/bitter-vietnamese-700-normal.woff",
+      "/library/fonts/families/bitter/bitter-latin-ext-700-normal.woff2",
+      "/library/fonts/families/bitter/bitter-latin-ext-700-normal.woff",
+      "/library/fonts/families/bitter/bitter-latin-700-normal.woff2",
+      "/library/fonts/families/bitter/bitter-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-bitter.txt",
+    "package": "@fontsource/bitter",
+    "version": "5.3.1",
+    "integrity": "sha512-1W3jWjjZ/fELGhwpdgWOfjqe58svSqs+H8uLsXplknoYbJgEsixlgLgQ0d7kcBnBJtZhEYKoiuzboTs4tcMn8w==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 20
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "font-fira-sans",
+  "name": "Fira Sans",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Fira Sans fira-sans 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/fira-sans/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/fira-sans",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "a85e548ff4329b698be0fa1893902e5dfc2cd520a5507f3cda2bec04bf845048",
+  "meta": {
+    "family": "Fira Sans",
+    "css": "/library/fonts/families/fira-sans/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/fira-sans/family.css",
+      "/library/fonts/families/fira-sans/fira-sans-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/fira-sans/fira-sans-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/fira-sans/fira-sans-cyrillic-400-normal.woff2",
+      "/library/fonts/families/fira-sans/fira-sans-cyrillic-400-normal.woff",
+      "/library/fonts/families/fira-sans/fira-sans-greek-ext-400-normal.woff2",
+      "/library/fonts/families/fira-sans/fira-sans-greek-ext-400-normal.woff",
+      "/library/fonts/families/fira-sans/fira-sans-greek-400-normal.woff2",
+      "/library/fonts/families/fira-sans/fira-sans-greek-400-normal.woff",
+      "/library/fonts/families/fira-sans/fira-sans-vietnamese-400-normal.woff2",
+      "/library/fonts/families/fira-sans/fira-sans-vietnamese-400-normal.woff",
+      "/library/fonts/families/fira-sans/fira-sans-latin-ext-400-normal.woff2",
+      "/library/fonts/families/fira-sans/fira-sans-latin-ext-400-normal.woff",
+      "/library/fonts/families/fira-sans/fira-sans-latin-400-normal.woff2",
+      "/library/fonts/families/fira-sans/fira-sans-latin-400-normal.woff",
+      "/library/fonts/families/fira-sans/fira-sans-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/fira-sans/fira-sans-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/fira-sans/fira-sans-cyrillic-700-normal.woff2",
+      "/library/fonts/families/fira-sans/fira-sans-cyrillic-700-normal.woff",
+      "/library/fonts/families/fira-sans/fira-sans-greek-ext-700-normal.woff2",
+      "/library/fonts/families/fira-sans/fira-sans-greek-ext-700-normal.woff",
+      "/library/fonts/families/fira-sans/fira-sans-greek-700-normal.woff2",
+      "/library/fonts/families/fira-sans/fira-sans-greek-700-normal.woff",
+      "/library/fonts/families/fira-sans/fira-sans-vietnamese-700-normal.woff2",
+      "/library/fonts/families/fira-sans/fira-sans-vietnamese-700-normal.woff",
+      "/library/fonts/families/fira-sans/fira-sans-latin-ext-700-normal.woff2",
+      "/library/fonts/families/fira-sans/fira-sans-latin-ext-700-normal.woff",
+      "/library/fonts/families/fira-sans/fira-sans-latin-700-normal.woff2",
+      "/library/fonts/families/fira-sans/fira-sans-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-fira-sans.txt",
+    "package": "@fontsource/fira-sans",
+    "version": "5.3.1",
+    "integrity": "sha512-sBUso9lfQLENKKZXRPOesCtp7t/JmiivYGGI0lmK2s4eVneQxD1gkDcu8MoU39ovpJilcfU0VYraKLBMa2MHZA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 28
+  }
+}

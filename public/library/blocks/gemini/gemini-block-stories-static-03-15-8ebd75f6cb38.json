@@ -1,0 +1,143 @@
+{
+  "id": "n-5644d8cb4f666988-1",
+  "name": "光學與控制協同導入故事",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0e1726",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-5644d8cb4f666988-2",
+      "name": "光學與控制協同導入故事",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-5644d8cb4f666988-3",
+          "name": "光學擷取與控制軟體協同實錄",
+          "type": "heading",
+          "props": {
+            "text": "光學擷取與控制軟體協同實錄",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-5644d8cb4f666988-4",
+          "name": "探索軟體平台",
+          "type": "button",
+          "props": {
+            "text": "探索軟體平台",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-5644d8cb4f666988-5",
+      "name": "分散式運算與控制系統場景",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-12.png",
+        "alt": "分散式運算與控制系統場景"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-5644d8cb4f666988-6",
+      "name": "將影像判別結果直接串接至排程與提示規則，讓現場人員更快掌握處理順序。",
+      "type": "text",
+      "props": {
+        "text": "將影像判別結果直接串接至排程與提示規則，讓現場人員更快掌握處理順序。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": 1.6,
+        "color": "#cbd5e1",
+        "textAlign": "left"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "polyhaven-model-book_encyclopedia_set_01",
+  "name": "百科全書套書 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "百科全書套書 企業圖書角與知識庫展示、參考資料與學習資源 bookshelf books library reading encyclopedia set 三維 產品 實物",
+  "path": "/library/models/polyhaven/book_encyclopedia_set_01/068c254fa7e969e3.glb",
+  "sha256": "068c254fa7e969e35bac06c74f74db19efd13e573e9454121c62f4026517c6a8",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/book_encyclopedia_set_01",
+  "author": "John Malcolm",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/book_encyclopedia_set_01/068c254fa7e969e3.glb",
+    "cover": "/library/models/polyhaven/book_encyclopedia_set_01/preview.png",
+    "countsAs": 1,
+    "description": "企業圖書角與知識庫展示、參考資料與學習資源",
+    "sourceModelId": "book_encyclopedia_set_01",
+    "polycount": 67306,
+    "meshCount": 20,
+    "partNames": [
+      "book_encyclopedia_set_01_book01",
+      "book_encyclopedia_set_01_book02",
+      "book_encyclopedia_set_01_book03",
+      "book_encyclopedia_set_01_book04",
+      "book_encyclopedia_set_01_book05",
+      "book_encyclopedia_set_01_book06",
+      "book_encyclopedia_set_01_book07",
+      "book_encyclopedia_set_01_book08",
+      "book_encyclopedia_set_01_book09",
+      "book_encyclopedia_set_01_book10",
+      "book_encyclopedia_set_01_book11",
+      "book_encyclopedia_set_01_book12",
+      "book_encyclopedia_set_01_book13",
+      "book_encyclopedia_set_01_book14",
+      "book_encyclopedia_set_01_book15",
+      "book_encyclopedia_set_01_book16",
+      "book_encyclopedia_set_01_book17",
+      "book_encyclopedia_set_01_book18",
+      "book_encyclopedia_set_01_book19",
+      "book_encyclopedia_set_01_book20"
+    ],
+    "sourceHashes": {
+      "gltf": "89eb80fffd619ebbe5043d632bd8cf25b2d68a3614aee2f356e850c69ae498ba",
+      "book_encyclopedia_set_01.bin": "bbc726698b6e40ab5537b73e082f7bb4db97b9e6f978f52cdaf763dddc85d9ba",
+      "textures/book_encyclopedia_set_01_cover_nor_gl_1k.jpg": "17ad410f2d1aab487e47c729a5b988ea4e4d196679c8696331b7960e77a91c17",
+      "textures/book_encyclopedia_set_01_cover_diff_1k.jpg": "a456aae6ef0ab24769527cccac5313a802ad253584c49fc10a377ce75969d382",
+      "textures/book_encyclopedia_set_01_cover_arm_1k.jpg": "ab19b627092da77770de2212a04785940feb2df0957cab8993742a6b8b3f7bff",
+      "textures/book_encyclopedia_set_01_paper_nor_gl_1k.jpg": "705f4380c654c44d086ceb120595078e562438c6e4ba01458d2d23fd61483d9d",
+      "textures/book_encyclopedia_set_01_paper_diff_1k.jpg": "b552d6829b75db7a75012bb761068c63507b69e8e944597ea53f6d1a70efa36c",
+      "textures/book_encyclopedia_set_01_paper_roughness_1k.jpg": "62d875e9427f5d71f1bb4d9dc9569e34465bfd3067b8b13f5644b73e23a09fa3"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "016f5056102dad5e5937c71bffa25b2b6506f0c0bf45b2c247e31ee3152eb065",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

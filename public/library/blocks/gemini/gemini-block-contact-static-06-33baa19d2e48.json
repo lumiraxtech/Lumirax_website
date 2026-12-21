@@ -1,0 +1,199 @@
+{
+  "id": "n-fa7abc68a5b13cba-1",
+  "name": "工業自動化設備採購合作頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#101827",
+    "color": "#f8fafc",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-fa7abc68a5b13cba-2",
+      "name": "工業自動化設備採購合作頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.1fr 1fr 0.9fr",
+        "gap": "28px",
+        "maxWidth": "1180px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-fa7abc68a5b13cba-3",
+          "name": "工業自動化設備採購合作頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-fa7abc68a5b13cba-4",
+              "name": "設備採購與產線導入合作",
+              "type": "heading",
+              "props": {
+                "text": "設備採購與產線導入合作",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-fa7abc68a5b13cba-5",
+              "name": "提供模組化檢測與搬運設備採購諮詢、廠務需求清單與交期排程評估。",
+              "type": "text",
+              "props": {
+                "text": "提供模組化檢測與搬運設備採購諮詢、廠務需求清單與交期排程評估。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-fa7abc68a5b13cba-6",
+              "name": "採購窗口：procurement@example-fabtech.org｜(04) 2350-0612",
+              "type": "text",
+              "props": {
+                "text": "採購窗口：procurement@example-fabtech.org｜(04) 2350-0612"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#7dd3fc"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-fa7abc68a5b13cba-7",
+          "name": "自動化產線精密設備模組與控制機櫃",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-14.png",
+            "alt": "自動化產線精密設備模組與控制機櫃"
+          },
+          "style": {
+            "width": "100%",
+            "height": "170px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-fa7abc68a5b13cba-8",
+          "name": "工業自動化設備採購合作頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-fa7abc68a5b13cba-9",
+              "name": "洽詢採購方案",
+              "type": "button",
+              "props": {
+                "text": "洽詢採購方案",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "12px 18px",
+                "background": "#0284c7",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600"
+              },
+              "children": []
+            },
+            {
+              "id": "n-fa7abc68a5b13cba-10",
+              "name": "瀏覽設備型錄",
+              "type": "button",
+              "props": {
+                "text": "瀏覽設備型錄",
+                "href": "/equipment"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "12px 18px",
+                "background": "#1e293b",
+                "color": "#e2e8f0",
+                "border": "1px solid #334155",
+                "borderRadius": "6px",
+                "fontSize": "14px"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

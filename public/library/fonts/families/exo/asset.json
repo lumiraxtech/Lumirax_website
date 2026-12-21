@@ -1,0 +1,52 @@
+{
+  "id": "font-exo",
+  "name": "Exo",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Exo exo 無襯線 電競戰隊視覺、科幻主題遊戲官網與科技感主標題 英文 字體",
+  "path": "/library/fonts/families/exo/family.css",
+  "sha256": "483f6f7dd5fc89cadd014dcdbc6d936901327e66fadca153a8b382f6c6688dc1",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/exo",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Exo",
+    "css": "/library/fonts/families/exo/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/exo/family.css",
+      "/library/fonts/families/exo/exo-vietnamese-400-normal.woff2",
+      "/library/fonts/families/exo/exo-vietnamese-400-normal.woff",
+      "/library/fonts/families/exo/exo-latin-ext-400-normal.woff2",
+      "/library/fonts/families/exo/exo-latin-ext-400-normal.woff",
+      "/library/fonts/families/exo/exo-latin-400-normal.woff2",
+      "/library/fonts/families/exo/exo-latin-400-normal.woff",
+      "/library/fonts/families/exo/exo-vietnamese-700-normal.woff2",
+      "/library/fonts/families/exo/exo-vietnamese-700-normal.woff",
+      "/library/fonts/families/exo/exo-latin-ext-700-normal.woff2",
+      "/library/fonts/families/exo/exo-latin-ext-700-normal.woff",
+      "/library/fonts/families/exo/exo-latin-700-normal.woff2",
+      "/library/fonts/families/exo/exo-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-exo.txt",
+    "package": "@fontsource/exo",
+    "version": "5.3.1",
+    "integrity": "sha512-m2CQ0f0BOrMIax37G7+qaHZCWXKIrHi0zqIyI8MYPNIO9Sw4upiIlGA4ivi9I8jc+4f+ujiAcR4YtrzlhiGgCQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "無襯線 · 電競戰隊視覺、科幻主題遊戲官網與科技感主標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

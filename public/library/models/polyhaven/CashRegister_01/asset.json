@@ -1,0 +1,48 @@
+{
+  "id": "polyhaven-model-CashRegister_01",
+  "name": "收銀機 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "收銀機 智慧零售與POS系統展示、門市結帳與商業交易場景 commercial store vintage cash transaction register money sales convenience store cashier retail business 三維 產品 實物",
+  "path": "/library/models/polyhaven/CashRegister_01/289ddea4439d810c.glb",
+  "sha256": "289ddea4439d810c493ed8b53b3737a9a12482ceb101061d487c1d71ed36fca9",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/CashRegister_01",
+  "author": "Joe Seabuhr",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/CashRegister_01/289ddea4439d810c.glb",
+    "cover": "/library/models/polyhaven/CashRegister_01/preview.png",
+    "countsAs": 1,
+    "description": "智慧零售與POS系統展示、門市結帳與商業交易場景",
+    "sourceModelId": "CashRegister_01",
+    "polycount": 9927,
+    "meshCount": 2,
+    "partNames": [
+      "CashRegister_01_body",
+      "CashRegister_011_drawer"
+    ],
+    "sourceHashes": {
+      "gltf": "323992ca49ac5527e62029ec8e554d2bd74b618784209b5abdf2abf50b941559",
+      "CashRegister_01.bin": "51cfd1329ae1700faaf4d1ce6116f73e795b6a31af7e86fbbb1047b57aa0fe3f",
+      "textures/CashRegister_01_nor_gl_1k.jpg": "80e75c35d47e2eb4910932866e66e921d38cd8fc88753eaca4b70f86252c8638",
+      "textures/CashRegister_01_diff_1k.jpg": "0f048e68054f480d773a6d997a5a853610fde80ecb5bae1c3994ed434c02ce84",
+      "textures/CashRegister_01_arm_1k.jpg": "b2d66b5fcb70ebba6803265936302889fe9d952dca904fb4a8dcd8d884af6d53",
+      "textures/CashRegister_01_glass_nor_gl_1k.jpg": "312e24f0f5d025a82bfb2fbc989ac239099ff8b4c46d3cd0125f07da18bd228a",
+      "textures/CashRegister_01_glass_diff_1k.jpg": "25607764f4956a2c59657b0eb4384a1623040ff7fa55acf18d69b2d6facfc1ec",
+      "textures/CashRegister_01_glass_arm_1k.jpg": "bba4ed60cc9cf3df8862fc4ce6ed18d911013545b0928f3f8c20319819c14497"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "de731aef6566546c30864867861d37650bbb1d91c137f4429c99470d9b82a79d",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

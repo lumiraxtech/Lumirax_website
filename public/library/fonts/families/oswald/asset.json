@@ -1,0 +1,51 @@
+{
+  "id": "font-oswald",
+  "name": "Oswald",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Oswald oswald 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/oswald/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/oswald",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "760cd2b99bf4fec31073289c21553fa8f3b0170874c4efbf523982e4a47da09d",
+  "meta": {
+    "family": "Oswald",
+    "css": "/library/fonts/families/oswald/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/oswald/family.css",
+      "/library/fonts/families/oswald/oswald-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/oswald/oswald-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/oswald/oswald-cyrillic-400-normal.woff2",
+      "/library/fonts/families/oswald/oswald-cyrillic-400-normal.woff",
+      "/library/fonts/families/oswald/oswald-vietnamese-400-normal.woff2",
+      "/library/fonts/families/oswald/oswald-vietnamese-400-normal.woff",
+      "/library/fonts/families/oswald/oswald-latin-ext-400-normal.woff2",
+      "/library/fonts/families/oswald/oswald-latin-ext-400-normal.woff",
+      "/library/fonts/families/oswald/oswald-latin-400-normal.woff2",
+      "/library/fonts/families/oswald/oswald-latin-400-normal.woff",
+      "/library/fonts/families/oswald/oswald-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/oswald/oswald-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/oswald/oswald-cyrillic-700-normal.woff2",
+      "/library/fonts/families/oswald/oswald-cyrillic-700-normal.woff",
+      "/library/fonts/families/oswald/oswald-vietnamese-700-normal.woff2",
+      "/library/fonts/families/oswald/oswald-vietnamese-700-normal.woff",
+      "/library/fonts/families/oswald/oswald-latin-ext-700-normal.woff2",
+      "/library/fonts/families/oswald/oswald-latin-ext-700-normal.woff",
+      "/library/fonts/families/oswald/oswald-latin-700-normal.woff2",
+      "/library/fonts/families/oswald/oswald-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-oswald.txt",
+    "package": "@fontsource/oswald",
+    "version": "5.3.1",
+    "integrity": "sha512-O361rZh0GFNCui7R9o8i2meojQS0u5INNqZdSk5hQ0lRRmoz5Ua4Q8qu2Bl2F97R7rz7oupTsQPeUW4rEwFPSw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 20
+  }
+}

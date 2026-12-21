@@ -1,0 +1,179 @@
+{
+  "id": "n-16fc03dfadc1b9f7-1",
+  "name": "先進封裝材料取樣申請區塊",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#eef2f6",
+    "color": "#0f172a",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-16fc03dfadc1b9f7-2",
+      "name": "先進封裝材料取樣申請區塊",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gap": "20px",
+        "maxWidth": "1100px",
+        "margin": "0 auto"
+      },
+      "children": [
+        {
+          "id": "n-16fc03dfadc1b9f7-3",
+          "name": "先進封裝材料取樣與驗證",
+          "type": "heading",
+          "props": {
+            "text": "先進封裝材料取樣與驗證",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "25px",
+            "fontWeight": "600",
+            "color": "#0f172a"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-16fc03dfadc1b9f7-4",
+          "name": "先進封裝材料取樣申請區塊",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1.4fr 1fr",
+            "gap": "28px",
+            "alignItems": "center"
+          },
+          "children": [
+            {
+              "id": "n-16fc03dfadc1b9f7-5",
+              "name": "先進封裝材料取樣申請區塊",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-16fc03dfadc1b9f7-6",
+                  "name": "提供實驗室等級材料樣品申請、保存條件說明與熱機械可靠度測試報告洽詢。",
+                  "type": "text",
+                  "props": {
+                    "text": "提供實驗室等級材料樣品申請、保存條件說明與熱機械可靠度測試報告洽詢。"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "lineHeight": "1.65",
+                    "color": "#334155"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-16fc03dfadc1b9f7-7",
+                  "name": "材料中心信箱：sample-request@example-materials.org｜聯絡專線：(03) 5900-0445",
+                  "type": "text",
+                  "props": {
+                    "text": "材料中心信箱：sample-request@example-materials.org｜聯絡專線：(03) 5900-0445"
+                  },
+                  "style": {
+                    "fontSize": "14px",
+                    "color": "#1e3a8a"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-16fc03dfadc1b9f7-8",
+                  "name": "申請材料樣品",
+                  "type": "button",
+                  "props": {
+                    "text": "申請材料樣品",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 20px",
+                    "background": "#1d4ed8",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "width": "fit-content"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            },
+            {
+              "id": "n-16fc03dfadc1b9f7-9",
+              "name": "材料實驗室樣品盤與精密分析儀器",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-technology-19.png",
+                "alt": "材料實驗室樣品盤與精密分析儀器"
+              },
+              "style": {
+                "width": "100%",
+                "height": "190px",
+                "objectFit": "cover",
+                "borderRadius": "8px"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

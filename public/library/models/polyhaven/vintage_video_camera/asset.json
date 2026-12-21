@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-vintage_video_camera",
+  "name": "復古攝影機 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "復古攝影機 影像擷取與媒體設備展示、視覺內容創作工具視覺 old vintage photography film cinematic video camera recording tape world war 2 三維 產品 實物",
+  "path": "/library/models/polyhaven/vintage_video_camera/66b2c57f2df34f32.glb",
+  "sha256": "66b2c57f2df34f32869176d6de6920a4c9d9207b41e4290121e8feebd9fa91da",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/vintage_video_camera",
+  "author": "James Ray Cock、Jenelle van Heerden",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/vintage_video_camera/66b2c57f2df34f32.glb",
+    "cover": "/library/models/polyhaven/vintage_video_camera/preview.png",
+    "countsAs": 1,
+    "description": "影像擷取與媒體設備展示、視覺內容創作工具視覺",
+    "sourceModelId": "vintage_video_camera",
+    "polycount": 18682,
+    "meshCount": 1,
+    "partNames": [
+      "vintage_video_camera"
+    ],
+    "sourceHashes": {
+      "gltf": "29a21d5ba7aefce8222f8a9b9157ea428505b3ddd6a68acfffd290281d4cd291",
+      "vintage_video_camera.bin": "1c92781aba4557dda38c66b1eb328fdb2cc0869e5af40413d69de13a9e28d9f4",
+      "textures/vintage_video_camera_nor_gl_1k.jpg": "3714f504a61e271ec74d7a43ed070f6d3b9f69b346e397d0ea06879d6ca7c5d5",
+      "textures/vintage_video_camera_diff_1k.jpg": "b9c1317fc1609ae9508d554a898caa95eb01238a7acddc9b28ec03b8753f16aa",
+      "textures/vintage_video_camera_arm_1k.jpg": "ac45098b92ca7ea7d28936bdb093f4e26a68254ade960523b02867ea2f7a850a"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "946bf3c02cefbb4abaa4b0e3b1d3b9607e46a78686dbb66e74de22a808651ca4",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

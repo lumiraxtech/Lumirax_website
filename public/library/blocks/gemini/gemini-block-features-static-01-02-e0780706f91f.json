@@ -1,0 +1,201 @@
+{
+  "id": "n-892226280040df9b-1",
+  "name": "奈米級微影與精密製程控制",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "80px 24px",
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-892226280040df9b-2",
+      "name": "奈米級微影與精密製程控制",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 1fr",
+        "gap": "40px",
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-892226280040df9b-3",
+          "name": "精密半導體製程機台特寫",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-04.png",
+            "alt": "精密半導體製程機台特寫"
+          },
+          "style": {
+            "width": "100%",
+            "height": "380px",
+            "objectFit": "cover",
+            "borderRadius": "4px",
+            "border": "1px solid #cbd5e1"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-892226280040df9b-4",
+          "name": "奈米級微影與精密製程控制",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "18px"
+          },
+          "children": [
+            {
+              "id": "n-892226280040df9b-5",
+              "name": "亞微米級製程重複性",
+              "type": "heading",
+              "props": {
+                "text": "亞微米級製程重複性",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "30px",
+                "fontWeight": "700",
+                "lineHeight": "1.2",
+                "letterSpacing": "-0.01em",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-892226280040df9b-6",
+              "name": "閉迴路雷射干涉回饋搭配多區恒溫控制，壓制熱漂移與微震動干擾。",
+              "type": "text",
+              "props": {
+                "text": "閉迴路雷射干涉回饋搭配多區恒溫控制，壓制熱漂移與微震動干擾。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-892226280040df9b-7",
+              "name": "・批次間關鍵尺寸偏差控制在極窄公差帶內\n・即時氣體流量與壓力閉迴路補償\n・模組化腔體密封設計縮短換線時間",
+              "type": "text",
+              "props": {
+                "text": "・批次間關鍵尺寸偏差控制在極窄公差帶內\n・即時氣體流量與壓力閉迴路補償\n・模組化腔體密封設計縮短換線時間"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.8",
+                "color": "#1e293b",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-892226280040df9b-8",
+              "name": "奈米級微影與精密製程控制",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gridTemplateColumns": "auto auto",
+                "gap": "12px",
+                "justifyContent": "start"
+              },
+              "children": [
+                {
+                  "id": "n-892226280040df9b-9",
+                  "name": "探索製程設備",
+                  "type": "button",
+                  "props": {
+                    "text": "探索製程設備",
+                    "href": "/equipment"
+                  },
+                  "style": {
+                    "background": "#0f172a",
+                    "color": "#ffffff",
+                    "padding": "11px 22px",
+                    "borderRadius": "4px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-892226280040df9b-10",
+                  "name": "預約技術評估",
+                  "type": "button",
+                  "props": {
+                    "text": "預約技術評估",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "background": "#ffffff",
+                    "color": "#0f172a",
+                    "border": "1px solid #94a3b8",
+                    "padding": "11px 22px",
+                    "borderRadius": "4px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

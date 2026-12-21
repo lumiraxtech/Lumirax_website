@@ -1,0 +1,185 @@
+{
+  "id": "n-b8f0b5263a930858-1",
+  "name": "資料中心散熱與機櫃測試預約頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#e6ebf0",
+    "color": "#0f172a",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-b8f0b5263a930858-2",
+      "name": "資料中心散熱與機櫃測試預約頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gap": "24px",
+        "maxWidth": "1140px",
+        "margin": "0 auto"
+      },
+      "children": [
+        {
+          "id": "n-b8f0b5263a930858-3",
+          "name": "資料中心散熱與機櫃測試預約頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1.3fr 0.7fr",
+            "gap": "24px",
+            "alignItems": "end"
+          },
+          "children": [
+            {
+              "id": "n-b8f0b5263a930858-4",
+              "name": "高密度機櫃散熱測試與技術洽詢",
+              "type": "heading",
+              "props": {
+                "text": "高密度機櫃散熱測試與技術洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "600",
+                "color": "#0f172a"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-b8f0b5263a930858-5",
+              "name": "thermal-lab@example-datacenter.org｜(02) 7700-0915",
+              "type": "text",
+              "props": {
+                "text": "thermal-lab@example-datacenter.org｜(02) 7700-0915"
+              },
+              "style": {
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "color": "#1e40af",
+                "textAlign": "right"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-b8f0b5263a930858-6",
+          "name": "資料中心散熱與機櫃測試預約頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr 1fr auto",
+            "gap": "20px",
+            "alignItems": "center",
+            "padding": "24px",
+            "background": "#ffffff",
+            "borderRadius": "8px"
+          },
+          "children": [
+            {
+              "id": "n-b8f0b5263a930858-7",
+              "name": "預約雙相或單相液冷迴路壓力與熱阻量測時段，由系統工程師協助配置感測點位。",
+              "type": "text",
+              "props": {
+                "text": "預約雙相或單相液冷迴路壓力與熱阻量測時段，由系統工程師協助配置感測點位。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#475569"
+              },
+              "children": []
+            },
+            {
+              "id": "n-b8f0b5263a930858-8",
+              "name": "高密度運算機櫃散熱管線與測試儀表",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-technology-30.png",
+                "alt": "高密度運算機櫃散熱管線與測試儀表"
+              },
+              "style": {
+                "width": "100%",
+                "height": "120px",
+                "objectFit": "cover",
+                "borderRadius": "6px"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-b8f0b5263a930858-9",
+              "name": "預約測試時段",
+              "type": "button",
+              "props": {
+                "text": "預約測試時段",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "12px 20px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

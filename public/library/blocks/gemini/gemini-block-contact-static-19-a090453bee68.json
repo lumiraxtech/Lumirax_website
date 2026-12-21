@@ -1,0 +1,125 @@
+{
+  "id": "n-be28e983762c8046-1",
+  "name": "醫學影像與檢驗設備採購洽詢條",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#e8eff5",
+    "color": "#0f172a",
+    "padding": "56px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-be28e983762c8046-2",
+      "name": "醫學影像與檢驗設備採購洽詢條",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.4fr auto",
+        "gap": "24px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center",
+        "padding": "28px",
+        "background": "#ffffff",
+        "borderRadius": "10px"
+      },
+      "children": [
+        {
+          "id": "n-be28e983762c8046-3",
+          "name": "醫學影像與檢驗設備採購洽詢條",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-be28e983762c8046-4",
+              "name": "實驗室與醫療設備採購洽詢",
+              "type": "heading",
+              "props": {
+                "text": "實驗室與醫療設備採購洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "23px",
+                "fontWeight": "600",
+                "color": "#0f172a"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-be28e983762c8046-5",
+              "name": "提供設備技術規格書、空間配置建議與採購時程協調｜med-procure@example-medtech.org｜(02) 7700-2390",
+              "type": "text",
+              "props": {
+                "text": "提供設備技術規格書、空間配置建議與採購時程協調｜med-procure@example-medtech.org｜(02) 7700-2390"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#475569"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-be28e983762c8046-6",
+          "name": "洽詢採購規格",
+          "type": "button",
+          "props": {
+            "text": "洽詢採購規格",
+            "href": "/contact"
+          },
+          "style": {
+            "display": "inline-flex",
+            "alignItems": "center",
+            "justifyContent": "center",
+            "padding": "12px 22px",
+            "background": "#0369a1",
+            "color": "#ffffff",
+            "borderRadius": "6px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

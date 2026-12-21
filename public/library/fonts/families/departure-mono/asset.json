@@ -1,0 +1,41 @@
+{
+  "id": "font-departure-mono",
+  "name": "Departure Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Departure Mono departure-mono 等寬 建築航班/交通時刻表、像素科技終端與等寬系統狀態 英文 字體",
+  "path": "/library/fonts/families/departure-mono/family.css",
+  "sha256": "0160498e348a7bdcead74146172a0446a7f6faa5daf442842fd2ffc1f81cf938",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/departure-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Departure Mono",
+    "css": "/library/fonts/families/departure-mono/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/departure-mono/family.css",
+      "/library/fonts/families/departure-mono/departure-mono-latin-400-normal.woff2",
+      "/library/fonts/families/departure-mono/departure-mono-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-departure-mono.txt",
+    "package": "@fontsource/departure-mono",
+    "version": "5.2.2",
+    "integrity": "sha512-P0rjcBES8Z8PoARaNOaIEc68ReTV+7Ed7qOOhrA0zlKLuVlRONzLKxV0Q1zjS+TjJXSON+OQtOBoEmKYbS/e7g==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 2,
+    "countsAs": 1,
+    "description": "等寬 · 建築航班/交通時刻表、像素科技終端與等寬系統狀態",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

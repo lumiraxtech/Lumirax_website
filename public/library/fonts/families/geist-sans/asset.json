@@ -1,0 +1,44 @@
+{
+  "id": "font-geist-sans",
+  "name": "Geist Sans",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Geist Sans geist-sans 無襯線 雲端協作工具、開發者文件正文與高密度科技產品介面 英文 字體",
+  "path": "/library/fonts/families/geist-sans/family.css",
+  "sha256": "0c83e66176c730d9cd39b79fa02ba220c3143fb8703f9e4f8880b3f23be00e26",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/geist-sans",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Geist Sans",
+    "css": "/library/fonts/families/geist-sans/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/geist-sans/family.css",
+      "/library/fonts/families/geist-sans/geist-sans-latin-400-normal.woff2",
+      "/library/fonts/families/geist-sans/geist-sans-latin-400-normal.woff",
+      "/library/fonts/families/geist-sans/geist-sans-latin-700-normal.woff2",
+      "/library/fonts/families/geist-sans/geist-sans-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-geist-sans.txt",
+    "package": "@fontsource/geist-sans",
+    "version": "5.3.1",
+    "integrity": "sha512-uSKsOZOxmOnGwLeliFyzojmLwTrVoi45AzY2bOPUOwQP7dBl14y8ck0TpwX9filu59SjdLUOZMItNxBL1xzRRA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 4,
+    "countsAs": 1,
+    "description": "無襯線 · 雲端協作工具、開發者文件正文與高密度科技產品介面",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

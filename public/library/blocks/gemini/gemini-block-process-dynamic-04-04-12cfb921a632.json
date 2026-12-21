@@ -1,0 +1,201 @@
+{
+  "id": "n-09c3df162693367b-1",
+  "name": "雷射校準光路對齊分頁與誤差摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#ffffff",
+    "color": "#0f172a",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-09c3df162693367b-2",
+      "name": "雷射光路對準與補償驗證步驟",
+      "type": "heading",
+      "props": {
+        "text": "雷射光路對準與補償驗證步驟",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#0369a1",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-09c3df162693367b-3",
+      "name": "責任交接：光學工程師完成粗調後由量測人員驗證干涉條紋穩定度（數值為虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "責任交接：光學工程師完成粗調後由量測人員驗證干涉條紋穩定度（數值為虛構示範）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 14px 0",
+        "background": "transparent",
+        "color": "#475569",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-09c3df162693367b-4",
+      "name": "雷射校準光路對齊分頁與誤差摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "輸入與時間",
+            "body": "輸入氣壓、溫度與光學反射鏡基準，單次校準時長示範為 18 分鐘（虛構）。"
+          },
+          {
+            "title": "驗證與產出",
+            "body": "檢視光程差殘餘示範標籤（虛構），產出校準係數檔與檢核紀錄。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 14px 0",
+        "background": "#f8fafc",
+        "color": "#0f172a",
+        "border": "1px solid #cbd5e1",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "多段步進推入",
+        "trigger": "entrance",
+        "duration": 1400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 140,
+            "y": 0,
+            "scale": 0.94,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.45
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.65
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-09c3df162693367b-5",
+      "name": "雷射校準光路對齊分頁與誤差摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外說明：空氣擾動過大",
+            "body": "氣流擾動導致條紋跳動時關閉附近風口並延長取樣平均時間。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 18px 0",
+        "background": "#f0f9ff",
+        "color": "#0369a1",
+        "border": "1px solid #bae6fd",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-09c3df162693367b-6",
+      "name": "洽詢光學量測與校準",
+      "type": "button",
+      "props": {
+        "text": "洽詢光學量測與校準",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#0284c7",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

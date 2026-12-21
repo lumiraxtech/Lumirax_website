@@ -1,0 +1,219 @@
+{
+  "id": "n-115789e85aeaa208-1",
+  "name": "高頻訊號完整性與電磁相容驗證",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#18181b",
+    "color": "#fafafa"
+  },
+  "children": [
+    {
+      "id": "n-115789e85aeaa208-2",
+      "name": "高速傳輸下的訊號純淨度與抗干擾",
+      "type": "heading",
+      "props": {
+        "text": "高速傳輸下的訊號純淨度與抗干擾",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-115789e85aeaa208-3",
+      "name": "透過阻抗匹配、屏蔽隔離與嚴格頻譜測試，降低高頻傳輸誤碼率。",
+      "type": "text",
+      "props": {
+        "text": "透過阻抗匹配、屏蔽隔離與嚴格頻譜測試，降低高頻傳輸誤碼率。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#a1a1aa",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-115789e85aeaa208-4",
+      "name": "高頻訊號完整性與電磁相容驗證",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px",
+        "margin": "0 0 28px 0"
+      },
+      "children": [
+        {
+          "id": "n-115789e85aeaa208-5",
+          "name": "高頻訊號完整性與電磁相容驗證",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#27272a",
+            "padding": "22px",
+            "borderRadius": "8px",
+            "border": "1px solid #3f3f46",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-115789e85aeaa208-6",
+              "name": "眼圖與抖動量測",
+              "type": "heading",
+              "props": {
+                "text": "眼圖與抖動量測",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#34d399",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-115789e85aeaa208-7",
+              "name": "於不同線長與負載條件下檢視訊號裕度，確保高速鏈路穩定。",
+              "type": "text",
+              "props": {
+                "text": "於不同線長與負載條件下檢視訊號裕度，確保高速鏈路穩定。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d8",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-115789e85aeaa208-8",
+          "name": "高頻訊號完整性與電磁相容驗證",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#27272a",
+            "padding": "22px",
+            "borderRadius": "8px",
+            "border": "1px solid #3f3f46",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-115789e85aeaa208-9",
+              "name": "輻射與傳導抑制",
+              "type": "heading",
+              "props": {
+                "text": "輻射與傳導抑制",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#34d399",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-115789e85aeaa208-10",
+              "name": "降低對鄰近精密儀器的干擾，也提升自身在複雜電磁環境的耐受度。",
+              "type": "text",
+              "props": {
+                "text": "降低對鄰近精密儀器的干擾，也提升自身在複雜電磁環境的耐受度。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d8",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-115789e85aeaa208-11",
+      "name": "查看量測與硬體設備",
+      "type": "button",
+      "props": {
+        "text": "查看量測與硬體設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "background": "#10b981",
+        "color": "#064e3b",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

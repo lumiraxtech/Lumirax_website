@@ -1,0 +1,213 @@
+{
+  "id": "n-c8cb089f7c8085f4-1",
+  "name": "自動化光學瑕疵分類與良率回饋",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#ffffff",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-c8cb089f7c8085f4-2",
+      "name": "提早攔截微細瑕疵，守住產線良率",
+      "type": "heading",
+      "props": {
+        "text": "提早攔截微細瑕疵，守住產線良率",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-c8cb089f7c8085f4-3",
+      "name": "結合多角度照明與深度學習分類，在產線節拍內完成檢測並標記異常型態。",
+      "type": "text",
+      "props": {
+        "text": "結合多角度照明與深度學習分類，在產線節拍內完成檢測並標記異常型態。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#475569",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-c8cb089f7c8085f4-4",
+      "name": "自動化光學瑕疵分類與良率回饋",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 1fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-c8cb089f7c8085f4-5",
+          "name": "自動化光學檢測產線與精密元件",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-17.png",
+            "alt": "自動化光學檢測產線與精密元件"
+          },
+          "style": {
+            "width": "100%",
+            "height": "300px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-c8cb089f7c8085f4-6",
+          "name": "自動化光學瑕疵分類與良率回饋",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-c8cb089f7c8085f4-7",
+              "name": "多角度光源突顯特徵",
+              "type": "heading",
+              "props": {
+                "text": "多角度光源突顯特徵",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#2563eb",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-c8cb089f7c8085f4-8",
+              "name": "針對刮傷、異物、偏移與表面紋理差異切換照明角度，減少漏檢。",
+              "type": "text",
+              "props": {
+                "text": "針對刮傷、異物、偏移與表面紋理差異切換照明角度，減少漏檢。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-c8cb089f7c8085f4-9",
+              "name": "瑕疵統計回傳製程",
+              "type": "heading",
+              "props": {
+                "text": "瑕疵統計回傳製程",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#2563eb",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-c8cb089f7c8085f4-10",
+              "name": "彙整缺陷分布趨勢，協助工程師及早調整上游製程條件。",
+              "type": "text",
+              "props": {
+                "text": "彙整缺陷分布趨勢，協助工程師及早調整上游製程條件。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-c8cb089f7c8085f4-11",
+      "name": "了解檢測軟體與設備",
+      "type": "button",
+      "props": {
+        "text": "了解檢測軟體與設備",
+        "href": "/software"
+      },
+      "style": {
+        "background": "#2563eb",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "id": "n-cba606083828aefc-1",
+  "name": "跨廠區量測資料對照與引言誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0a1322",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-cba606083828aefc-2",
+      "name": "跨廠區量測資料統一實錄",
+      "type": "heading",
+      "props": {
+        "text": "跨廠區量測資料統一實錄",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-cba606083828aefc-3",
+      "name": "「當不同站點的量測紀錄使用相同語彙，跨團隊討論便能直接聚焦於製程本質。」",
+      "type": "text",
+      "props": {
+        "text": "「當不同站點的量測紀錄使用相同語彙，跨團隊討論便能直接聚焦於製程本質。」"
+      },
+      "style": {
+        "padding": "14px 20px",
+        "margin": "0",
+        "width": "100%",
+        "fontSize": 16,
+        "fontWeight": 500,
+        "lineHeight": 1.6,
+        "borderRadius": "8px",
+        "background": "#102036",
+        "color": "#38bdf8",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-cba606083828aefc-4",
+      "name": "跨廠區量測資料對照與引言誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-cba606083828aefc-5",
+          "name": "跨廠區資料分析與系統畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-18.png",
+            "alt": "跨廠區資料分析與系統畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-cba606083828aefc-6",
+          "name": "跨廠區量測資料對照與引言誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-cba606083828aefc-7",
+              "name": "統一量測指標與批次欄位後，異常追查與跨廠比對更快速一致。",
+              "type": "text",
+              "props": {
+                "text": "統一量測指標與批次欄位後，異常追查與跨廠比對更快速一致。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-cba606083828aefc-8",
+              "name": "了解分析軟體",
+              "type": "button",
+              "props": {
+                "text": "了解分析軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#38bdf8",
+                "color": "#061220",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

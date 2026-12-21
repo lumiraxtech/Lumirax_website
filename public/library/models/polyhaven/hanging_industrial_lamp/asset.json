@@ -1,0 +1,46 @@
+{
+  "id": "polyhaven-model-hanging_industrial_lamp",
+  "name": "工業風吊燈 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "工業風吊燈 電競空間與餐飲店面氛圍照明、工業風懸吊燈具 industrial lighting hanging lamp warehouse lighting bunker metal lamp factory warehouse 三維 產品 實物",
+  "path": "/library/models/polyhaven/hanging_industrial_lamp/4eddf0a56bf760bd.glb",
+  "sha256": "4eddf0a56bf760bd8a47c1548eea259818d91f154cafe1e204f400e0ffa7c244",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+  "author": "Kuutti Siitonen",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/hanging_industrial_lamp/4eddf0a56bf760bd.glb",
+    "cover": "/library/models/polyhaven/hanging_industrial_lamp/preview.png",
+    "countsAs": 1,
+    "description": "電競空間與餐飲店面氛圍照明、工業風懸吊燈具",
+    "sourceModelId": "hanging_industrial_lamp",
+    "polycount": 9530,
+    "meshCount": 1,
+    "partNames": [
+      "hanging_industrial_lamp"
+    ],
+    "sourceHashes": {
+      "gltf": "97e31aac7c350bc40294e78f39f66d5aa998ac2703be1d09b5dab9ae7027876f",
+      "hanging_industrial_lamp.bin": "12e8293535e816f1e8bebc94e95da092599909d3c1b9b6cc7384d90307db06ca",
+      "textures/hanging_industrial_lamp_emissive_1k.jpg": "ebf7fed3b0c1d6104d91b77195c7eb0e3da6927562ec4a612700b8afd7574099",
+      "textures/hanging_industrial_lamp_nor_gl_1k.jpg": "ef524876a1a4c5b6d7fb4c652d21e55474ee85b50b8896537fd60e82b288b5f0",
+      "textures/hanging_industrial_lamp_diff_1k.jpg": "22cafeccd4421495c860f8c522bb9e45eaa19fda6ec3a2365dcb5b1db66aad96",
+      "textures/hanging_industrial_lamp_arm_1k.jpg": "888d78437900b43874af5195694c7b867568c9a96ef528846ad7d001f9e096ae",
+      "textures/hanging_industrial_lamp_glass_nor_gl_1k.jpg": "5393af7d78e85689cba7c7b198fafddcee540d3125ebd133799d56f19945d8bf"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "daae3dba31d53fb897be198e742c50116a6354f52ee781b33faf947d35aaf17f",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

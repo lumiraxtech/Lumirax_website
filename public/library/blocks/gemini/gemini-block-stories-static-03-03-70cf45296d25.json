@@ -1,0 +1,192 @@
+{
+  "id": "n-6b9094bdbbfcde08-1",
+  "name": "運算節點合作分工與流程誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0d1626",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-6b9094bdbbfcde08-2",
+      "name": "高密度運算導入的合作分工",
+      "type": "heading",
+      "props": {
+        "text": "高密度運算導入的合作分工",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-6b9094bdbbfcde08-3",
+      "name": "運算節點合作分工與流程誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.8fr 1.2fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-6b9094bdbbfcde08-4",
+          "name": "運算節點合作分工與流程誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-6b9094bdbbfcde08-5",
+              "name": "分工一｜硬體組：確保機架供電、氣流通道與低延遲互連。",
+              "type": "text",
+              "props": {
+                "text": "分工一｜硬體組：確保機架供電、氣流通道與低延遲互連。"
+              },
+              "style": {
+                "padding": "14px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#15233a",
+                "color": "#38bdf8",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-6b9094bdbbfcde08-6",
+              "name": "分工二｜軟體組：動態平衡任務佇列與節點溫度回饋。",
+              "type": "text",
+              "props": {
+                "text": "分工二｜軟體組：動態平衡任務佇列與節點溫度回饋。"
+              },
+              "style": {
+                "padding": "14px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#15233a",
+                "color": "#e2e8f0",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-6b9094bdbbfcde08-7",
+              "name": "探索調度軟體",
+              "type": "button",
+              "props": {
+                "text": "探索調度軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "11px 22px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#38bdf8",
+                "color": "#061220",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-6b9094bdbbfcde08-8",
+          "name": "高密度運算節點與硬體設備畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-01.png",
+            "alt": "高密度運算節點與硬體設備畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

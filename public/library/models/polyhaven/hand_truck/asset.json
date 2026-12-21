@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-hand_truck",
+  "name": "手推搬運車 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "手推搬運車 物流倉儲與伺服器搬運展示、設備配送與後勤作業 dolly sack truck warehouse equipment load carrier portable trolley cart storage freight tool garage warehouse factory 三維 產品 實物",
+  "path": "/library/models/polyhaven/hand_truck/1db36f9a7cca7f25.glb",
+  "sha256": "1db36f9a7cca7f25076b00e82cda51ccfe7bffa2289370ab6783282efa5c6726",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/hand_truck",
+  "author": "Mutanzom3D",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/hand_truck/1db36f9a7cca7f25.glb",
+    "cover": "/library/models/polyhaven/hand_truck/preview.png",
+    "countsAs": 1,
+    "description": "物流倉儲與伺服器搬運展示、設備配送與後勤作業",
+    "sourceModelId": "hand_truck",
+    "polycount": 13220,
+    "meshCount": 1,
+    "partNames": [
+      "hand_truck"
+    ],
+    "sourceHashes": {
+      "gltf": "303029ba829f2975ebed80f6f36e38d57cec87379e7214fcfb7d8e6e921c8e58",
+      "hand_truck.bin": "2a7ca50cdfac207defa68f71600f37e7cdd05d35bc94139df5269ea7d8b7a214",
+      "textures/hand_truck_nor_gl_1k.jpg": "8674bbaa5562c24efceef0ab77f374ffe32fa583ef5dc2a44846305aa0fd8f79",
+      "textures/hand_truck_diff_1k.jpg": "a1c528e0c88a03a96b89215eab228083f9dd66a502174936bccc0fe427ce345a",
+      "textures/hand_truck_arm_1k.jpg": "30ceadb1fa303f36dc0372a5681203e69715546219838e1bc0634c274407204c"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "0cf4ee1a4da88475b5f9c2b3dae6e881b5cb3945c5d5efc6ae99e32890a10f22",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

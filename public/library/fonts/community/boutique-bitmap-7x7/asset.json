@@ -1,0 +1,43 @@
+{
+  "id": "community-font-boutique-bitmap-7x7",
+  "name": "精品點陣體 7×7（BoutiqueBitmap7x7）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "精品點陣體 7×7（BoutiqueBitmap7x7） 7×7 像素點陣體（支援繁簡與港字編碼） 中文 字體 開源 both",
+  "path": "/library/fonts/community/boutique-bitmap-7x7/family.css",
+  "sha256": "644ac9108ab516ea3f6c0b04b13c76c9408f11876b541a67cf5d9fdd58872573",
+  "license": "OFL-1.1",
+  "source": "https://github.com/scott0107000/BoutiqueBitmap7x7",
+  "author": "scott0107000",
+  "meta": {
+    "family": "WebsiteFont-boutique-bitmap-7x7",
+    "css": "/library/fonts/community/boutique-bitmap-7x7/family.css",
+    "folder": "中文",
+    "languageLabel": "中文／漢字",
+    "verifiedHanCharacters": 13233,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/boutique-bitmap-7x7/family.css",
+      "/library/fonts/community/boutique-bitmap-7x7/a8efd9c347d93eb4.ttf"
+    ],
+    "licensePath": "/library/licenses/community-boutique-bitmap-7x7-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "7×7 像素點陣體（支援繁簡與港字編碼）",
+    "sourceFile": "BoutiqueBitmap7x7_1.5.ttf",
+    "fontSha256": "a8efd9c347d93eb4295656a07b29c96613a294f9b13851fd07c8d81a89bb55d9",
+    "licenseFile": "OFL.txt",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-001.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

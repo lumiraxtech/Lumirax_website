@@ -1,0 +1,143 @@
+{
+  "id": "n-0261f1c843aed3d2-1",
+  "name": "散熱結構與效能調校橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.1fr 0.9fr",
+    "gap": "36px",
+    "padding": "56px 52px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#131722",
+    "color": "#f1f5f9"
+  },
+  "children": [
+    {
+      "id": "n-0261f1c843aed3d2-2",
+      "name": "散熱結構與效能調校橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-0261f1c843aed3d2-3",
+          "name": "精準溫控與動態效能調校中心",
+          "type": "heading",
+          "props": {
+            "text": "精準溫控與動態效能調校中心",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-0261f1c843aed3d2-4",
+          "name": "透過即時溫度監測與風扇曲線控制，在安靜運作與峰值效能間取得平衡。",
+          "type": "text",
+          "props": {
+            "text": "透過即時溫度監測與風扇曲線控制，在安靜運作與峰值效能間取得平衡。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-0261f1c843aed3d2-5",
+          "name": "查看調校軟體",
+          "type": "button",
+          "props": {
+            "text": "查看調校軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#06b6d4",
+            "color": "#041c24",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-0261f1c843aed3d2-6",
+      "name": "電競硬體與精密散熱結構特寫",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-02.png",
+        "alt": "電競硬體與精密散熱結構特寫"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

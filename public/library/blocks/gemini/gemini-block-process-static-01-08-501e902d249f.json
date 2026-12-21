@@ -1,0 +1,128 @@
+{
+  "id": "n-01e39ba61589130d-1",
+  "name": "探針卡針尖共面性量測與修整流程",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#eef2f6",
+    "color": "#1e293b",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-01e39ba61589130d-2",
+      "name": "晶圓探針卡針尖共面性檢核流程",
+      "type": "heading",
+      "props": {
+        "text": "晶圓探針卡針尖共面性檢核流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#1d4ed8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-01e39ba61589130d-3",
+      "name": "逐針量測高度差（示範範圍 1.8 µm）並記錄壓痕均勻度，確認接觸阻抗符合測試條件。",
+      "type": "text",
+      "props": {
+        "text": "逐針量測高度差（示範範圍 1.8 µm）並記錄壓痕均勻度，確認接觸阻抗符合測試條件。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#334155",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-01e39ba61589130d-4",
+      "name": "微細探針與電路檢測設備畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-06.png",
+        "alt": "微細探針與電路檢測設備畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#ffffff",
+        "border": "1px solid #cbd5e1",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "220px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-01e39ba61589130d-5",
+      "name": "聯繫測試介面團隊",
+      "type": "button",
+      "props": {
+        "text": "聯繫測試介面團隊",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#1d4ed8",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

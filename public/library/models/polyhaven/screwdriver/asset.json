@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-screwdriver",
+  "name": "螺絲起子 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "螺絲起子 硬體拆裝與維修服務展示、精密組裝與工具箱標配 flathead slotted worn red aged dirty hand tool 三維 產品 實物",
+  "path": "/library/models/polyhaven/screwdriver/a4dd8591b080ab82.glb",
+  "sha256": "a4dd8591b080ab82449a73490c3cd142d1eb16cafa8d81bbe07028cf1129df01",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/screwdriver",
+  "author": "PierreB3D",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/screwdriver/a4dd8591b080ab82.glb",
+    "cover": "/library/models/polyhaven/screwdriver/preview.png",
+    "countsAs": 1,
+    "description": "硬體拆裝與維修服務展示、精密組裝與工具箱標配",
+    "sourceModelId": "screwdriver",
+    "polycount": 3412,
+    "meshCount": 1,
+    "partNames": [
+      "screwdriver"
+    ],
+    "sourceHashes": {
+      "gltf": "4b58921f68f3f158d5f46c185a3fcabe6a5e0f1c92375dfdaaf4b4296f716ba1",
+      "screwdriver.bin": "30a2d52eaac3d07050f0ff71fd2a47b1db208dbc4383913ecc7a006050435ccd",
+      "textures/screwdriver_nor_gl_1k.jpg": "0f880fdcb0b8f94d5b2ed1e86914af0034632fc252a5f1f6c48ecacf86ab068b",
+      "textures/screwdriver_diff_1k.jpg": "5d1fe3c88eedc61a1fdbd2abc8c77a857a5e804c79e2012bdce63988580fec08",
+      "textures/screwdriver_arm_1k.jpg": "ca96a9dfd79841b960fddc9a3d865d44693daa5919fb87e672c8887283219581"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "e34a9c41469d3b56ded9ddbf0f1c4e9f1900c7e8a00c54dc19d415a831d306f6",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

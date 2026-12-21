@@ -1,0 +1,180 @@
+{
+  "id": "n-a59ac8341f29867a-1",
+  "name": "光學元件鍍膜附著力測試分頁與退鍍摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#0f172a",
+    "color": "#e0f2fe",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-a59ac8341f29867a-2",
+      "name": "鍍膜附著力抽測與批號驗證",
+      "type": "heading",
+      "props": {
+        "text": "鍍膜附著力抽測與批號驗證",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#38bdf8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-a59ac8341f29867a-3",
+      "name": "光學元件鍍膜附著力測試分頁與退鍍摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "輸入與時間",
+            "body": "抽取每爐次見證片並執行拉力或膠帶測試，單批抽測耗時示範為 15 分鐘（虛構）。"
+          },
+          {
+            "title": "驗證與責任",
+            "body": "核對膜層剝離狀態與光譜穿透率，由品檢人員簽核放行（虛構）。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 14px 0",
+        "background": "#1e293b",
+        "color": "#e0f2fe",
+        "border": "1px solid #334155",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "多段步進推入",
+        "trigger": "entrance",
+        "duration": 1400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 140,
+            "y": 0,
+            "scale": 0.94,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.45
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.65
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-a59ac8341f29867a-4",
+      "name": "光學元件鍍膜附著力測試分頁與退鍍摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外處置：膜層脫落或不均",
+            "body": "抽測未通過時整爐隔離，評估退鍍重工可行性並追蹤清洗參數。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 18px 0",
+        "background": "#172033",
+        "color": "#7dd3fc",
+        "border": "1px solid #0369a1",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-a59ac8341f29867a-5",
+      "name": "查看光學與鍍膜設備",
+      "type": "button",
+      "props": {
+        "text": "查看光學與鍍膜設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#0284c7",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": "n-fc6b79bd6398c9ed-1",
+  "name": "綠建築設計工作坊活動消息",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "64px 32px",
+    "background": "#f7f7f2",
+    "color": "#1f2937"
+  },
+  "children": [
+    {
+      "id": "n-fc6b79bd6398c9ed-2",
+      "name": "綠建築設計工作坊活動消息",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1020px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-fc6b79bd6398c9ed-3",
+          "name": "活動消息 · 建築工作坊",
+          "type": "text",
+          "props": {
+            "text": "活動消息 · 建築工作坊"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#3f6212"
+          },
+          "children": []
+        },
+        {
+          "id": "n-fc6b79bd6398c9ed-4",
+          "name": "被動式設計工作坊：從遮陽深度、窗牆比到室內熱舒適度評估",
+          "type": "heading",
+          "props": {
+            "text": "被動式設計工作坊：從遮陽深度、窗牆比到室內熱舒適度評估",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "27px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#111827"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-fc6b79bd6398c9ed-5",
+          "name": "透過案例拆解與參數調整練習，協助設計團隊在方案初期即建立更合理的能耗基線。",
+          "type": "text",
+          "props": {
+            "text": "透過案例拆解與參數調整練習，協助設計團隊在方案初期即建立更合理的能耗基線。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#374151"
+          },
+          "children": []
+        },
+        {
+          "id": "n-fc6b79bd6398c9ed-6",
+          "name": "洽詢工作坊與模擬軟體",
+          "type": "button",
+          "props": {
+            "text": "洽詢工作坊與模擬軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#3f6212",
+            "color": "#ffffff",
+            "borderRadius": "6px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "215px",
+            "textAlign": "center"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "按鍵觸覺點擊微壓定",
+            "trigger": "click",
+            "duration": 350,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 5,
+                "scale": 0.95,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.35
+              },
+              {
+                "x": 0,
+                "y": -2,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": -1,
+                "scale": 1.01,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

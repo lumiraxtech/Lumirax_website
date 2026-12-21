@@ -1,0 +1,124 @@
+{
+  "id": "n-ecb08b548c73d7a4-1",
+  "name": "醫療實驗室全幅疊字橫幅",
+  "type": "section",
+  "props": {
+    "backgroundImage": "/library/generated/gemini-medical-06.png"
+  },
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "72px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0f2537",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-ecb08b548c73d7a4-2",
+      "name": "醫療實驗室全幅疊字橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "28px 32px",
+        "margin": "0",
+        "width": "100%",
+        "maxWidth": 720,
+        "borderRadius": "10px",
+        "background": "#122c42"
+      },
+      "children": [
+        {
+          "id": "n-ecb08b548c73d7a4-3",
+          "name": "為醫療機構與研究團隊提供可信賴的科技支援",
+          "type": "heading",
+          "props": {
+            "text": "為醫療機構與研究團隊提供可信賴的科技支援",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 37,
+            "fontWeight": 600,
+            "lineHeight": 1.22,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-ecb08b548c73d7a4-4",
+          "name": "整合安全資料治理、精密儀器與直覺操作介面，陪伴臨床與研發團隊前行。",
+          "type": "text",
+          "props": {
+            "text": "整合安全資料治理、精密儀器與直覺操作介面，陪伴臨床與研發團隊前行。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-ecb08b548c73d7a4-5",
+          "name": "聯繫醫療方案團隊",
+          "type": "button",
+          "props": {
+            "text": "聯繫醫療方案團隊",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061624",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

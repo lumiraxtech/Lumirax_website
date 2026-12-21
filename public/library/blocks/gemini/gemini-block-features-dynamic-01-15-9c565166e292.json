@@ -1,0 +1,427 @@
+{
+  "id": "n-10b3ddbf88121f9d-1",
+  "name": "模組協作：展品模組化陳列與巡迴拆裝",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#ffffff",
+    "color": "#111827"
+  },
+  "children": [
+    {
+      "id": "n-10b3ddbf88121f9d-2",
+      "name": "靈活拆組的展陳模組，適應不同展場",
+      "type": "heading",
+      "props": {
+        "text": "靈活拆組的展陳模組，適應不同展場",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-10b3ddbf88121f9d-3",
+      "name": "透過標準化展座與燈具夾持結構，縮短巡迴展覽拆裝與空間調整時間。",
+      "type": "text",
+      "props": {
+        "text": "透過標準化展座與燈具夾持結構，縮短巡迴展覽拆裝與空間調整時間。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#4b5563",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-10b3ddbf88121f9d-4",
+      "name": "模組協作：展品模組化陳列與巡迴拆裝",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "18px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-10b3ddbf88121f9d-5",
+          "name": "模組協作：展品模組化陳列與巡迴拆裝",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#f9fafb",
+            "padding": "20px",
+            "borderRadius": "8px",
+            "border": "1px solid #e5e7eb",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-10b3ddbf88121f9d-6",
+              "name": "免大幅改牆",
+              "type": "heading",
+              "props": {
+                "text": "免大幅改牆",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#c2410c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-10b3ddbf88121f9d-7",
+              "name": "自立式展牆與模組底座減少對場地原有結構的干擾。",
+              "type": "text",
+              "props": {
+                "text": "自立式展牆與模組底座減少對場地原有結構的干擾。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#374151",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-10b3ddbf88121f9d-8",
+          "name": "模組協作：展品模組化陳列與巡迴拆裝",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#f9fafb",
+            "padding": "20px",
+            "borderRadius": "8px",
+            "border": "1px solid #e5e7eb",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-10b3ddbf88121f9d-9",
+              "name": "收納體積精簡",
+              "type": "heading",
+              "props": {
+                "text": "收納體積精簡",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#c2410c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-10b3ddbf88121f9d-10",
+              "name": "板材與支架可平疊打包，降低運輸與倉儲空間占用。",
+              "type": "text",
+              "props": {
+                "text": "板材與支架可平疊打包，降低運輸與倉儲空間占用。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#374151",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-10b3ddbf88121f9d-11",
+          "name": "模組協作：展品模組化陳列與巡迴拆裝",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#f9fafb",
+            "padding": "20px",
+            "borderRadius": "8px",
+            "border": "1px solid #e5e7eb",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-10b3ddbf88121f9d-12",
+              "name": "重複利用延伸",
+              "type": "heading",
+              "props": {
+                "text": "重複利用延伸",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#c2410c",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-10b3ddbf88121f9d-13",
+              "name": "換檔期僅需更新局部面板與視覺內容，降低一次性耗材。",
+              "type": "text",
+              "props": {
+                "text": "換檔期僅需更新局部面板與視覺內容，降低一次性耗材。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#374151",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-10b3ddbf88121f9d-14",
+      "name": "查看展陳與創作設備",
+      "type": "button",
+      "props": {
+        "text": "查看展陳與創作設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "background": "#ea580c",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

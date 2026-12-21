@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-medical_tape",
+  "name": "醫療膠帶 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "醫療膠帶 醫療耗材與傷口護理展示、診所與急救包配件 tape hospital bandage tissue-roll cylindrical roll 三維 產品 實物",
+  "path": "/library/models/polyhaven/medical_tape/1f5edc2b21bda963.glb",
+  "sha256": "1f5edc2b21bda963390e6ef8e73aa651ef3385df7ba0aa14f1857d7e83bc2aed",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/medical_tape",
+  "author": "Miroslav Turura",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/medical_tape/1f5edc2b21bda963.glb",
+    "cover": "/library/models/polyhaven/medical_tape/preview.png",
+    "countsAs": 1,
+    "description": "醫療耗材與傷口護理展示、診所與急救包配件",
+    "sourceModelId": "medical_tape",
+    "polycount": 1408,
+    "meshCount": 1,
+    "partNames": [
+      "medical_tape"
+    ],
+    "sourceHashes": {
+      "gltf": "1f7aca83d6e4846bfd1f09e1f8b5803a87f5b97787cd70b3c1b2a6faa529d0ed",
+      "medical_tape.bin": "bb26e8744d2d8428e45c507d379f15f441a1a30505747a15335a70c4d5db79b8",
+      "textures/medical_tape_nor_gl_1k.jpg": "dd76d3059eb93f02eda108d043c025779c6fc3982c487b4d8bc334384faddbc6",
+      "textures/medical_tape_diff_1k.jpg": "a418d5f1a4be304f1263e332fabd4d4b6b7fadcedead45908110023e96bea15b",
+      "textures/medical_tape_arm_1k.jpg": "4fee094b9a8c8e3ac1ece6e137b51b08abb4968e263391aea4d088998c163457"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "ee3c6f9bbbbe06dba2f65bd2e7b7a7c6016526011bad2f02f6dc99fff1b7686f",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

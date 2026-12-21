@@ -1,0 +1,162 @@
+{
+  "id": "n-8f0fcd0f7dc23b7e-1",
+  "name": "聲音藝術展演活動消息",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "66px 32px",
+    "background": "#2a1215",
+    "color": "#fdf2f2"
+  },
+  "children": [
+    {
+      "id": "n-8f0fcd0f7dc23b7e-2",
+      "name": "聲音藝術展演活動消息",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1020px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-8f0fcd0f7dc23b7e-3",
+          "name": "活動消息 · 聲音展演",
+          "type": "text",
+          "props": {
+            "text": "活動消息 · 聲音展演"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#fda4af"
+          },
+          "children": []
+        },
+        {
+          "id": "n-8f0fcd0f7dc23b7e-4",
+          "name": "《城市聲景迴廊》現場演出：以環境錄音與即時合成構築空間",
+          "type": "heading",
+          "props": {
+            "text": "《城市聲景迴廊》現場演出：以環境錄音與即時合成構築空間",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#ffffff"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-8f0fcd0f7dc23b7e-5",
+          "name": "觀眾可自由走動於展演空間中，感受不同位置揚聲器群組帶來的聲場推移與殘響變化。",
+          "type": "text",
+          "props": {
+            "text": "觀眾可自由走動於展演空間中，感受不同位置揚聲器群組帶來的聲場推移與殘響變化。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#fecdd3"
+          },
+          "children": []
+        },
+        {
+          "id": "n-8f0fcd0f7dc23b7e-6",
+          "name": "洽詢展演與音響設備",
+          "type": "button",
+          "props": {
+            "text": "洽詢展演與音響設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#fda4af",
+            "color": "#2a1215",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "display": "inline-block",
+            "maxWidth": "215px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

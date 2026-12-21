@@ -1,0 +1,113 @@
+{
+  "id": "n-ae62ee5862bdcedc-1",
+  "name": "雲端閘道產品維護通知",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "62px 32px",
+    "background": "#fffbeb",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-ae62ee5862bdcedc-2",
+      "name": "雲端閘道產品維護通知",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "980px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-ae62ee5862bdcedc-3",
+          "name": "產品維護通知 · 服務品質公告",
+          "type": "text",
+          "props": {
+            "text": "產品維護通知 · 服務品質公告"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#b45309"
+          },
+          "children": []
+        },
+        {
+          "id": "n-ae62ee5862bdcedc-4",
+          "name": "TLS 憑證輪替與邊緣節點升級維護視窗說明",
+          "type": "heading",
+          "props": {
+            "text": "TLS 憑證輪替與邊緣節點升級維護視窗說明",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "27px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#1c1917"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-ae62ee5862bdcedc-5",
+          "name": "維護期間採滾動式節點替換，既有長連線將平滑重導至備援節點；建議使用舊版根憑證的用戶端提前更新信任鏈。",
+          "type": "text",
+          "props": {
+            "text": "維護期間採滾動式節點替換，既有長連線將平滑重導至備援節點；建議使用舊版根憑證的用戶端提前更新信任鏈。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#44403c"
+          },
+          "children": []
+        },
+        {
+          "id": "n-ae62ee5862bdcedc-6",
+          "name": "聯繫 24 小時維運支援",
+          "type": "button",
+          "props": {
+            "text": "聯繫 24 小時維運支援",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#b45309",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "215px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

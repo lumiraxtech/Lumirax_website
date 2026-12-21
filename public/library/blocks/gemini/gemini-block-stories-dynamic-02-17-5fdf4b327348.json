@@ -1,0 +1,246 @@
+{
+  "id": "n-d9382b9248db79ad-1",
+  "name": "臨床影像比對與修正實錄誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f0f7fa",
+    "color": "#0c2d48"
+  },
+  "children": [
+    {
+      "id": "n-d9382b9248db79ad-2",
+      "name": "臨床影像比對與修正實錄誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-d9382b9248db79ad-3",
+          "name": "臨床影像比對與修正實錄誌",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/microscope.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-d9382b9248db79ad-4",
+          "name": "影像對齊精度與判讀清晰度提升",
+          "type": "heading",
+          "props": {
+            "text": "影像對齊精度與判讀清晰度提升",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#0c2d48",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-d9382b9248db79ad-5",
+          "name": "了解分析軟體",
+          "type": "button",
+          "props": {
+            "text": "了解分析軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-d9382b9248db79ad-6",
+      "name": "醫療影像與精密檢測設備畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-medical-01.png",
+        "alt": "醫療影像與精密檢測設備畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "切片影像回撤落位",
+        "trigger": "entrance",
+        "duration": 1350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -110,
+            "y": 30,
+            "scale": 0.96,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": -142,
+            "y": 42,
+            "scale": 0.94,
+            "opacity": 0.42,
+            "rotate": 0,
+            "blur": 4,
+            "offset": 0.24
+          },
+          {
+            "x": 8,
+            "y": -2,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.82
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-d9382b9248db79ad-7",
+      "name": "優化多期影像對齊與呈現對比後，協助醫療團隊更快掌握局部變化與追蹤重點。",
+      "type": "text",
+      "props": {
+        "text": "優化多期影像對齊與呈現對比後，協助醫療團隊更快掌握局部變化與追蹤重點。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": 1.6,
+        "color": "#335c67",
+        "textAlign": "left"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "醫療趨勢回撤對齊",
+        "trigger": "entrance",
+        "duration": 1400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 85,
+            "y": 45,
+            "scale": 0.96,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": 128,
+            "y": 68,
+            "scale": 0.94,
+            "opacity": 0.42,
+            "rotate": 0,
+            "blur": 4,
+            "offset": 0.25
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

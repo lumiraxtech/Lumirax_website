@@ -1,0 +1,210 @@
+{
+  "id": "n-e9eaa6a8dc4e5606-1",
+  "name": "建築通風效能：自然導風與熱煙囪換氣",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#f5f5f4",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-e9eaa6a8dc4e5606-2",
+      "name": "建築通風效能：引導氣流帶走室內餘熱",
+      "type": "heading",
+      "props": {
+        "text": "建築通風效能：引導氣流帶走室內餘熱",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-e9eaa6a8dc4e5606-3",
+      "name": "配置高低差開口與穿透動線，在合適氣候下提升自然換氣效率。",
+      "type": "text",
+      "props": {
+        "text": "配置高低差開口與穿透動線，在合適氣候下提升自然換氣效率。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#57534e",
+        "margin": "0 0 22px 0",
+        "maxWidth": "680px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-e9eaa6a8dc4e5606-4",
+      "name": "建築中庭通風與採光空間",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-03.png",
+        "alt": "建築中庭通風與採光空間"
+      },
+      "style": {
+        "width": "100%",
+        "height": "240px",
+        "objectFit": "cover",
+        "borderRadius": "6px",
+        "margin": "0 0 22px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "展館雙軸分步進場",
+        "trigger": "entrance",
+        "duration": 1600,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "linear",
+        "keyframes": [
+          {
+            "x": 160,
+            "y": 90,
+            "scale": 0.94,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 90,
+            "scale": 0.97,
+            "opacity": 0.72,
+            "rotate": 0,
+            "blur": 3,
+            "offset": 0.44
+          },
+          {
+            "x": 0,
+            "y": 18,
+            "scale": 0.99,
+            "opacity": 0.95,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.74
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-e9eaa6a8dc4e5606-5",
+      "name": "・通風證據：風場模擬顯示過渡季可有效帶走室內積熱與異味\n・限制條件：高溫無風或空氣品質不佳時需改採機械過濾與空調\n・使用情境：挑高中庭、學校建築與低密度辦公空間",
+      "type": "text",
+      "props": {
+        "text": "・通風證據：風場模擬顯示過渡季可有效帶走室內積熱與異味\n・限制條件：高溫無風或空氣品質不佳時需改採機械過濾與空調\n・使用情境：挑高中庭、學校建築與低密度辦公空間"
+      },
+      "style": {
+        "fontSize": "14px",
+        "lineHeight": "1.85",
+        "color": "#292524",
+        "margin": "0 0 22px 0"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "階台升起駐留",
+        "trigger": "scroll",
+        "duration": 1950,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 150,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 16,
+            "scale": 1,
+            "opacity": 0.95,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.58
+          },
+          {
+            "x": 0,
+            "y": 16,
+            "scale": 1,
+            "opacity": 0.95,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.76
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-e9eaa6a8dc4e5606-6",
+      "name": "了解建築規劃與設備",
+      "type": "button",
+      "props": {
+        "text": "了解建築規劃與設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "background": "#3f6212",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "6px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "id": "n-dd56ca350eb3714d-1",
+  "name": "保養：智慧巡檢指引與模組快拆",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#ffffff",
+    "color": "#1e293b"
+  },
+  "children": [
+    {
+      "id": "n-dd56ca350eb3714d-2",
+      "name": "標準化保養流程，降低人為疏失",
+      "type": "heading",
+      "props": {
+        "text": "標準化保養流程，降低人為疏失",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-dd56ca350eb3714d-3",
+      "name": "結合清晰標示與引導步驟，讓現場人員快速完成清潔、更換與驗證。",
+      "type": "text",
+      "props": {
+        "text": "結合清晰標示與引導步驟，讓現場人員快速完成清潔、更換與驗證。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#475569",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-dd56ca350eb3714d-4",
+      "name": "保養：智慧巡檢指引與模組快拆",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 1fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-dd56ca350eb3714d-5",
+          "name": "保養：智慧巡檢指引與模組快拆",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-dd56ca350eb3714d-6",
+              "name": "視覺化檢修順序",
+              "type": "heading",
+              "props": {
+                "text": "視覺化檢修順序",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#d97706",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-dd56ca350eb3714d-7",
+              "name": "依安全優先順序提示操作步驟，縮短新手上手時間。",
+              "type": "text",
+              "props": {
+                "text": "依安全優先順序提示操作步驟，縮短新手上手時間。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-dd56ca350eb3714d-8",
+              "name": "更換後自動自檢",
+              "type": "heading",
+              "props": {
+                "text": "更換後自動自檢",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#d97706",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-dd56ca350eb3714d-9",
+              "name": "裝回模組後自動確認連線與溫度狀態，安心恢復運作。",
+              "type": "text",
+              "props": {
+                "text": "裝回模組後自動確認連線與溫度狀態，安心恢復運作。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "卡規滑入對齊",
+            "trigger": "scroll",
+            "duration": 1650,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -150,
+                "y": 95,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": -22,
+                "y": 14,
+                "scale": 0.99,
+                "opacity": 0.92,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.52
+              },
+              {
+                "x": -22,
+                "y": 14,
+                "scale": 0.99,
+                "opacity": 0.92,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.68
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-dd56ca350eb3714d-10",
+          "name": "工程師進行設備保養與模組檢修",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-20.png",
+            "alt": "工程師進行設備保養與模組檢修"
+          },
+          "style": {
+            "width": "100%",
+            "height": "290px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "產品拉近回退鎖定",
+            "trigger": "entrance",
+            "duration": 1300,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -60,
+                "y": 35,
+                "scale": 0.84,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 8,
+                "offset": 0
+              },
+              {
+                "x": -10,
+                "y": 6,
+                "scale": 1.04,
+                "opacity": 0.96,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.64
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-dd56ca350eb3714d-11",
+      "name": "預約維運服務方案",
+      "type": "button",
+      "props": {
+        "text": "預約維運服務方案",
+        "href": "/contact"
+      },
+      "style": {
+        "background": "#d97706",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

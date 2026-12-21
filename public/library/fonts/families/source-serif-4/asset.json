@@ -1,0 +1,64 @@
+{
+  "id": "font-source-serif-4",
+  "name": "Source Serif 4",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Source Serif 4 source-serif-4 襯線 研究報告摘要、醫療白皮書標題與權威感 editorial 排版 英文 字體",
+  "path": "/library/fonts/families/source-serif-4/family.css",
+  "sha256": "7555452681de35b4f54e0bda2e62971aad5e038149de50fb8b67de83e10a6754",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/source-serif-4",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Source Serif 4",
+    "css": "/library/fonts/families/source-serif-4/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/source-serif-4/family.css",
+      "/library/fonts/families/source-serif-4/source-serif-4-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/source-serif-4/source-serif-4-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/source-serif-4/source-serif-4-cyrillic-400-normal.woff2",
+      "/library/fonts/families/source-serif-4/source-serif-4-cyrillic-400-normal.woff",
+      "/library/fonts/families/source-serif-4/source-serif-4-greek-400-normal.woff2",
+      "/library/fonts/families/source-serif-4/source-serif-4-greek-400-normal.woff",
+      "/library/fonts/families/source-serif-4/source-serif-4-vietnamese-400-normal.woff2",
+      "/library/fonts/families/source-serif-4/source-serif-4-vietnamese-400-normal.woff",
+      "/library/fonts/families/source-serif-4/source-serif-4-latin-ext-400-normal.woff2",
+      "/library/fonts/families/source-serif-4/source-serif-4-latin-ext-400-normal.woff",
+      "/library/fonts/families/source-serif-4/source-serif-4-latin-400-normal.woff2",
+      "/library/fonts/families/source-serif-4/source-serif-4-latin-400-normal.woff",
+      "/library/fonts/families/source-serif-4/source-serif-4-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/source-serif-4/source-serif-4-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/source-serif-4/source-serif-4-cyrillic-700-normal.woff2",
+      "/library/fonts/families/source-serif-4/source-serif-4-cyrillic-700-normal.woff",
+      "/library/fonts/families/source-serif-4/source-serif-4-greek-700-normal.woff2",
+      "/library/fonts/families/source-serif-4/source-serif-4-greek-700-normal.woff",
+      "/library/fonts/families/source-serif-4/source-serif-4-vietnamese-700-normal.woff2",
+      "/library/fonts/families/source-serif-4/source-serif-4-vietnamese-700-normal.woff",
+      "/library/fonts/families/source-serif-4/source-serif-4-latin-ext-700-normal.woff2",
+      "/library/fonts/families/source-serif-4/source-serif-4-latin-ext-700-normal.woff",
+      "/library/fonts/families/source-serif-4/source-serif-4-latin-700-normal.woff2",
+      "/library/fonts/families/source-serif-4/source-serif-4-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-source-serif-4.txt",
+    "package": "@fontsource/source-serif-4",
+    "version": "5.3.2",
+    "integrity": "sha512-HA1ODuOAOy/gNDqPIqzFA9R6d0zmqtpHVBnhZzDBfvWVodYSy57CD0V5hHdduZ+67YV6w10tZqJ2ngrUAwuWKQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 24,
+    "countsAs": 1,
+    "description": "襯線 · 研究報告摘要、醫療白皮書標題與權威感 editorial 排版",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

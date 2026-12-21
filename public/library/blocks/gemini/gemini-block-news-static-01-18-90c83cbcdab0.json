@@ -1,0 +1,113 @@
+{
+  "id": "n-db745a1e974072bc-1",
+  "name": "遠距照護門診服務公告",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "60px 32px",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-db745a1e974072bc-2",
+      "name": "遠距照護門診服務公告",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "960px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-db745a1e974072bc-3",
+          "name": "照護服務公告",
+          "type": "text",
+          "props": {
+            "text": "照護服務公告"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#0284c7"
+          },
+          "children": []
+        },
+        {
+          "id": "n-db745a1e974072bc-4",
+          "name": "居家生理數據同步與跨科照護諮詢時段更新",
+          "type": "heading",
+          "props": {
+            "text": "居家生理數據同步與跨科照護諮詢時段更新",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "26px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#0f172a"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-db745a1e974072bc-5",
+          "name": "新增平日晚間衛教追蹤時段，協助行動不便或需定期回報量測數值的家庭維持連續性照護。",
+          "type": "text",
+          "props": {
+            "text": "新增平日晚間衛教追蹤時段，協助行動不便或需定期回報量測數值的家庭維持連續性照護。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#334155"
+          },
+          "children": []
+        },
+        {
+          "id": "n-db745a1e974072bc-6",
+          "name": "洽詢照護服務窗口",
+          "type": "button",
+          "props": {
+            "text": "洽詢照護服務窗口",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

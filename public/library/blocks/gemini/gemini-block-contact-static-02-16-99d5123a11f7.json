@@ -1,0 +1,178 @@
+{
+  "id": "n-c19774307590d31f-1",
+  "name": "數位藝術與互動裝置技術支援頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#18181b",
+    "color": "#f4f4f5",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-c19774307590d31f-2",
+      "name": "數位藝術與互動裝置技術支援頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-c19774307590d31f-3",
+          "name": "數位藝術與互動裝置技術支援頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-c19774307590d31f-4",
+              "name": "互動展演設備與軟體支援",
+              "type": "heading",
+              "props": {
+                "text": "互動展演設備與軟體支援",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-c19774307590d31f-5",
+              "name": "協助策展與製作團隊進行感測器校準、多螢幕同步與展期技術維運。",
+              "type": "text",
+              "props": {
+                "text": "協助策展與製作團隊進行感測器校準、多螢幕同步與展期技術維運。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-c19774307590d31f-6",
+              "name": "技術支援信箱：av-support@example-mediaart.org｜(02) 7700-3690",
+              "type": "text",
+              "props": {
+                "text": "技術支援信箱：av-support@example-mediaart.org｜(02) 7700-3690"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#fbbf24"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-c19774307590d31f-7",
+          "name": "數位藝術與互動裝置技術支援頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "10px"
+          },
+          "children": [
+            {
+              "id": "n-c19774307590d31f-8",
+              "name": "互動展演空間燈光與投影裝置",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-creative-05.png",
+                "alt": "互動展演空間燈光與投影裝置"
+              },
+              "style": {
+                "width": "100%",
+                "height": "130px",
+                "objectFit": "cover",
+                "borderRadius": "6px"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-c19774307590d31f-9",
+              "name": "聯絡展演支援",
+              "type": "button",
+              "props": {
+                "text": "聯絡展演支援",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "10px 18px",
+                "background": "#f59e0b",
+                "color": "#18181b",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

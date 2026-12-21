@@ -1,0 +1,186 @@
+{
+  "id": "n-72be33f09bcf205f-1",
+  "name": "客製化工程設計流程導讀區",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-72be33f09bcf205f-2",
+      "name": "客製化工程設計流程導讀區",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-72be33f09bcf205f-3",
+          "name": "客製化工程設計與打樣流程",
+          "type": "heading",
+          "props": {
+            "text": "客製化工程設計與打樣流程",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.25,
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-72be33f09bcf205f-4",
+          "name": "預約需求討論",
+          "type": "button",
+          "props": {
+            "text": "預約需求討論",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-72be33f09bcf205f-5",
+      "name": "客製化工程設備與測試環境",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-17.png",
+        "alt": "客製化工程設備與測試環境"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "龍門架回撤推進",
+        "trigger": "scroll",
+        "duration": 1800,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 80,
+            "y": -35,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": 130,
+            "y": -55,
+            "scale": 0.93,
+            "opacity": 0.5,
+            "rotate": 0,
+            "blur": 4,
+            "offset": 0.24
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-72be33f09bcf205f-6",
+      "name": "規格釐清 → 機構與光路模擬 → 樣機驗證測試 → 產線導入交付。",
+      "type": "text",
+      "props": {
+        "text": "規格釐清 → 機構與光路模擬 → 樣機驗證測試 → 產線導入交付。"
+      },
+      "style": {
+        "padding": "12px 16px",
+        "margin": "0",
+        "width": "100%",
+        "fontSize": 15,
+        "fontWeight": 500,
+        "lineHeight": 1.55,
+        "borderRadius": "6px",
+        "background": "#ffffff",
+        "color": "#1e293b",
+        "textAlign": "left"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

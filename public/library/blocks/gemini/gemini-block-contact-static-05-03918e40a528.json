@@ -1,0 +1,206 @@
+{
+  "id": "n-d9e52082d202ba5e-1",
+  "name": "半導體與算力媒體洽詢專區",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#ffffff",
+    "color": "#111827",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-d9e52082d202ba5e-2",
+      "name": "半導體與算力媒體洽詢專區",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "36px",
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "padding": "32px",
+        "background": "#f8fafc",
+        "border": "1px solid #e2e8f0",
+        "borderRadius": "10px"
+      },
+      "children": [
+        {
+          "id": "n-d9e52082d202ba5e-3",
+          "name": "半導體與算力媒體洽詢專區",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-d9e52082d202ba5e-4",
+              "name": "媒體洽詢與產業簡報",
+              "type": "heading",
+              "props": {
+                "text": "媒體洽詢與產業簡報",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "24px",
+                "fontWeight": "600",
+                "color": "#0f172a"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-d9e52082d202ba5e-5",
+              "name": "歡迎產業媒體、技術刊物與研討會策展單位洽詢架構說明、實驗室參訪拍攝與專家訪談安排。",
+              "type": "text",
+              "props": {
+                "text": "歡迎產業媒體、技術刊物與研討會策展單位洽詢架構說明、實驗室參訪拍攝與專家訪談安排。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "color": "#475569"
+              },
+              "children": []
+            },
+            {
+              "id": "n-d9e52082d202ba5e-6",
+              "name": "聯繫媒體窗口",
+              "type": "button",
+              "props": {
+                "text": "聯繫媒體窗口",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "10px 18px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-d9e52082d202ba5e-7",
+          "name": "半導體與算力媒體洽詢專區",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "10px"
+          },
+          "children": [
+            {
+              "id": "n-d9e52082d202ba5e-8",
+              "name": "公關與簡報聯絡資訊",
+              "type": "heading",
+              "props": {
+                "text": "公關與簡報聯絡資訊",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "color": "#1e293b"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-d9e52082d202ba5e-9",
+              "name": "媒體信箱：press-relations@example-silicon.org",
+              "type": "text",
+              "props": {
+                "text": "媒體信箱：press-relations@example-silicon.org"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#334155"
+              },
+              "children": []
+            },
+            {
+              "id": "n-d9e52082d202ba5e-10",
+              "name": "發言人辦公室：(02) 7700-0520",
+              "type": "text",
+              "props": {
+                "text": "發言人辦公室：(02) 7700-0520"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#334155"
+              },
+              "children": []
+            },
+            {
+              "id": "n-d9e52082d202ba5e-11",
+              "name": "台北市內湖區洲子街 96 號 11 樓",
+              "type": "text",
+              "props": {
+                "text": "台北市內湖區洲子街 96 號 11 樓"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#334155"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

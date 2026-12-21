@@ -1,0 +1,48 @@
+{
+  "id": "polyhaven-model-portable_generator",
+  "name": "可攜式發電機 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "可攜式發電機 備援電力與戶外作業設備展示、能源系統與工地供電場景 gasoline backup power construction equipment power generator petrol garage power engine 三維 產品 實物",
+  "path": "/library/models/polyhaven/portable_generator/39426141c2339658.glb",
+  "sha256": "39426141c23396581a7a680155dc984b9592d27ce0cd043dde21c088e8a12a81",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/portable_generator",
+  "author": "James Ray Cock",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/portable_generator/39426141c2339658.glb",
+    "cover": "/library/models/polyhaven/portable_generator/preview.png",
+    "countsAs": 1,
+    "description": "備援電力與戶外作業設備展示、能源系統與工地供電場景",
+    "sourceModelId": "portable_generator",
+    "polycount": 26419,
+    "meshCount": 4,
+    "partNames": [
+      "portable_generator",
+      "portable_generator_dial",
+      "portable_generator_switch",
+      "portable_generator_toggle"
+    ],
+    "sourceHashes": {
+      "gltf": "d5afe27834f824dfe753391713c45be03479e8100831f320796030531f61b848",
+      "portable_generator.bin": "fb7dcfedec1331ad541569e4ca8d4157284b2164084b7fe5a97928d4abc0ea2d",
+      "textures/portable_generator_spec_1k.jpg": "acf30e81c367898eb846f353d77e404f6831ac23bf071e0e718fddb8881b86cb",
+      "textures/portable_generator_nor_gl_1k.jpg": "8a868edab1a2f5ffa50b2b1680c2c342491b3eeeac443734178c445c7286c25d",
+      "textures/portable_generator_diff_1k.jpg": "32acc300105a2df2290d872889b24e1b29ff1ca2c56c0a0cf8fbba0c5966a063",
+      "textures/portable_generator_arm_1k.jpg": "10236e967baddd90ec7d4ab68969b06fb419f98782a2796db94edc0249b0dad2"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "e37a62c862fb47f0510b714f3ef2f9935bd05a4c3cd90c9794918ea35b905d9a",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "font-chakra-petch",
+  "name": "Chakra Petch",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Chakra Petch chakra-petch 無襯線 電競賽事轉播標題、機甲與科技主題活動視覺 英文 字體",
+  "path": "/library/fonts/families/chakra-petch/family.css",
+  "sha256": "d041dde82b6a5865ca2b4000b640fea7b287d548a99623525c3b58738e606c5b",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/chakra-petch",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Chakra Petch",
+    "css": "/library/fonts/families/chakra-petch/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/chakra-petch/family.css",
+      "/library/fonts/families/chakra-petch/chakra-petch-thai-400-normal.woff2",
+      "/library/fonts/families/chakra-petch/chakra-petch-thai-400-normal.woff",
+      "/library/fonts/families/chakra-petch/chakra-petch-vietnamese-400-normal.woff2",
+      "/library/fonts/families/chakra-petch/chakra-petch-vietnamese-400-normal.woff",
+      "/library/fonts/families/chakra-petch/chakra-petch-latin-ext-400-normal.woff2",
+      "/library/fonts/families/chakra-petch/chakra-petch-latin-ext-400-normal.woff",
+      "/library/fonts/families/chakra-petch/chakra-petch-latin-400-normal.woff2",
+      "/library/fonts/families/chakra-petch/chakra-petch-latin-400-normal.woff",
+      "/library/fonts/families/chakra-petch/chakra-petch-thai-700-normal.woff2",
+      "/library/fonts/families/chakra-petch/chakra-petch-thai-700-normal.woff",
+      "/library/fonts/families/chakra-petch/chakra-petch-vietnamese-700-normal.woff2",
+      "/library/fonts/families/chakra-petch/chakra-petch-vietnamese-700-normal.woff",
+      "/library/fonts/families/chakra-petch/chakra-petch-latin-ext-700-normal.woff2",
+      "/library/fonts/families/chakra-petch/chakra-petch-latin-ext-700-normal.woff",
+      "/library/fonts/families/chakra-petch/chakra-petch-latin-700-normal.woff2",
+      "/library/fonts/families/chakra-petch/chakra-petch-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-chakra-petch.txt",
+    "package": "@fontsource/chakra-petch",
+    "version": "5.3.1",
+    "integrity": "sha512-iaiiswPq+z+jp4eNJBheTqhEnU3ykOHTqHBVYqk/g1qOJBfWAFdzTR7d1iFGmL38ZEFdNIPw7PbYkADYdwb7UA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 16,
+    "countsAs": 1,
+    "description": "無襯線 · 電競賽事轉播標題、機甲與科技主題活動視覺",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

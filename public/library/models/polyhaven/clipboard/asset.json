@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-clipboard",
+  "name": "寫字板 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "寫字板 現場巡檢與品管簽核展示、工程查驗與行政記錄 writing desk stationery metal scratched 三維 產品 實物",
+  "path": "/library/models/polyhaven/clipboard/a142808f62ac9928.glb",
+  "sha256": "a142808f62ac9928500053fabe816b3cffd6acb063048f4fe26f81b41e8417dd",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/clipboard",
+  "author": "ProgrammerOnCoffee",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/clipboard/a142808f62ac9928.glb",
+    "cover": "/library/models/polyhaven/clipboard/preview.png",
+    "countsAs": 1,
+    "description": "現場巡檢與品管簽核展示、工程查驗與行政記錄",
+    "sourceModelId": "clipboard",
+    "polycount": 6176,
+    "meshCount": 1,
+    "partNames": [
+      "clipboard"
+    ],
+    "sourceHashes": {
+      "gltf": "82b06cce3894693d6e2f8d7bf760dbd9d59eca232cdfccda93dbeab7aa4b4549",
+      "clipboard.bin": "c108d9cc94bc513ff9f91077e02cbe9f49a96d4907abd06803e379508fd98bb2",
+      "textures/clipboard_nor_gl_1k.jpg": "ea6700ba026222656f47c654d1631f075aedb57d52977ca22bdf8d417e1eca07",
+      "textures/clipboard_diff_1k.jpg": "2e823a490f24a70ff76418c578871f08608bfc370f64f5068d833e5ee63b457a",
+      "textures/clipboard_arm_1k.jpg": "79658043713f9adb64d2dfc956e2818cda727d7a08fd85aa0967f1f4f9ce660f"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "29acee0973473a73ce9448843350fd72f61710541a00e5090fd0df505fa9431c",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

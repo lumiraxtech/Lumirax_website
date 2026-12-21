@@ -1,0 +1,342 @@
+{
+  "id": "n-043ab69a1b2fdd18-1",
+  "name": "對照解說：預製加熱與現點現做上桌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#292524",
+    "color": "#fafaf9"
+  },
+  "children": [
+    {
+      "id": "n-043ab69a1b2fdd18-2",
+      "name": "現點現做的火候溫度與口感差異",
+      "type": "heading",
+      "props": {
+        "text": "現點現做的火候溫度與口感差異",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "color": "#fbbf24",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-043ab69a1b2fdd18-3",
+      "name": "於點餐後立即烹調並即時上桌，保留蔬菜脆度、酥香外層與現做香氣。",
+      "type": "text",
+      "props": {
+        "text": "於點餐後立即烹調並即時上桌，保留蔬菜脆度、酥香外層與現做香氣。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#d6d3d1",
+        "margin": "0 auto 28px auto",
+        "maxWidth": "640px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-043ab69a1b2fdd18-4",
+      "name": "對照解說：預製加熱與現點現做上桌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "20px",
+        "maxWidth": "1000px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-043ab69a1b2fdd18-5",
+          "name": "對照解說：預製加熱與現點現做上桌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#1c1917",
+            "padding": "22px",
+            "borderRadius": "8px",
+            "border": "1px solid #44403c",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-043ab69a1b2fdd18-6",
+              "name": "現點現做優勢",
+              "type": "heading",
+              "props": {
+                "text": "現點現做優勢",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-043ab69a1b2fdd18-7",
+              "name": "熟度、調味與配料可依當下需求微調，上桌即享最佳溫度。",
+              "type": "text",
+              "props": {
+                "text": "熟度、調味與配料可依當下需求微調，上桌即享最佳溫度。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e7e5e4",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "階台升起駐留",
+            "trigger": "scroll",
+            "duration": 1950,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 150,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.58
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.76
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-043ab69a1b2fdd18-8",
+          "name": "對照解說：預製加熱與現點現做上桌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#1c1917",
+            "padding": "22px",
+            "borderRadius": "8px",
+            "border": "1px solid #44403c",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-043ab69a1b2fdd18-9",
+              "name": "久放回溫限制",
+              "type": "heading",
+              "props": {
+                "text": "久放回溫限制",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#a8a29e",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-043ab69a1b2fdd18-10",
+              "name": "二次加熱容易流失水分或讓酥脆口感變軟，風味表現受限。",
+              "type": "text",
+              "props": {
+                "text": "二次加熱容易流失水分或讓酥脆口感變軟，風味表現受限。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e7e5e4",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "階台升起駐留",
+            "trigger": "scroll",
+            "duration": 1950,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 150,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.58
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.76
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-043ab69a1b2fdd18-11",
+      "name": "對照解說：預製加熱與現點現做上桌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-043ab69a1b2fdd18-12",
+          "name": "查看廚房設備介紹",
+          "type": "button",
+          "props": {
+            "text": "查看廚房設備介紹",
+            "href": "/equipment"
+          },
+          "style": {
+            "background": "#d97706",
+            "color": "#1c1917",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "700"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

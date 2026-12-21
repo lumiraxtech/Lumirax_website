@@ -1,0 +1,128 @@
+{
+  "id": "n-f4480b3adca8eddb-1",
+  "name": "遠距生理訊號傳輸連線與資料完整性查核",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#0c2340",
+    "color": "#f0f9ff",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-f4480b3adca8eddb-2",
+      "name": "生理訊號傳輸與完整度查核順序",
+      "type": "heading",
+      "props": {
+        "text": "生理訊號傳輸與完整度查核順序",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#7dd3fc",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-f4480b3adca8eddb-3",
+      "name": "裝置配對與訊號強度確認 → 伺服器接收寫入 → 檢核時間戳記連續性（完整率為虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "裝置配對與訊號強度確認 → 伺服器接收寫入 → 檢核時間戳記連續性（完整率為虛構示範）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#bae6fd",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-f4480b3adca8eddb-4",
+      "name": "醫療數位監測與臨床設備示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-medical-03.png",
+        "alt": "醫療數位監測與臨床設備示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#16355c",
+        "border": "1px solid #2b5876",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "210px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-f4480b3adca8eddb-5",
+      "name": "洽詢醫療系統合作",
+      "type": "button",
+      "props": {
+        "text": "洽詢醫療系統合作",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#38bdf8",
+        "color": "#0c2340",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "polyhaven-model-metal_office_desk",
+  "name": "金屬辦公桌 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "金屬辦公桌 科技公司辦公空間展示、工程師工作站與現代辦公室 old vintage metal dirty scratched industrial rectangular 三維 產品 實物",
+  "path": "/library/models/polyhaven/metal_office_desk/afc591a17be49bb9.glb",
+  "sha256": "afc591a17be49bb928ba42738ab2d7a2951fa9c8849653d6d21599f426e648dd",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/metal_office_desk",
+  "author": "Ulan Cabanilla",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/metal_office_desk/afc591a17be49bb9.glb",
+    "cover": "/library/models/polyhaven/metal_office_desk/preview.png",
+    "countsAs": 1,
+    "description": "科技公司辦公空間展示、工程師工作站與現代辦公室",
+    "sourceModelId": "metal_office_desk",
+    "polycount": 6898,
+    "meshCount": 9,
+    "partNames": [
+      "metal_office_desk_drawer_06",
+      "metal_office_desk_tray_01",
+      "metal_office_desk",
+      "metal_office_desk_drawer_04",
+      "metal_office_desk_drawer_03",
+      "metal_office_desk_drawer_05",
+      "metal_office_desk_drawer_02",
+      "metal_office_desk_drawer_01",
+      "metal_office_desk_tray_02"
+    ],
+    "sourceHashes": {
+      "gltf": "f07032a5ee89aacceebf10fd9fa192c22775ae81861cfb0bdb1594497179373c",
+      "metal_office_desk.bin": "65b558f41a75ad4822e31cc2a97eb34ed359199279a6bfbd650deb27cef78767",
+      "textures/metal_office_desk_nor_gl_1k.jpg": "f57eb004937e46392151b803e0cb1d88983958d01ad11d93df78a82cfcc6c407",
+      "textures/metal_office_desk_diff_1k.jpg": "1f02e3e77e8f82a3600664c991bd45c1c187452d61e9ede4336c6f90f7fa3139",
+      "textures/metal_office_desk_arm_1k.jpg": "752916dd9bf8a163dc7e0d3673900791ee6d558bbe23894263ac92b42387f51b"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "079b38564a35a8293afa7fb89853c9eb3f2c670edaae0046811cb8fd52be196b",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

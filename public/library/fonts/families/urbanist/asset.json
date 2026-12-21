@@ -1,0 +1,39 @@
+{
+  "id": "font-urbanist",
+  "name": "Urbanist",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Urbanist urbanist 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/urbanist/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/urbanist",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "b9c0aba54b7b0a6d3e0cb10622adabd942dc18da515cc7e3e1332efed516ac89",
+  "meta": {
+    "family": "Urbanist",
+    "css": "/library/fonts/families/urbanist/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/urbanist/family.css",
+      "/library/fonts/families/urbanist/urbanist-latin-ext-400-normal.woff2",
+      "/library/fonts/families/urbanist/urbanist-latin-ext-400-normal.woff",
+      "/library/fonts/families/urbanist/urbanist-latin-400-normal.woff2",
+      "/library/fonts/families/urbanist/urbanist-latin-400-normal.woff",
+      "/library/fonts/families/urbanist/urbanist-latin-ext-700-normal.woff2",
+      "/library/fonts/families/urbanist/urbanist-latin-ext-700-normal.woff",
+      "/library/fonts/families/urbanist/urbanist-latin-700-normal.woff2",
+      "/library/fonts/families/urbanist/urbanist-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-urbanist.txt",
+    "package": "@fontsource/urbanist",
+    "version": "5.3.1",
+    "integrity": "sha512-ioaS2BfGzkM2x+La4ndn0PFRNEZ661bYyA+ekAeg1Nz+4AF87mRImxSKHljqsAle8dIhAqMA0G1z+ABGUEB56g==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "n-7eb18a4dc9217387-1",
+  "name": "邊緣推論晶片研發短報",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "64px 32px",
+    "background": "#111827",
+    "color": "#e5e7eb"
+  },
+  "children": [
+    {
+      "id": "n-7eb18a4dc9217387-2",
+      "name": "邊緣推論晶片研發短報",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "36px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-7eb18a4dc9217387-3",
+          "name": "邊緣推論晶片研發短報",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-7eb18a4dc9217387-4",
+              "name": "研發短報 · 實驗室快訊",
+              "type": "text",
+              "props": {
+                "text": "研發短報 · 實驗室快訊"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "color": "#34d399"
+              },
+              "children": []
+            },
+            {
+              "id": "n-7eb18a4dc9217387-5",
+              "name": "4 位元動態量化引擎完成工業視覺原型實測",
+              "type": "heading",
+              "props": {
+                "text": "4 位元動態量化引擎完成工業視覺原型實測",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-7eb18a4dc9217387-6",
+              "name": "在 6 瓦功耗上限下達成即時瑕疵辨識，無須外接主動式風扇即可於密閉機箱運作。",
+              "type": "text",
+              "props": {
+                "text": "在 6 瓦功耗上限下達成即時瑕疵辨識，無須外接主動式風扇即可於密閉機箱運作。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#d1d5db"
+              },
+              "children": []
+            },
+            {
+              "id": "n-7eb18a4dc9217387-7",
+              "name": "探索測試設備",
+              "type": "button",
+              "props": {
+                "text": "探索測試設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "12px 20px",
+                "background": "#10b981",
+                "color": "#062e22",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "700",
+                "display": "inline-block",
+                "maxWidth": "190px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-7eb18a4dc9217387-8",
+          "name": "半導體晶片探針量測與電路板測試畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-05.png",
+            "alt": "半導體晶片探針量測與電路板測試畫面"
+          },
+          "style": {
+            "width": "100%",
+            "height": "320px",
+            "objectFit": "cover",
+            "borderRadius": "12px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "polyhaven-model-filmstrip_projector_8mm",
+  "name": "8mm底片投影機 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "8mm底片投影機 影像技術與品牌故事展示、光學投影與歷史演進視覺 antique vintage old retro film movie theater 三維 產品 實物",
+  "path": "/library/models/polyhaven/filmstrip_projector_8mm/951a228a98998845.glb",
+  "sha256": "951a228a98998845a9d8f3ce1be7ade62e09d27a2b17ce003b85619124f5b170",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/filmstrip_projector_8mm",
+  "author": "PeterM",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/filmstrip_projector_8mm/951a228a98998845.glb",
+    "cover": "/library/models/polyhaven/filmstrip_projector_8mm/preview.png",
+    "countsAs": 1,
+    "description": "影像技術與品牌故事展示、光學投影與歷史演進視覺",
+    "sourceModelId": "filmstrip_projector_8mm",
+    "polycount": 32697,
+    "meshCount": 16,
+    "partNames": [
+      "filmstrip_projector_8mm_takeup_holder",
+      "filmstrip_projector_8mm_spool_takeup",
+      "filmstrip_projector_8mm_spool_feed",
+      "filmstrip_projector_8mm_spool_arm",
+      "filmstrip_projector_8mm_schuko",
+      "filmstrip_projector_8mm_switch",
+      "filmstrip_projector_8mm_dial_speed",
+      "filmstrip_projector_8mm_dial_mode",
+      "filmstrip_projector_8mm_focus",
+      "filmstrip_projector_8mm_feed_roller",
+      "filmstrip_projector_8mm_feed_holder",
+      "filmstrip_projector_8mm_cable",
+      "filmstrip_projector_8mm_connector",
+      "filmstrip_projector_8mm",
+      "filmstrip_projector_8mm_01_film_side",
+      "filmstrip_projector_8mm_film"
+    ],
+    "sourceHashes": {
+      "gltf": "dc30aca1cb04428207e92d6b3d2b032cc854fdb1a157aca5ea2570a75b883488",
+      "filmstrip_projector_8mm.bin": "2c41210e7fb412e1484290ef44834b5c99040b31e1b1f48ccee7fdc49e53faba",
+      "textures/filmstrip_projector_8mm_nor_gl_1k.jpg": "c6a3fa4e056e994c50894f58fb8a00a22c6d57eb6a201b6da91fb7f2d8312c4c",
+      "textures/filmstrip_projector_8mm_diff_1k.jpg": "a8140e030bf8518c865d9ff13d99e55bc931ff854cf0ed1103e1328984e75862",
+      "textures/filmstrip_projector_8mm_arm_1k.jpg": "388fe49eadb464e5b95ae8415cc087addacdfabcb60da2a9b71c9db36e2b85d4"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "f9d322aa7d5ffde34cc9f12fdc254d00408919c0e4c71ecfbc034aff9ecaa0ff",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

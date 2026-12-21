@@ -1,0 +1,247 @@
+{
+  "id": "n-62154d41f4fb474d-1",
+  "name": "互動展演燈光與投影支援動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#18181b",
+    "color": "#f4f4f5",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-62154d41f4fb474d-2",
+      "name": "互動展演燈光與投影支援動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-62154d41f4fb474d-3",
+          "name": "互動展演燈光與投影支援動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-62154d41f4fb474d-4",
+              "name": "互動展演設備與軟體支援",
+              "type": "heading",
+              "props": {
+                "text": "互動展演設備與軟體支援",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-62154d41f4fb474d-5",
+              "name": "協助展演團隊進行光影同步、感測器校準與播放軟體支援。",
+              "type": "text",
+              "props": {
+                "text": "協助展演團隊進行光影同步、感測器校準與播放軟體支援。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-62154d41f4fb474d-6",
+              "name": "stage-av@example-mediaart.org｜(02) 7700-9470",
+              "type": "text",
+              "props": {
+                "text": "stage-av@example-mediaart.org｜(02) 7700-9470"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#fbbf24"
+              },
+              "children": []
+            },
+            {
+              "id": "n-62154d41f4fb474d-7",
+              "name": "互動展演燈光與投影支援動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-62154d41f4fb474d-8",
+                  "name": "聯絡展演支援",
+                  "type": "button",
+                  "props": {
+                    "text": "聯絡展演支援",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#f59e0b",
+                    "color": "#18181b",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-62154d41f4fb474d-9",
+                  "name": "展演設備一覽",
+                  "type": "button",
+                  "props": {
+                    "text": "展演設備一覽",
+                    "href": "/equipment"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#27272a",
+                    "color": "#f4f4f5",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-62154d41f4fb474d-10",
+          "name": "互動展演空間光影裝置",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-05.png",
+            "alt": "互動展演空間光影裝置"
+          },
+          "style": {
+            "width": "100%",
+            "height": "200px",
+            "objectFit": "cover",
+            "borderRadius": "6px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

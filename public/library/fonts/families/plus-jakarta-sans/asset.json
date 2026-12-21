@@ -1,0 +1,47 @@
+{
+  "id": "font-plus-jakarta-sans",
+  "name": "Plus Jakarta Sans",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Plus Jakarta Sans plus-jakarta-sans 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/plus-jakarta-sans/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/plus-jakarta-sans",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "3a08738d2fa983de010d8670d8f06bba51235bbcf2ec176edb6e7a6e3d805c14",
+  "meta": {
+    "family": "Plus Jakarta Sans",
+    "css": "/library/fonts/families/plus-jakarta-sans/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/plus-jakarta-sans/family.css",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-vietnamese-400-normal.woff2",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-vietnamese-400-normal.woff",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-latin-ext-400-normal.woff2",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-latin-ext-400-normal.woff",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-latin-400-normal.woff2",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-latin-400-normal.woff",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-vietnamese-700-normal.woff2",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-vietnamese-700-normal.woff",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-latin-ext-700-normal.woff2",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-latin-ext-700-normal.woff",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-latin-700-normal.woff2",
+      "/library/fonts/families/plus-jakarta-sans/plus-jakarta-sans-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-plus-jakarta-sans.txt",
+    "package": "@fontsource/plus-jakarta-sans",
+    "version": "5.3.1",
+    "integrity": "sha512-69CJHuzGRXTqjLASkPMomwWcv/DBC34jMnQulLyag+2hjfFtcCg8MwRcCgquIVRPx99AZq3rqvKBDOu8a/WCaQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 16
+  }
+}

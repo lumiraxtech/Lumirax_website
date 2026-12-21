@@ -1,0 +1,55 @@
+{
+  "id": "font-jetbrains-mono",
+  "name": "JetBrains Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "JetBrains Mono jetbrains-mono 英文 字體 英文字型 monospace",
+  "path": "/library/fonts/families/jetbrains-mono/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/jetbrains-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "44d3d6fd13b43456314a4f83f3ad8f9784293fcfcdc8cc2bdec37205a1890c83",
+  "meta": {
+    "family": "JetBrains Mono",
+    "css": "/library/fonts/families/jetbrains-mono/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/jetbrains-mono/family.css",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-cyrillic-400-normal.woff2",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-cyrillic-400-normal.woff",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-greek-400-normal.woff2",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-greek-400-normal.woff",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-vietnamese-400-normal.woff2",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-vietnamese-400-normal.woff",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-latin-ext-400-normal.woff2",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-latin-ext-400-normal.woff",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-latin-400-normal.woff2",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-latin-400-normal.woff",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-cyrillic-700-normal.woff2",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-cyrillic-700-normal.woff",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-greek-700-normal.woff2",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-greek-700-normal.woff",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-vietnamese-700-normal.woff2",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-vietnamese-700-normal.woff",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-latin-ext-700-normal.woff2",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-latin-ext-700-normal.woff",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-latin-700-normal.woff2",
+      "/library/fonts/families/jetbrains-mono/jetbrains-mono-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-jetbrains-mono.txt",
+    "package": "@fontsource/jetbrains-mono",
+    "version": "5.3.1",
+    "integrity": "sha512-3OfoLKmS/+uhTMWUhJRlrzkw/1L0fFQ76nMa6KEa4XooF2vI1h8kFIf2G7LOt9GMiYnXWHBfFKwDjrpjqy/5bQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 24
+  }
+}

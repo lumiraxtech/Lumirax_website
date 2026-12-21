@@ -1,0 +1,48 @@
+{
+  "id": "polyhaven-model-vintage_hand_drill",
+  "name": "復古手搖鑽 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "復古手搖鑽 手動工具與機械工藝展示、工坊操作與傳統製造視覺 old wooden vintage workshop drill crank carpentry shed garage 三維 產品 實物",
+  "path": "/library/models/polyhaven/vintage_hand_drill/234b633ea704460e.glb",
+  "sha256": "234b633ea704460e1753ebb1ffa3e86559e9b32a02abfb0d30ba9c48d05136fd",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/vintage_hand_drill",
+  "author": "Yann Kervran、Benjamin McDonnell",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/vintage_hand_drill/234b633ea704460e.glb",
+    "cover": "/library/models/polyhaven/vintage_hand_drill/preview.png",
+    "countsAs": 1,
+    "description": "手動工具與機械工藝展示、工坊操作與傳統製造視覺",
+    "sourceModelId": "vintage_hand_drill",
+    "polycount": 8338,
+    "meshCount": 5,
+    "partNames": [
+      "vintage_hand_drill_cog1",
+      "vintage_hand_drill_cog2",
+      "vintage_hand_drill_crank",
+      "vintage_hand_drill_head",
+      "vintage_hand_drill"
+    ],
+    "sourceHashes": {
+      "gltf": "9c87aac64ad6941db7f919ade5797e940d335d8c6a0e399a7befac9884954406",
+      "vintage_hand_drill.bin": "a3fd7673733b9836a98ae8c744edb1a23e52a2bcd079c500e46c9fca16ce4d9c",
+      "textures/vintage_hand_drill_nor_gl_1k.jpg": "0aec40a07223d733805465209c9ace1ff417a96a3a7873cebfd33225d23a3f44",
+      "textures/vintage_hand_drill_diff_1k.jpg": "e5221faef4c68e845763e6626fcb2084140825d575cb54a61d9df1e9f5bf0178",
+      "textures/vintage_hand_drill_arm_1k.jpg": "51d1ada5aea6fb6c25c691203855bd27d21775c43c25e0b551dff379fa078c4a"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "e970ac0c4af7f026bc6c5f81213e0114111e48b8156341fbef2f8653a8d419e2",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

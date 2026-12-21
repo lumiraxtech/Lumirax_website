@@ -1,0 +1,195 @@
+{
+  "id": "n-2e3f5561235b1dda-1",
+  "name": "開發者技術高峰會活動快訊",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#eef2ff",
+    "color": "#1e1b4b"
+  },
+  "children": [
+    {
+      "id": "n-2e3f5561235b1dda-2",
+      "name": "開發者技術高峰會活動快訊",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1080px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "24px"
+      },
+      "children": [
+        {
+          "id": "n-2e3f5561235b1dda-3",
+          "name": "年度技術活動 · 開放預約席次",
+          "type": "text",
+          "props": {
+            "text": "年度技術活動 · 開放預約席次"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "letterSpacing": "1.2px",
+            "color": "#4338ca"
+          },
+          "children": []
+        },
+        {
+          "id": "n-2e3f5561235b1dda-4",
+          "name": "分散式儲存與即時串流實戰論壇",
+          "type": "heading",
+          "props": {
+            "text": "分散式儲存與即時串流實戰論壇",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "32px",
+            "fontWeight": "700",
+            "lineHeight": "1.25",
+            "color": "#1e1b4b"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-2e3f5561235b1dda-5",
+          "name": "開發者技術高峰會活動快訊",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1.1fr 0.9fr",
+            "gap": "28px",
+            "alignItems": "center"
+          },
+          "children": [
+            {
+              "id": "n-2e3f5561235b1dda-6",
+              "name": "科技論壇講台與大型資料視覺化螢幕",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-technology-09.png",
+                "alt": "科技論壇講台與大型資料視覺化螢幕"
+              },
+              "style": {
+                "width": "100%",
+                "height": "280px",
+                "objectFit": "cover",
+                "borderRadius": "10px"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-2e3f5561235b1dda-7",
+              "name": "開發者技術高峰會活動快訊",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "14px"
+              },
+              "children": [
+                {
+                  "id": "n-2e3f5561235b1dda-8",
+                  "name": "時間：2027 年 1 月 18 日 09:30–17:00｜地點：南港展覽館會議室",
+                  "type": "text",
+                  "props": {
+                    "text": "時間：2027 年 1 月 18 日 09:30–17:00｜地點：南港展覽館會議室"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "fontWeight": "600",
+                    "lineHeight": "1.6",
+                    "color": "#312e81"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-2e3f5561235b1dda-9",
+                  "name": "現場拆解零停機資料庫遷移與跨區低延遲同步架構，並提供實機沙盒體驗。",
+                  "type": "text",
+                  "props": {
+                    "text": "現場拆解零停機資料庫遷移與跨區低延遲同步架構，並提供實機沙盒體驗。"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "lineHeight": "1.65",
+                    "color": "#3730a3"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-2e3f5561235b1dda-10",
+                  "name": "立即洽詢席次",
+                  "type": "button",
+                  "props": {
+                    "text": "立即洽詢席次",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "padding": "12px 22px",
+                    "background": "#4338ca",
+                    "color": "#ffffff",
+                    "borderRadius": "8px",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "display": "inline-block",
+                    "maxWidth": "180px",
+                    "textAlign": "center"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

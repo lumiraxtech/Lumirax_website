@@ -1,0 +1,173 @@
+{
+  "id": "n-f244ed2c2aa94837-1",
+  "name": "臨床檢體收件前處理與分析順序",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "58px 28px",
+    "margin": "0",
+    "background": "#f0f9ff",
+    "color": "#0f172a",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-f244ed2c2aa94837-2",
+      "name": "臨床檢驗收件與分析作業順序",
+      "type": "heading",
+      "props": {
+        "text": "臨床檢驗收件與分析作業順序",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#0369a1",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "27px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-f244ed2c2aa94837-3",
+      "name": "雙重核對檢體編號與保存條件 → 離心分層 → 品質控制品比對（示範 QC 偏差皆為虛構模擬）→ 異常重測確認。",
+      "type": "text",
+      "props": {
+        "text": "雙重核對檢體編號與保存條件 → 離心分層 → 品質控制品比對（示範 QC 偏差皆為虛構模擬）→ 異常重測確認。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 22px 0",
+        "background": "transparent",
+        "color": "#334155",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-f244ed2c2aa94837-4",
+      "name": "臨床檢體收件前處理與分析順序",
+      "type": "grid",
+      "props": {
+        "backgroundImage": ""
+      },
+      "style": {
+        "padding": "16px",
+        "margin": "0 0 22px 0",
+        "background": "#ffffff",
+        "color": "#0f172a",
+        "border": "1px solid #bae6fd",
+        "borderRadius": "8px",
+        "display": "grid",
+        "gap": "12px",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))"
+      },
+      "children": [
+        {
+          "id": "n-f244ed2c2aa94837-5",
+          "name": "站點 1：檢體登錄與狀態檢視",
+          "type": "text",
+          "props": {
+            "text": "站點 1：檢體登錄與狀態檢視"
+          },
+          "style": {
+            "padding": "10px",
+            "margin": "0",
+            "background": "#e0f2fe",
+            "color": "#0c4a6e",
+            "border": "none",
+            "borderRadius": "4px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-f244ed2c2aa94837-6",
+          "name": "站點 2：分析儀器品管與報告核發（示範）",
+          "type": "text",
+          "props": {
+            "text": "站點 2：分析儀器品管與報告核發（示範）"
+          },
+          "style": {
+            "padding": "10px",
+            "margin": "0",
+            "background": "#e0f2fe",
+            "color": "#0c4a6e",
+            "border": "none",
+            "borderRadius": "4px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-f244ed2c2aa94837-7",
+      "name": "查看檢驗分析設備",
+      "type": "button",
+      "props": {
+        "text": "查看檢驗分析設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "12px 22px",
+        "margin": "0",
+        "background": "#0284c7",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

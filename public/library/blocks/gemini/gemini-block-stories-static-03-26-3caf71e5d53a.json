@@ -1,0 +1,160 @@
+{
+  "id": "n-7becc35701618f69-1",
+  "name": "文創策展引言與媒材故事誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f6f3ec",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-7becc35701618f69-2",
+      "name": "文創策展引言與媒材故事誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-7becc35701618f69-3",
+          "name": "文創策展引言與媒材故事誌",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/palette.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-7becc35701618f69-4",
+          "name": "媒材紋理與敘事節奏故事",
+          "type": "heading",
+          "props": {
+            "text": "媒材紋理與敘事節奏故事",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#1c1917",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-7becc35701618f69-5",
+          "name": "查看創作平台",
+          "type": "button",
+          "props": {
+            "text": "查看創作平台",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#9a3412",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-7becc35701618f69-6",
+      "name": "「每一次版面留白與色彩轉折，都在替觀眾留出細看與感受的空間。」",
+      "type": "text",
+      "props": {
+        "text": "「每一次版面留白與色彩轉折，都在替觀眾留出細看與感受的空間。」"
+      },
+      "style": {
+        "padding": "14px 20px",
+        "margin": "0",
+        "width": "100%",
+        "fontSize": 16,
+        "fontWeight": 500,
+        "lineHeight": 1.6,
+        "borderRadius": "8px",
+        "background": "#fffdf8",
+        "color": "#9a3412",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-7becc35701618f69-7",
+      "name": "文創視覺與作品展示畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-01.png",
+        "alt": "文創視覺與作品展示畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "polyhaven-model-hanging_picture_frame_01",
+  "name": "掛式畫框 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "掛式畫框 品牌文化牆與展廳展示、藝術畫作與視覺陳列 modern minimalist clean frame simple art 三維 產品 實物",
+  "path": "/library/models/polyhaven/hanging_picture_frame_01/599fee3a1a35cdda.glb",
+  "sha256": "599fee3a1a35cdda541f0ed1d473ea125c1fbc96b57e6d1912a4e640a65e7bf8",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/hanging_picture_frame_01",
+  "author": "James Ray Cock",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/hanging_picture_frame_01/599fee3a1a35cdda.glb",
+    "cover": "/library/models/polyhaven/hanging_picture_frame_01/preview.png",
+    "countsAs": 1,
+    "description": "品牌文化牆與展廳展示、藝術畫作與視覺陳列",
+    "sourceModelId": "hanging_picture_frame_01",
+    "polycount": 2586,
+    "meshCount": 1,
+    "partNames": [
+      "hanging_picture_frame_01"
+    ],
+    "sourceHashes": {
+      "gltf": "00aaeab14751485287443b4c5cc2ee5673136510595daa6a2948519c116ad47b",
+      "hanging_picture_frame_01.bin": "27ec66baf3b227d004d2d325e18c77df6b7a1a7f74afd7d5dbd4f950bc2f5ca6",
+      "textures/hanging_picture_frame_01_artwork_nor_gl_1k.jpg": "f91caa0cacbefa2c30dff935f0aee41e5f7493f6ba881e5a5021b8a220084195",
+      "textures/hanging_picture_frame_01_diff_1k.jpg": "a6aa51141299ff7366b6e1ac1496dee2d8bd2d6fe775ea7d1fbbb299b2afb5e8",
+      "textures/hanging_picture_frame_01_arm_1k.jpg": "aec54462e91d53610f46b2bb760cbdf453e7b87c5193efa24f995cd5bb0253bc",
+      "textures/hanging_picture_frame_01_artwork_diff_1k.jpg": "2e177d2061d2204efc2a1285dc0a30220148b41134d331ed93fd21ae8b15f6a0",
+      "textures/hanging_picture_frame_01_artwork_roughness_1k.jpg": "62d875e9427f5d71f1bb4d9dc9569e34465bfd3067b8b13f5644b73e23a09fa3",
+      "textures/hanging_picture_frame_01_nor_gl_1k.jpg": "6f16f93ee6fcffb27dbd5ebf3de8fda71c77c7e1abd61ae9261715029be4d43e"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "12e734f4fabd4ad82f0c8271c2f5febd6466a79430f1d0f2390859b444e80aed",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

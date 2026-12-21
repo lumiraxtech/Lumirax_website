@@ -1,0 +1,53 @@
+{
+  "id": "polyhaven-model-modular_fire_escape",
+  "name": "模組化逃生梯 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "模組化逃生梯 建築安全與廠房結構展示、消防逃生設施視覺 modular pieces emergency building urban evacuation safety fire egress stairs utility infrastructure 三維 產品 實物",
+  "path": "/library/models/polyhaven/modular_fire_escape/b30e03b7b32042f7.glb",
+  "sha256": "b30e03b7b32042f782855105a4a41f7b79eea2d1d75d5bb4a54aba8f7475a890",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/modular_fire_escape",
+  "author": "Juniix",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/modular_fire_escape/b30e03b7b32042f7.glb",
+    "cover": "/library/models/polyhaven/modular_fire_escape/preview.png",
+    "countsAs": 1,
+    "description": "建築安全與廠房結構展示、消防逃生設施視覺",
+    "sourceModelId": "modular_fire_escape",
+    "polycount": 11322,
+    "meshCount": 7,
+    "partNames": [
+      "modular_fire_escape_railing_middle",
+      "modular_fire_escape_platform_railing",
+      "modular_fire_escape_platform_middle",
+      "modular_fire_escape_stairs",
+      "modular_fire_escape_ladder_bottom",
+      "modular_fire_escape_railing_bottom",
+      "modular_fire_escape_platform_bottom"
+    ],
+    "sourceHashes": {
+      "gltf": "3a28e24cf2b6fc32c86f4fd378a372f9c3babfb9c2206036c6276d5bb47df2fd",
+      "modular_fire_escape.bin": "5173033f47b33cbfe47fb38fb18ad99e6d78070ab7e1faf6fcc5a002afe98728",
+      "textures/modular_fire_escape_01_nor_gl_1k.jpg": "2db2bfc1d9d487cec32f68a846883ded440a1d10a328d81d8dcc522be45e7734",
+      "textures/modular_fire_escape_01_diff_1k.jpg": "50b15363269bee95c4c4aeb54a4a4df31a3e52680877fe286259c92885c17b74",
+      "textures/modular_fire_escape_01_arm_1k.jpg": "ca4ada942209b9b880b180f0646e1bf7c86f46b7599b12ff56b4ef6ad533c44d",
+      "textures/modular_fire_escape_02_nor_gl_1k.jpg": "d9024407844f8baf514d005354ea4a729aff3659753e36cbab92fb09d0df3565",
+      "textures/modular_fire_escape_02_diff_1k.jpg": "9e969f5912b61aee6a6aa6dac3d98a4be3a4c92bf3b8f71e80fedc068493aa18",
+      "textures/modular_fire_escape_02_arm_1k.jpg": "b4b65ebcd05e6c4502240a46eebd6535e9f83c0c65e0baaebaf25dae207c7c95"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "369f9ca7d4a4ed134d017addf6dcb55a997c4200d87b09314ad96701dd32caa2",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "id": "n-6fe7ac1df1d2028a-1",
+  "name": "邊緣感測與遙測橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.15fr 0.85fr",
+    "gap": "36px",
+    "padding": "56px 52px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#0d1b2a",
+    "color": "#f1f5f9"
+  },
+  "children": [
+    {
+      "id": "n-6fe7ac1df1d2028a-2",
+      "name": "邊緣感測與遙測橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-6fe7ac1df1d2028a-3",
+          "name": "高頻感測擷取與邊緣即時分析",
+          "type": "heading",
+          "props": {
+            "text": "高頻感測擷取與邊緣即時分析",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-6fe7ac1df1d2028a-4",
+          "name": "在裝置端完成初步特徵萃取與異常偵測，減少頻寬負擔並加快現場應變速度。",
+          "type": "text",
+          "props": {
+            "text": "在裝置端完成初步特徵萃取與異常偵測，減少頻寬負擔並加快現場應變速度。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-6fe7ac1df1d2028a-5",
+          "name": "了解軟體方案",
+          "type": "button",
+          "props": {
+            "text": "了解軟體方案",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#081421",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-6fe7ac1df1d2028a-6",
+      "name": "邊緣感測與科技設備運作畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-07.png",
+        "alt": "邊緣感測與科技設備運作畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

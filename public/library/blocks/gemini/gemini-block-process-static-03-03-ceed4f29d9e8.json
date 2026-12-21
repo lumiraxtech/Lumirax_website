@@ -1,0 +1,195 @@
+{
+  "id": "n-685c8195e2540516-1",
+  "name": "建築營建剩餘材料分類與重用",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 32px",
+    "background": "#f5f2eb",
+    "color": "#292524"
+  },
+  "children": [
+    {
+      "id": "n-685c8195e2540516-2",
+      "name": "營建餘料分選與再生利用流程",
+      "type": "heading",
+      "props": {
+        "text": "營建餘料分選與再生利用流程",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-685c8195e2540516-3",
+      "name": "建築營建剩餘材料分類與重用",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.1fr 1fr",
+        "gap": "28px"
+      },
+      "children": [
+        {
+          "id": "n-685c8195e2540516-4",
+          "name": "建築營建剩餘材料分類與重用",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-685c8195e2540516-5",
+              "name": "源頭分類與無害剝離",
+              "type": "heading",
+              "props": {
+                "text": "源頭分類與無害剝離",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#78350f",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-685c8195e2540516-6",
+              "name": "施工階段即設置金屬、實木、混凝土塊與石膏板專區，避免混合污染降低回收純度。",
+              "type": "text",
+              "props": {
+                "text": "施工階段即設置金屬、實木、混凝土塊與石膏板專區，避免混合污染降低回收純度。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-685c8195e2540516-7",
+              "name": "強度篩測與二次模組化",
+              "type": "heading",
+              "props": {
+                "text": "強度篩測與二次模組化",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#78350f",
+                "margin": "6px 0 0 0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-685c8195e2540516-8",
+              "name": "經乾燥含水率量測與抗壓抽檢後，裁切為戶外階梯踏板、植栽槽邊框或吸音格柵。",
+              "type": "text",
+              "props": {
+                "text": "經乾燥含水率量測與抗壓抽檢後，裁切為戶外階梯踏板、植栽槽邊框或吸音格柵。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-685c8195e2540516-9",
+              "name": "預約工地會勘",
+              "type": "button",
+              "props": {
+                "text": "預約工地會勘",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "background": "#78350f",
+                "color": "#fffbeb",
+                "borderRadius": "4px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "margin": "8px 0 0 0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-685c8195e2540516-10",
+          "name": "建築木構與石材再生利用空間",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-02.png",
+            "alt": "建築木構與石材再生利用空間"
+          },
+          "style": {
+            "width": "100%",
+            "height": "300px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

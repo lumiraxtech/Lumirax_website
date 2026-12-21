@@ -1,0 +1,210 @@
+{
+  "id": "n-c03b6c6b0314a3c6-1",
+  "name": "建築空間索引與材料方案",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f3efe6",
+    "color": "#232321"
+  },
+  "children": [
+    {
+      "id": "n-c03b6c6b0314a3c6-2",
+      "name": "建築空間索引與材料方案",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr",
+        "gap": "12px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-c03b6c6b0314a3c6-3",
+          "name": "建築空間索引與材料方案",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/building-2.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-c03b6c6b0314a3c6-4",
+          "name": "空間系統與構造索引",
+          "type": "heading",
+          "props": {
+            "text": "空間系統與構造索引",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 500,
+            "lineHeight": 1.25,
+            "color": "#1e1e1c",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-c03b6c6b0314a3c6-5",
+      "name": "建築空間索引與材料方案",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-c03b6c6b0314a3c6-6",
+          "name": "現代清水混凝土住宅與自然光影",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-01.png",
+            "alt": "現代清水混凝土住宅與自然光影"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-c03b6c6b0314a3c6-7",
+          "name": "建築空間索引與材料方案",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "22px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#faf8f3"
+          },
+          "children": [
+            {
+              "id": "n-c03b6c6b0314a3c6-8",
+              "name": "01 低矮水平線構造 · 02 自然採光與通風 · 03 永續材料選配",
+              "type": "text",
+              "props": {
+                "text": "01 低矮水平線構造 · 02 自然採光與通風 · 03 永續材料選配"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 500,
+                "lineHeight": 1.6,
+                "color": "#2f3a31",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-c03b6c6b0314a3c6-9",
+              "name": "了解空間系統",
+              "type": "button",
+              "props": {
+                "text": "了解空間系統",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.2,
+                "borderRadius": "4px",
+                "background": "#3f4a3c",
+                "color": "#f9f7f2",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

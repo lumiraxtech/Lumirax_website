@@ -1,0 +1,113 @@
+{
+  "id": "n-c6663adedf3dde71-1",
+  "name": "次世代光通訊標準更新",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "62px 32px",
+    "background": "#ffffff",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-c6663adedf3dde71-2",
+      "name": "次世代光通訊標準更新",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "980px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-c6663adedf3dde71-3",
+          "name": "標準與規範動態",
+          "type": "text",
+          "props": {
+            "text": "標準與規範動態"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#2563eb"
+          },
+          "children": []
+        },
+        {
+          "id": "n-c6663adedf3dde71-4",
+          "name": "單通道 200G 光收發模組互通性測試重點摘要",
+          "type": "heading",
+          "props": {
+            "text": "單通道 200G 光收發模組互通性測試重點摘要",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#0f172a"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-c6663adedf3dde71-5",
+          "name": "新版訊號完整性規範針對長距鏈路誤碼率與 DSP 功耗提出更明確的測試基準，建議硬體團隊提早驗證光學介面。",
+          "type": "text",
+          "props": {
+            "text": "新版訊號完整性規範針對長距鏈路誤碼率與 DSP 功耗提出更明確的測試基準，建議硬體團隊提早驗證光學介面。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.7",
+            "color": "#334155"
+          },
+          "children": []
+        },
+        {
+          "id": "n-c6663adedf3dde71-6",
+          "name": "洽詢測試方案",
+          "type": "button",
+          "props": {
+            "text": "洽詢測試方案",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#2563eb",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "170px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

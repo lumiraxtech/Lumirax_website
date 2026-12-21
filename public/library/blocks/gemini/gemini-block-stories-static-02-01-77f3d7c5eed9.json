@@ -1,0 +1,302 @@
+{
+  "id": "n-23794f97c01e13e5-1",
+  "name": "晶圓量測前後對照與導入脈絡",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#081220",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-23794f97c01e13e5-2",
+      "name": "晶圓量測前後對照與導入脈絡",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "16px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-23794f97c01e13e5-3",
+          "name": "晶圓量測前後對照與導入脈絡",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/cpu.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-23794f97c01e13e5-4",
+          "name": "晶圓表面檢測導入前後脈絡",
+          "type": "heading",
+          "props": {
+            "text": "晶圓表面檢測導入前後脈絡",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-23794f97c01e13e5-5",
+          "name": "查看檢測設備",
+          "type": "button",
+          "props": {
+            "text": "查看檢測設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-23794f97c01e13e5-6",
+      "name": "晶圓量測前後對照與導入脈絡",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "20px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-23794f97c01e13e5-7",
+          "name": "晶圓量測前後對照與導入脈絡",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "18px 20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#112036"
+          },
+          "children": [
+            {
+              "id": "n-23794f97c01e13e5-8",
+              "name": "導入前：抽檢延遲與人工复判",
+              "type": "heading",
+              "props": {
+                "text": "導入前：抽檢延遲與人工复判",
+                "level": 3
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 17,
+                "fontWeight": 600,
+                "lineHeight": 1.3,
+                "color": "#94a3b8",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-23794f97c01e13e5-9",
+              "name": "微米級表面瑕疵仰賴離線抽檢，異常回溯需跨站點比對耗時。",
+              "type": "text",
+              "props": {
+                "text": "微米級表面瑕疵仰賴離線抽檢，異常回溯需跨站點比對耗時。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-23794f97c01e13e5-10",
+          "name": "晶圓量測前後對照與導入脈絡",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "18px 20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#132844"
+          },
+          "children": [
+            {
+              "id": "n-23794f97c01e13e5-11",
+              "name": "導入後：即時成像與自動歸類",
+              "type": "heading",
+              "props": {
+                "text": "導入後：即時成像與自動歸類",
+                "level": 3
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 17,
+                "fontWeight": 600,
+                "lineHeight": 1.3,
+                "color": "#38bdf8",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-23794f97c01e13e5-12",
+              "name": "自動對準與缺陷分類同步產出，加快製程調整並穩定批次良率。",
+              "type": "text",
+              "props": {
+                "text": "自動對準與缺陷分類同步產出，加快製程調整並穩定批次良率。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#e2e8f0",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-23794f97c01e13e5-13",
+      "name": "晶圓光學檢測實績與量測平台",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-wafer-inspection.png",
+        "alt": "晶圓光學檢測實績與量測平台"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "id": "n-fca0d77e85461860-1",
+  "name": "文創展會現場部署與撤展流程",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "70px 32px",
+    "background": "#fffbf5",
+    "color": "#292524"
+  },
+  "children": [
+    {
+      "id": "n-fca0d77e85461860-2",
+      "name": "展場布展校調與撤展歸檔",
+      "type": "heading",
+      "props": {
+        "text": "展場布展校調與撤展歸檔",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-fca0d77e85461860-3",
+      "name": "文創展會現場部署與撤展流程",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.9fr 1.1fr",
+        "gap": "26px",
+        "alignItems": "start"
+      },
+      "children": [
+        {
+          "id": "n-fca0d77e85461860-4",
+          "name": "文創展場作品陳列與聚光燈調整現場",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-03.png",
+            "alt": "文創展場作品陳列與聚光燈調整現場"
+          },
+          "style": {
+            "width": "100%",
+            "height": "280px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-fca0d77e85461860-5",
+          "name": "文創展會現場部署與撤展流程",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-fca0d77e85461860-6",
+              "name": "布展與光影定位",
+              "type": "heading",
+              "props": {
+                "text": "布展與光影定位",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "19px",
+                "fontWeight": "600",
+                "color": "#9a3412",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-fca0d77e85461860-7",
+              "name": "依展件材質設定照度與色溫，測試觀眾駐足動線與解說牌視線高度，避免眩光與擁堵。",
+              "type": "text",
+              "props": {
+                "text": "依展件材質設定照度與色溫，測試觀眾駐足動線與解說牌視線高度，避免眩光與擁堵。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-fca0d77e85461860-8",
+              "name": "撤展點收與庫存回填",
+              "type": "heading",
+              "props": {
+                "text": "撤展點收與庫存回填",
+                "level": "3"
+              },
+              "style": {
+                "fontSize": "19px",
+                "fontWeight": "600",
+                "color": "#9a3412",
+                "margin": "6px 0 0 0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-fca0d77e85461860-9",
+              "name": "逐件核對表面狀況並拍照存檔，完成防潮包裝後回填倉儲狀態。",
+              "type": "text",
+              "props": {
+                "text": "逐件核對表面狀況並拍照存檔，完成防潮包裝後回填倉儲狀態。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

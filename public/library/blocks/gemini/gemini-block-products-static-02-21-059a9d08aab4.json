@@ -1,0 +1,143 @@
+{
+  "id": "n-e30489a9c88a7f5d-1",
+  "name": "效能設定檔與監測軟體",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.9fr 1.1fr",
+    "gap": "32px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#10141d",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-e30489a9c88a7f5d-2",
+      "name": "效能設定檔與監測軟體",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-e30489a9c88a7f5d-3",
+          "name": "即時監測與效能設定檔",
+          "type": "heading",
+          "props": {
+            "text": "即時監測與效能設定檔",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.22,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-e30489a9c88a7f5d-4",
+          "name": "依不同應用切換效能與散熱曲線，兼顧流暢度與運作安靜度。",
+          "type": "text",
+          "props": {
+            "text": "依不同應用切換效能與散熱曲線，兼顧流暢度與運作安靜度。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-e30489a9c88a7f5d-5",
+          "name": "了解調校軟體",
+          "type": "button",
+          "props": {
+            "text": "了解調校軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#06b6d4",
+            "color": "#041c24",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-e30489a9c88a7f5d-6",
+      "name": "高效能電競主機與散熱設備",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-05.png",
+        "alt": "高效能電競主機與散熱設備"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

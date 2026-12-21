@@ -1,0 +1,52 @@
+{
+  "id": "font-public-sans",
+  "name": "Public Sans",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Public Sans public-sans 無襯線 醫療機構官網、企業資安規範與中性穩重的系統內文 英文 字體",
+  "path": "/library/fonts/families/public-sans/family.css",
+  "sha256": "5db7513f9a02fcb82801da3f9b5ef786c9bbb033934343b553c9093abb2e83c7",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/public-sans",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Public Sans",
+    "css": "/library/fonts/families/public-sans/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/public-sans/family.css",
+      "/library/fonts/families/public-sans/public-sans-vietnamese-400-normal.woff2",
+      "/library/fonts/families/public-sans/public-sans-vietnamese-400-normal.woff",
+      "/library/fonts/families/public-sans/public-sans-latin-ext-400-normal.woff2",
+      "/library/fonts/families/public-sans/public-sans-latin-ext-400-normal.woff",
+      "/library/fonts/families/public-sans/public-sans-latin-400-normal.woff2",
+      "/library/fonts/families/public-sans/public-sans-latin-400-normal.woff",
+      "/library/fonts/families/public-sans/public-sans-vietnamese-700-normal.woff2",
+      "/library/fonts/families/public-sans/public-sans-vietnamese-700-normal.woff",
+      "/library/fonts/families/public-sans/public-sans-latin-ext-700-normal.woff2",
+      "/library/fonts/families/public-sans/public-sans-latin-ext-700-normal.woff",
+      "/library/fonts/families/public-sans/public-sans-latin-700-normal.woff2",
+      "/library/fonts/families/public-sans/public-sans-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-public-sans.txt",
+    "package": "@fontsource/public-sans",
+    "version": "5.3.1",
+    "integrity": "sha512-6aLgm0nsA6Te51Ej7WEa0GSKavf2o60g6pL+xCgywbbIu8uGCkCfC2VKeekFcBJQ8EWl2KGYdciQmYzKAHiJ7Q==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "無襯線 · 醫療機構官網、企業資安規範與中性穩重的系統內文",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

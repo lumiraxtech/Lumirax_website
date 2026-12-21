@@ -1,0 +1,117 @@
+{
+  "id": "n-916b674c0f629bdb-1",
+  "name": "核心資料庫索引技術筆記摘要",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "66px 32px",
+    "background": "#ffffff",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-916b674c0f629bdb-2",
+      "name": "核心資料庫索引技術筆記摘要",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1000px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-916b674c0f629bdb-3",
+          "name": "技術筆記摘要 · 儲存引擎",
+          "type": "text",
+          "props": {
+            "text": "技術筆記摘要 · 儲存引擎"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#4f46e5"
+          },
+          "children": []
+        },
+        {
+          "id": "n-916b674c0f629bdb-4",
+          "name": "覆蓋索引與分段壓縮如何減少隨機磁碟讀取",
+          "type": "heading",
+          "props": {
+            "text": "覆蓋索引與分段壓縮如何減少隨機磁碟讀取",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#0f172a"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-916b674c0f629bdb-5",
+          "name": "摘要重點：將高頻篩選欄位納入索引鍵前綴，並搭配字典編碼降低記憶體快取未命中率；在寫入放大與讀取延遲之間取得可預測平衡。",
+          "type": "text",
+          "props": {
+            "text": "摘要重點：將高頻篩選欄位納入索引鍵前綴，並搭配字典編碼降低記憶體快取未命中率；在寫入放大與讀取延遲之間取得可預測平衡。"
+          },
+          "style": {
+            "padding": "18px 22px",
+            "background": "#eef2ff",
+            "border": "1px solid #c7d2fe",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "lineHeight": "1.7",
+            "color": "#1e1b4b"
+          },
+          "children": []
+        },
+        {
+          "id": "n-916b674c0f629bdb-6",
+          "name": "檢視資料庫效能軟體",
+          "type": "button",
+          "props": {
+            "text": "檢視資料庫效能軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#4f46e5",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

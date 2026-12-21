@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-hand_plane_no4",
+  "name": "4號木工刨刀 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "4號木工刨刀 精工打磨與原型修整展示、材料表面處理工藝 vintage hand tool carpentry old wood worn woodwork workshop shed garage 三維 產品 實物",
+  "path": "/library/models/polyhaven/hand_plane_no4/2557b1c565f34726.glb",
+  "sha256": "2557b1c565f347266fcf745b316b7063b6924c3859fbd91f98d8eb1526d0e0d9",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/hand_plane_no4",
+  "author": "Satyaki Mandal",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/hand_plane_no4/2557b1c565f34726.glb",
+    "cover": "/library/models/polyhaven/hand_plane_no4/preview.png",
+    "countsAs": 1,
+    "description": "精工打磨與原型修整展示、材料表面處理工藝",
+    "sourceModelId": "hand_plane_no4",
+    "polycount": 8220,
+    "meshCount": 1,
+    "partNames": [
+      "hand_plane_no4"
+    ],
+    "sourceHashes": {
+      "gltf": "2c16b27d3ad132d46bee11fca83ceb63ec957fc042af4343fb4830fe3da7e22e",
+      "hand_plane_no4.bin": "5c4b28d2a931f0e66de91dd976c04f109419a8d0bda527096d2b4d4d0e00b9f7",
+      "textures/hand_plane_no4_nor_gl_1k.jpg": "b06dea7a3499772eaa4d059a849ea0e5d448eeff583c00420e145302b6e186a1",
+      "textures/hand_plane_no4_diff_1k.jpg": "b109c8f6df977c5a8d78588302c06d44adb2ba34009983f31b0d528550e11ba6",
+      "textures/hand_plane_no4_arm_1k.jpg": "e73a35d2ba880a63a4a7091a0b1ccf959425c6bfb5efb0e2c65b341c6baafd98"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "da58e97ace6e1afd326086c9d2a2c2c0bdc7a31bb2205b9f107832adb2995e88",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

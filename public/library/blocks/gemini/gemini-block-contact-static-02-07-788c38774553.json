@@ -1,0 +1,178 @@
+{
+  "id": "n-0cb4fde8ef12be28-1",
+  "name": "微流控與生物晶片工程合作頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#132226",
+    "color": "#ecfeff",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-0cb4fde8ef12be28-2",
+      "name": "微流控與生物晶片工程合作頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-0cb4fde8ef12be28-3",
+          "name": "微流控與生物晶片工程合作頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-0cb4fde8ef12be28-4",
+              "name": "微流控平台與光學讀取合作",
+              "type": "heading",
+              "props": {
+                "text": "微流控平台與光學讀取合作",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-0cb4fde8ef12be28-5",
+              "name": "協助進行流道壓降評估、螢光或吸收光學模組整合與原型驗證。",
+              "type": "text",
+              "props": {
+                "text": "協助進行流道壓降評估、螢光或吸收光學模組整合與原型驗證。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#bae6fd"
+              },
+              "children": []
+            },
+            {
+              "id": "n-0cb4fde8ef12be28-6",
+              "name": "合作信箱：microfluidics@example-biochip.org｜(03) 5900-1775",
+              "type": "text",
+              "props": {
+                "text": "合作信箱：microfluidics@example-biochip.org｜(03) 5900-1775"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#5eead4"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-0cb4fde8ef12be28-7",
+          "name": "微流控與生物晶片工程合作頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-0cb4fde8ef12be28-8",
+              "name": "精密微流控光學檢測實驗台",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-technology-21.png",
+                "alt": "精密微流控光學檢測實驗台"
+              },
+              "style": {
+                "width": "100%",
+                "height": "135px",
+                "objectFit": "cover",
+                "borderRadius": "8px"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-0cb4fde8ef12be28-9",
+              "name": "洽詢研發合作",
+              "type": "button",
+              "props": {
+                "text": "洽詢研發合作",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 18px",
+                "background": "#14b8a6",
+                "color": "#042f2e",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

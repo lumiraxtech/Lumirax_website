@@ -1,0 +1,207 @@
+{
+  "id": "n-62ddd4723f3072a3-1",
+  "name": "建築基地勘查與日照評估動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#24221f",
+    "color": "#f5f3ef",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-62ddd4723f3072a3-2",
+      "name": "建築基地勘查與日照評估動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-62ddd4723f3072a3-3",
+          "name": "建築基地勘查與日照評估動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-62ddd4723f3072a3-4",
+              "name": "建築基地勘查與空間諮詢",
+              "type": "heading",
+              "props": {
+                "text": "建築基地勘查與空間諮詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "500",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-62ddd4723f3072a3-5",
+              "name": "協助業主評估基地條件、景觀視線與空間配置，安排現場勘查與前期討論。",
+              "type": "text",
+              "props": {
+                "text": "協助業主評估基地條件、景觀視線與空間配置，安排現場勘查與前期討論。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.7",
+                "color": "#d6d1c7"
+              },
+              "children": []
+            },
+            {
+              "id": "n-62ddd4723f3072a3-6",
+              "name": "survey-desk@example-civicarch.org｜(02) 7700-8710",
+              "type": "text",
+              "props": {
+                "text": "survey-desk@example-civicarch.org｜(02) 7700-8710"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#e5c07b"
+              },
+              "children": []
+            },
+            {
+              "id": "n-62ddd4723f3072a3-7",
+              "name": "預約基地勘查",
+              "type": "button",
+              "props": {
+                "text": "預約基地勘查",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 22px",
+                "background": "#d6c3a5",
+                "color": "#1b1917",
+                "borderRadius": "4px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-62ddd4723f3072a3-8",
+          "name": "低層公共建築與開闊戶外空間",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-02.png",
+            "alt": "低層公共建築與開闊戶外空間"
+          },
+          "style": {
+            "width": "100%",
+            "height": "220px",
+            "objectFit": "cover",
+            "borderRadius": "4px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "階台升起駐留",
+            "trigger": "scroll",
+            "duration": 1950,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 150,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.58
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.76
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

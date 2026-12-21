@@ -1,0 +1,288 @@
+{
+  "id": "n-e64c3e74853d09f7-1",
+  "name": "預防性保養與售後維護方案",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0e1726",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-e64c3e74853d09f7-2",
+      "name": "預防性保養與售後維護服務",
+      "type": "heading",
+      "props": {
+        "text": "預防性保養與售後維護服務",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-e64c3e74853d09f7-3",
+      "name": "預防性保養與售後維護方案",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-e64c3e74853d09f7-4",
+          "name": "預防性保養與售後維護方案",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "10px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#162338"
+          },
+          "children": [
+            {
+              "id": "n-e64c3e74853d09f7-5",
+              "name": "季檢校正與耗材更換",
+              "type": "heading",
+              "props": {
+                "text": "季檢校正與耗材更換",
+                "level": 3
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 19,
+                "fontWeight": 600,
+                "lineHeight": 1.3,
+                "color": "#38bdf8",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-e64c3e74853d09f7-6",
+              "name": "定期驗證光路準度、濾網狀態與感測基準，維持量測一致性。",
+              "type": "text",
+              "props": {
+                "text": "定期驗證光路準度、濾網狀態與感測基準，維持量測一致性。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-e64c3e74853d09f7-7",
+          "name": "預防性保養與售後維護方案",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "10px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#162338"
+          },
+          "children": [
+            {
+              "id": "n-e64c3e74853d09f7-8",
+              "name": "即時診斷與備件支援",
+              "type": "heading",
+              "props": {
+                "text": "即時診斷與備件支援",
+                "level": 3
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 19,
+                "fontWeight": 600,
+                "lineHeight": 1.3,
+                "color": "#38bdf8",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-e64c3e74853d09f7-9",
+              "name": "快速檢視系統日誌與異常代碼，縮短現場排除與復機時間。",
+              "type": "text",
+              "props": {
+                "text": "快速檢視系統日誌與異常代碼，縮短現場排除與復機時間。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-e64c3e74853d09f7-10",
+      "name": "預防性保養與售後維護方案",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr auto",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-e64c3e74853d09f7-11",
+          "name": "精密儀器維護與光學檢測環境",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-04.png",
+            "alt": "精密儀器維護與光學檢測環境"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-e64c3e74853d09f7-12",
+          "name": "申請維護方案",
+          "type": "button",
+          "props": {
+            "text": "申請維護方案",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

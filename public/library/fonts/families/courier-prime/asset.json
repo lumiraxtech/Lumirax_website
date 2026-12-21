@@ -1,0 +1,48 @@
+{
+  "id": "font-courier-prime",
+  "name": "Courier Prime",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Courier Prime courier-prime 等寬 文創劇本分鏡、復古餐飲菜單與打字機風格註解 英文 字體",
+  "path": "/library/fonts/families/courier-prime/family.css",
+  "sha256": "a22d5f7446985d93df07e690f3d834b91af33e8d9940ccf47abc345aa9e171c1",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/courier-prime",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Courier Prime",
+    "css": "/library/fonts/families/courier-prime/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/courier-prime/family.css",
+      "/library/fonts/families/courier-prime/courier-prime-latin-ext-400-normal.woff2",
+      "/library/fonts/families/courier-prime/courier-prime-latin-ext-400-normal.woff",
+      "/library/fonts/families/courier-prime/courier-prime-latin-400-normal.woff2",
+      "/library/fonts/families/courier-prime/courier-prime-latin-400-normal.woff",
+      "/library/fonts/families/courier-prime/courier-prime-latin-ext-700-normal.woff2",
+      "/library/fonts/families/courier-prime/courier-prime-latin-ext-700-normal.woff",
+      "/library/fonts/families/courier-prime/courier-prime-latin-700-normal.woff2",
+      "/library/fonts/families/courier-prime/courier-prime-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-courier-prime.txt",
+    "package": "@fontsource/courier-prime",
+    "version": "5.3.1",
+    "integrity": "sha512-IsBDcWOzJV5BeOjIN/kv0/DMTLWgRNidVXoR6lceeKNnUzQxQQ3vPgituqXqCAjts3iicyE9KT/hWBV6+JwdAw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "等寬 · 文創劇本分鏡、復古餐飲菜單與打字機風格註解",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

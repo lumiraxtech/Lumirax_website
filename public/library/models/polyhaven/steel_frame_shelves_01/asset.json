@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-steel_frame_shelves_01",
+  "name": "鋼架層架 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "鋼架層架 倉儲管理與硬體庫存展示、零件架與設備存放區 commercial modern shelf bookshelf metal wood 三維 產品 實物",
+  "path": "/library/models/polyhaven/steel_frame_shelves_01/8e06d5556c5e0ae3.glb",
+  "sha256": "8e06d5556c5e0ae3ec03e260c5d8b58e0538b0a587397b0bcfe784f0abf807db",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/steel_frame_shelves_01",
+  "author": "James Ray Cock",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/steel_frame_shelves_01/8e06d5556c5e0ae3.glb",
+    "cover": "/library/models/polyhaven/steel_frame_shelves_01/preview.png",
+    "countsAs": 1,
+    "description": "倉儲管理與硬體庫存展示、零件架與設備存放區",
+    "sourceModelId": "steel_frame_shelves_01",
+    "polycount": 4348,
+    "meshCount": 1,
+    "partNames": [
+      "steel_frame_shelves_01"
+    ],
+    "sourceHashes": {
+      "gltf": "4eff8994825d654e337f8dc425e959ed6add7f4773188c87ba64402d9edd9842",
+      "steel_frame_shelves_01.bin": "306d7e72d12a5d3047b8a189f8d0add51075eaf7f51f935286fda4e1c16dd066",
+      "textures/steel_frame_shelves_01_nor_gl_1k.jpg": "2a67ed7dd4f53c3e225396e6381992b768fe58b5261be703d540678e366e46ed",
+      "textures/steel_frame_shelves_01_diff_1k.jpg": "85e205b334e15e05bec9b02be1258da6ab949ae908aa57e0bee6b94ba45b4415",
+      "textures/steel_frame_shelves_01_arm_1k.jpg": "858629eeaa8f68ddb4fc1a813afe6ed988ded3d6d49184ec45a14611760f0bb3"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "0202170c6cec8841d1906e2a3b87cd41cf7edf51b61538f766ab89fcc229d014",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

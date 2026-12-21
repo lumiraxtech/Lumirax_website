@@ -1,0 +1,271 @@
+{
+  "id": "n-ea26e3748458196b-1",
+  "name": "臨床影像與檢驗流程橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "28px",
+    "padding": "56px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f0f7fa",
+    "color": "#0c2d48"
+  },
+  "children": [
+    {
+      "id": "n-ea26e3748458196b-2",
+      "name": "醫療影像與實驗室檢驗設備畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-medical-04.png",
+        "alt": "醫療影像與實驗室檢驗設備畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "切片影像回撤落位",
+        "trigger": "entrance",
+        "duration": 1350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -110,
+            "y": 30,
+            "scale": 0.96,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": -142,
+            "y": 42,
+            "scale": 0.94,
+            "opacity": 0.42,
+            "rotate": 0,
+            "blur": 4,
+            "offset": 0.24
+          },
+          {
+            "x": 8,
+            "y": -2,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.82
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-ea26e3748458196b-3",
+      "name": "臨床影像與檢驗流程橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "32px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-ea26e3748458196b-4",
+          "name": "臨床影像與檢驗流程橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "10px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-ea26e3748458196b-5",
+              "name": "臨床影像與檢驗流程橫幅",
+              "type": "icon",
+              "props": {
+                "src": "/library/icons/lucide/microscope.svg",
+                "size": 32
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-ea26e3748458196b-6",
+              "name": "清晰可追溯的臨床影像與檢驗流程",
+              "type": "heading",
+              "props": {
+                "text": "清晰可追溯的臨床影像與檢驗流程",
+                "level": 1
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 36,
+                "fontWeight": 600,
+                "lineHeight": 1.22,
+                "color": "#0c2d48",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 38
+                }
+              }
+            },
+            {
+              "id": "n-ea26e3748458196b-7",
+              "name": "串聯影像擷取、量化分析與追蹤紀錄，協助醫療團隊維持判讀一致性。",
+              "type": "text",
+              "props": {
+                "text": "串聯影像擷取、量化分析與追蹤紀錄，協助醫療團隊維持判讀一致性。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 16,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#335c67",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "醫療趨勢回撤對齊",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 85,
+                "y": 45,
+                "scale": 0.96,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": 128,
+                "y": 68,
+                "scale": 0.94,
+                "opacity": 0.42,
+                "rotate": 0,
+                "blur": 4,
+                "offset": 0.25
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-ea26e3748458196b-8",
+          "name": "了解分析軟體",
+          "type": "button",
+          "props": {
+            "text": "了解分析軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

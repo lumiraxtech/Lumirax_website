@@ -1,0 +1,19 @@
+import test from'node:test';import assert from'node:assert/strict';
+import {mkdtemp,mkdir,readFile,writeFile,rm}from'node:fs/promises';import {tmpdir}from'node:os';import{resolve}from'node:path';import{promisify}from'node:util';import{execFile}from'node:child_process';import ffmpeg from'ffmpeg-static';import sharp from'sharp';import{createHash}from'node:crypto';
+import{openDatabase,putAsset}from'../server/db.mjs';import{createApp}from'../server/app.mjs';
+test('完整影格動畫可經影片編輯輸出一段影片，保留畫面順序、時長及全部來源，非法影格路徑拒絕',async()=>{
+ const root=await mkdtemp(resolve(tmpdir(),'website-sequence-')),db=openDatabase(':memory:');await mkdir(resolve(root,'public/library/source'),{recursive:true});
+ const paths=[],hashes=[];for(const [i,background]of['#f00000','#00f000','#0000f0'].entries()){const path='/library/source/frame-'+i+(i===0?'.svg':'.png');if(i===0)await writeFile(resolve(root,'public'+path),'<svg xmlns="http://www.w3.org/2000/svg" width="160" height="90"><rect width="160" height="90" fill="'+background+'"/></svg>');else await sharp({create:{width:160,height:90,channels:3,background}}).png().toFile(resolve(root,'public'+path));paths.push(path);hashes.push(createHash('sha256').update(await readFile(resolve(root,'public'+path))).digest('hex'));}
+ const source={id:'test-sequence',name:'三色動畫',type:'sequence',category:'測試',tags:'',path:paths[0],license:'CC0',source:'test',author:'test',sha256:'test',meta:{frames:paths,duration:3}};putAsset(db,source);
+ const server=createApp({db,root,dataDirectory:resolve(root,'data')}).listen(0,'127.0.0.1');await new Promise(r=>server.once('listening',r));const base='http://127.0.0.1:'+server.address().port,token=(await(await fetch(base+'/api/session')).json()).token,headers={'x-studio-token':token,'Content-Type':'application/json'};
+ try{
+ const call=async(path,options={})=>{const r=await fetch(base+path,{headers,...options}),body=await r.json();assert.ok(r.ok,JSON.stringify(body));return body;};
+ const run=async id=>{let job=await call('/api/production/jobs',{method:'POST',body:JSON.stringify({kind:'video',mode:'local',prompt:'',referenceIds:[id],options:{duration:3,width:160,height:90,fps:20,motion:'still',mute:true}})});const until=Date.now()+20000;while(!['completed','failed'].includes(job.status)&&Date.now()<until){await new Promise(r=>setTimeout(r,100));job=await call('/api/production/jobs/'+job.id);}return job;};
+ const job=await run(source.id);assert.equal(job.status,'completed',JSON.stringify(job));const output=await call('/api/materials/'+job.resultId);assert.equal(output.type,'video');assert.equal(db.prepare('SELECT count(*) AS n FROM assets').get().n,2);
+ const file=resolve(root,'public'+output.path),execute=promisify(execFile),{stdout}=await execute(ffmpeg,['-v','error','-i',file,'-vf','fps=1','-f','rawvideo','-pix_fmt','rgb24','pipe:1'],{encoding:'buffer',maxBuffer:2e6,windowsHide:true});assert.equal(stdout.length,160*90*3*3);
+ const channels=[0,1,2].map(i=>{const pixel=[...stdout.subarray(i*160*90*3,i*160*90*3+3)];return pixel.indexOf(Math.max(...pixel));});assert.deepEqual(channels,[0,1,2]);
+ const {stderr}=await execute(ffmpeg,['-i',file,'-f','null','-'],{windowsHide:true});assert.match(stderr,/160x90.*SAR 1:1/);
+ for(let i=0;i<paths.length;i++)assert.equal(createHash('sha256').update(await readFile(resolve(root,'public'+paths[i]))).digest('hex'),hashes[i]);
+ putAsset(db,{...source,id:'bad-sequence',meta:{...source.meta,frames:[paths[0],'/library/../secret.png']}});const failed=await run('bad-sequence');assert.equal(failed.status,'failed');assert.match(failed.error,/路徑/);assert.equal(db.prepare('SELECT count(*) AS n FROM assets').get().n,3);
+ }finally{await new Promise(r=>server.close(r));db.close();const target=resolve(root);assert.ok(target.startsWith(resolve(tmpdir())+'\\'));await rm(target,{recursive:true,force:true});}
+});

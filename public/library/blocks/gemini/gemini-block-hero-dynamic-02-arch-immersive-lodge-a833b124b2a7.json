@@ -1,0 +1,225 @@
+{
+  "id": "n-f85cbd3df6f5e4f4-1",
+  "name": "山林木構沉浸全幅橫幅",
+  "type": "section",
+  "props": {
+    "backgroundImage": "/library/generated/gemini-architecture-05.png"
+  },
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "68px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#1e2721",
+    "color": "#f7f6f2"
+  },
+  "children": [
+    {
+      "id": "n-f85cbd3df6f5e4f4-2",
+      "name": "山林木構沉浸全幅橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "28px 32px",
+        "margin": "0",
+        "width": "100%",
+        "maxWidth": 740,
+        "borderRadius": "8px",
+        "background": "#1b241e"
+      },
+      "children": [
+        {
+          "id": "n-f85cbd3df6f5e4f4-3",
+          "name": "融入自然地景的木構與永續空間",
+          "type": "heading",
+          "props": {
+            "text": "融入自然地景的木構與永續空間",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 500,
+            "lineHeight": 1.24,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-f85cbd3df6f5e4f4-4",
+          "name": "結合天然材質與環境感測管理，在山林靜謐中保持低耗能與舒适體驗。",
+          "type": "text",
+          "props": {
+            "text": "結合天然材質與環境感測管理，在山林靜謐中保持低耗能與舒适體驗。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.65,
+            "color": "#e2e6e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-f85cbd3df6f5e4f4-5",
+          "name": "查看場域設備",
+          "type": "button",
+          "props": {
+            "text": "查看場域設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#a3b18a",
+            "color": "#162018",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "多段步進推入",
+        "trigger": "entrance",
+        "duration": 1400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 140,
+            "y": 0,
+            "scale": 0.94,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.45
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.65
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-f85cbd3df6f5e4f4-6",
+      "name": "山林木構沉浸全幅橫幅",
+      "type": "spacer",
+      "props": {},
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "height": 160
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "中庭斜滑調平",
+        "trigger": "scroll",
+        "duration": 2050,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 165,
+            "y": -90,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 6,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 36,
+            "y": -18,
+            "scale": 0.99,
+            "opacity": 0.88,
+            "rotate": 2,
+            "blur": 2,
+            "offset": 0.56
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

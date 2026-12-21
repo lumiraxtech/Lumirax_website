@@ -1,0 +1,60 @@
+{
+  "id": "font-overpass-mono",
+  "name": "Overpass Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Overpass Mono overpass-mono 等寬 建築圖號索引、工程規格代碼與高辨識等寬文字 英文 字體",
+  "path": "/library/fonts/families/overpass-mono/family.css",
+  "sha256": "103d3491478964f8d3624f3db513393b10c6f3b1482c116155d97cfbd62702ab",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/overpass-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Overpass Mono",
+    "css": "/library/fonts/families/overpass-mono/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/overpass-mono/family.css",
+      "/library/fonts/families/overpass-mono/overpass-mono-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/overpass-mono/overpass-mono-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/overpass-mono/overpass-mono-cyrillic-400-normal.woff2",
+      "/library/fonts/families/overpass-mono/overpass-mono-cyrillic-400-normal.woff",
+      "/library/fonts/families/overpass-mono/overpass-mono-vietnamese-400-normal.woff2",
+      "/library/fonts/families/overpass-mono/overpass-mono-vietnamese-400-normal.woff",
+      "/library/fonts/families/overpass-mono/overpass-mono-latin-ext-400-normal.woff2",
+      "/library/fonts/families/overpass-mono/overpass-mono-latin-ext-400-normal.woff",
+      "/library/fonts/families/overpass-mono/overpass-mono-latin-400-normal.woff2",
+      "/library/fonts/families/overpass-mono/overpass-mono-latin-400-normal.woff",
+      "/library/fonts/families/overpass-mono/overpass-mono-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/overpass-mono/overpass-mono-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/overpass-mono/overpass-mono-cyrillic-700-normal.woff2",
+      "/library/fonts/families/overpass-mono/overpass-mono-cyrillic-700-normal.woff",
+      "/library/fonts/families/overpass-mono/overpass-mono-vietnamese-700-normal.woff2",
+      "/library/fonts/families/overpass-mono/overpass-mono-vietnamese-700-normal.woff",
+      "/library/fonts/families/overpass-mono/overpass-mono-latin-ext-700-normal.woff2",
+      "/library/fonts/families/overpass-mono/overpass-mono-latin-ext-700-normal.woff",
+      "/library/fonts/families/overpass-mono/overpass-mono-latin-700-normal.woff2",
+      "/library/fonts/families/overpass-mono/overpass-mono-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-overpass-mono.txt",
+    "package": "@fontsource/overpass-mono",
+    "version": "5.3.1",
+    "integrity": "sha512-CmA4LYucIbI4LsHm5v1wJN80KK2aAD2Qn9B/rCLMNtS7eCYDrq95VYC+cqHwy8rGRXrnzwvJKesjIxPTbDiw6g==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 20,
+    "countsAs": 1,
+    "description": "等寬 · 建築圖號索引、工程規格代碼與高辨識等寬文字",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

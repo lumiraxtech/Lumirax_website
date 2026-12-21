@@ -1,0 +1,194 @@
+{
+  "id": "n-4bda20a0a7a30995-1",
+  "name": "高密度機櫃配電引用觀點",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#111633",
+    "color": "#e0e7ff"
+  },
+  "children": [
+    {
+      "id": "n-4bda20a0a7a30995-2",
+      "name": "高密度機櫃配電引用觀點",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1040px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-4bda20a0a7a30995-3",
+          "name": "引用觀點 · 機櫃供電設計",
+          "type": "text",
+          "props": {
+            "text": "引用觀點 · 機櫃供電設計"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#818cf8"
+          },
+          "children": []
+        },
+        {
+          "id": "n-4bda20a0a7a30995-4",
+          "name": "「機櫃功率密度躍升後，單純堆疊插座數量已不足以支撐長期穩定運作」",
+          "type": "heading",
+          "props": {
+            "text": "「機櫃功率密度躍升後，單純堆疊插座數量已不足以支撐長期穩定運作」",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#ffffff"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-4bda20a0a7a30995-5",
+          "name": "專題引言：高密度運算節點在訓練與推論切換時會出現明顯負載變化，配電監測與三相平衡更顯重要。",
+          "type": "text",
+          "props": {
+            "text": "專題引言：高密度運算節點在訓練與推論切換時會出現明顯負載變化，配電監測與三相平衡更顯重要。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#c7d2fe"
+          },
+          "children": []
+        },
+        {
+          "id": "n-4bda20a0a7a30995-6",
+          "name": "引用觀點：預留匯流排擴充餘裕並建立分迴路即時告警，有助於在單一電源模組異常時維持穩定供電。",
+          "type": "text",
+          "props": {
+            "text": "引用觀點：預留匯流排擴充餘裕並建立分迴路即時告警，有助於在單一電源模組異常時維持穩定供電。"
+          },
+          "style": {
+            "padding": "16px 20px",
+            "background": "#1a224d",
+            "border": "1px solid #313f88",
+            "borderRadius": "10px",
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#e0e7ff"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "階台升起駐留",
+            "trigger": "scroll",
+            "duration": 1950,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 150,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.58
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.76
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-4bda20a0a7a30995-7",
+          "name": "資料註解：規劃建議應一併考量機房冷卻能力與現場斷路器額定負載率。",
+          "type": "text",
+          "props": {
+            "text": "資料註解：規劃建議應一併考量機房冷卻能力與現場斷路器額定負載率。"
+          },
+          "style": {
+            "fontSize": "13px",
+            "lineHeight": "1.55",
+            "color": "#a5b4fc"
+          },
+          "children": []
+        },
+        {
+          "id": "n-4bda20a0a7a30995-8",
+          "name": "洽詢機房基礎設施規劃",
+          "type": "button",
+          "props": {
+            "text": "洽詢機房基礎設施規劃",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "background": "#6366f1",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "215px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

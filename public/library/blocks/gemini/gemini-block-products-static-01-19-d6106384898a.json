@@ -1,0 +1,143 @@
+{
+  "id": "n-2f969137f772dc70-1",
+  "name": "文化策展與客製製作服務",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.9fr 1.1fr",
+    "gap": "32px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f7f3ea",
+    "color": "#1e1b18"
+  },
+  "children": [
+    {
+      "id": "n-2f969137f772dc70-2",
+      "name": "文化策展與客製製作服務",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-2f969137f772dc70-3",
+          "name": "策展視覺與客製製作服務",
+          "type": "heading",
+          "props": {
+            "text": "策展視覺與客製製作服務",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#1e1b18",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-2f969137f772dc70-4",
+          "name": "從主題梳理、視覺設計到現場呈現，陪伴團隊完成完整文化專案。",
+          "type": "text",
+          "props": {
+            "text": "從主題梳理、視覺設計到現場呈現，陪伴團隊完成完整文化專案。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#57534e",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-2f969137f772dc70-5",
+          "name": "洽談策展合作",
+          "type": "button",
+          "props": {
+            "text": "洽談策展合作",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#9a3412",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-2f969137f772dc70-6",
+      "name": "文化展演與創意視覺畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-03.png",
+        "alt": "文化展演與創意視覺畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

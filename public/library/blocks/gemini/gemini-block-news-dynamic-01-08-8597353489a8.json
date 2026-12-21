@@ -1,0 +1,171 @@
+{
+  "id": "n-6f3185b4b3bd1b0e-1",
+  "name": "干涉儀載台量測期刊摘錄",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "66px 32px",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-6f3185b4b3bd1b0e-2",
+      "name": "干涉儀載台量測期刊摘錄",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1020px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-6f3185b4b3bd1b0e-3",
+          "name": "期刊摘錄 · 精密量測",
+          "type": "text",
+          "props": {
+            "text": "期刊摘錄 · 精密量測"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#0369a1"
+          },
+          "children": []
+        },
+        {
+          "id": "n-6f3185b4b3bd1b0e-4",
+          "name": "空氣擾動補償與相位解包裹演算法對微階高量測的助益",
+          "type": "heading",
+          "props": {
+            "text": "空氣擾動補償與相位解包裹演算法對微階高量測的助益",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#0f172a"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "干涉儀載台分段循環",
+            "trigger": "loop",
+            "duration": 3100,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": -8,
+                "scale": 1.01,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.28
+              },
+              {
+                "x": 16,
+                "y": -8,
+                "scale": 1.01,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.46
+              },
+              {
+                "x": -6,
+                "y": 4,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-6f3185b4b3bd1b0e-5",
+          "name": "文獻指出減少環境氣流梯度與優化相位展開步驟，可降低陡峭邊緣量測時的跳變誤差。",
+          "type": "text",
+          "props": {
+            "text": "文獻指出減少環境氣流梯度與優化相位展開步驟，可降低陡峭邊緣量測時的跳變誤差。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.7",
+            "color": "#334155"
+          },
+          "children": []
+        },
+        {
+          "id": "n-6f3185b4b3bd1b0e-6",
+          "name": "探索干涉量測設備",
+          "type": "button",
+          "props": {
+            "text": "探索干涉量測設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#0369a1",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

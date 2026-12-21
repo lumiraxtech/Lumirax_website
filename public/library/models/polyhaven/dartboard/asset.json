@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-dartboard",
+  "name": "飛鏢靶 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "飛鏢靶 辦公室休閒空間與團建娛樂展示、員工福利與互動區 shed bar activities darts game toy pub sports sport fun entertainment competition target bullseye indoor games 三維 產品 實物",
+  "path": "/library/models/polyhaven/dartboard/660e121e1d8d31a7.glb",
+  "sha256": "660e121e1d8d31a7b8a8874c0aa0bf1844e80f3a763a219725cfe1ec72dfb932",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/dartboard",
+  "author": "Satyaki Mandal",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/dartboard/660e121e1d8d31a7.glb",
+    "cover": "/library/models/polyhaven/dartboard/preview.png",
+    "countsAs": 1,
+    "description": "辦公室休閒空間與團建娛樂展示、員工福利與互動區",
+    "sourceModelId": "dartboard",
+    "polycount": 6800,
+    "meshCount": 1,
+    "partNames": [
+      "dartboard"
+    ],
+    "sourceHashes": {
+      "gltf": "8535a0c0a954bd6db863f975ef9f6ae9dea27d43a2371fb8484cf40bc0e4e7b9",
+      "dartboard.bin": "8895fbce41d05825c91981c97fa8633104aba494cb7b58ace25428c3a962215e",
+      "textures/dartboard_nor_gl_1k.jpg": "4996289474316cd42e72682b5039a2f66f7d2baee05209aeae32d23c1b9c5dbe",
+      "textures/dartboard_diff_1k.jpg": "0aba52ac48fb10ba3a15c67726e52113855b072216f5cb328d5a18614505685e",
+      "textures/dartboard_arm_1k.jpg": "e273c427f8017d6e1e0e0a729b867e036839bd58f547c391008214641d524a2a"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "f46bf52710621b0079f2bcb71eb3f05b9030242b90f654818506508b288e7299",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

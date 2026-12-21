@@ -1,0 +1,43 @@
+{
+  "id": "font-space-grotesk",
+  "name": "Space Grotesk",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Space Grotesk space-grotesk 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/space-grotesk/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/space-grotesk",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "33431f98ad2c341af1b7302637ca1e7767bf3055ed347c7286d517ac71255882",
+  "meta": {
+    "family": "Space Grotesk",
+    "css": "/library/fonts/families/space-grotesk/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/space-grotesk/family.css",
+      "/library/fonts/families/space-grotesk/space-grotesk-vietnamese-400-normal.woff2",
+      "/library/fonts/families/space-grotesk/space-grotesk-vietnamese-400-normal.woff",
+      "/library/fonts/families/space-grotesk/space-grotesk-latin-ext-400-normal.woff2",
+      "/library/fonts/families/space-grotesk/space-grotesk-latin-ext-400-normal.woff",
+      "/library/fonts/families/space-grotesk/space-grotesk-latin-400-normal.woff2",
+      "/library/fonts/families/space-grotesk/space-grotesk-latin-400-normal.woff",
+      "/library/fonts/families/space-grotesk/space-grotesk-vietnamese-700-normal.woff2",
+      "/library/fonts/families/space-grotesk/space-grotesk-vietnamese-700-normal.woff",
+      "/library/fonts/families/space-grotesk/space-grotesk-latin-ext-700-normal.woff2",
+      "/library/fonts/families/space-grotesk/space-grotesk-latin-ext-700-normal.woff",
+      "/library/fonts/families/space-grotesk/space-grotesk-latin-700-normal.woff2",
+      "/library/fonts/families/space-grotesk/space-grotesk-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-space-grotesk.txt",
+    "package": "@fontsource/space-grotesk",
+    "version": "5.3.1",
+    "integrity": "sha512-z5zh+8Ik923J2wJy51NxiDVcGEV5PAkYCXKJ4PMle6m6A6p4nIYKdTcN+MWxxRvsQG25/8Cg3FzY7gn0V9Xsnw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12
+  }
+}

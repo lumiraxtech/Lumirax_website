@@ -1,0 +1,257 @@
+{
+  "id": "n-f96ab8507603ff34-1",
+  "name": "光譜分析儀器選型與校準動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#edf1f5",
+    "color": "#0f172a",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-f96ab8507603ff34-2",
+      "name": "光譜分析儀器選型與校準動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-f96ab8507603ff34-3",
+          "name": "光譜分析儀光學光柵與量測腔體",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-04.png",
+            "alt": "光譜分析儀光學光柵與量測腔體"
+          },
+          "style": {
+            "width": "100%",
+            "height": "210px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "光柵分度步進循環",
+            "trigger": "loop",
+            "duration": 3000,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": -6,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.28
+              },
+              {
+                "x": 16,
+                "y": -6,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.48
+              },
+              {
+                "x": -8,
+                "y": 4,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-f96ab8507603ff34-4",
+          "name": "光譜分析儀器選型與校準動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-f96ab8507603ff34-5",
+              "name": "光譜機型選型與溯源校準",
+              "type": "heading",
+              "props": {
+                "text": "光譜機型選型與溯源校準",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#0f172a"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-f96ab8507603ff34-6",
+              "name": "依樣品波段與雜散光要求協助匹配光柵與偵測器，並提供定期校準排程。",
+              "type": "text",
+              "props": {
+                "text": "依樣品波段與雜散光要求協助匹配光柵與偵測器，並提供定期校準排程。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "color": "#475569"
+              },
+              "children": []
+            },
+            {
+              "id": "n-f96ab8507603ff34-7",
+              "name": "optics-advisory@example-spectrolab.org｜(03) 5900-7218",
+              "type": "text",
+              "props": {
+                "text": "optics-advisory@example-spectrolab.org｜(03) 5900-7218"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#1d4ed8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-f96ab8507603ff34-8",
+              "name": "光譜分析儀器選型與校準動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-f96ab8507603ff34-9",
+                  "name": "洽詢光譜方案",
+                  "type": "button",
+                  "props": {
+                    "text": "洽詢光譜方案",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 20px",
+                    "background": "#0f172a",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-f96ab8507603ff34-10",
+                  "name": "光譜設備一覽",
+                  "type": "button",
+                  "props": {
+                    "text": "光譜設備一覽",
+                    "href": "/equipment"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#ffffff",
+                    "color": "#0f172a",
+                    "border": "1px solid #cbd5e1",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

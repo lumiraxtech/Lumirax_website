@@ -1,0 +1,158 @@
+{
+  "id": "n-159533da5f61964c-1",
+  "name": "晶圓探針台設備研究里程碑",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#0b131e",
+    "color": "#ecfeff"
+  },
+  "children": [
+    {
+      "id": "n-159533da5f61964c-2",
+      "name": "晶圓探針台設備研究里程碑",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.15fr",
+        "gap": "36px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-159533da5f61964c-3",
+          "name": "晶圓探針台設備研究里程碑",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-159533da5f61964c-4",
+              "name": "設備研究里程碑",
+              "type": "text",
+              "props": {
+                "text": "設備研究里程碑"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#2dd4bf"
+              },
+              "children": []
+            },
+            {
+              "id": "n-159533da5f61964c-5",
+              "name": "熱漂移即時補償演算法讓 12 吋晶圓跨溫區測試更穩定",
+              "type": "heading",
+              "props": {
+                "text": "熱漂移即時補償演算法讓 12 吋晶圓跨溫區測試更穩定",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-159533da5f61964c-6",
+              "name": "透過多點溫度感測與閉迴路載台微調，縮短高低溫循環測試中的重新對準等待時間。",
+              "type": "text",
+              "props": {
+                "text": "透過多點溫度感測與閉迴路載台微調，縮短高低溫循環測試中的重新對準等待時間。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-159533da5f61964c-7",
+              "name": "查看探針台設備型號",
+              "type": "button",
+              "props": {
+                "text": "查看探針台設備型號",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "12px 20px",
+                "background": "#14b8a6",
+                "color": "#042f2e",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "700",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-159533da5f61964c-8",
+          "name": "半導體晶圓量測設備與精密機械載台",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-11.png",
+            "alt": "半導體晶圓量測設備與精密機械載台"
+          },
+          "style": {
+            "width": "100%",
+            "height": "320px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

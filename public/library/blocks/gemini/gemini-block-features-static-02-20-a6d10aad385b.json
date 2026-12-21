@@ -1,0 +1,237 @@
+{
+  "id": "n-2ad8cb495ed4271e-1",
+  "name": "輕量化機身與長時間競技手感",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#09090b",
+    "color": "#fafafa"
+  },
+  "children": [
+    {
+      "id": "n-2ad8cb495ed4271e-2",
+      "name": "輕盈重心與穩定握感，持久作戰不手酸",
+      "type": "heading",
+      "props": {
+        "text": "輕盈重心與穩定握感，持久作戰不手酸",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-2ad8cb495ed4271e-3",
+      "name": "兼顧結構剛性與輕量化配置，讓快速移動與精準停標都更省力。",
+      "type": "text",
+      "props": {
+        "text": "兼顧結構剛性與輕量化配置，讓快速移動與精準停標都更省力。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#a1a1aa",
+        "margin": "0 auto 28px auto",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-2ad8cb495ed4271e-4",
+      "name": "輕量化機身與長時間競技手感",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 1fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "maxWidth": "1080px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-2ad8cb495ed4271e-5",
+          "name": "電競滑鼠與競技桌面裝備特寫",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-02.png",
+            "alt": "電競滑鼠與競技桌面裝備特寫"
+          },
+          "style": {
+            "width": "100%",
+            "height": "300px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-2ad8cb495ed4271e-6",
+          "name": "輕量化機身與長時間競技手感",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-2ad8cb495ed4271e-7",
+              "name": "均衡重心配置",
+              "type": "heading",
+              "props": {
+                "text": "均衡重心配置",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#c084fc",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-2ad8cb495ed4271e-8",
+              "name": "避免前端過重或尾部下墜，抬鼠與急停更易控制。",
+              "type": "text",
+              "props": {
+                "text": "避免前端過重或尾部下墜，抬鼠與急停更易控制。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d8",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-2ad8cb495ed4271e-9",
+              "name": "防滑表面與順滑腳貼",
+              "type": "heading",
+              "props": {
+                "text": "防滑表面與順滑腳貼",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#c084fc",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-2ad8cb495ed4271e-10",
+              "name": "手汗情境下仍保有穩固抓握，滑行阻力均勻一致。",
+              "type": "text",
+              "props": {
+                "text": "手汗情境下仍保有穩固抓握，滑行阻力均勻一致。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d8",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-2ad8cb495ed4271e-11",
+      "name": "輕量化機身與長時間競技手感",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-2ad8cb495ed4271e-12",
+          "name": "探索競技外設",
+          "type": "button",
+          "props": {
+            "text": "探索競技外設",
+            "href": "/equipment"
+          },
+          "style": {
+            "background": "#9333ea",
+            "color": "#ffffff",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "700"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

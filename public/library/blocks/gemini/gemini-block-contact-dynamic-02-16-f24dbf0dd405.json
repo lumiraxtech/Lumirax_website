@@ -1,0 +1,247 @@
+{
+  "id": "n-598b995d26e93dc2-1",
+  "name": "公共空間照明設備展示預約動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#15171b",
+    "color": "#f3f4f6",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-598b995d26e93dc2-2",
+      "name": "公共空間照明設備展示預約動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-598b995d26e93dc2-3",
+          "name": "建築中庭光影與空間照明表現",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-06.png",
+            "alt": "建築中庭光影與空間照明表現"
+          },
+          "style": {
+            "width": "100%",
+            "height": "205px",
+            "objectFit": "cover",
+            "borderRadius": "4px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-598b995d26e93dc2-4",
+          "name": "公共空間照明設備展示預約動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-598b995d26e93dc2-5",
+              "name": "建築照明設備展示與諮詢",
+              "type": "heading",
+              "props": {
+                "text": "建築照明設備展示與諮詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-598b995d26e93dc2-6",
+              "name": "預約展示空間體驗演色與光束分佈，提供照明設備清單與技術聯絡。",
+              "type": "text",
+              "props": {
+                "text": "預約展示空間體驗演色與光束分佈，提供照明設備清單與技術聯絡。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#9ca3af"
+              },
+              "children": []
+            },
+            {
+              "id": "n-598b995d26e93dc2-7",
+              "name": "lighting-demo@example-archspace.org｜(02) 7700-9080",
+              "type": "text",
+              "props": {
+                "text": "lighting-demo@example-archspace.org｜(02) 7700-9080"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#fcd34d"
+              },
+              "children": []
+            },
+            {
+              "id": "n-598b995d26e93dc2-8",
+              "name": "公共空間照明設備展示預約動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-598b995d26e93dc2-9",
+                  "name": "預約照明展示",
+                  "type": "button",
+                  "props": {
+                    "text": "預約照明展示",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#f59e0b",
+                    "color": "#111827",
+                    "borderRadius": "4px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-598b995d26e93dc2-10",
+                  "name": "照明設備一覽",
+                  "type": "button",
+                  "props": {
+                    "text": "照明設備一覽",
+                    "href": "/equipment"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#282c34",
+                    "color": "#f3f4f6",
+                    "borderRadius": "4px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "font-instrument-sans",
+  "name": "Instrument Sans",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Instrument Sans instrument-sans 無襯線 協作科技平台介面導覽、儀表板標籤與產品規格說明 英文 字體",
+  "path": "/library/fonts/families/instrument-sans/family.css",
+  "sha256": "a1309462259661edb18f15ed6b81dc569fd255dd0bab6283648dd11595268be6",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/instrument-sans",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Instrument Sans",
+    "css": "/library/fonts/families/instrument-sans/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/instrument-sans/family.css",
+      "/library/fonts/families/instrument-sans/instrument-sans-latin-ext-400-normal.woff2",
+      "/library/fonts/families/instrument-sans/instrument-sans-latin-ext-400-normal.woff",
+      "/library/fonts/families/instrument-sans/instrument-sans-latin-400-normal.woff2",
+      "/library/fonts/families/instrument-sans/instrument-sans-latin-400-normal.woff",
+      "/library/fonts/families/instrument-sans/instrument-sans-latin-ext-700-normal.woff2",
+      "/library/fonts/families/instrument-sans/instrument-sans-latin-ext-700-normal.woff",
+      "/library/fonts/families/instrument-sans/instrument-sans-latin-700-normal.woff2",
+      "/library/fonts/families/instrument-sans/instrument-sans-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-instrument-sans.txt",
+    "package": "@fontsource/instrument-sans",
+    "version": "5.3.1",
+    "integrity": "sha512-7hsh0pFGn3jEAUkN5cxGUurdRQiUr/6RTdDbLMVpSk7Xj5gNnp2U81cwghtlzsb7cUJhZB5/ahVDzJhthaZcvg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "無襯線 · 協作科技平台介面導覽、儀表板標籤與產品規格說明",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

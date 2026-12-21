@@ -1,0 +1,1491 @@
+{
+  "id": "orbita",
+  "schemaVersion": 1,
+  "name": "STRATA 層構建築 · 靜態精選",
+  "brand": "STRATA 層構建築",
+  "tagline": "以石材與清水混凝土構築都市公共剖面。",
+  "theme": {
+    "dark": "#171717",
+    "accent": "#262626",
+    "background": "#F5F4F0",
+    "font": "\"Noto Serif TC\",serif",
+    "radius": 8
+  },
+  "pages": [
+    {
+      "id": "strata-page-0",
+      "name": "首頁",
+      "slug": "",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "首頁｜STRATA 層構建築",
+        "description": "STRATA 層構建築首頁，以全幅建築圖開場，接續大字主標、窄欄材料註解、橫向編號作品清單與短 CTA。"
+      },
+      "nodes": [
+        {
+          "id": "strata-0-1",
+          "name": "首頁",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "strata-0-2",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "0",
+                "background": "#F5F4F0",
+                "color": "#171717",
+                "display": "grid",
+                "gap": "0"
+              },
+              "children": [
+                {
+                  "id": "strata-0-3",
+                  "name": "白色海岸研究會館立面與幾何體量全幅視角",
+                  "type": "image",
+                  "props": {
+                    "src": "/library/generated/gemini-architecture-15.jpeg",
+                    "alt": "白色海岸研究會館立面與幾何體量全幅視角"
+                  },
+                  "style": {
+                    "width": "100%",
+                    "height": "480px",
+                    "objectFit": "cover"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "height": "auto",
+                      "maxHeight": 430
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "strata-0-4",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "52px 24px",
+                "background": "#F5F4F0",
+                "color": "#171717",
+                "display": "grid",
+                "gap": "18px"
+              },
+              "children": [
+                {
+                  "id": "strata-0-5",
+                  "name": "石材與混凝土的都市剖面",
+                  "type": "heading",
+                  "props": {
+                    "text": "石材與混凝土的都市剖面",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "40px",
+                    "fontWeight": "600",
+                    "lineHeight": "1.18",
+                    "color": "#171717"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "strata-0-6",
+                  "name": "首頁",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "12px",
+                    "maxWidth": "520px"
+                  },
+                  "children": [
+                    {
+                      "id": "strata-0-7",
+                      "name": "材料註解 01：水灰比 0.38 清水混凝土牆體，穿孔拉桿留設對稱節點。",
+                      "type": "text",
+                      "props": {
+                        "text": "材料註解 01：水灰比 0.38 清水混凝土牆體，穿孔拉桿留設對稱節點。"
+                      },
+                      "style": {
+                        "fontSize": "14px",
+                        "lineHeight": "1.65",
+                        "color": "#262626"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "strata-0-8",
+                      "name": "材料註解 02：花崗岩乾掛板缝寬 8 mm，以不鏽鋼背栓承載風壓與剪力。",
+                      "type": "text",
+                      "props": {
+                        "text": "材料註解 02：花崗岩乾掛板缝寬 8 mm，以不鏽鋼背栓承載風壓與剪力。"
+                      },
+                      "style": {
+                        "fontSize": "14px",
+                        "lineHeight": "1.65",
+                        "color": "#262626"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "strata-0-9",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#FFFFFF",
+                "color": "#171717",
+                "display": "grid",
+                "gap": "16px"
+              },
+              "children": [
+                {
+                  "id": "strata-0-10",
+                  "name": "編號作品檔案清單",
+                  "type": "heading",
+                  "props": {
+                    "text": "編號作品檔案清單",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "strata-0-11",
+                  "name": "首頁",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "14px"
+                  },
+                  "children": [
+                    {
+                      "id": "strata-0-12",
+                      "name": "首頁",
+                      "type": "grid",
+                      "props": {},
+                      "style": {
+                        "padding": "12px 16px",
+                        "background": "#F5F4F0",
+                        "border": "1px solid #D4D4D4",
+                        "display": "grid",
+                        "gap": "16px",
+                        "gridTemplateColumns": "120px 1fr",
+                        "alignItems": "center"
+                      },
+                      "children": [
+                        {
+                          "id": "strata-0-13",
+                          "name": "港灣轉運大廳張拉膜頂蓋與空間",
+                          "type": "image",
+                          "props": {
+                            "src": "/library/generated/gemini-architecture-05.png",
+                            "alt": "港灣轉運大廳張拉膜頂蓋與空間"
+                          },
+                          "style": {
+                            "width": "120px",
+                            "height": "78px",
+                            "objectFit": "cover"
+                          },
+                          "children": [],
+                          "responsive": {
+                            "mobile": {
+                              "height": "auto",
+                              "maxHeight": 430
+                            }
+                          }
+                        },
+                        {
+                          "id": "strata-0-14",
+                          "name": "ST-104｜港灣轉運大廳｜地點：基隆港西岸",
+                          "type": "text",
+                          "props": {
+                            "text": "ST-104｜港灣轉運大廳｜地點：基隆港西岸"
+                          },
+                          "style": {
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "color": "#171717"
+                          },
+                          "children": []
+                        }
+                      ],
+                      "responsive": {
+                        "tablet": {
+                          "gridTemplateColumns": "1fr"
+                        },
+                        "mobile": {
+                          "gridTemplateColumns": "1fr",
+                          "gap": 20
+                        }
+                      }
+                    },
+                    {
+                      "id": "strata-0-15",
+                      "name": "首頁",
+                      "type": "grid",
+                      "props": {},
+                      "style": {
+                        "padding": "12px 16px",
+                        "background": "#F5F4F0",
+                        "border": "1px solid #D4D4D4",
+                        "display": "grid",
+                        "gap": "16px",
+                        "gridTemplateColumns": "120px 1fr",
+                        "alignItems": "center"
+                      },
+                      "children": [
+                        {
+                          "id": "strata-0-16",
+                          "name": "潮間帶生態觀測站水岸結構",
+                          "type": "image",
+                          "props": {
+                            "src": "/library/generated/gemini-architecture-25.jpeg",
+                            "alt": "潮間帶生態觀測站水岸結構"
+                          },
+                          "style": {
+                            "width": "120px",
+                            "height": "78px",
+                            "objectFit": "cover"
+                          },
+                          "children": [],
+                          "responsive": {
+                            "mobile": {
+                              "height": "auto",
+                              "maxHeight": 430
+                            }
+                          }
+                        },
+                        {
+                          "id": "strata-0-17",
+                          "name": "ST-208｜潮間帶生態觀測站｜地點：新竹香山濕地",
+                          "type": "text",
+                          "props": {
+                            "text": "ST-208｜潮間帶生態觀測站｜地點：新竹香山濕地"
+                          },
+                          "style": {
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "color": "#171717"
+                          },
+                          "children": []
+                        }
+                      ],
+                      "responsive": {
+                        "tablet": {
+                          "gridTemplateColumns": "1fr"
+                        },
+                        "mobile": {
+                          "gridTemplateColumns": "1fr",
+                          "gap": 20
+                        }
+                      }
+                    },
+                    {
+                      "id": "strata-0-18",
+                      "name": "首頁",
+                      "type": "grid",
+                      "props": {},
+                      "style": {
+                        "padding": "12px 16px",
+                        "background": "#F5F4F0",
+                        "border": "1px solid #D4D4D4",
+                        "display": "grid",
+                        "gap": "16px",
+                        "gridTemplateColumns": "120px 1fr",
+                        "alignItems": "center"
+                      },
+                      "children": [
+                        {
+                          "id": "strata-0-19",
+                          "name": "岩壁拱頂公共圖書室閱讀空間",
+                          "type": "image",
+                          "props": {
+                            "src": "/library/generated/gemini-architecture-40.jpeg",
+                            "alt": "岩壁拱頂公共圖書室閱讀空間"
+                          },
+                          "style": {
+                            "width": "120px",
+                            "height": "78px",
+                            "objectFit": "cover"
+                          },
+                          "children": [],
+                          "responsive": {
+                            "mobile": {
+                              "height": "auto",
+                              "maxHeight": 430
+                            }
+                          }
+                        },
+                        {
+                          "id": "strata-0-20",
+                          "name": "ST-312｜岩壁拱頂公共圖書室｜地點：苗栗後龍山坡",
+                          "type": "text",
+                          "props": {
+                            "text": "ST-312｜岩壁拱頂公共圖書室｜地點：苗栗後龍山坡"
+                          },
+                          "style": {
+                            "fontSize": "15px",
+                            "fontWeight": "600",
+                            "color": "#171717"
+                          },
+                          "children": []
+                        }
+                      ],
+                      "responsive": {
+                        "tablet": {
+                          "gridTemplateColumns": "1fr"
+                        },
+                        "mobile": {
+                          "gridTemplateColumns": "1fr",
+                          "gap": 20
+                        }
+                      }
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "strata-0-21",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "36px 24px",
+                "background": "#171717",
+                "color": "#F5F4F0",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "strata-0-22",
+                  "name": "洽談基地評估與專案委託",
+                  "type": "heading",
+                  "props": {
+                    "text": "洽談基地評估與專案委託",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "600",
+                    "color": "#F5F4F0"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "strata-0-23",
+                  "name": "前往聯絡頁面",
+                  "type": "button",
+                  "props": {
+                    "text": "前往聯絡頁面",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "padding": "10px 18px",
+                    "background": "#FFFFFF",
+                    "color": "#171717",
+                    "borderRadius": "2px",
+                    "fontSize": "14px",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "strata-page-1",
+      "name": "作品檔案",
+      "slug": "discover",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "作品檔案｜STRATA 層構建築",
+        "description": "收錄四項都市與公共建築案例，包含空間剖面說明與材料紀錄。"
+      },
+      "nodes": [
+        {
+          "id": "strata-1-1",
+          "name": "作品檔案",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "strata-1-2",
+              "name": "作品檔案",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#F5F4F0",
+                "color": "#171717",
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "strata-1-3",
+                  "name": "建築作品檔案錄",
+                  "type": "heading",
+                  "props": {
+                    "text": "建築作品檔案錄",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "strata-1-4",
+                  "name": "四件都市公共與研究場域案卷，記錄構造邏輯與基地紋理。",
+                  "type": "text",
+                  "props": {
+                    "text": "四件都市公共與研究場域案卷，記錄構造邏輯與基地紋理。"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "color": "#404040"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "strata-1-5",
+              "name": "作品檔案",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#FFFFFF",
+                "color": "#171717",
+                "display": "grid",
+                "gap": "24px",
+                "gridTemplateColumns": "repeat(2, 1fr)"
+              },
+              "children": [
+                {
+                  "id": "strata-1-6",
+                  "name": "作品檔案",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#F5F4F0",
+                    "border": "1px solid #D4D4D4",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "strata-1-7",
+                      "name": "張拉膜車站大廳結構與挑高空間",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-architecture-05.png",
+                        "alt": "張拉膜車站大廳結構與挑高空間"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "strata-1-8",
+                      "name": "01｜港灣轉運大廳剖面",
+                      "type": "heading",
+                      "props": {
+                        "text": "01｜港灣轉運大廳剖面",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "600"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "strata-1-9",
+                      "name": "材料紀錄：清水混凝土柱墩結合張拉膜頂蓋，跨距 28 公尺無柱候車廳。",
+                      "type": "text",
+                      "props": {
+                        "text": "材料紀錄：清水混凝土柱墩結合張拉膜頂蓋，跨距 28 公尺無柱候車廳。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#404040"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "strata-1-10",
+                  "name": "作品檔案",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#F5F4F0",
+                    "border": "1px solid #D4D4D4",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "strata-1-11",
+                      "name": "浮島生態研究基地建築量體與水岸平台",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-architecture-25.jpeg",
+                        "alt": "浮島生態研究基地建築量體與水岸平台"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "strata-1-12",
+                      "name": "02｜潮間帶生態觀測站",
+                      "type": "heading",
+                      "props": {
+                        "text": "02｜潮間帶生態觀測站",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "600"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "strata-1-13",
+                      "name": "材料紀錄：預鑄混凝土浮箱基座與抗鹽霧石材外牆，適應水位漲落。",
+                      "type": "text",
+                      "props": {
+                        "text": "材料紀錄：預鑄混凝土浮箱基座與抗鹽霧石材外牆，適應水位漲落。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#404040"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "strata-1-14",
+                  "name": "作品檔案",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#F5F4F0",
+                    "border": "1px solid #D4D4D4",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "strata-1-15",
+                      "name": "窯洞改造公共圖書室拱頂與閱讀空間",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-architecture-40.jpeg",
+                        "alt": "窯洞改造公共圖書室拱頂與閱讀空間"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "strata-1-16",
+                      "name": "03｜岩壁拱頂公共圖書室",
+                      "type": "heading",
+                      "props": {
+                        "text": "03｜岩壁拱頂公共圖書室",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "600"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "strata-1-17",
+                      "name": "材料紀錄：保留既有拱形砌體並襯以薄層灰泥與現澆混凝土書架牆。",
+                      "type": "text",
+                      "props": {
+                        "text": "材料紀錄：保留既有拱形砌體並襯以薄層灰泥與現澆混凝土書架牆。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#404040"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "strata-1-18",
+                  "name": "作品檔案",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "18px",
+                    "background": "#F5F4F0",
+                    "border": "1px solid #D4D4D4",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "strata-1-19",
+                      "name": "公共展覽館結構立面與展廳空間",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-industry-02.png",
+                        "alt": "公共展覽館結構立面與展廳空間"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "strata-1-20",
+                      "name": "04｜城南常設展館擴建",
+                      "type": "heading",
+                      "props": {
+                        "text": "04｜城南常設展館擴建",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "600"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "strata-1-21",
+                      "name": "材料紀錄：清水混凝土剪力牆與毛面石板踏階，串聯室內外展演動線。",
+                      "type": "text",
+                      "props": {
+                        "text": "材料紀錄：清水混凝土剪力牆與毛面石板踏階，串聯室內外展演動線。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#404040"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "strata-1-22",
+              "name": "作品檔案",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "36px 24px",
+                "background": "#F5F4F0",
+                "color": "#171717",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "strata-1-23",
+                  "name": "認識層構建築研究方法",
+                  "type": "heading",
+                  "props": {
+                    "text": "認識層構建築研究方法",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "strata-1-24",
+                  "name": "閱讀層構建築故事",
+                  "type": "button",
+                  "props": {
+                    "text": "閱讀層構建築故事",
+                    "href": "/story"
+                  },
+                  "style": {
+                    "padding": "10px 18px",
+                    "background": "#262626",
+                    "color": "#FFFFFF",
+                    "borderRadius": "2px",
+                    "fontSize": "14px",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "strata-page-2",
+      "name": "建築故事",
+      "slug": "story",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "建築故事｜STRATA 層構建築",
+        "description": "闡述 STRATA 層構建築對石材、混凝土構造與都市空間的實踐。"
+      },
+      "nodes": [
+        {
+          "id": "strata-2-1",
+          "name": "建築故事",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "strata-2-2",
+              "name": "建築故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#F5F4F0",
+                "color": "#171717",
+                "display": "grid",
+                "gap": "14px"
+              },
+              "children": [
+                {
+                  "id": "strata-2-3",
+                  "name": "讓結構本身成為空間秩序",
+                  "type": "heading",
+                  "props": {
+                    "text": "讓結構本身成為空間秩序",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "strata-2-4",
+                  "name": "STRATA 層構建築以剖面研究為起點，透過石材與混凝土的重量感界定公共與私密層次。",
+                  "type": "text",
+                  "props": {
+                    "text": "STRATA 層構建築以剖面研究為起點，透過石材與混凝土的重量感界定公共與私密層次。"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "lineHeight": "1.65",
+                    "color": "#404040"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "strata-2-5",
+              "name": "建築故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#FFFFFF",
+                "color": "#171717",
+                "display": "grid",
+                "gap": "16px"
+              },
+              "children": [
+                {
+                  "id": "strata-2-6",
+                  "name": "三項構造與材料原則",
+                  "type": "heading",
+                  "props": {
+                    "text": "三項構造與材料原則",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "strata-2-7",
+                  "name": "建築故事",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "14px",
+                    "gridTemplateColumns": "repeat(3, 1fr)"
+                  },
+                  "children": [
+                    {
+                      "id": "strata-2-8",
+                      "name": "誠實接縫：所有預鑄與現澆交界皆以企口或滴水線明確交代。",
+                      "type": "text",
+                      "props": {
+                        "text": "誠實接縫：所有預鑄與現澆交界皆以企口或滴水線明確交代。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#F5F4F0",
+                        "border": "1px solid #D4D4D4",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "strata-2-9",
+                      "name": "氣候遮蔽：以深挑簷與厚重牆體緩衝日照，減少機械空調依賴。",
+                      "type": "text",
+                      "props": {
+                        "text": "氣候遮蔽：以深挑簷與厚重牆體緩衝日照，減少機械空調依賴。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#F5F4F0",
+                        "border": "1px solid #D4D4D4",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "strata-2-10",
+                      "name": "時間痕跡：選用未過度塗裝的天然石材與混凝土，隨歲月沉澱質感。",
+                      "type": "text",
+                      "props": {
+                        "text": "時間痕跡：選用未過度塗裝的天然石材與混凝土，隨歲月沉澱質感。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#F5F4F0",
+                        "border": "1px solid #D4D4D4",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "strata-2-11",
+              "name": "建築故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "36px 24px",
+                "background": "#F5F4F0",
+                "color": "#171717",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "strata-2-12",
+                  "name": "與建築師團隊展開初步討論",
+                  "type": "heading",
+                  "props": {
+                    "text": "與建築師團隊展開初步討論",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "strata-2-13",
+                  "name": "前往聯絡頁面",
+                  "type": "button",
+                  "props": {
+                    "text": "前往聯絡頁面",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "padding": "10px 18px",
+                    "background": "#262626",
+                    "color": "#FFFFFF",
+                    "borderRadius": "2px",
+                    "fontSize": "14px",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "strata-page-3",
+      "name": "聯絡我們",
+      "slug": "contact",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "聯絡我們｜STRATA 層構建築",
+        "description": "提供 STRATA 層構建築示範事務所地址、聯絡信箱與委託表單。"
+      },
+      "nodes": [
+        {
+          "id": "strata-3-1",
+          "name": "聯絡我們",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "strata-3-2",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#F5F4F0",
+                "color": "#171717",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "strata-3-3",
+                  "name": "聯絡 STRATA 層構建築",
+                  "type": "heading",
+                  "props": {
+                    "text": "聯絡 STRATA 層構建築",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "strata-3-4",
+                  "name": "示範地址：台北市大安區敦化石材示範巷 29 號 2 樓｜電子郵件：studio@strata-arch.example",
+                  "type": "text",
+                  "props": {
+                    "text": "示範地址：台北市大安區敦化石材示範巷 29 號 2 樓｜電子郵件：studio@strata-arch.example"
+                  },
+                  "style": {
+                    "fontSize": "14px",
+                    "lineHeight": "1.6",
+                    "color": "#404040"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "strata-3-5",
+                  "name": "寄信至層構建築事務所",
+                  "type": "button",
+                  "props": {
+                    "text": "寄信至層構建築事務所",
+                    "href": "mailto:studio@strata-arch.example"
+                  },
+                  "style": {
+                    "padding": "10px 16px",
+                    "background": "#FFFFFF",
+                    "color": "#262626",
+                    "border": "1px solid #262626",
+                    "borderRadius": "2px",
+                    "fontSize": "13px",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "strata-3-6",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#FFFFFF",
+                "color": "#171717",
+                "display": "grid",
+                "gap": "16px",
+                "maxWidth": "680px"
+              },
+              "children": [
+                {
+                  "id": "strata-3-7",
+                  "name": "聯絡我們",
+                  "type": "form",
+                  "props": {
+                    "title": "建築委託與基地評估表單",
+                    "button": "送出委託需求",
+                    "success": "需求已儲存於本機示範工作區。"
+                  },
+                  "style": {
+                    "padding": "24px",
+                    "background": "#F5F4F0",
+                    "border": "1px solid #D4D4D4"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "strata-3-8",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "32px 24px",
+                "background": "#F5F4F0",
+                "color": "#171717",
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "strata-3-9",
+                  "name": "返回首頁或重覽作品檔案",
+                  "type": "heading",
+                  "props": {
+                    "text": "返回首頁或重覽作品檔案",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "20px",
+                    "fontWeight": "600"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "strata-3-10",
+                  "name": "回到 STRATA 首頁",
+                  "type": "button",
+                  "props": {
+                    "text": "回到 STRATA 首頁",
+                    "href": "/"
+                  },
+                  "style": {
+                    "padding": "10px 16px",
+                    "background": "#262626",
+                    "color": "#FFFFFF",
+                    "borderRadius": "2px",
+                    "fontSize": "13px",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "collections": {},
+  "components": [],
+  "settings": {
+    "siteUrl": "https://strata.example",
+    "locale": "zh-Hant",
+    "contactEmail": "hello@orbita.example",
+    "navigation": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "作品檔案",
+        "href": "/discover"
+      },
+      {
+        "label": "建築故事",
+        "href": "/story"
+      },
+      {
+        "label": "聯絡我們",
+        "href": "/contact"
+      }
+    ],
+    "fontCss": [
+      "/library/fonts/families/noto-serif-tc/family.css"
+    ],
+    "footerText": "STRATA 層構建築 · 虛構品牌原創範本",
+    "materialAttributions": []
+  }
+}

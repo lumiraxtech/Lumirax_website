@@ -1,0 +1,44 @@
+{
+  "id": "community-font-black-sugar-plum-candy",
+  "name": "黑糖話梅（BlackSugarPlumCandy）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "黑糖話梅（BlackSugarPlumCandy） 可愛手寫感融合字體（基於 Rounded Mgen+、思源黑體／源泉圓體與 Jua 改作） 中文 字體 開源 both",
+  "path": "/library/fonts/community/black-sugar-plum-candy/family.css",
+  "sha256": "ddd6ebcdfa606c3d3ad871b94dc9670b9d00832263c52182fdbb657faee76bae",
+  "license": "OFL-1.1",
+  "source": "https://github.com/lxgw/BlackSugarPlumCandy",
+  "author": "lxgw",
+  "meta": {
+    "family": "WebsiteFont-black-sugar-plum-candy",
+    "familyKey": "font-family:blacksugarplumcandy",
+    "css": "/library/fonts/community/black-sugar-plum-candy/family.css",
+    "folder": "中文",
+    "languageLabel": "中文／漢字",
+    "verifiedHanCharacters": 27558,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/black-sugar-plum-candy/family.css",
+      "/library/fonts/community/black-sugar-plum-candy/1bb8b16ed335c5dc.ttf"
+    ],
+    "licensePath": "/library/licenses/community-black-sugar-plum-candy-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "可愛手寫感融合字體（基於 Rounded Mgen+、思源黑體／源泉圓體與 Jua 改作）",
+    "sourceFile": "TTF/BlackSugarPlumCandy-Bold.ttf",
+    "fontSha256": "1bb8b16ed335c5dce857c2353adaa9bdece4e522a2c8952001a2524ec17df676",
+    "licenseFile": "OFL.txt",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-003.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

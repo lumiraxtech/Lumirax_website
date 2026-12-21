@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-croissant",
+  "name": "可頌麵包 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "可頌麵包 烘焙餐飲與下午茶展示、餐點商品與食品視覺 food pastry baked goods french breakfast bakery savory 三維 產品 實物",
+  "path": "/library/models/polyhaven/croissant/5c80475c9c03d503.glb",
+  "sha256": "5c80475c9c03d503cee1c491487d7840c6fe98f05ed3628fd8ad7312a936d295",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/croissant",
+  "author": "Greg Zaal、Dario Barresi",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/croissant/5c80475c9c03d503.glb",
+    "cover": "/library/models/polyhaven/croissant/preview.png",
+    "countsAs": 1,
+    "description": "烘焙餐飲與下午茶展示、餐點商品與食品視覺",
+    "sourceModelId": "croissant",
+    "polycount": 1990,
+    "meshCount": 1,
+    "partNames": [
+      "croissant"
+    ],
+    "sourceHashes": {
+      "gltf": "b6e1eb36f776e6b79500c51b57c0e29cd17598c2d8a20d0ec0513955a6cc3a2f",
+      "croissant.bin": "d770a5ab7e3bcf3572343d74c7941e87eda87349fe414dd4ab206fa5e1e1524a",
+      "textures/croissant_nor_gl_1k.jpg": "9706598c6aa7ec3f2311f3ab20eba3a2c2ea7dd1099a27ec269c19c8bd0411cf",
+      "textures/croissant_diff_1k.jpg": "0eb9b98058f96f3c4f08f78c0a0b3cd6951edd24f9ca8347ff167e2d740d9405",
+      "textures/croissant_arm_1k.jpg": "5184d5ac5874484b541b1f6249d400db83da129e7c72fe497f91d1dea2bd8708"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "7238610243f7e1c9a752bba69fcd6fce897ab6de65b5e29c2653950adc586a7c",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

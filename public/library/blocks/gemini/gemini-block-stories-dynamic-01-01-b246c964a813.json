@@ -1,0 +1,279 @@
+{
+  "id": "n-c5484e0a86da54e4-1",
+  "name": "晶圓量測研發轉折動態誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#081220",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-c5484e0a86da54e4-2",
+      "name": "晶圓量測研發轉折動態誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "16px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-c5484e0a86da54e4-3",
+          "name": "晶圓量測研發轉折動態誌",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/cpu.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-c5484e0a86da54e4-4",
+          "name": "轉折手記：從抽檢取樣到全區同步成像",
+          "type": "heading",
+          "props": {
+            "text": "轉折手記：從抽檢取樣到全區同步成像",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-c5484e0a86da54e4-5",
+          "name": "查看檢測設備",
+          "type": "button",
+          "props": {
+            "text": "查看檢測設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-c5484e0a86da54e4-6",
+      "name": "「當載台定位與光學觸發在微秒級同步，微細缺陷不再需要反覆抽檢才能被看見。」",
+      "type": "text",
+      "props": {
+        "text": "「當載台定位與光學觸發在微秒級同步，微細缺陷不再需要反覆抽檢才能被看見。」"
+      },
+      "style": {
+        "padding": "14px 20px",
+        "margin": "0",
+        "width": "100%",
+        "fontSize": 16,
+        "fontWeight": 500,
+        "lineHeight": 1.6,
+        "borderRadius": "8px",
+        "background": "#102036",
+        "color": "#38bdf8",
+        "textAlign": "left"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "多段步進推入",
+        "trigger": "entrance",
+        "duration": 1400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 140,
+            "y": 0,
+            "scale": 0.94,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.45
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.65
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-c5484e0a86da54e4-7",
+      "name": "晶圓光學檢測平台與矽晶圓量測畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-wafer-inspection.png",
+        "alt": "晶圓光學檢測平台與矽晶圓量測畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "推軌放大後撤",
+        "trigger": "scroll",
+        "duration": 1950,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 40,
+            "y": 50,
+            "scale": 0.88,
+            "opacity": 0.3,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 8,
+            "y": 8,
+            "scale": 1.15,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.52
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "scale": 1.04,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.8
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-c5484e0a86da54e4-8",
+      "name": "旁註：透過自動對準與缺陷分類記錄，工程團隊能更快比對不同批次的製程變化。",
+      "type": "text",
+      "props": {
+        "text": "旁註：透過自動對準與缺陷分類記錄，工程團隊能更快比對不同批次的製程變化。"
+      },
+      "style": {
+        "padding": "12px 18px",
+        "margin": "0",
+        "width": "100%",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": 1.55,
+        "borderRadius": "8px",
+        "background": "#12243d",
+        "color": "#cbd5e1",
+        "textAlign": "left"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

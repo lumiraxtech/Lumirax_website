@@ -1,0 +1,150 @@
+{
+  "id": "n-d4ba77e1b5c62672-1",
+  "name": "醫材滅菌追溯與院感防堵機制",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#ecfdf5",
+    "color": "#064e3b"
+  },
+  "children": [
+    {
+      "id": "n-d4ba77e1b5c62672-2",
+      "name": "可追溯的滅菌履歷，強化院感防護",
+      "type": "heading",
+      "props": {
+        "text": "可追溯的滅菌履歷，強化院感防護",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-d4ba77e1b5c62672-3",
+      "name": "讓每批器械的清洗、滅菌循環與使用流向清楚可查，降低院內感染風險。",
+      "type": "text",
+      "props": {
+        "text": "讓每批器械的清洗、滅菌循環與使用流向清楚可查，降低院內感染風險。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#047857",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-d4ba77e1b5c62672-4",
+      "name": "無菌醫療環境與精密器械管理",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-medical-04.png",
+        "alt": "無菌醫療環境與精密器械管理"
+      },
+      "style": {
+        "width": "100%",
+        "height": "280px",
+        "objectFit": "cover",
+        "borderRadius": "10px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-d4ba77e1b5c62672-5",
+      "name": "醫材滅菌追溯與院感防堵機制",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-d4ba77e1b5c62672-6",
+          "name": "滅菌循環參數完整留存，異常批次立即警示並攔截使用。",
+          "type": "text",
+          "props": {
+            "text": "滅菌循環參數完整留存，異常批次立即警示並攔截使用。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#065f46",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-d4ba77e1b5c62672-7",
+          "name": "支援快速回溯關聯器械與時段，提升品質稽核效率。",
+          "type": "text",
+          "props": {
+            "text": "支援快速回溯關聯器械與時段，提升品質稽核效率。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#065f46",
+            "margin": "0"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-d4ba77e1b5c62672-8",
+      "name": "聯繫醫療品質顧問",
+      "type": "button",
+      "props": {
+        "text": "聯繫醫療品質顧問",
+        "href": "/contact"
+      },
+      "style": {
+        "background": "#059669",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

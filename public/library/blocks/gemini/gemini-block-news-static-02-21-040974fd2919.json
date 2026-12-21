@@ -1,0 +1,158 @@
+{
+  "id": "n-6be601a37115679b-1",
+  "name": "電競訓練中心設備研究里程碑",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "66px 32px",
+    "background": "#120f24",
+    "color": "#f5f3ff"
+  },
+  "children": [
+    {
+      "id": "n-6be601a37115679b-2",
+      "name": "電競訓練中心設備研究里程碑",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.15fr",
+        "gap": "36px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-6be601a37115679b-3",
+          "name": "電競訓練中心設備研究里程碑",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-6be601a37115679b-4",
+              "name": "設備研究里程碑 · 訓練場域",
+              "type": "text",
+              "props": {
+                "text": "設備研究里程碑 · 訓練場域"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#c084fc"
+              },
+              "children": []
+            },
+            {
+              "id": "n-6be601a37115679b-5",
+              "name": "定向麥克風波束成形降低相鄰選手席語音串擾",
+              "type": "heading",
+              "props": {
+                "text": "定向麥克風波束成形降低相鄰選手席語音串擾",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-6be601a37115679b-6",
+              "name": "結合吸音隔板與桌下排熱導流，讓高強度團練時段保持清晰溝通與舒適室溫。",
+              "type": "text",
+              "props": {
+                "text": "結合吸音隔板與桌下排熱導流，讓高強度團練時段保持清晰溝通與舒適室溫。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#ddd6fe"
+              },
+              "children": []
+            },
+            {
+              "id": "n-6be601a37115679b-7",
+              "name": "洽詢訓練基地設備方案",
+              "type": "button",
+              "props": {
+                "text": "洽詢訓練基地設備方案",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "12px 20px",
+                "background": "#a855f7",
+                "color": "#ffffff",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "display": "inline-block",
+                "maxWidth": "215px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-6be601a37115679b-8",
+          "name": "電競戰隊訓練室多螢幕與競技席位配置",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-08.png",
+            "alt": "電競戰隊訓練室多螢幕與競技席位配置"
+          },
+          "style": {
+            "width": "100%",
+            "height": "320px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

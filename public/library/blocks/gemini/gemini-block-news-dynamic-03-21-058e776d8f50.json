@@ -1,0 +1,194 @@
+{
+  "id": "n-96e49e5f4ccd99e5-1",
+  "name": "競技鍵盤觸發與回彈研究摘要",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#120f24",
+    "color": "#ede9fe"
+  },
+  "children": [
+    {
+      "id": "n-96e49e5f4ccd99e5-2",
+      "name": "競技鍵盤觸發與回彈研究摘要",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1040px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-96e49e5f4ccd99e5-3",
+          "name": "研究摘要 · 輸入手感調校",
+          "type": "text",
+          "props": {
+            "text": "研究摘要 · 輸入手感調校"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#c084fc"
+          },
+          "children": []
+        },
+        {
+          "id": "n-96e49e5f4ccd99e5-4",
+          "name": "縮短觸發行程雖能加快起跑，但需留意高張力下的誤觸率",
+          "type": "heading",
+          "props": {
+            "text": "縮短觸發行程雖能加快起跑，但需留意高張力下的誤觸率",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#ffffff"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-96e49e5f4ccd99e5-5",
+          "name": "研究摘要：將按鍵觸發點設得過淺，在情緒緊繃或手指微顫時容易提前送出指令；依功能鍵分層設定往往更穩健。",
+          "type": "text",
+          "props": {
+            "text": "研究摘要：將按鍵觸發點設得過淺，在情緒緊繃或手指微顫時容易提前送出指令；依功能鍵分層設定往往更穩健。"
+          },
+          "style": {
+            "padding": "16px 20px",
+            "background": "#1d183b",
+            "border": "1px solid #3b2f6e",
+            "borderRadius": "10px",
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#e9d5ff"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-96e49e5f4ccd99e5-6",
+          "name": "旁註：建議在練習場實際測試急停與連按節奏，再決定最終鍵程與重置門檻。",
+          "type": "text",
+          "props": {
+            "text": "旁註：建議在練習場實際測試急停與連按節奏，再決定最終鍵程與重置門檻。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#c4b5fd"
+          },
+          "children": []
+        },
+        {
+          "id": "n-96e49e5f4ccd99e5-7",
+          "name": "資料註解：實際手感亦受鍵帽高度、軸體彈簧克數與桌面高度影響。",
+          "type": "text",
+          "props": {
+            "text": "資料註解：實際手感亦受鍵帽高度、軸體彈簧克數與桌面高度影響。"
+          },
+          "style": {
+            "fontSize": "13px",
+            "lineHeight": "1.55",
+            "color": "#a78bfa"
+          },
+          "children": []
+        },
+        {
+          "id": "n-96e49e5f4ccd99e5-8",
+          "name": "查看外設設定軟體",
+          "type": "button",
+          "props": {
+            "text": "查看外設設定軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "background": "#a855f7",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

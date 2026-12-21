@@ -1,0 +1,192 @@
+{
+  "id": "n-52d47df1650f17de-1",
+  "name": "運算節點製程轉折與改版紀錄",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0d1626",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-52d47df1650f17de-2",
+      "name": "製程轉折：從單機散熱到叢集協同",
+      "type": "heading",
+      "props": {
+        "text": "製程轉折：從單機散熱到叢集協同",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-52d47df1650f17de-3",
+      "name": "運算節點製程轉折與改版紀錄",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-52d47df1650f17de-4",
+          "name": "運算節點製程轉折與改版紀錄",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-52d47df1650f17de-5",
+              "name": "轉折點 01：高熱密度突破單純風冷極限，導入分區氣流導引與溫度監測。",
+              "type": "text",
+              "props": {
+                "text": "轉折點 01：高熱密度突破單純風冷極限，導入分區氣流導引與溫度監測。"
+              },
+              "style": {
+                "padding": "14px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#15233a",
+                "color": "#e2e8f0",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-52d47df1650f17de-6",
+              "name": "轉折點 02：將排程器與節點功耗連動，尖峰時段自動分散高負載任務。",
+              "type": "text",
+              "props": {
+                "text": "轉折點 02：將排程器與節點功耗連動，尖峰時段自動分散高負載任務。"
+              },
+              "style": {
+                "padding": "14px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#15233a",
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-52d47df1650f17de-7",
+              "name": "了解控制軟體",
+              "type": "button",
+              "props": {
+                "text": "了解控制軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "11px 22px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#38bdf8",
+                "color": "#061220",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-52d47df1650f17de-8",
+          "name": "高密度運算節點與硬體設備畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-01.png",
+            "alt": "高密度運算節點與硬體設備畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "id": "n-ffbb1e32dd5b5fb4-1",
+  "name": "臨床研究設備洽詢與支援動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#f1f6f9",
+    "color": "#0f2942",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-ffbb1e32dd5b5fb4-2",
+      "name": "臨床研究設備洽詢與支援動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-ffbb1e32dd5b5fb4-3",
+          "name": "臨床研究設備洽詢與支援動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-ffbb1e32dd5b5fb4-4",
+              "name": "臨床研究量測設備洽詢",
+              "type": "heading",
+              "props": {
+                "text": "臨床研究量測設備洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "600",
+                "color": "#0b2545"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ffbb1e32dd5b5fb4-5",
+              "name": "協助研究計畫評估量測設備規格、校準紀錄與資料介面，歡迎研究團隊聯繫。",
+              "type": "text",
+              "props": {
+                "text": "協助研究計畫評估量測設備規格、校準紀錄與資料介面，歡迎研究團隊聯繫。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#334e68"
+              },
+              "children": []
+            },
+            {
+              "id": "n-ffbb1e32dd5b5fb4-6",
+              "name": "研究信箱：study-equip@example-medtech.org｜(02) 7700-4620",
+              "type": "text",
+              "props": {
+                "text": "研究信箱：study-equip@example-medtech.org｜(02) 7700-4620"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#0f766e"
+              },
+              "children": []
+            },
+            {
+              "id": "n-ffbb1e32dd5b5fb4-7",
+              "name": "臨床研究設備洽詢與支援動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "n-ffbb1e32dd5b5fb4-8",
+                  "name": "預約設備洽詢",
+                  "type": "button",
+                  "props": {
+                    "text": "預約設備洽詢",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#0f766e",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-ffbb1e32dd5b5fb4-9",
+                  "name": "檢視醫療設備",
+                  "type": "button",
+                  "props": {
+                    "text": "檢視醫療設備",
+                    "href": "/equipment"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#ffffff",
+                    "color": "#0b2545",
+                    "border": "1px solid #9fb3c8",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-ffbb1e32dd5b5fb4-10",
+          "name": "醫療研究實驗室量測儀器配置",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-medical-01.png",
+            "alt": "醫療研究實驗室量測儀器配置"
+          },
+          "style": {
+            "width": "100%",
+            "height": "210px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

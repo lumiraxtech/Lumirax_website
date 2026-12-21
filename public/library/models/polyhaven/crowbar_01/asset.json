@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-crowbar_01",
+  "name": "撬棍 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "撬棍 設備拆解與物流開箱展示、重型槓桿與現場作業工具 metal shed workshop garage used dirty construction carpentry nails farmhouse 三維 產品 實物",
+  "path": "/library/models/polyhaven/crowbar_01/41ccf2734922caba.glb",
+  "sha256": "41ccf2734922caba8183072e9a0fed07aed2cf1f95972ccc10a99feda6589e90",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/crowbar_01",
+  "author": "Alexander Otterbeck",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/crowbar_01/41ccf2734922caba.glb",
+    "cover": "/library/models/polyhaven/crowbar_01/preview.png",
+    "countsAs": 1,
+    "description": "設備拆解與物流開箱展示、重型槓桿與現場作業工具",
+    "sourceModelId": "crowbar_01",
+    "polycount": 2300,
+    "meshCount": 1,
+    "partNames": [
+      "crowbar_01"
+    ],
+    "sourceHashes": {
+      "gltf": "bb1d8974df16b2d75a786b2e019a0382a38aacab9850efe94df40899c7d0bab3",
+      "crowbar_01.bin": "85e90d3ac56ace801b3036c806f9578aed78cce85724aa01b7c5b32e8606996d",
+      "textures/crowbar_01_nor_gl_1k.jpg": "09689be72e5dedb35ba6be5eaca4cc7865f5fb0899d9a91f856f040adec3a31e",
+      "textures/crowbar_01_diff_1k.jpg": "940d6566a26806daf0e729cbe1a641a964d96a0bc073aba769973f757a92adb3",
+      "textures/crowbar_01_arm_1k.jpg": "e6a836987045f155b6856f739369081fd0aa93578282c57723318cc834a3d739"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "34e92b2ac450852f153c9648b9fd35eadb3b051984d3cc52c7ba4a4cb9e13172",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

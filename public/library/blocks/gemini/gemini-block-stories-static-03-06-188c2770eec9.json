@@ -1,0 +1,189 @@
+{
+  "id": "n-474366e7b63a8d09-1",
+  "name": "分散式運算引言與治理誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-474366e7b63a8d09-2",
+      "name": "分散式運算佇列治理實錄",
+      "type": "heading",
+      "props": {
+        "text": "分散式運算佇列治理實錄",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-474366e7b63a8d09-3",
+      "name": "「清晰的優先權規則與自動檢查點，讓長時訓練不再因單一突發狀況而重頭來過。」",
+      "type": "text",
+      "props": {
+        "text": "「清晰的優先權規則與自動檢查點，讓長時訓練不再因單一突發狀況而重頭來過。」"
+      },
+      "style": {
+        "padding": "14px 20px",
+        "margin": "0",
+        "width": "100%",
+        "fontSize": 16,
+        "fontWeight": 500,
+        "lineHeight": 1.6,
+        "borderRadius": "8px",
+        "background": "#ffffff",
+        "color": "#0284c7",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-474366e7b63a8d09-4",
+      "name": "分散式運算引言與治理誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-474366e7b63a8d09-5",
+          "name": "分散式運算引言與治理誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-474366e7b63a8d09-6",
+              "name": "治理觀察：團隊透過佇列透明化減少爭搶等待，整體任務完成節奏更可預期。",
+              "type": "text",
+              "props": {
+                "text": "治理觀察：團隊透過佇列透明化減少爭搶等待，整體任務完成節奏更可預期。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#334155",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-474366e7b63a8d09-7",
+              "name": "查看軟體方案",
+              "type": "button",
+              "props": {
+                "text": "查看軟體方案",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-474366e7b63a8d09-8",
+          "name": "高效能運算系統與監測環境",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-05.png",
+            "alt": "高效能運算系統與監測環境"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

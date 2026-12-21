@@ -1,0 +1,52 @@
+{
+  "id": "font-fredoka",
+  "name": "Fredoka",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Fredoka fredoka 展示 親子醫療衛教、創意甜點品牌與圓潤活潑的活動標題 英文 字體",
+  "path": "/library/fonts/families/fredoka/family.css",
+  "sha256": "6ecf14d1f18f225ec451b63a51c67e343c8a32f279a0cdf504bf1ee3f51b6727",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/fredoka",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Fredoka",
+    "css": "/library/fonts/families/fredoka/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/fredoka/family.css",
+      "/library/fonts/families/fredoka/fredoka-hebrew-400-normal.woff2",
+      "/library/fonts/families/fredoka/fredoka-hebrew-400-normal.woff",
+      "/library/fonts/families/fredoka/fredoka-latin-ext-400-normal.woff2",
+      "/library/fonts/families/fredoka/fredoka-latin-ext-400-normal.woff",
+      "/library/fonts/families/fredoka/fredoka-latin-400-normal.woff2",
+      "/library/fonts/families/fredoka/fredoka-latin-400-normal.woff",
+      "/library/fonts/families/fredoka/fredoka-hebrew-700-normal.woff2",
+      "/library/fonts/families/fredoka/fredoka-hebrew-700-normal.woff",
+      "/library/fonts/families/fredoka/fredoka-latin-ext-700-normal.woff2",
+      "/library/fonts/families/fredoka/fredoka-latin-ext-700-normal.woff",
+      "/library/fonts/families/fredoka/fredoka-latin-700-normal.woff2",
+      "/library/fonts/families/fredoka/fredoka-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-fredoka.txt",
+    "package": "@fontsource/fredoka",
+    "version": "5.3.1",
+    "integrity": "sha512-SlxQ/5ycMIup/ydXYrXJylo2b1Mw9h4efFKtbJQc2HsKtJDz0229qr5wY7McOiwIxpY5xJKBk6y+sLyOAf1E+g==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "展示 · 親子醫療衛教、創意甜點品牌與圓潤活潑的活動標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

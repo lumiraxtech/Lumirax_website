@@ -1,0 +1,47 @@
+{
+  "id": "polyhaven-model-bench_vice_01",
+  "name": "工作台虎鉗 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "工作台虎鉗 硬體組裝與工坊夾具展示、機械加工與原型製作場景 workshop garage used metal old shed woodwork 三維 產品 實物",
+  "path": "/library/models/polyhaven/bench_vice_01/98eb72144faa03b1.glb",
+  "sha256": "98eb72144faa03b1ab9bc2d4b8d62af34bd73465c927caa2d353618484fa352a",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/bench_vice_01",
+  "author": "Yann Kervran、Antanas Kep",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/bench_vice_01/98eb72144faa03b1.glb",
+    "cover": "/library/models/polyhaven/bench_vice_01/preview.png",
+    "countsAs": 1,
+    "description": "硬體組裝與工坊夾具展示、機械加工與原型製作場景",
+    "sourceModelId": "bench_vice_01",
+    "polycount": 2864,
+    "meshCount": 4,
+    "partNames": [
+      "bench_vice_frame",
+      "bench_vice_clamp",
+      "bench_vice_dial",
+      "bench_vice_bar"
+    ],
+    "sourceHashes": {
+      "gltf": "52e61b473f1a7840ddbdabf024cca8dd32e07f694bd247e3a74e8ef5d9a101e2",
+      "bench_vice_01.bin": "47b80c649a7791a7f3ea95d3dca929506a8c2e89506d3982a1a3380dcd3333ee",
+      "textures/bench_vice_01_nor_gl_1k.jpg": "691b3a3888e689785bdd792522769839cd662d841071e2ea11184b70c012a65e",
+      "textures/bench_vice_01_diff_1k.jpg": "e453c1bc7c283fb6a9c8da0638173809dfafb8310f5e81112705f5ecf88b5ab7",
+      "textures/bench_vice_01_arm_1k.jpg": "49d396c052622c12864e3cbfa7dc982e0bb4117bc37fccc15703a97af1b9f24c"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "b146615020450bb4c8644318bea3ebbae27b5ddb6d420c6e0908e0e2def102a7",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

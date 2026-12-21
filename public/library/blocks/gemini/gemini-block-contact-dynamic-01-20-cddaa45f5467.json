@@ -1,0 +1,247 @@
+{
+  "id": "n-dc10ecc7dd983ed5-1",
+  "name": "電競賽事贊助與舞台合作動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#0c0e14",
+    "color": "#f8fafc",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-dc10ecc7dd983ed5-2",
+      "name": "電競賽事贊助與舞台合作動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-dc10ecc7dd983ed5-3",
+          "name": "電競賽事贊助與舞台合作動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-dc10ecc7dd983ed5-4",
+              "name": "電競賽事贊助與舞台合作洽詢",
+              "type": "heading",
+              "props": {
+                "text": "電競賽事贊助與舞台合作洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "700",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-dc10ecc7dd983ed5-5",
+              "name": "提供年度聯賽贊助、品牌露出與現場競技設備支援方案，歡迎合作夥伴聯繫。",
+              "type": "text",
+              "props": {
+                "text": "提供年度聯賽贊助、品牌露出與現場競技設備支援方案，歡迎合作夥伴聯繫。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-dc10ecc7dd983ed5-6",
+              "name": "贊助信箱：sponsor@example-arena.org｜(02) 7700-5510",
+              "type": "text",
+              "props": {
+                "text": "贊助信箱：sponsor@example-arena.org｜(02) 7700-5510"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#22d3ee"
+              },
+              "children": []
+            },
+            {
+              "id": "n-dc10ecc7dd983ed5-7",
+              "name": "電競賽事贊助與舞台合作動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "n-dc10ecc7dd983ed5-8",
+                  "name": "洽詢賽事贊助",
+                  "type": "button",
+                  "props": {
+                    "text": "洽詢賽事贊助",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#06b6d4",
+                    "color": "#061318",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "700"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-dc10ecc7dd983ed5-9",
+                  "name": "查看賽事設備",
+                  "type": "button",
+                  "props": {
+                    "text": "查看賽事設備",
+                    "href": "/equipment"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#1e2230",
+                    "color": "#f1f5f9",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-dc10ecc7dd983ed5-10",
+          "name": "電競賽事舞台燈光與競技席位",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-02.png",
+            "alt": "電競賽事舞台燈光與競技席位"
+          },
+          "style": {
+            "width": "100%",
+            "height": "215px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

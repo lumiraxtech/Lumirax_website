@@ -1,0 +1,143 @@
+{
+  "id": "n-7fef3ceeb12ed744-1",
+  "name": "紙感特輯與版面轉折誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f6f3ec",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-7fef3ceeb12ed744-2",
+      "name": "紙感特輯與版面轉折誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-7fef3ceeb12ed744-3",
+          "name": "從紙本手感延伸至數位策展",
+          "type": "heading",
+          "props": {
+            "text": "從紙本手感延伸至數位策展",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#1c1917",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-7fef3ceeb12ed744-4",
+          "name": "查看創作平台",
+          "type": "button",
+          "props": {
+            "text": "查看創作平台",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#9a3412",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-7fef3ceeb12ed744-5",
+      "name": "文創紙感與視覺設計畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-04.png",
+        "alt": "文創紙感與視覺設計畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-7fef3ceeb12ed744-6",
+      "name": "保留字距、留白與色彩層次，讓線上瀏覽也能保有類似翻閱專題的節奏。",
+      "type": "text",
+      "props": {
+        "text": "保留字距、留白與色彩層次，讓線上瀏覽也能保有類似翻閱專題的節奏。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": 1.6,
+        "color": "#44403c",
+        "textAlign": "left"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

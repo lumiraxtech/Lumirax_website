@@ -1,0 +1,193 @@
+{
+  "id": "n-7db345c4f7cf9520-1",
+  "name": "量子與光子運算研究合作頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#131126",
+    "color": "#f1f5f9",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-7db345c4f7cf9520-2",
+      "name": "量子與光子運算研究合作頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "36px",
+        "maxWidth": "1120px",
+        "margin": "0 auto"
+      },
+      "children": [
+        {
+          "id": "n-7db345c4f7cf9520-3",
+          "name": "量子與光子運算研究合作頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-7db345c4f7cf9520-4",
+              "name": "光子與低溫系統研究合作",
+              "type": "heading",
+              "props": {
+                "text": "光子與低溫系統研究合作",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-7db345c4f7cf9520-5",
+              "name": "開放光學耦合測試、低溫模組整合與波導模擬軟體協作提案，歡迎研究團隊與技術夥伴來信洽談。",
+              "type": "text",
+              "props": {
+                "text": "開放光學耦合測試、低溫模組整合與波導模擬軟體協作提案，歡迎研究團隊與技術夥伴來信洽談。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-7db345c4f7cf9520-6",
+              "name": "研究合作信箱：photonics-collab@example-quantum.org",
+              "type": "text",
+              "props": {
+                "text": "研究合作信箱：photonics-collab@example-quantum.org"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#a5b4fc"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-7db345c4f7cf9520-7",
+          "name": "量子與光子運算研究合作頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px",
+            "padding": "22px",
+            "background": "#1c1938",
+            "border": "1px solid #312e81",
+            "borderRadius": "8px"
+          },
+          "children": [
+            {
+              "id": "n-7db345c4f7cf9520-8",
+              "name": "聯合實驗室地址：台南市歸仁區高發三路 120 號",
+              "type": "text",
+              "props": {
+                "text": "聯合實驗室地址：台南市歸仁區高發三路 120 號"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#e2e8f0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-7db345c4f7cf9520-9",
+              "name": "提交研究洽詢",
+              "type": "button",
+              "props": {
+                "text": "提交研究洽詢",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 18px",
+                "background": "#6366f1",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600"
+              },
+              "children": []
+            },
+            {
+              "id": "n-7db345c4f7cf9520-10",
+              "name": "探索模擬軟體",
+              "type": "button",
+              "props": {
+                "text": "探索模擬軟體",
+                "href": "/software"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 18px",
+                "background": "transparent",
+                "color": "#c7d2fe",
+                "border": "1px solid #4f46e5",
+                "borderRadius": "6px",
+                "fontSize": "14px"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

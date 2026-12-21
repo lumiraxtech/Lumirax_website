@@ -1,0 +1,178 @@
+{
+  "id": "n-8147b0929690da41-1",
+  "name": "室內裝修與永續建材國際業務頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#1d1b19",
+    "color": "#f5f3ef",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-8147b0929690da41-2",
+      "name": "室內裝修與永續建材國際業務頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-8147b0929690da41-3",
+          "name": "室內裝修與永續建材國際業務頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-8147b0929690da41-4",
+              "name": "國際建築專案與建材洽詢",
+              "type": "heading",
+              "props": {
+                "text": "國際建築專案與建材洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "500",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-8147b0929690da41-5",
+              "name": "支援跨國設計團隊索取規格文件、樣品寄送與專案時程協調。",
+              "type": "text",
+              "props": {
+                "text": "支援跨國設計團隊索取規格文件、樣品寄送與專案時程協調。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#d6d1c7"
+              },
+              "children": []
+            },
+            {
+              "id": "n-8147b0929690da41-6",
+              "name": "國際業務信箱：intl-desk@example-atelier.org｜+886-2-7700-2790",
+              "type": "text",
+              "props": {
+                "text": "國際業務信箱：intl-desk@example-atelier.org｜+886-2-7700-2790"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#eab308"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-8147b0929690da41-7",
+          "name": "室內裝修與永續建材國際業務頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-8147b0929690da41-8",
+              "name": "室內空間木質與石材立面細節",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-architecture-05.png",
+                "alt": "室內空間木質與石材立面細節"
+              },
+              "style": {
+                "width": "100%",
+                "height": "135px",
+                "objectFit": "cover",
+                "borderRadius": "4px"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-8147b0929690da41-9",
+              "name": "聯繫國際窗口",
+              "type": "button",
+              "props": {
+                "text": "聯繫國際窗口",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 18px",
+                "background": "#d6c3a5",
+                "color": "#1c1917",
+                "borderRadius": "4px",
+                "fontSize": "14px",
+                "fontWeight": "600"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

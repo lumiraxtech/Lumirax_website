@@ -1,0 +1,55 @@
+{
+  "id": "font-ibm-plex-mono",
+  "name": "IBM Plex Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "IBM Plex Mono ibm-plex-mono 英文 字體 英文字型 monospace",
+  "path": "/library/fonts/families/ibm-plex-mono/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/ibm-plex-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "2b0677aae41c5a7ab40c10c96a4f8a491c1db0ebf94e38406e1a6c13ce53a5f8",
+  "meta": {
+    "family": "IBM Plex Mono",
+    "css": "/library/fonts/families/ibm-plex-mono/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/ibm-plex-mono/family.css",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-cyrillic-400-normal.woff2",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-cyrillic-400-normal.woff",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-symbols2-400-normal.woff2",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-symbols2-400-normal.woff",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-vietnamese-400-normal.woff2",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-vietnamese-400-normal.woff",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-latin-ext-400-normal.woff2",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-latin-ext-400-normal.woff",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-latin-400-normal.woff2",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-latin-400-normal.woff",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-cyrillic-700-normal.woff2",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-cyrillic-700-normal.woff",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-symbols2-700-normal.woff2",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-symbols2-700-normal.woff",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-vietnamese-700-normal.woff2",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-vietnamese-700-normal.woff",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-latin-ext-700-normal.woff2",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-latin-ext-700-normal.woff",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-latin-700-normal.woff2",
+      "/library/fonts/families/ibm-plex-mono/ibm-plex-mono-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-ibm-plex-mono.txt",
+    "package": "@fontsource/ibm-plex-mono",
+    "version": "5.3.2",
+    "integrity": "sha512-FTiS2Eikv25AeMo5qslJhEAV4VWzREQE37VzgXCd3ekccNCGaegEhJdj+rPTvAIxNbshImF1GzOcLFQR9d6T/w==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 24
+  }
+}

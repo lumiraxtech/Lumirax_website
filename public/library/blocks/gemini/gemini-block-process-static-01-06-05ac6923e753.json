@@ -1,0 +1,144 @@
+{
+  "id": "n-9dfe840d48760e3e-1",
+  "name": "真空腔體抽氣與洩漏率檢測順序",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "58px 28px",
+    "margin": "0",
+    "background": "#090d16",
+    "color": "#ecfeff",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-9dfe840d48760e3e-2",
+      "name": "高真空腔體抽氣與檢漏序列",
+      "type": "heading",
+      "props": {
+        "text": "高真空腔體抽氣與檢漏序列",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 12px 0",
+        "background": "transparent",
+        "color": "#22d3ee",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-9dfe840d48760e3e-3",
+      "name": "壓力刻度與洩漏率皆為虛構示範：粗抽至 10 Pa → 渦輪分子泵啟動（示範 5×10⁻⁵ Pa）→ 檢漏判讀。",
+      "type": "text",
+      "props": {
+        "text": "壓力刻度與洩漏率皆為虛構示範：粗抽至 10 Pa → 渦輪分子泵啟動（示範 5×10⁻⁵ Pa）→ 檢漏判讀。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 22px 0",
+        "background": "transparent",
+        "color": "#a5f3fc",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-9dfe840d48760e3e-4",
+      "name": "真空系統模組縮圖",
+      "type": "icon",
+      "props": {
+        "src": "/library/generated/gemini-technology-05.png",
+        "size": 56,
+        "alt": "真空系統模組縮圖"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 18px 0",
+        "background": "#111827",
+        "border": "1px solid #164e63",
+        "borderRadius": "8px",
+        "display": "inline-block",
+        "width": "56px",
+        "height": "56px",
+        "objectFit": "cover"
+      },
+      "children": []
+    },
+    {
+      "id": "n-9dfe840d48760e3e-5",
+      "name": "檢漏階段逐一核對法蘭密封圈、氣體進氣閥與壓力計讀值穩定度。",
+      "type": "text",
+      "props": {
+        "text": "檢漏階段逐一核對法蘭密封圈、氣體進氣閥與壓力計讀值穩定度。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 22px 0",
+        "background": "transparent",
+        "color": "#cffafe",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-9dfe840d48760e3e-6",
+      "name": "洽詢真空測試設備",
+      "type": "button",
+      "props": {
+        "text": "洽詢真空測試設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "12px 22px",
+        "margin": "0",
+        "background": "#06b6d4",
+        "color": "#090d16",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

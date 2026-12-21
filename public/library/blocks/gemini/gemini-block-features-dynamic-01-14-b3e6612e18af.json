@@ -1,0 +1,335 @@
+{
+  "id": "n-fc4977e30fcdf502-1",
+  "name": "工藝證據：植物染織理與天然纖維觸感",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "76px 24px",
+    "background": "#faf6f0",
+    "color": "#292524"
+  },
+  "children": [
+    {
+      "id": "n-fc4977e30fcdf502-2",
+      "name": "自然色暈與纖維觸感，穿戴與陳列皆溫潤",
+      "type": "heading",
+      "props": {
+        "text": "自然色暈與纖維觸感，穿戴與陳列皆溫潤",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-fc4977e30fcdf502-3",
+      "name": "每一次染槽浸泡與洗滌皆留下細膩變化，讓布料與器物展現獨特質地。",
+      "type": "text",
+      "props": {
+        "text": "每一次染槽浸泡與洗滌皆留下細膩變化，讓布料與器物展現獨特質地。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.65",
+        "textAlign": "center",
+        "color": "#57534e",
+        "margin": "0 auto 30px auto",
+        "maxWidth": "640px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-fc4977e30fcdf502-4",
+      "name": "工藝證據：植物染織理與天然纖維觸感",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.15fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "maxWidth": "1060px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-fc4977e30fcdf502-5",
+          "name": "工藝證據：植物染織理與天然纖維觸感",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-fc4977e30fcdf502-6",
+              "name": "溫和不刺眼的自然色階",
+              "type": "heading",
+              "props": {
+                "text": "溫和不刺眼的自然色階",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#9a3412",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              },
+              "motion": {
+                "preset": "none",
+                "name": "多段步進推入",
+                "trigger": "entrance",
+                "duration": 1400,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 140,
+                    "y": 0,
+                    "scale": 0.94,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 6,
+                    "offset": 0
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.45
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.65
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-fc4977e30fcdf502-7",
+              "name": "隨光線明暗呈現柔和層次，久看不易膩眼。",
+              "type": "text",
+              "props": {
+                "text": "隨光線明暗呈現柔和層次，久看不易膩眼。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-fc4977e30fcdf502-8",
+              "name": "透氣親膚的日常陪伴",
+              "type": "heading",
+              "props": {
+                "text": "透氣親膚的日常陪伴",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#9a3412",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-fc4977e30fcdf502-9",
+              "name": "天然纖維保有良好吸濕與觸感，適合居家與隨身使用。",
+              "type": "text",
+              "props": {
+                "text": "天然纖維保有良好吸濕與觸感，適合居家與隨身使用。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-fc4977e30fcdf502-10",
+          "name": "手作織品與天然材質文創工藝作品",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-01.png",
+            "alt": "手作織品與天然材質文創工藝作品"
+          },
+          "style": {
+            "width": "100%",
+            "height": "300px",
+            "objectFit": "cover",
+            "borderRadius": "14px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "產品拉近回退鎖定",
+            "trigger": "entrance",
+            "duration": 1300,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -60,
+                "y": 35,
+                "scale": 0.84,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 8,
+                "offset": 0
+              },
+              {
+                "x": -10,
+                "y": 6,
+                "scale": 1.04,
+                "opacity": 0.96,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.64
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-fc4977e30fcdf502-11",
+      "name": "工藝證據：植物染織理與天然纖維觸感",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-fc4977e30fcdf502-12",
+          "name": "預約工藝工坊",
+          "type": "button",
+          "props": {
+            "text": "預約工藝工坊",
+            "href": "/contact"
+          },
+          "style": {
+            "background": "#9a3412",
+            "color": "#fff7ed",
+            "padding": "12px 26px",
+            "borderRadius": "999px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

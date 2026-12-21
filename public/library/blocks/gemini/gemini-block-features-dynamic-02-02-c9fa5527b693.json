@@ -1,0 +1,262 @@
+{
+  "id": "n-5be6d4aed06b1870-1",
+  "name": "晶圓傳送：真空機械臂無震動取放",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#ffffff",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-5be6d4aed06b1870-2",
+      "name": "平順加減速路徑，穩健完成晶圓交接",
+      "type": "heading",
+      "props": {
+        "text": "平順加減速路徑，穩健完成晶圓交接",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 12px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-5be6d4aed06b1870-3",
+      "name": "晶圓傳送：真空機械臂無震動取放",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.2fr",
+        "gap": "32px",
+        "alignItems": "start",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-5be6d4aed06b1870-4",
+          "name": "晶圓傳送：真空機械臂無震動取放",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-5be6d4aed06b1870-5",
+              "name": "採用 S 型速度曲線抑制起停衝擊，避免晶圓在手臂末端產生滑移或震動。",
+              "type": "text",
+              "props": {
+                "text": "採用 S 型速度曲線抑制起停衝擊，避免晶圓在手臂末端產生滑移或震動。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-5be6d4aed06b1870-6",
+              "name": "・取放前自動對齊中心座標\n・感測器確認承載狀態後再行移動\n・降低邊緣接觸造成的刮傷風險",
+              "type": "text",
+              "props": {
+                "text": "・取放前自動對齊中心座標\n・感測器確認承載狀態後再行移動\n・降低邊緣接觸造成的刮傷風險"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.85",
+                "color": "#0f172a",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-5be6d4aed06b1870-7",
+              "name": "查看傳送模組規格",
+              "type": "button",
+              "props": {
+                "text": "查看傳送模組規格",
+                "href": "/equipment"
+              },
+              "style": {
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "padding": "11px 22px",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "按鍵觸覺點擊微壓定",
+                "trigger": "click",
+                "duration": 350,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 5,
+                    "scale": 0.95,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.35
+                  },
+                  {
+                    "x": 0,
+                    "y": -2,
+                    "scale": 1.02,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.78
+                  },
+                  {
+                    "x": 0,
+                    "y": -1,
+                    "scale": 1.01,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-5be6d4aed06b1870-8",
+          "name": "精密機械臂與半導體製程設備",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-22.png",
+            "alt": "精密機械臂與半導體製程設備"
+          },
+          "style": {
+            "width": "100%",
+            "height": "300px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "載台掃描回撤歸位循環",
+            "trigger": "loop",
+            "duration": 3400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 18,
+                "y": -8,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 2,
+                "blur": 0,
+                "offset": 0.38
+              },
+              {
+                "x": -7,
+                "y": 4,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": -1,
+                "blur": 0,
+                "offset": 0.68
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.88
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

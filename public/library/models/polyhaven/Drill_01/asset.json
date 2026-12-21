@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-Drill_01",
+  "name": "電動鑽孔機 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "電動鑽孔機 工業工具與製造設備展示、現場維修與組裝工藝視覺 metal plastic tool drill prop 三維 產品 實物",
+  "path": "/library/models/polyhaven/Drill_01/c1a03ab6fb5e05e9.glb",
+  "sha256": "c1a03ab6fb5e05e97d97226ab763ea819b720f2e5debfe0b3ded25573c4ba6bf",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/Drill_01",
+  "author": "Fernando Quinn",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/Drill_01/c1a03ab6fb5e05e9.glb",
+    "cover": "/library/models/polyhaven/Drill_01/preview.png",
+    "countsAs": 1,
+    "description": "工業工具與製造設備展示、現場維修與組裝工藝視覺",
+    "sourceModelId": "Drill_01",
+    "polycount": 2926,
+    "meshCount": 1,
+    "partNames": [
+      "Drill_01"
+    ],
+    "sourceHashes": {
+      "gltf": "b162c83a8e35c869aef4f50e2cd80a750be248389e829f6cf9ced73ba094b9db",
+      "Drill_01.bin": "0353e743c05051546945fd2d79e9c96bfad7ad387e0d47bc5d408d78ae7b9fe8",
+      "textures/Drill_01_nor_gl_1k.jpg": "08d3efc87520243ad9ef031ec0d67369dac5aae2752f8db33988015cbb06e2eb",
+      "textures/Drill_01_diff_1k.jpg": "2c1cfdc0d3e65ca490e0bd5cdc28173672bf68f9bb62278cc7094c9c5d6a7dcb",
+      "textures/Drill_01_arm_1k.jpg": "974670d66a17cceebec08dcee5e4895684b519bcd2e4c8ea748a955fe1e41057"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "5c020132cee5413f191984b1d9f245adcda8daaba3d3e66c923354abdb28b865",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

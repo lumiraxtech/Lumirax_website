@@ -1,0 +1,72 @@
+{
+  "id": "font-cardo",
+  "name": "Cardo",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Cardo cardo 襯線 學術文獻引用、建築史料典藏與古典人文研究頁面 英文 字體",
+  "path": "/library/fonts/families/cardo/family.css",
+  "sha256": "a02e70df8fc37a79be3f1e1af7bc19ce9b84386b87abd6af85a153076eca7fba",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/cardo",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Cardo",
+    "css": "/library/fonts/families/cardo/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/cardo/family.css",
+      "/library/fonts/families/cardo/cardo-gothic-400-normal.woff2",
+      "/library/fonts/families/cardo/cardo-gothic-400-normal.woff",
+      "/library/fonts/families/cardo/cardo-greek-ext-400-normal.woff2",
+      "/library/fonts/families/cardo/cardo-greek-ext-400-normal.woff",
+      "/library/fonts/families/cardo/cardo-greek-400-normal.woff2",
+      "/library/fonts/families/cardo/cardo-greek-400-normal.woff",
+      "/library/fonts/families/cardo/cardo-hebrew-400-normal.woff2",
+      "/library/fonts/families/cardo/cardo-hebrew-400-normal.woff",
+      "/library/fonts/families/cardo/cardo-old-italic-400-normal.woff2",
+      "/library/fonts/families/cardo/cardo-old-italic-400-normal.woff",
+      "/library/fonts/families/cardo/cardo-runic-400-normal.woff2",
+      "/library/fonts/families/cardo/cardo-runic-400-normal.woff",
+      "/library/fonts/families/cardo/cardo-latin-ext-400-normal.woff2",
+      "/library/fonts/families/cardo/cardo-latin-ext-400-normal.woff",
+      "/library/fonts/families/cardo/cardo-latin-400-normal.woff2",
+      "/library/fonts/families/cardo/cardo-latin-400-normal.woff",
+      "/library/fonts/families/cardo/cardo-gothic-700-normal.woff2",
+      "/library/fonts/families/cardo/cardo-gothic-700-normal.woff",
+      "/library/fonts/families/cardo/cardo-greek-ext-700-normal.woff2",
+      "/library/fonts/families/cardo/cardo-greek-ext-700-normal.woff",
+      "/library/fonts/families/cardo/cardo-greek-700-normal.woff2",
+      "/library/fonts/families/cardo/cardo-greek-700-normal.woff",
+      "/library/fonts/families/cardo/cardo-hebrew-700-normal.woff2",
+      "/library/fonts/families/cardo/cardo-hebrew-700-normal.woff",
+      "/library/fonts/families/cardo/cardo-old-italic-700-normal.woff2",
+      "/library/fonts/families/cardo/cardo-old-italic-700-normal.woff",
+      "/library/fonts/families/cardo/cardo-runic-700-normal.woff2",
+      "/library/fonts/families/cardo/cardo-runic-700-normal.woff",
+      "/library/fonts/families/cardo/cardo-latin-ext-700-normal.woff2",
+      "/library/fonts/families/cardo/cardo-latin-ext-700-normal.woff",
+      "/library/fonts/families/cardo/cardo-latin-700-normal.woff2",
+      "/library/fonts/families/cardo/cardo-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-cardo.txt",
+    "package": "@fontsource/cardo",
+    "version": "5.3.1",
+    "integrity": "sha512-JCTLayPq9UdUGyhTVdvZxdgItNFeOXLQlFkk9bmB37vZxLsnv7HF5AqSdufG7sHcVy7aB6c5xeM5SESCalnSew==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 32,
+    "countsAs": 1,
+    "description": "襯線 · 學術文獻引用、建築史料典藏與古典人文研究頁面",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

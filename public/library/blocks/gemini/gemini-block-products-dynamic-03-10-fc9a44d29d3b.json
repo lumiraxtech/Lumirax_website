@@ -1,0 +1,272 @@
+{
+  "id": "n-0f57029c8cd39344-1",
+  "name": "建築技術服務包與階段交付",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f3efe6",
+    "color": "#232321"
+  },
+  "children": [
+    {
+      "id": "n-0f57029c8cd39344-2",
+      "name": "建築技術服務包與階段交付",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-0f57029c8cd39344-3",
+          "name": "建築技術服務包與階段交付",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/building-2.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-0f57029c8cd39344-4",
+          "name": "建築技術服務包與階段交付",
+          "type": "heading",
+          "props": {
+            "text": "建築技術服務包與階段交付",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 500,
+            "lineHeight": 1.25,
+            "color": "#1e1e1c",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-0f57029c8cd39344-5",
+          "name": "洽詢專案",
+          "type": "button",
+          "props": {
+            "text": "洽詢專案",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "4px",
+            "background": "#3f4a3c",
+            "color": "#f9f7f2",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-0f57029c8cd39344-6",
+      "name": "建築技術服務包與階段交付",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-0f57029c8cd39344-7",
+          "name": "現代清水混凝土住宅與自然光影",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-01.png",
+            "alt": "現代清水混凝土住宅與自然光影"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "立面升起左移",
+            "trigger": "scroll",
+            "duration": 2100,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 60,
+                "y": 150,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 42,
+                "y": 12,
+                "scale": 0.99,
+                "opacity": 0.9,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.5
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-0f57029c8cd39344-8",
+          "name": "建築技術服務包與階段交付",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-0f57029c8cd39344-9",
+              "name": "階段 A 場域評估：基地日照、坡地微氣候與空間尺度分析。",
+              "type": "text",
+              "props": {
+                "text": "階段 A 場域評估：基地日照、坡地微氣候與空間尺度分析。"
+              },
+              "style": {
+                "padding": "12px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#faf8f3",
+                "color": "#2f3a31",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-0f57029c8cd39344-10",
+              "name": "階段 B 構造與監測：混凝土與木構配置，搭配環境感測整合。",
+              "type": "text",
+              "props": {
+                "text": "階段 B 構造與監測：混凝土與木構配置，搭配環境感測整合。"
+              },
+              "style": {
+                "padding": "12px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#faf8f3",
+                "color": "#454845",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

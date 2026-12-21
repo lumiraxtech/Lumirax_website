@@ -1,0 +1,43 @@
+{
+  "id": "font-archivo-black",
+  "name": "Archivo Black",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Archivo Black archivo-black 無襯線 電競錦標賽主標、餐飲促銷橫幅與高衝擊力視覺標語 英文 字體",
+  "path": "/library/fonts/families/archivo-black/family.css",
+  "sha256": "b4b5b8f1ee87a651f3f3122fca3d7e547ac2065ff3cb3d99df4a9dddc4ead9d8",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/archivo-black",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Archivo Black",
+    "css": "/library/fonts/families/archivo-black/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/archivo-black/family.css",
+      "/library/fonts/families/archivo-black/archivo-black-latin-ext-400-normal.woff2",
+      "/library/fonts/families/archivo-black/archivo-black-latin-ext-400-normal.woff",
+      "/library/fonts/families/archivo-black/archivo-black-latin-400-normal.woff2",
+      "/library/fonts/families/archivo-black/archivo-black-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-archivo-black.txt",
+    "package": "@fontsource/archivo-black",
+    "version": "5.3.1",
+    "integrity": "sha512-SdfQ0o8JjtIANNWe9IO360wqAGlCBvNuEiQaUhL+N/34YqmEeh1jOdCkdS/Q5JGOVo7uyeRzj2Qc3j2jh6X5aA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 4,
+    "countsAs": 1,
+    "description": "無襯線 · 電競錦標賽主標、餐飲促銷橫幅與高衝擊力視覺標語",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "n-2b79b1e42e046f4d-1",
+  "name": "工業自動化通訊協定專題引言",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-2b79b1e42e046f4d-2",
+      "name": "工業自動化通訊協定專題引言",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1040px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-2b79b1e42e046f4d-3",
+          "name": "專題引言 · 智慧製造網路",
+          "type": "text",
+          "props": {
+            "text": "專題引言 · 智慧製造網路"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#0369a1"
+          },
+          "children": []
+        },
+        {
+          "id": "n-2b79b1e42e046f4d-4",
+          "name": "當視覺檢測、運動控制與感測資料共用骨幹網路時，時間同步有多關鍵",
+          "type": "heading",
+          "props": {
+            "text": "當視覺檢測、運動控制與感測資料共用骨幹網路時，時間同步有多關鍵",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#0f172a"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-2b79b1e42e046f4d-5",
+          "name": "專題引言：多軸同步與高速擷取若因背景流量突發而產生抖動，可能導致定位偏差或取樣遺漏。",
+          "type": "text",
+          "props": {
+            "text": "專題引言：多軸同步與高速擷取若因背景流量突發而產生抖動，可能導致定位偏差或取樣遺漏。"
+          },
+          "style": {
+            "padding": "16px 20px",
+            "background": "#ffffff",
+            "border": "1px solid #cbd5e1",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#1e293b"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "角隅拉回鎖定",
+            "trigger": "scroll",
+            "duration": 1650,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -160,
+                "y": -100,
+                "scale": 0.92,
+                "opacity": 0.2,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": 10,
+                "scale": 1.02,
+                "opacity": 0.98,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.66
+              },
+              {
+                "x": -5,
+                "y": -3,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-2b79b1e42e046f4d-6",
+          "name": "旁註：導入時間敏感網路機制時，需一併檢視交換器佇列優先權與邊界時鐘設定。",
+          "type": "text",
+          "props": {
+            "text": "旁註：導入時間敏感網路機制時，需一併檢視交換器佇列優先權與邊界時鐘設定。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#475569"
+          },
+          "children": []
+        },
+        {
+          "id": "n-2b79b1e42e046f4d-7",
+          "name": "延伸閱讀：瀏覽工業控制與網路設備，了解適用於高雜訊廠房的硬體規格。",
+          "type": "text",
+          "props": {
+            "text": "延伸閱讀：瀏覽工業控制與網路設備，了解適用於高雜訊廠房的硬體規格。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#334155"
+          },
+          "children": []
+        },
+        {
+          "id": "n-2b79b1e42e046f4d-8",
+          "name": "查看工業控制設備",
+          "type": "button",
+          "props": {
+            "text": "查看工業控制設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#0369a1",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

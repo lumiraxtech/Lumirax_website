@@ -1,0 +1,143 @@
+{
+  "id": "n-44447cfc60e31bfc-1",
+  "name": "即時渲染與互動引擎橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.9fr 1.1fr",
+    "gap": "36px",
+    "padding": "60px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#120f1d",
+    "color": "#f5f3ff"
+  },
+  "children": [
+    {
+      "id": "n-44447cfc60e31bfc-2",
+      "name": "即時渲染與互動引擎橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-44447cfc60e31bfc-3",
+          "name": "即時光影渲染與順暢互動體驗",
+          "type": "heading",
+          "props": {
+            "text": "即時光影渲染與順暢互動體驗",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-44447cfc60e31bfc-4",
+          "name": "結合智慧畫格生成與高效渲染管線，讓複雜場景依然保持穩定高幀率。",
+          "type": "text",
+          "props": {
+            "text": "結合智慧畫格生成與高效渲染管線，讓複雜場景依然保持穩定高幀率。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#ddd6fe",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-44447cfc60e31bfc-5",
+          "name": "聯繫技術合作",
+          "type": "button",
+          "props": {
+            "text": "聯繫技術合作",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#a855f7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-44447cfc60e31bfc-6",
+      "name": "電競與即時光影渲染場景",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-03.png",
+        "alt": "電競與即時光影渲染場景"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "id": "n-df62ddc0efc45a78-1",
+  "name": "臨床影像對齊演算法試驗反思誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f0f7fa",
+    "color": "#0c2d48"
+  },
+  "children": [
+    {
+      "id": "n-df62ddc0efc45a78-2",
+      "name": "臨床影像對齊演算法試驗反思誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-df62ddc0efc45a78-3",
+          "name": "臨床影像對齊演算法試驗反思誌",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/microscope.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-df62ddc0efc45a78-4",
+          "name": "跨期影像對齊：演算法決策與臨床反思",
+          "type": "heading",
+          "props": {
+            "text": "跨期影像對齊：演算法決策與臨床反思",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#0c2d48",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-df62ddc0efc45a78-5",
+          "name": "了解分析軟體",
+          "type": "button",
+          "props": {
+            "text": "了解分析軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-df62ddc0efc45a78-6",
+      "name": "臨床影像對齊演算法試驗反思誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.1fr 0.9fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "start"
+      },
+      "children": [
+        {
+          "id": "n-df62ddc0efc45a78-7",
+          "name": "醫療影像與精密檢測設備畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-medical-01.png",
+            "alt": "醫療影像與精密檢測設備畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "切片影像回撤落位",
+            "trigger": "entrance",
+            "duration": 1350,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -110,
+                "y": 30,
+                "scale": 0.96,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": -142,
+                "y": 42,
+                "scale": 0.94,
+                "opacity": 0.42,
+                "rotate": 0,
+                "blur": 4,
+                "offset": 0.24
+              },
+              {
+                "x": 8,
+                "y": -2,
+                "scale": 1.01,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.82
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-df62ddc0efc45a78-8",
+          "name": "臨床影像對齊演算法試驗反思誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "14px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-df62ddc0efc45a78-9",
+              "name": "臨床影像對齊演算法試驗反思誌",
+              "type": "tabs",
+              "props": {
+                "presentation": "content",
+                "items": [
+                  {
+                    "title": "決策取捨",
+                    "body": "優先保留原始影像細節與可逆對齊參數，避免過度平滑造成細微結構失真。"
+                  },
+                  {
+                    "title": "試驗觀察",
+                    "body": "在姿態微幅偏移的案例中，自動對齊縮短了手動標記與比對的時間。"
+                  },
+                  {
+                    "title": "臨床反思",
+                    "body": "量化輔助需搭配清晰的原始影像對照，才能讓判讀團隊安心採用。"
+                  }
+                ]
+              },
+              "style": {
+                "padding": "16px",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "background": "#ffffff"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "醫療趨勢回撤對齊",
+                "trigger": "entrance",
+                "duration": 1400,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 85,
+                    "y": 45,
+                    "scale": 0.96,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 5,
+                    "offset": 0
+                  },
+                  {
+                    "x": 128,
+                    "y": 68,
+                    "scale": 0.94,
+                    "opacity": 0.42,
+                    "rotate": 0,
+                    "blur": 4,
+                    "offset": 0.25
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-df62ddc0efc45a78-10",
+              "name": "臨床影像對齊演算法試驗反思誌",
+              "type": "accordion",
+              "props": {
+                "items": [
+                  {
+                    "title": "多期追蹤一致性",
+                    "body": "統一窗寬與基準切面後，跨週期變化更容易被連續檢視與記錄。"
+                  },
+                  {
+                    "title": "延伸驗證方向",
+                    "body": "持續測試不同擷取條件下的對齊穩健度，並完善審核紀錄留存。"
+                  }
+                ]
+              },
+              "style": {
+                "padding": "12px",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "background": "#e2eff5"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

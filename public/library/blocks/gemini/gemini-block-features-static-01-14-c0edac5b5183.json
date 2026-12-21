@@ -1,0 +1,237 @@
+{
+  "id": "n-6d5f03ae9f621bd8-1",
+  "name": "手作工藝價值與天然材質溫度",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "80px 24px",
+    "background": "#faf6f0",
+    "color": "#292524"
+  },
+  "children": [
+    {
+      "id": "n-6d5f03ae9f621bd8-2",
+      "name": "每一道手作痕跡，都是時間的刻度",
+      "type": "heading",
+      "props": {
+        "text": "每一道手作痕跡，都是時間的刻度",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 12px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-6d5f03ae9f621bd8-3",
+      "name": "不追求冰冷複刻，讓天然陶土、原木與植物染布保留細膩的手感層次。",
+      "type": "text",
+      "props": {
+        "text": "不追求冰冷複刻，讓天然陶土、原木與植物染布保留細膩的手感層次。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.65",
+        "textAlign": "center",
+        "color": "#57534e",
+        "margin": "0 auto 40px auto",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-6d5f03ae9f621bd8-4",
+      "name": "手作工藝價值與天然材質溫度",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.15fr",
+        "gap": "36px",
+        "alignItems": "center",
+        "maxWidth": "1080px",
+        "margin": "0 auto 32px auto"
+      },
+      "children": [
+        {
+          "id": "n-6d5f03ae9f621bd8-5",
+          "name": "手作陶器與天然材質工藝作品",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-01.png",
+            "alt": "手作陶器與天然材質工藝作品"
+          },
+          "style": {
+            "width": "100%",
+            "height": "360px",
+            "objectFit": "cover",
+            "borderRadius": "16px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-6d5f03ae9f621bd8-6",
+          "name": "手作工藝價值與天然材質溫度",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "16px"
+          },
+          "children": [
+            {
+              "id": "n-6d5f03ae9f621bd8-7",
+              "name": "慢工修坯與溫潤釉色",
+              "type": "heading",
+              "props": {
+                "text": "慢工修坯與溫潤釉色",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "20px",
+                "fontWeight": "600",
+                "color": "#b45309",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-6d5f03ae9f621bd8-8",
+              "name": "依坯體乾燥程度細膩修整邊緣，使器口與握感貼合日常使用習慣。",
+              "type": "text",
+              "props": {
+                "text": "依坯體乾燥程度細膩修整邊緣，使器口與握感貼合日常使用習慣。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.7",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-6d5f03ae9f621bd8-9",
+              "name": "可陪伴多年的器物生命力",
+              "type": "heading",
+              "props": {
+                "text": "可陪伴多年的器物生命力",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "20px",
+                "fontWeight": "600",
+                "color": "#b45309",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-6d5f03ae9f621bd8-10",
+              "name": "隨使用情境留下柔和光澤與生活記憶，越用越具個人故事。",
+              "type": "text",
+              "props": {
+                "text": "隨使用情境留下柔和光澤與生活記憶，越用越具個人故事。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.7",
+                "color": "#44403c",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-6d5f03ae9f621bd8-11",
+      "name": "手作工藝價值與天然材質溫度",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-6d5f03ae9f621bd8-12",
+          "name": "預約工坊體驗",
+          "type": "button",
+          "props": {
+            "text": "預約工坊體驗",
+            "href": "/contact"
+          },
+          "style": {
+            "background": "#b45309",
+            "color": "#fffbeb",
+            "padding": "12px 28px",
+            "borderRadius": "999px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

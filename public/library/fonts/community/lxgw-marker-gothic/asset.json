@@ -1,0 +1,43 @@
+{
+  "id": "community-font-lxgw-marker-gothic",
+  "name": "霞鶩漫黑（LXGW Marker Gothic）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "霞鶩漫黑（LXGW Marker Gothic） 麥克筆手寫感黑體 中文 字體 開源 both",
+  "path": "/library/fonts/community/lxgw-marker-gothic/family.css",
+  "sha256": "c49ea837dd8d0f9ad21072e5d7bf4426b650dff1106d0b07947607d1cd9abd59",
+  "license": "OFL-1.1",
+  "source": "https://github.com/lxgw/LxgwMarkerGothic",
+  "author": "lxgw",
+  "meta": {
+    "family": "WebsiteFont-lxgw-marker-gothic",
+    "css": "/library/fonts/community/lxgw-marker-gothic/family.css",
+    "folder": "中文",
+    "languageLabel": "中文／漢字",
+    "verifiedHanCharacters": 12915,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/lxgw-marker-gothic/family.css",
+      "/library/fonts/community/lxgw-marker-gothic/13108dcc44134076.ttf"
+    ],
+    "licensePath": "/library/licenses/community-lxgw-marker-gothic-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "麥克筆手寫感黑體",
+    "sourceFile": "fonts/gf/LXGWMarkerGothic-Regular.ttf",
+    "fontSha256": "13108dcc4413407616ea4dc97be4b213755391e654bcc69276873919ad39d376",
+    "licenseFile": "OFL.txt",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-001.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

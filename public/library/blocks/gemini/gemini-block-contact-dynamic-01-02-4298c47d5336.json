@@ -1,0 +1,257 @@
+{
+  "id": "n-df9ab366e4f4de92-1",
+  "name": "光學干涉儀實驗設備借測動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#eef2f6",
+    "color": "#0f172a",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-df9ab366e4f4de92-2",
+      "name": "光學干涉儀實驗設備借測動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "32px",
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-df9ab366e4f4de92-3",
+          "name": "精密光學干涉儀載台與量測鏡組",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-06.png",
+            "alt": "精密光學干涉儀載台與量測鏡組"
+          },
+          "style": {
+            "width": "100%",
+            "height": "210px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "干涉儀載台分段循環",
+            "trigger": "loop",
+            "duration": 3100,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": -8,
+                "scale": 1.01,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.28
+              },
+              {
+                "x": 16,
+                "y": -8,
+                "scale": 1.01,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.46
+              },
+              {
+                "x": -6,
+                "y": 4,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-df9ab366e4f4de92-4",
+          "name": "光學干涉儀實驗設備借測動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-df9ab366e4f4de92-5",
+              "name": "干涉量測設備實驗室借測",
+              "type": "heading",
+              "props": {
+                "text": "干涉量測設備實驗室借測",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#0f172a"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-df9ab366e4f4de92-6",
+              "name": "開放研發單位申請短期機台借測，隨附標準參考件與分析軟體試用，加速產線與實驗室驗證。",
+              "type": "text",
+              "props": {
+                "text": "開放研發單位申請短期機台借測，隨附標準參考件與分析軟體試用，加速產線與實驗室驗證。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#475569"
+              },
+              "children": []
+            },
+            {
+              "id": "n-df9ab366e4f4de92-7",
+              "name": "借測窗口：interfero-loan@example-opticsys.org｜(03) 6500-2268",
+              "type": "text",
+              "props": {
+                "text": "借測窗口：interfero-loan@example-opticsys.org｜(03) 6500-2268"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#1d4ed8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-df9ab366e4f4de92-8",
+              "name": "光學干涉儀實驗設備借測動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "n-df9ab366e4f4de92-9",
+                  "name": "申請設備借測",
+                  "type": "button",
+                  "props": {
+                    "text": "申請設備借測",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#0f172a",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-df9ab366e4f4de92-10",
+                  "name": "查看量測設備",
+                  "type": "button",
+                  "props": {
+                    "text": "查看量測設備",
+                    "href": "/equipment"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#ffffff",
+                    "color": "#0f172a",
+                    "border": "1px solid #cbd5e1",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

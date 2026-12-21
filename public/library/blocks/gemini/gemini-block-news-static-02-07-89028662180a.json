@@ -1,0 +1,113 @@
+{
+  "id": "n-cef8d530c6d921c4-1",
+  "name": "編譯器自動向量化技術筆記",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "64px 32px",
+    "background": "#18181b",
+    "color": "#f4f4f5"
+  },
+  "children": [
+    {
+      "id": "n-cef8d530c6d921c4-2",
+      "name": "編譯器自動向量化技術筆記",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1000px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-cef8d530c6d921c4-3",
+          "name": "技術筆記摘要 · 效能工程",
+          "type": "text",
+          "props": {
+            "text": "技術筆記摘要 · 效能工程"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#c084fc"
+          },
+          "children": []
+        },
+        {
+          "id": "n-cef8d530c6d921c4-4",
+          "name": "記憶體對齊與指標別名提示對向量化率的實際影響",
+          "type": "heading",
+          "props": {
+            "text": "記憶體對齊與指標別名提示對向量化率的實際影響",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "27px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#ffffff"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-cef8d530c6d921c4-5",
+          "name": "消除潛在指標重疊與不規則步幅存取後，編譯器可更安心產生寬向量指令，減少純量 fallback 路徑。",
+          "type": "text",
+          "props": {
+            "text": "消除潛在指標重疊與不規則步幅存取後，編譯器可更安心產生寬向量指令，減少純量 fallback 路徑。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#d4d4d8"
+          },
+          "children": []
+        },
+        {
+          "id": "n-cef8d530c6d921c4-6",
+          "name": "探索效能分析軟體",
+          "type": "button",
+          "props": {
+            "text": "探索效能分析軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#9333ea",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

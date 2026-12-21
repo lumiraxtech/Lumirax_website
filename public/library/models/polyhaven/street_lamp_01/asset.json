@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-street_lamp_01",
+  "name": "路燈 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "路燈 智慧園區與戶外照明展示、街道與場域照明規劃 street road light lamppost outdoor pole sidewalk night  urban city 三維 產品 實物",
+  "path": "/library/models/polyhaven/street_lamp_01/72e98a03b083a384.glb",
+  "sha256": "72e98a03b083a384d843d0126565a2b35bf7fc964fb9822222b83b8c3b50b2db",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/street_lamp_01",
+  "author": "Josh Dean",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/street_lamp_01/72e98a03b083a384.glb",
+    "cover": "/library/models/polyhaven/street_lamp_01/preview.png",
+    "countsAs": 1,
+    "description": "智慧園區與戶外照明展示、街道與場域照明規劃",
+    "sourceModelId": "street_lamp_01",
+    "polycount": 30610,
+    "meshCount": 1,
+    "partNames": [
+      "street_lamp_01"
+    ],
+    "sourceHashes": {
+      "gltf": "5d0358ede168b5e04547780b99d8e6d651cbe644e468e67cb505019047cbd5c8",
+      "street_lamp_01.bin": "c283db9b6d95835d9e8fc1692829acadcb21a0623b2daaa7231cec1440488401",
+      "textures/street_lamp_01_nor_gl_1k.jpg": "172af0fd7ed4999e9f520b9f56e1f357a6dba87adbd7b8aa87e0a0b95840c63d",
+      "textures/street_lamp_01_diff_1k.jpg": "3e9d3471b33eb1f8075ed741c2b1932103598626d057ca12ef38005ea5fcb165",
+      "textures/street_lamp_01_arm_1k.jpg": "4b5487a6c7ee300c3cf5449629e01c35409e5c7ac1695edb9fe69d4821853c7c"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "a068a2a4516ced269c3738ba536b0c9951baab3803f9cbdd88399b0b9f734789",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

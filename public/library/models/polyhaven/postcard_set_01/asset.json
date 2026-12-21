@@ -1,0 +1,63 @@
+{
+  "id": "polyhaven-model-postcard_set_01",
+  "name": "明信片套組 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "明信片套組 文創周邊與品牌禮品展示、設計印刷與視覺收藏 scatter paper cards notes travel post mail card tour 三維 產品 實物",
+  "path": "/library/models/polyhaven/postcard_set_01/2612842009abf770.glb",
+  "sha256": "2612842009abf770a28b0b33d9b659c524bf28a65679eceb100d5d8547913608",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/postcard_set_01",
+  "author": "James Ray Cock、Jurita Burger",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/postcard_set_01/2612842009abf770.glb",
+    "cover": "/library/models/polyhaven/postcard_set_01/preview.png",
+    "countsAs": 1,
+    "description": "文創周邊與品牌禮品展示、設計印刷與視覺收藏",
+    "sourceModelId": "postcard_set_01",
+    "polycount": 2720,
+    "meshCount": 20,
+    "partNames": [
+      "postcard_01",
+      "postcard_02",
+      "postcard_03",
+      "postcard_04",
+      "postcard_05",
+      "postcard_06",
+      "postcard_07",
+      "postcard_08",
+      "postcard_09",
+      "postcard_10",
+      "postcard_11",
+      "postcard_12",
+      "postcard_13",
+      "postcard_14",
+      "postcard_15",
+      "postcard_16",
+      "postcard_17",
+      "postcard_18",
+      "postcard_19",
+      "postcard_20"
+    ],
+    "sourceHashes": {
+      "gltf": "7a12ad19ed66de5362bbb37e8369030cf88e8ab78364e4be7bed840232469056",
+      "postcard_set_01.bin": "896bd95eb00e5251f34332617b29667e75a2f684efa9e3394dd6511d3e13f7b9",
+      "textures/postcard_set_01_nor_gl_1k.jpg": "babec375147ddd9b2c0834e79ac44088b48da9fd51eb5d50c19fea299d157524",
+      "textures/postcard_set_01_diff_1k.jpg": "912cbccd36d7c0677d4e645ce12208b09500cf511a119a2eb7cfa640488adecd",
+      "textures/postcard_set_01_rough_1k.jpg": "c1cef1198288b5838a17f66b2f95f2e0c1e5dfee1a90f782c667be9f19544c94"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "c3b0ebdf13d405023b375b4e0a61fc8e6aec7c884a9328b2962d8d3b03a11a27",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

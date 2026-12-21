@@ -1,0 +1,143 @@
+{
+  "id": "n-19ac17e2c4388141-1",
+  "name": "實驗室檢驗設備規格對照",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.1fr 0.9fr",
+    "gap": "32px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-19ac17e2c4388141-2",
+      "name": "醫療實驗室精密儀器與操作環境",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-medical-02.png",
+        "alt": "醫療實驗室精密儀器與操作環境"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-19ac17e2c4388141-3",
+      "name": "實驗室檢驗設備規格對照",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-19ac17e2c4388141-4",
+          "name": "檢驗設備與自動化模組",
+          "type": "heading",
+          "props": {
+            "text": "檢驗設備與自動化模組",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-19ac17e2c4388141-5",
+          "name": "標準化樣本處理與光學量測步驟，減少重複操作與人為判讀變異。",
+          "type": "text",
+          "props": {
+            "text": "標準化樣本處理與光學量測步驟，減少重複操作與人為判讀變異。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#475569",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-19ac17e2c4388141-6",
+          "name": "查看醫療設備",
+          "type": "button",
+          "props": {
+            "text": "查看醫療設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0f766e",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "id": "n-31c8968176e03f3f-1",
+  "name": "實驗室自動化檢驗橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.9fr 1.1fr",
+    "gap": "36px",
+    "padding": "56px 52px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-31c8968176e03f3f-2",
+      "name": "實驗室自動化檢驗橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-31c8968176e03f3f-3",
+          "name": "標準化檢驗流程與自動化協作",
+          "type": "heading",
+          "props": {
+            "text": "標準化檢驗流程與自動化協作",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 37,
+            "fontWeight": 600,
+            "lineHeight": 1.22,
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-31c8968176e03f3f-4",
+          "name": "串聯樣本處理、光學量測與紀錄管理，讓實驗室運作更具可追溯性。",
+          "type": "text",
+          "props": {
+            "text": "串聯樣本處理、光學量測與紀錄管理，讓實驗室運作更具可追溯性。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#475569",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-31c8968176e03f3f-5",
+          "name": "查看醫療設備",
+          "type": "button",
+          "props": {
+            "text": "查看醫療設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0f766e",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-31c8968176e03f3f-6",
+      "name": "醫療實驗室精密儀器與操作環境",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-medical-02.png",
+        "alt": "醫療實驗室精密儀器與操作環境"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": "n-df6e9e743c1c2a20-1",
+  "name": "精密微影載台研發記事",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 32px",
+    "background": "#0b1120",
+    "color": "#e2e8f0"
+  },
+  "children": [
+    {
+      "id": "n-df6e9e743c1c2a20-2",
+      "name": "精密微影載台研發記事",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.15fr",
+        "gap": "40px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-df6e9e743c1c2a20-3",
+          "name": "精密微影載台研發記事",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "15px"
+          },
+          "children": [
+            {
+              "id": "n-df6e9e743c1c2a20-4",
+              "name": "研發記事 · 精密機電",
+              "type": "text",
+              "props": {
+                "text": "研發記事 · 精密機電"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#38bdf8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-df6e9e743c1c2a20-5",
+              "name": "步進掃描循環中殘餘振動的即時前饋補償筆記",
+              "type": "heading",
+              "props": {
+                "text": "步進掃描循環中殘餘振動的即時前饋補償筆記",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-df6e9e743c1c2a20-6",
+              "name": "透過加權加速度回授與平滑加加減速曲線，縮短載台到位後的穩定 Settling 時間。",
+              "type": "text",
+              "props": {
+                "text": "透過加權加速度回授與平滑加加減速曲線，縮短載台到位後的穩定 Settling 時間。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-df6e9e743c1c2a20-7",
+              "name": "查看精密載台設備",
+              "type": "button",
+              "props": {
+                "text": "查看精密載台設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "12px 20px",
+                "background": "#0ea5e9",
+                "color": "#ffffff",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-df6e9e743c1c2a20-8",
+          "name": "精密定位載台與光學量測實驗裝置",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-08.png",
+            "alt": "精密定位載台與光學量測實驗裝置"
+          },
+          "style": {
+            "width": "100%",
+            "height": "340px",
+            "objectFit": "cover",
+            "borderRadius": "12px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "晶圓載台步進循環",
+            "trigger": "loop",
+            "duration": 2600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 18,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.3
+              },
+              {
+                "x": 18,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.45
+              },
+              {
+                "x": 18,
+                "y": -14,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.75
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

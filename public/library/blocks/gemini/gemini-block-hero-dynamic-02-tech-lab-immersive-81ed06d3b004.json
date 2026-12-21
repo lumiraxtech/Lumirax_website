@@ -1,0 +1,185 @@
+{
+  "id": "n-da0776c0f7e6e176-1",
+  "name": "研發實驗室沉浸全幅橫幅",
+  "type": "section",
+  "props": {
+    "backgroundImage": "/library/generated/gemini-technology-16.png"
+  },
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "68px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0a1422",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-da0776c0f7e6e176-2",
+      "name": "研發實驗室沉浸全幅橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "28px 32px",
+        "margin": "0",
+        "width": "100%",
+        "maxWidth": 760,
+        "borderRadius": "10px",
+        "background": "#0e1b2e"
+      },
+      "children": [
+        {
+          "id": "n-da0776c0f7e6e176-3",
+          "name": "加速實驗室數據分析與流程自動化",
+          "type": "heading",
+          "props": {
+            "text": "加速實驗室數據分析與流程自動化",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-da0776c0f7e6e176-4",
+          "name": "將分散的實驗紀錄與量測結果匯入統一平台，提升跨團隊協作與重現性。",
+          "type": "text",
+          "props": {
+            "text": "將分散的實驗紀錄與量測結果匯入統一平台，提升跨團隊協作與重現性。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-da0776c0f7e6e176-5",
+          "name": "探索分析軟體",
+          "type": "button",
+          "props": {
+            "text": "探索分析軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "多段步進推入",
+        "trigger": "entrance",
+        "duration": 1400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 140,
+            "y": 0,
+            "scale": 0.94,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.45
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.65
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-da0776c0f7e6e176-6",
+      "name": "研發實驗室沉浸全幅橫幅",
+      "type": "spacer",
+      "props": {},
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "height": 160
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

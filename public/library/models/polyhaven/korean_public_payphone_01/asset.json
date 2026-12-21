@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-korean_public_payphone_01",
+  "name": "公共電話亭話機 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "公共電話亭話機 通訊終端與互動裝置展示、城市公共設施與懷舊科技 pay phone public korean old utility infrastructure 三維 產品 實物",
+  "path": "/library/models/polyhaven/korean_public_payphone_01/3bc914f872b02488.glb",
+  "sha256": "3bc914f872b02488787315978eca3ce73c3439c0e2c4e2ac18c0f587fe323366",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/korean_public_payphone_01",
+  "author": "UM JOORIN",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/korean_public_payphone_01/3bc914f872b02488.glb",
+    "cover": "/library/models/polyhaven/korean_public_payphone_01/preview.png",
+    "countsAs": 1,
+    "description": "通訊終端與互動裝置展示、城市公共設施與懷舊科技",
+    "sourceModelId": "korean_public_payphone_01",
+    "polycount": 48132,
+    "meshCount": 1,
+    "partNames": [
+      "korean_public_payphone_01"
+    ],
+    "sourceHashes": {
+      "gltf": "8b64fe9a7be8850c9ad1436ed2d8a7efeaa58fc9854e9b6e6ed6f0bfb41c8fc5",
+      "korean_public_payphone_01.bin": "7927d721ebea112b9c03f85b5521fc0baf3d0161bee73708feff4336638942f2",
+      "textures/korean_public_payphone_01_nor_gl_1k.jpg": "1fd643f4ab8d5b477603089a9e8ab8b3db42bfb4b85224c28ed870299dc37ed0",
+      "textures/korean_public_payphone_01_diff_1k.jpg": "6975ea3ede9f7a8edc7d369529cc8ff0c1bb73b3c236d72e3728c5d268436ae1",
+      "textures/korean_public_payphone_01_arm_1k.jpg": "d91d6e502af197f7950f6ee09437f38795a84697be573f44c3007d51fcbb3537"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "11a493a63033b551ab55ebaa13abb92383707f38fceacb26b6c9bb7a4576e3c4",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

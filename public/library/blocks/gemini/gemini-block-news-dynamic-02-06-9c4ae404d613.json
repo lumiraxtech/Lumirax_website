@@ -1,0 +1,216 @@
+{
+  "id": "n-16cf6d49a5e63af8-1",
+  "name": "光纖互連測試設備研究動態",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "70px 32px",
+    "background": "#09161e",
+    "color": "#ecfeff"
+  },
+  "children": [
+    {
+      "id": "n-16cf6d49a5e63af8-2",
+      "name": "光纖互連測試設備研究動態",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.15fr",
+        "gap": "38px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-16cf6d49a5e63af8-3",
+          "name": "光纖互連測試設備研究動態",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "15px"
+          },
+          "children": [
+            {
+              "id": "n-16cf6d49a5e63af8-4",
+              "name": "研究動態 · 光電測試",
+              "type": "text",
+              "props": {
+                "text": "研究動態 · 光電測試"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#2dd4bf"
+              },
+              "children": []
+            },
+            {
+              "id": "n-16cf6d49a5e63af8-5",
+              "name": "自動化光路對準縮短多通道光收發模組產測週期",
+              "type": "heading",
+              "props": {
+                "text": "自動化光路對準縮短多通道光收發模組產測週期",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-16cf6d49a5e63af8-6",
+              "name": "結合高精度壓電微調與即時光功率回授，提升耦合效率一致性並減少人工介入。",
+              "type": "text",
+              "props": {
+                "text": "結合高精度壓電微調與即時光功率回授，提升耦合效率一致性並減少人工介入。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-16cf6d49a5e63af8-7",
+              "name": "檢視光電測試設備",
+              "type": "button",
+              "props": {
+                "text": "檢視光電測試設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "12px 20px",
+                "background": "#14b8a6",
+                "color": "#042f2e",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "700",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-16cf6d49a5e63af8-8",
+          "name": "高速光學量測設備與實驗室測試台",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-15.png",
+            "alt": "高速光學量測設備與實驗室測試台"
+          },
+          "style": {
+            "width": "100%",
+            "height": "335px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "光柵分度步進循環",
+            "trigger": "loop",
+            "duration": 3000,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": -6,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.28
+              },
+              {
+                "x": 16,
+                "y": -6,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.48
+              },
+              {
+                "x": -8,
+                "y": 4,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

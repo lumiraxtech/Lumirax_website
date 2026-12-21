@@ -1,0 +1,44 @@
+{
+  "id": "community-font-child-fun-sans-tc",
+  "name": "遊趣體繁（Child Fun Sans TC）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "遊趣體繁（Child Fun Sans TC） 童趣圓潤繁體字型（基於 Child Fun Sans 衍生補字） 中文 字體 開源 zh-TW",
+  "path": "/library/fonts/community/child-fun-sans-tc/family.css",
+  "sha256": "30de0d9224745ab9026059d3f2e21f524caa383008660f020fd0c68d200453d6",
+  "license": "OFL-1.1",
+  "source": "https://github.com/Des-Magmeta/ChildFunSans-TC",
+  "author": "Des-Magmeta",
+  "meta": {
+    "family": "WebsiteFont-child-fun-sans-tc",
+    "familyKey": "font-family:childfunsanstc",
+    "css": "/library/fonts/community/child-fun-sans-tc/family.css",
+    "folder": "中文",
+    "languageLabel": "繁體中文",
+    "verifiedHanCharacters": 10153,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/child-fun-sans-tc/family.css",
+      "/library/fonts/community/child-fun-sans-tc/25f72c10b4f410d5.ttf"
+    ],
+    "licensePath": "/library/licenses/community-child-fun-sans-tc-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "童趣圓潤繁體字型（基於 Child Fun Sans 衍生補字）",
+    "sourceFile": "Fonts/ChildFunSansTC-Alt.ttf",
+    "fontSha256": "25f72c10b4f410d5b0f4ae6904902ed75e9532a78ee52ff03cc032e2e260e5a5",
+    "licenseFile": "OFL.txt",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-003.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

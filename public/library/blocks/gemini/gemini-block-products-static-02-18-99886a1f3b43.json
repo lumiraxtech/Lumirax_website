@@ -1,0 +1,143 @@
+{
+  "id": "n-20460ffb48361ce7-1",
+  "name": "文創展演空間與裝置方案",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.9fr 1.1fr",
+    "gap": "32px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f5f2eb",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-20460ffb48361ce7-2",
+      "name": "文創展演空間與裝置方案",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-20460ffb48361ce7-3",
+          "name": "展演空間與互動裝置配置",
+          "type": "heading",
+          "props": {
+            "text": "展演空間與互動裝置配置",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#1c1917",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-20460ffb48361ce7-4",
+          "name": "依展場動線與視角安排顯示設備與內容節奏，營造沉浸體驗。",
+          "type": "text",
+          "props": {
+            "text": "依展場動線與視角安排顯示設備與內容節奏，營造沉浸體驗。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#44403c",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-20460ffb48361ce7-5",
+          "name": "查看展演設備",
+          "type": "button",
+          "props": {
+            "text": "查看展演設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#292524",
+            "color": "#fafaf9",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-20460ffb48361ce7-6",
+      "name": "文創展演空間與視覺展示畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-05.png",
+        "alt": "文創展演空間與視覺展示畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

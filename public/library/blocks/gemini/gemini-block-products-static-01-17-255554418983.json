@@ -1,0 +1,210 @@
+{
+  "id": "n-f88038152b12df5f-1",
+  "name": "文創素材與版面編輯工具",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f6f3ec",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-f88038152b12df5f-2",
+      "name": "文創素材與版面編輯工具",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr",
+        "gap": "12px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-f88038152b12df5f-3",
+          "name": "文創素材與版面編輯工具",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/palette.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-f88038152b12df5f-4",
+          "name": "跨媒材版面與素材工作流",
+          "type": "heading",
+          "props": {
+            "text": "跨媒材版面與素材工作流",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#1c1917",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-f88038152b12df5f-5",
+      "name": "文創素材與版面編輯工具",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-f88038152b12df5f-6",
+          "name": "文創視覺與作品展示畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-01.png",
+            "alt": "文創視覺與作品展示畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-f88038152b12df5f-7",
+          "name": "文創素材與版面編輯工具",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "22px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#fffdf8"
+          },
+          "children": [
+            {
+              "id": "n-f88038152b12df5f-8",
+              "name": "集中管理影像、文字稿與版面版本，讓編輯與設計團隊協作更順暢。",
+              "type": "text",
+              "props": {
+                "text": "集中管理影像、文字稿與版面版本，讓編輯與設計團隊協作更順暢。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#44403c",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-f88038152b12df5f-9",
+              "name": "查看創作平台",
+              "type": "button",
+              "props": {
+                "text": "查看創作平台",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#9a3412",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

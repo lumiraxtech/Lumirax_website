@@ -1,0 +1,258 @@
+{
+  "id": "n-cfc7d27674277f87-1",
+  "name": "競技硬體與控制多面板橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "28px",
+    "padding": "56px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#10141d",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-cfc7d27674277f87-2",
+      "name": "硬體爆發力與智慧調校雙軌並進",
+      "type": "heading",
+      "props": {
+        "text": "硬體爆發力與智慧調校雙軌並進",
+        "level": 1
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 36,
+        "fontWeight": 700,
+        "lineHeight": 1.2,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 38
+        }
+      }
+    },
+    {
+      "id": "n-cfc7d27674277f87-3",
+      "name": "競技硬體與控制多面板橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-cfc7d27674277f87-4",
+          "name": "競技硬體與控制多面板橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#181e2b"
+          },
+          "children": [
+            {
+              "id": "n-cfc7d27674277f87-5",
+              "name": "高效能電競主機與散熱設備",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-gaming-05.png",
+                "alt": "高效能電競主機與散熱設備"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-cfc7d27674277f87-6",
+              "name": "強化散熱與供電設計，在高負載對戰中維持穩定時脈。",
+              "type": "text",
+              "props": {
+                "text": "強化散熱與供電設計，在高負載對戰中維持穩定時脈。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-cfc7d27674277f87-7",
+              "name": "探索設備",
+              "type": "button",
+              "props": {
+                "text": "探索設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#ef4444",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-cfc7d27674277f87-8",
+          "name": "競技硬體與控制多面板橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#181e2b"
+          },
+          "children": [
+            {
+              "id": "n-cfc7d27674277f87-9",
+              "name": "電競效能調校與光影場景",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-gaming-06.png",
+                "alt": "電競效能調校與光影場景"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-cfc7d27674277f87-10",
+              "name": "一鍵切換效能模式與監測指標，快速適應不同遊戲場景。",
+              "type": "text",
+              "props": {
+                "text": "一鍵切換效能模式與監測指標，快速適應不同遊戲場景。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-cfc7d27674277f87-11",
+              "name": "了解軟體",
+              "type": "button",
+              "props": {
+                "text": "了解軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#06b6d4",
+                "color": "#041c24",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

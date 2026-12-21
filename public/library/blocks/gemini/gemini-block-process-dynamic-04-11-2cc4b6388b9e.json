@@ -1,0 +1,180 @@
+{
+  "id": "n-36abafea17d2af92-1",
+  "name": "建築結構伸縮縫施工分頁與沉降摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#ebe7e0",
+    "color": "#26231e",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-36abafea17d2af92-2",
+      "name": "伸縮縫構件安裝與縫寬檢核",
+      "type": "heading",
+      "props": {
+        "text": "伸縮縫構件安裝與縫寬檢核",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#5c4028",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-36abafea17d2af92-3",
+      "name": "建築結構伸縮縫施工分頁與沉降摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "輸入與時間",
+            "body": "核對結構縫寬設計值與溫度伸縮量，單跨施作時長示範為 6 小時（虛構）。"
+          },
+          {
+            "title": "驗證與責任",
+            "body": "量測縫隙寬度與止水帶連續性，由監造工程師查驗簽認（虛構）。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 14px 0",
+        "background": "#f5f2ed",
+        "color": "#26231e",
+        "border": "1px solid #c7bfb3",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "階台升起駐留",
+        "trigger": "scroll",
+        "duration": 1950,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 150,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 16,
+            "scale": 1,
+            "opacity": 0.95,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.58
+          },
+          {
+            "x": 0,
+            "y": 16,
+            "scale": 1,
+            "opacity": 0.95,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.76
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-36abafea17d2af92-4",
+      "name": "建築結構伸縮縫施工分頁與沉降摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外說明：縫寬不均或止水帶破損",
+            "body": "縫寬偏差過大時調整蓋板規格，止水帶受損則立即修補並重測。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 18px 0",
+        "background": "#e2dcd2",
+        "color": "#44403c",
+        "border": "1px solid #a8a29e",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-36abafea17d2af92-5",
+      "name": "洽詢建築監造與工程諮詢",
+      "type": "button",
+      "props": {
+        "text": "洽詢建築監造與工程諮詢",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#5c4028",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

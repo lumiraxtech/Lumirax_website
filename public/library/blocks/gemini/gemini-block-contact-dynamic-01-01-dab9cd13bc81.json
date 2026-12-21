@@ -1,0 +1,335 @@
+{
+  "id": "n-32d5daae2bd0cd33-1",
+  "name": "晶圓封裝熱流工程諮詢動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#0f141c",
+    "color": "#f1f5f9",
+    "padding": "72px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-32d5daae2bd0cd33-2",
+      "name": "晶圓封裝熱流工程諮詢動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "36px",
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-32d5daae2bd0cd33-3",
+          "name": "晶圓封裝熱流工程諮詢動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-32d5daae2bd0cd33-4",
+              "name": "封裝熱流與可靠度工程諮詢",
+              "type": "heading",
+              "props": {
+                "text": "封裝熱流與可靠度工程諮詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "27px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-32d5daae2bd0cd33-5",
+              "name": "協助評估異質整合散熱路徑、微通道壓降與熱循環應力，提供量測對齊與分析軟體評估。",
+              "type": "text",
+              "props": {
+                "text": "協助評估異質整合散熱路徑、微通道壓降與熱循環應力，提供量測對齊與分析軟體評估。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-32d5daae2bd0cd33-6",
+              "name": "晶圓封裝熱流工程諮詢動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-32d5daae2bd0cd33-7",
+                  "name": "預約工程諮詢",
+                  "type": "button",
+                  "props": {
+                    "text": "預約工程諮詢",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 20px",
+                    "background": "#2563eb",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-32d5daae2bd0cd33-8",
+                  "name": "熱流模擬軟體",
+                  "type": "button",
+                  "props": {
+                    "text": "熱流模擬軟體",
+                    "href": "/software"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 20px",
+                    "background": "#1e293b",
+                    "color": "#e2e8f0",
+                    "border": "1px solid #334155",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-32d5daae2bd0cd33-9",
+          "name": "晶圓封裝熱流工程諮詢動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "10px",
+            "padding": "22px",
+            "background": "#171e29",
+            "border": "1px solid #293548",
+            "borderRadius": "8px"
+          },
+          "children": [
+            {
+              "id": "n-32d5daae2bd0cd33-10",
+              "name": "諮詢信箱：thermal-eng@example-pkgtech.org",
+              "type": "text",
+              "props": {
+                "text": "諮詢信箱：thermal-eng@example-pkgtech.org"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#93c5fd"
+              },
+              "children": []
+            },
+            {
+              "id": "n-32d5daae2bd0cd33-11",
+              "name": "實驗室專線：(03) 5900-2104",
+              "type": "text",
+              "props": {
+                "text": "實驗室專線：(03) 5900-2104"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-32d5daae2bd0cd33-12",
+              "name": "半導體封裝測試機台與熱流感測管線",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-technology-03.png",
+                "alt": "半導體封裝測試機台與熱流感測管線"
+              },
+              "style": {
+                "width": "100%",
+                "height": "120px",
+                "objectFit": "cover",
+                "borderRadius": "6px"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

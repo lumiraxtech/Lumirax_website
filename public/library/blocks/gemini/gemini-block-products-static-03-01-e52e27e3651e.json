@@ -1,0 +1,466 @@
+{
+  "id": "n-8b59c1bf37494f3b-1",
+  "name": "建築材料與空間服務矩陣",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "26px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f3efe6",
+    "color": "#232321"
+  },
+  "children": [
+    {
+      "id": "n-8b59c1bf37494f3b-2",
+      "name": "建築材料與空間服務矩陣",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "16px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-8b59c1bf37494f3b-3",
+          "name": "建築材料與空間服務矩陣",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/building-2.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-8b59c1bf37494f3b-4",
+          "name": "建築材料與空間服務矩陣",
+          "type": "heading",
+          "props": {
+            "text": "建築材料與空間服務矩陣",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 500,
+            "lineHeight": 1.25,
+            "color": "#1e1e1c",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-8b59c1bf37494f3b-5",
+          "name": "洽詢專案",
+          "type": "button",
+          "props": {
+            "text": "洽詢專案",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "4px",
+            "background": "#3f4a3c",
+            "color": "#f9f7f2",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-8b59c1bf37494f3b-6",
+      "name": "建築材料與空間服務矩陣",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "stretch"
+      },
+      "children": [
+        {
+          "id": "n-8b59c1bf37494f3b-7",
+          "name": "清水混凝土與自然光影建築立面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-01.png",
+            "alt": "清水混凝土與自然光影建築立面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-8b59c1bf37494f3b-8",
+          "name": "建築材料與空間服務矩陣",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr 1fr",
+            "gap": "14px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-8b59c1bf37494f3b-9",
+              "name": "建築材料與空間服務矩陣",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gridTemplateColumns": "1fr",
+                "gap": "6px",
+                "padding": "16px",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "background": "#faf8f3"
+              },
+              "children": [
+                {
+                  "id": "n-8b59c1bf37494f3b-10",
+                  "name": "構造與立面層",
+                  "type": "heading",
+                  "props": {
+                    "text": "構造與立面層",
+                    "level": 3
+                  },
+                  "style": {
+                    "padding": "0",
+                    "margin": "0",
+                    "fontSize": 17,
+                    "fontWeight": 600,
+                    "lineHeight": 1.3,
+                    "color": "#2f3a31",
+                    "textAlign": "left"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "n-8b59c1bf37494f3b-11",
+                  "name": "清水混凝土、石材與遮陽格柵比例配置。",
+                  "type": "text",
+                  "props": {
+                    "text": "清水混凝土、石材與遮陽格柵比例配置。"
+                  },
+                  "style": {
+                    "padding": "0",
+                    "margin": "0",
+                    "fontSize": 14,
+                    "fontWeight": 400,
+                    "lineHeight": 1.55,
+                    "color": "#454845",
+                    "textAlign": "left"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            },
+            {
+              "id": "n-8b59c1bf37494f3b-12",
+              "name": "建築材料與空間服務矩陣",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gridTemplateColumns": "1fr",
+                "gap": "6px",
+                "padding": "16px",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "background": "#faf8f3"
+              },
+              "children": [
+                {
+                  "id": "n-8b59c1bf37494f3b-13",
+                  "name": "環境與系統層",
+                  "type": "heading",
+                  "props": {
+                    "text": "環境與系統層",
+                    "level": 3
+                  },
+                  "style": {
+                    "padding": "0",
+                    "margin": "0",
+                    "fontSize": 17,
+                    "fontWeight": 600,
+                    "lineHeight": 1.3,
+                    "color": "#2f3a31",
+                    "textAlign": "left"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "n-8b59c1bf37494f3b-14",
+                  "name": "自然採光、通風策略與能耗監測整合。",
+                  "type": "text",
+                  "props": {
+                    "text": "自然採光、通風策略與能耗監測整合。"
+                  },
+                  "style": {
+                    "padding": "0",
+                    "margin": "0",
+                    "fontSize": 14,
+                    "fontWeight": 400,
+                    "lineHeight": 1.55,
+                    "color": "#454845",
+                    "textAlign": "left"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            },
+            {
+              "id": "n-8b59c1bf37494f3b-15",
+              "name": "建築材料與空間服務矩陣",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gridTemplateColumns": "1fr",
+                "gap": "6px",
+                "padding": "16px",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "background": "#faf8f3"
+              },
+              "children": [
+                {
+                  "id": "n-8b59c1bf37494f3b-16",
+                  "name": "場域木構層",
+                  "type": "heading",
+                  "props": {
+                    "text": "場域木構層",
+                    "level": 3
+                  },
+                  "style": {
+                    "padding": "0",
+                    "margin": "0",
+                    "fontSize": 17,
+                    "fontWeight": 600,
+                    "lineHeight": 1.3,
+                    "color": "#2f3a31",
+                    "textAlign": "left"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "n-8b59c1bf37494f3b-17",
+                  "name": "山林與景觀場域的木質構件與耐候處理。",
+                  "type": "text",
+                  "props": {
+                    "text": "山林與景觀場域的木質構件與耐候處理。"
+                  },
+                  "style": {
+                    "padding": "0",
+                    "margin": "0",
+                    "fontSize": 14,
+                    "fontWeight": 400,
+                    "lineHeight": 1.55,
+                    "color": "#454845",
+                    "textAlign": "left"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            },
+            {
+              "id": "n-8b59c1bf37494f3b-18",
+              "name": "建築材料與空間服務矩陣",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gridTemplateColumns": "1fr",
+                "gap": "6px",
+                "padding": "16px",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "background": "#faf8f3"
+              },
+              "children": [
+                {
+                  "id": "n-8b59c1bf37494f3b-19",
+                  "name": "維運交付層",
+                  "type": "heading",
+                  "props": {
+                    "text": "維運交付層",
+                    "level": 3
+                  },
+                  "style": {
+                    "padding": "0",
+                    "margin": "0",
+                    "fontSize": 17,
+                    "fontWeight": 600,
+                    "lineHeight": 1.3,
+                    "color": "#2f3a31",
+                    "textAlign": "left"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "n-8b59c1bf37494f3b-20",
+                  "name": "完工校準、環境巡檢與長期空間管理。",
+                  "type": "text",
+                  "props": {
+                    "text": "完工校準、環境巡檢與長期空間管理。"
+                  },
+                  "style": {
+                    "padding": "0",
+                    "margin": "0",
+                    "fontSize": 14,
+                    "fontWeight": 400,
+                    "lineHeight": 1.55,
+                    "color": "#454845",
+                    "textAlign": "left"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

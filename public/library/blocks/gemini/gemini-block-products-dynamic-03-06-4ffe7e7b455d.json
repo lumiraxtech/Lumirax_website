@@ -1,0 +1,290 @@
+{
+  "id": "n-313acbd9417b27fd-1",
+  "name": "設備保固服務層級對照",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-313acbd9417b27fd-2",
+      "name": "設備保固與支援服務層級",
+      "type": "heading",
+      "props": {
+        "text": "設備保固與支援服務層級",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-313acbd9417b27fd-3",
+      "name": "設備保固服務層級對照",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-313acbd9417b27fd-4",
+          "name": "設備保固服務層級對照",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-313acbd9417b27fd-5",
+              "name": "標準保固層：涵蓋硬體瑕疵檢修、韌體更新與遠端技術諮詢。",
+              "type": "text",
+              "props": {
+                "text": "標準保固層：涵蓋硬體瑕疵檢修、韌體更新與遠端技術諮詢。"
+              },
+              "style": {
+                "padding": "14px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 15,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#ffffff",
+                "color": "#1e293b",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-313acbd9417b27fd-6",
+              "name": "進階 SLA 層：提供關鍵備件預留、定期校正與加快現場到場時效。",
+              "type": "text",
+              "props": {
+                "text": "進階 SLA 層：提供關鍵備件預留、定期校正與加快現場到場時效。"
+              },
+              "style": {
+                "padding": "14px 16px",
+                "margin": "0",
+                "width": "100%",
+                "fontSize": 15,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "borderRadius": "8px",
+                "background": "#e0f2fe",
+                "color": "#0369a1",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-313acbd9417b27fd-7",
+              "name": "查看維護設備",
+              "type": "button",
+              "props": {
+                "text": "查看維護設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "11px 22px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "腔門側滑卡合",
+            "trigger": "entrance",
+            "duration": 1300,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 240,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 4,
+                "offset": 0
+              },
+              {
+                "x": -14,
+                "y": 0,
+                "scale": 1,
+                "opacity": 0.98,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.68
+              },
+              {
+                "x": 6,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.85
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-313acbd9417b27fd-8",
+          "name": "精密設備與維運支援環境",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-13.png",
+            "alt": "精密設備與維運支援環境"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "推軌放大後撤",
+            "trigger": "scroll",
+            "duration": 1950,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 40,
+                "y": 50,
+                "scale": 0.88,
+                "opacity": 0.3,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 8,
+                "y": 8,
+                "scale": 1.15,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.52
+              },
+              {
+                "x": 2,
+                "y": 2,
+                "scale": 1.04,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.8
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

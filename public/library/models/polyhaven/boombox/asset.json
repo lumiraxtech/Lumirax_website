@@ -1,0 +1,46 @@
+{
+  "id": "polyhaven-model-boombox",
+  "name": "手提音響收音機 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "手提音響收音機 音訊硬體與辦公室氛圍展示、產品設計與聲音體驗視覺 loudspeaker radio cd player stereo 80's sound system portable 三維 產品 實物",
+  "path": "/library/models/polyhaven/boombox/433424aa14726c4d.glb",
+  "sha256": "433424aa14726c4d5e162920559000a05af0c23034795cbd037b923fb5c89175",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/boombox",
+  "author": "Thomas Paul Mouilleron",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/boombox/433424aa14726c4d.glb",
+    "cover": "/library/models/polyhaven/boombox/preview.png",
+    "countsAs": 1,
+    "description": "音訊硬體與辦公室氛圍展示、產品設計與聲音體驗視覺",
+    "sourceModelId": "boombox",
+    "polycount": 10168,
+    "meshCount": 1,
+    "partNames": [
+      "boombox"
+    ],
+    "sourceHashes": {
+      "gltf": "8f5851b81d0d0b16fadf9ca89133b59ee48718ed8d9f8244b87e4d293755d2d3",
+      "boombox.bin": "2579a18ff22b3c3466cd557ce3e4bbe517091bb7158172bdf9371ca993f9c49f",
+      "textures/boombox_nor_gl_1k.jpg": "684211254308ea8c8235852dc93b5c22dc80f62f2acfa83f71cf083076ab00cd",
+      "textures/boombox_diff_1k.jpg": "8ad03125524ecc218810f2b100dc047958184b3e98c6c2d89854fd7ec88be981",
+      "textures/boombox_arm_1k.jpg": "8fa0c9a71c2606a9acea192763adc733298267243a3abae75c75a2477f42cbf6",
+      "textures/boombox_speakers_diff_1k.jpg": "4240a5bbbed85dab19e10c753aa6022a9d5e8d3d1c3ff05620b8e62459dcd1b3",
+      "textures/boombox_speakers_arm_1k.jpg": "00d7de33b77f5c8f7386679dfcc9daad3f5ca124ced0021f641ecb6739364443"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "823335f045e7bf8035658ba4e32793d41cf4e1c74b16ac2914730104a2b94058",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

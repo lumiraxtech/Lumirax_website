@@ -1,0 +1,128 @@
+{
+  "id": "n-a87041d8787a4278-1",
+  "name": "建築能耗模擬與日照遮陽調校流程",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#f5f3ec",
+    "color": "#1f2922",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-a87041d8787a4278-2",
+      "name": "日照遮陽檢核與能耗模擬流程",
+      "type": "heading",
+      "props": {
+        "text": "日照遮陽檢核與能耗模擬流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#2f4f3e",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-a87041d8787a4278-3",
+      "name": "比對夏至與冬至日照角度，評估水平遮陽板尺寸與室內照度分佈（能耗數據為虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "比對夏至與冬至日照角度，評估水平遮陽板尺寸與室內照度分佈（能耗數據為虛構示範）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#3f4d44",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-a87041d8787a4278-4",
+      "name": "自然採光與立面遮陽建築空間示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-02.png",
+        "alt": "自然採光與立面遮陽建築空間示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#e7e5dc",
+        "border": "1px solid #b5b2a4",
+        "borderRadius": "6px",
+        "display": "block",
+        "width": "100%",
+        "height": "220px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-a87041d8787a4278-5",
+      "name": "查看建築模擬軟體",
+      "type": "button",
+      "props": {
+        "text": "查看建築模擬軟體",
+        "href": "/software"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#2f4f3e",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

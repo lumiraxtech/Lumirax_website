@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-flathead_screwdriver",
+  "name": "一字螺絲起子 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "一字螺絲起子 設備檢修與面板拆解展示、基礎工程維護工具 wood shed wooden garage workshop woodwork carpentry 三維 產品 實物",
+  "path": "/library/models/polyhaven/flathead_screwdriver/032dc2102d053bec.glb",
+  "sha256": "032dc2102d053bec24d054654a97dec195db58f31732714124759bd3b193c8df",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/flathead_screwdriver",
+  "author": "Dylan Detwiller",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/flathead_screwdriver/032dc2102d053bec.glb",
+    "cover": "/library/models/polyhaven/flathead_screwdriver/preview.png",
+    "countsAs": 1,
+    "description": "設備檢修與面板拆解展示、基礎工程維護工具",
+    "sourceModelId": "flathead_screwdriver",
+    "polycount": 2300,
+    "meshCount": 1,
+    "partNames": [
+      "flathead_screwdriver"
+    ],
+    "sourceHashes": {
+      "gltf": "68518d28dcd55f26ba68fbdeec7b7a6b2b2fa688f96519f65fceac32b230d60a",
+      "flathead_screwdriver.bin": "d6cf744aa352c7ed92532c2aaa98e84baf2936361aa07025a6665a8d9ca0b9b0",
+      "textures/flathead_screwdriver_nor_gl_1k.jpg": "fe4b098af6a384e104beed71bb4a08b0e5b476844a7c267fa8d4c88cdacdcc68",
+      "textures/flathead_screwdriver_diff_1k.jpg": "6b281acc2d4a1a50758bca3230d4e1077fb12975798412d48734ee3ef5247864",
+      "textures/flathead_screwdriver_arm_1k.jpg": "ce2bc32aa261c2992b4d05510aabddca53df17fe5ab28fabb2d762e0c1d584c5"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "d8a22f92e855c8fc3f0fcb1aba39788c91d9b0baaf8286a8d437e7095ad4a00a",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

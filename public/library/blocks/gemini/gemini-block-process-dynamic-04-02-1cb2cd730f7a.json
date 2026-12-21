@@ -1,0 +1,206 @@
+{
+  "id": "n-7f6de74e3315eca0-1",
+  "name": "時序資料管線校驗分頁與重試摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#eef2ff",
+    "color": "#1e1b4b",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-7f6de74e3315eca0-2",
+      "name": "資料管線校驗模組圖示",
+      "type": "icon",
+      "props": {
+        "src": "/library/generated/gemini-technology-02.png",
+        "size": 44,
+        "alt": "資料管線校驗模組圖示"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "#ffffff",
+        "border": "1px solid #c7d2fe",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "width": "44px",
+        "height": "44px",
+        "objectFit": "cover"
+      },
+      "children": []
+    },
+    {
+      "id": "n-7f6de74e3315eca0-3",
+      "name": "感測資料管線校驗與寫入流程",
+      "type": "heading",
+      "props": {
+        "text": "感測資料管線校驗與寫入流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#3730a3",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-7f6de74e3315eca0-4",
+      "name": "時序資料管線校驗分頁與重試摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "輸入與時間",
+            "body": "接收邊緣封包串流，批次彙整窗口示範為 5 秒（數值皆為虛構示範）。"
+          },
+          {
+            "title": "驗證與責任",
+            "body": "核對欄位型別與時間戳記連續性，由資料維運組確認寫入完成率（虛構示範）。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 14px 0",
+        "background": "#ffffff",
+        "color": "#1e1b4b",
+        "border": "1px solid #c7d2fe",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "指標卡分步升起",
+        "trigger": "entrance",
+        "duration": 1600,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "linear",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 120,
+            "scale": 0.95,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 64,
+            "scale": 0.97,
+            "opacity": 0.55,
+            "rotate": 0,
+            "blur": 3,
+            "offset": 0.36
+          },
+          {
+            "x": 0,
+            "y": 64,
+            "scale": 0.97,
+            "opacity": 0.55,
+            "rotate": 0,
+            "blur": 3,
+            "offset": 0.54
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-7f6de74e3315eca0-5",
+      "name": "時序資料管線校驗分頁與重試摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外處理：缺漏封包補齊",
+            "body": "偵測到序號缺口時向緩衝佇列請求重送，逾時則標記缺漏區間並通知。"
+          },
+          {
+            "title": "例外處理：Schema 欄位異常",
+            "body": "型別不符之紀錄分流至隔離桶，避免污染下游時序索引。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 18px 0",
+        "background": "#e0e7ff",
+        "color": "#1e1b4b",
+        "border": "1px solid #a5b4fc",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-7f6de74e3315eca0-6",
+      "name": "查看資料管線軟體",
+      "type": "button",
+      "props": {
+        "text": "查看資料管線軟體",
+        "href": "/software"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#4338ca",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

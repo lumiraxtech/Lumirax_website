@@ -1,0 +1,255 @@
+{
+  "id": "n-32df29b068bd8917-1",
+  "name": "在地工藝與媒材轉折動態誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f6f3ec",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-32df29b068bd8917-2",
+      "name": "在地工藝與媒材轉折動態誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-32df29b068bd8917-3",
+          "name": "在地工藝與媒材轉折動態誌",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/palette.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-32df29b068bd8917-4",
+          "name": "在地工藝與數位策展的融合",
+          "type": "heading",
+          "props": {
+            "text": "在地工藝與數位策展的融合",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#1c1917",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-32df29b068bd8917-5",
+          "name": "查看創作平台",
+          "type": "button",
+          "props": {
+            "text": "查看創作平台",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#9a3412",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-32df29b068bd8917-6",
+      "name": "文創視覺與在地工藝作品畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-01.png",
+        "alt": "文創視覺與在地工藝作品畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "推軌放大後撤",
+        "trigger": "scroll",
+        "duration": 1950,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 40,
+            "y": 50,
+            "scale": 0.88,
+            "opacity": 0.3,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 8,
+            "y": 8,
+            "scale": 1.15,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.52
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "scale": 1.04,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.8
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-32df29b068bd8917-7",
+      "name": "保留手工紋理與地方敘事脈絡，透過清晰版面讓作品在線上與展場皆具溫度。",
+      "type": "text",
+      "props": {
+        "text": "保留手工紋理與地方敘事脈絡，透過清晰版面讓作品在線上與展場皆具溫度。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": 1.6,
+        "color": "#44403c",
+        "textAlign": "left"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "案例先回撤再迎入",
+        "trigger": "entrance",
+        "duration": 1400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 90,
+            "y": 40,
+            "scale": 0.96,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": 132,
+            "y": 62,
+            "scale": 0.94,
+            "opacity": 0.45,
+            "rotate": 0,
+            "blur": 4,
+            "offset": 0.26
+          },
+          {
+            "x": -16,
+            "y": -6,
+            "scale": 1.01,
+            "opacity": 0.96,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.72
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

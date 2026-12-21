@@ -1,0 +1,36 @@
+/* Keep the mother's larger type settings readable without turning rail labels
+   into vertical text. Buttons retain their accessible names and tooltips. */
+.studio.intuitive-studio:is([data-workspace-size="compact"],[data-workspace-size="narrow"]) .tool-rail > button > span {
+  display: none;
+}
+.studio.intuitive-studio[data-workspace-size="compact"] .material-grid {
+  grid-template-columns: minmax(0,1fr);
+}
+.studio.intuitive-studio[data-workspace-size="compact"] .material-folder-grid {
+  grid-template-columns: repeat(2,minmax(0,1fr));
+}
+.studio.intuitive-studio[data-workspace-size="compact"] .material-card strong {
+  overflow-wrap: anywhere;
+}
+.studio.intuitive-studio .tool-rail button:hover {
+  background: var(--p-soft);
+  color: var(--p-text) !important;
+}
+.studio.intuitive-studio:is([data-workspace-size="compact"],[data-workspace-size="narrow"]):not(.right-hidden) .inspector {
+  display: block;
+  visibility: visible;
+  position: fixed;
+  right: 0;
+  top: 116px;
+  bottom: 31px;
+  width: min(340px,80vw);
+  z-index: 20;
+  box-shadow: -15px 0 30px #0004;
+}
+.studio.intuitive-studio[data-workspace-size="narrow"]:not(.right-hidden) .inspector {
+  top: 110px;
+}
+.studio.intuitive-studio:is([data-workspace-size="compact"],[data-workspace-size="narrow"]).right-hidden .inspector {
+  display: none !important;
+  visibility: hidden;
+}

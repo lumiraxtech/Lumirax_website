@@ -1,0 +1,45 @@
+{
+  "id": "polyhaven-model-magnifying_glass_01",
+  "name": "放大鏡 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "放大鏡 精密檢視與品質查驗視覺、細節探索與研發工藝展示 eye focal lense magnifier magnifying lens inspection optical tool reading aid 三維 產品 實物",
+  "path": "/library/models/polyhaven/magnifying_glass_01/358b614b6ed57601.glb",
+  "sha256": "358b614b6ed576014162009f0af5c2c72314b2eaf0b29b7f15a9ccfac7022362",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/magnifying_glass_01",
+  "author": "Nazar Borodavka",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/magnifying_glass_01/358b614b6ed57601.glb",
+    "cover": "/library/models/polyhaven/magnifying_glass_01/preview.png",
+    "countsAs": 1,
+    "description": "精密檢視與品質查驗視覺、細節探索與研發工藝展示",
+    "sourceModelId": "magnifying_glass_01",
+    "polycount": 7240,
+    "meshCount": 1,
+    "partNames": [
+      "magnifying_glass_01"
+    ],
+    "sourceHashes": {
+      "gltf": "6f370a5ec6f2412f3390e18305e89def8e35f0e00a8e4532a683140a091e82fd",
+      "magnifying_glass_01.bin": "04b21b47548e3ab8555a26451808f0077493b9b24dafb5ac765b9d1da28a7859",
+      "textures/magnifying_glass_01_nor_gl_1k.jpg": "802214b2a5442611aef857981eb5c2fd70c64645d3e92534579d8b1d4f8f4cd9",
+      "textures/magnifying_glass_01_diff_1k.jpg": "6f0142ef415cb12492354689dc1bab6fed5200846fe5df4227a1c9b6bff20b7a",
+      "textures/magnifying_glass_01_rough_1k.jpg": "d3460756046001dd158c794aacb8bfe5b6277e5a07a1061975a6b6f9b4e4ef80",
+      "textures/magnifying_glass_01_arm_1k.jpg": "0f8a96d523fff27168717410b2b1a31ee5822dc4fae037ae74b79efca1bf840f"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "60314b0f9e1a7d3075dcfeeea75a2e8dbbf659856b336e681b4e2421149216e8",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

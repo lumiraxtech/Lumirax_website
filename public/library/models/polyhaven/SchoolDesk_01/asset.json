@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-SchoolDesk_01",
+  "name": "學生書桌 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "學生書桌 教育科技與培訓教室展示、學習空間與工作台配置 table school desk wood metal classroom student single-seat school furniture storage-shelf metal legs student seating 三維 產品 實物",
+  "path": "/library/models/polyhaven/SchoolDesk_01/250585f12e7e089a.glb",
+  "sha256": "250585f12e7e089a3cf1e30bc7abe6da05afe1f2560ba3efb9a490723030e684",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/SchoolDesk_01",
+  "author": "Ethan Place",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/SchoolDesk_01/250585f12e7e089a.glb",
+    "cover": "/library/models/polyhaven/SchoolDesk_01/preview.png",
+    "countsAs": 1,
+    "description": "教育科技與培訓教室展示、學習空間與工作台配置",
+    "sourceModelId": "SchoolDesk_01",
+    "polycount": 4162,
+    "meshCount": 1,
+    "partNames": [
+      "SchoolDesk_01"
+    ],
+    "sourceHashes": {
+      "gltf": "9d840b58a9e66ce9dc3d8d5396fb97cf954b12dc27adaf41b8cc78ae1a6404eb",
+      "SchoolDesk_01.bin": "80d0ece097fde9b1efe15a9babfb6bb1573d228bab6e02e3806cb5eca39c2c0c",
+      "textures/SchoolDesk_01_nor_gl_1k.jpg": "64de8791fec46894945136190504127d194c1fc8d999e15c639dc94d053581be",
+      "textures/SchoolDesk_01_diff_1k.jpg": "4fed6d98265c6be27b9e6c9b010a5bba55a9aca4edfcc3fae9a12309ca6a5b94",
+      "textures/SchoolDesk_01_arm_1k.jpg": "ee1e2ea17ca21471b8a4822400ddc6bd3a4d441822a7eb429bef8cb1ab6dd43d"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "a297cdd32286441b98caf40f4b11071c61048595a05108c31d76a1beaad472c5",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

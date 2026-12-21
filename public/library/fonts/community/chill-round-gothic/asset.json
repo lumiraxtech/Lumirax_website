@@ -1,0 +1,43 @@
+{
+  "id": "community-font-chill-round-gothic",
+  "name": "寒蟬圓黑體（ChillRoundGothic）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "寒蟬圓黑體（ChillRoundGothic） 圓角化黑體（思源黑體衍生） 中文 字體 開源 both",
+  "path": "/library/fonts/community/chill-round-gothic/family.css",
+  "sha256": "387dec60c1b0a550ba9c188ab537186e9ea90aafd70d05a5bc3fc53a31541437",
+  "license": "OFL-1.1",
+  "source": "https://github.com/Warren2060/ChillRoundGothic",
+  "author": "Warren2060",
+  "meta": {
+    "family": "WebsiteFont-chill-round-gothic",
+    "css": "/library/fonts/community/chill-round-gothic/family.css",
+    "folder": "中文",
+    "languageLabel": "中文／漢字",
+    "verifiedHanCharacters": 21059,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/chill-round-gothic/family.css",
+      "/library/fonts/community/chill-round-gothic/7f9972b3b052ef12.otf"
+    ],
+    "licensePath": "/library/licenses/community-chill-round-gothic-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "圓角化黑體（思源黑體衍生）",
+    "sourceFile": "ChillRoundGothic/ChillRoundGothic_Normal.otf",
+    "fontSha256": "7f9972b3b052ef12811415fd8e3370ae4df2adf2979d91c8ce5dbcc2890f0003",
+    "licenseFile": "License.txt",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-001.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

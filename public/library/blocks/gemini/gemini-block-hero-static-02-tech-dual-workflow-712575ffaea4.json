@@ -1,0 +1,258 @@
+{
+  "id": "n-77bbb28c4f46d307-1",
+  "name": "設備與軟體雙模組故事橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "28px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-77bbb28c4f46d307-2",
+      "name": "彈性擴充的智慧設備與分析軟體",
+      "type": "heading",
+      "props": {
+        "text": "彈性擴充的智慧設備與分析軟體",
+        "level": 1
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 36,
+        "fontWeight": 700,
+        "lineHeight": 1.2,
+        "color": "#0f172a",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 38
+        }
+      }
+    },
+    {
+      "id": "n-77bbb28c4f46d307-3",
+      "name": "設備與軟體雙模組故事橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-77bbb28c4f46d307-4",
+          "name": "設備與軟體雙模組故事橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "10px",
+            "padding": "18px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#ffffff"
+          },
+          "children": [
+            {
+              "id": "n-77bbb28c4f46d307-5",
+              "name": "精密設備與硬體模組畫面",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-technology-17.png",
+                "alt": "精密設備與硬體模組畫面"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-77bbb28c4f46d307-6",
+              "name": "模組化硬體單元，方便依產能需求逐步擴充與維護。",
+              "type": "text",
+              "props": {
+                "text": "模組化硬體單元，方便依產能需求逐步擴充與維護。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#334155",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-77bbb28c4f46d307-7",
+              "name": "查看設備",
+              "type": "button",
+              "props": {
+                "text": "查看設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-77bbb28c4f46d307-8",
+          "name": "設備與軟體雙模組故事橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "10px",
+            "padding": "18px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#ffffff"
+          },
+          "children": [
+            {
+              "id": "n-77bbb28c4f46d307-9",
+              "name": "科技系統與資料處理場景",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-technology-18.png",
+                "alt": "科技系統與資料處理場景"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-77bbb28c4f46d307-10",
+              "name": "集中式資料儀表與自動化工作流，提升跨部門協作效率。",
+              "type": "text",
+              "props": {
+                "text": "集中式資料儀表與自動化工作流，提升跨部門協作效率。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#334155",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-77bbb28c4f46d307-11",
+              "name": "查看軟體",
+              "type": "button",
+              "props": {
+                "text": "查看軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0284c7",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

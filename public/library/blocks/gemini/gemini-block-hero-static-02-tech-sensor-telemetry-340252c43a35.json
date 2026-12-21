@@ -1,0 +1,214 @@
+{
+  "id": "n-d278ba95cc48f308-1",
+  "name": "感測校準與數據導引橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "56px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0b1320",
+    "color": "#f1f5f9"
+  },
+  "children": [
+    {
+      "id": "n-d278ba95cc48f308-2",
+      "name": "感測校準與數據導引橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr auto",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-d278ba95cc48f308-3",
+          "name": "多通道感測擷取與自動校準系統",
+          "type": "heading",
+          "props": {
+            "text": "多通道感測擷取與自動校準系統",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 37,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-d278ba95cc48f308-4",
+          "name": "了解控制軟體",
+          "type": "button",
+          "props": {
+            "text": "了解控制軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-d278ba95cc48f308-5",
+      "name": "感測校準與數據導引橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-d278ba95cc48f308-6",
+          "name": "感測與量測科技設備場景",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-15.png",
+            "alt": "感測與量測科技設備場景"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-d278ba95cc48f308-7",
+          "name": "感測校準與數據導引橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "22px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#132033"
+          },
+          "children": [
+            {
+              "id": "n-d278ba95cc48f308-8",
+              "name": "取樣率最高達 10 MS/s，內建溫漂補償與即時波形比對。",
+              "type": "text",
+              "props": {
+                "text": "取樣率最高達 10 MS/s，內建溫漂補償與即時波形比對。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 16,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "color": "#e2e8f0",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-d278ba95cc48f308-9",
+              "name": "可無縫匯出標準量測報表，加速研發驗證與製程稽核。",
+              "type": "text",
+              "props": {
+                "text": "可無縫匯出標準量測報表，加速研發驗證與製程稽核。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#94a3b8",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

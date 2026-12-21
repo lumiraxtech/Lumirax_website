@@ -1,0 +1,242 @@
+{
+  "id": "n-4a3815752e5181df-1",
+  "name": "精準火候控制與現點現做工藝",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#292524",
+    "color": "#fafaf9"
+  },
+  "children": [
+    {
+      "id": "n-4a3815752e5181df-2",
+      "name": "火候拿捏分寸，成就恰到好處的口感",
+      "type": "heading",
+      "props": {
+        "text": "火候拿捏分寸，成就恰到好處的口感",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "color": "#fbbf24",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-4a3815752e5181df-3",
+      "name": "針對不同食材纖維與油脂特性分段控溫，鎖住肉汁與香氣層次。",
+      "type": "text",
+      "props": {
+        "text": "針對不同食材纖維與油脂特性分段控溫，鎖住肉汁與香氣層次。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#d6d3d1",
+        "margin": "0 0 32px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-4a3815752e5181df-4",
+      "name": "精準火候控制與現點現做工藝",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "20px",
+        "margin": "0 0 28px 0"
+      },
+      "children": [
+        {
+          "id": "n-4a3815752e5181df-5",
+          "name": "主廚烹調火候與料理製作畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-dining-02.png",
+            "alt": "主廚烹調火候與料理製作畫面"
+          },
+          "style": {
+            "width": "100%",
+            "height": "210px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-4a3815752e5181df-6",
+          "name": "精準火候控制與現點現做工藝",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#1c1917",
+            "padding": "20px",
+            "borderRadius": "8px",
+            "border": "1px solid #44403c",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-4a3815752e5181df-7",
+              "name": "先鎖香後熟成",
+              "type": "heading",
+              "props": {
+                "text": "先鎖香後熟成",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-4a3815752e5181df-8",
+              "name": "高溫炙烤帶出焦香梅納反應，再靜置回溫讓汁水均勻分布。",
+              "type": "text",
+              "props": {
+                "text": "高溫炙烤帶出焦香梅納反應，再靜置回溫讓汁水均勻分布。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e7e5e4",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-4a3815752e5181df-9",
+          "name": "精準火候控制與現點現做工藝",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#1c1917",
+            "padding": "20px",
+            "borderRadius": "8px",
+            "border": "1px solid #44403c",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-4a3815752e5181df-10",
+              "name": "現點現做不久候",
+              "type": "heading",
+              "props": {
+                "text": "現點現做不久候",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-4a3815752e5181df-11",
+              "name": "備料與出餐動線流暢，確保熱菜上桌時仍保有最佳溫度。",
+              "type": "text",
+              "props": {
+                "text": "備料與出餐動線流暢，確保熱菜上桌時仍保有最佳溫度。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e7e5e4",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-4a3815752e5181df-12",
+      "name": "查看廚房設備配置",
+      "type": "button",
+      "props": {
+        "text": "查看廚房設備配置",
+        "href": "/equipment"
+      },
+      "style": {
+        "background": "#d97706",
+        "color": "#1c1917",
+        "padding": "12px 24px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

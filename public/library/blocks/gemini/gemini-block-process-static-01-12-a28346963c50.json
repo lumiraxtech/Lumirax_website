@@ -1,0 +1,173 @@
+{
+  "id": "n-21fc0e9ec7fdda30-1",
+  "name": "帷幕牆氣密水密測試與安裝順序",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#f8fafc",
+    "color": "#1e293b",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-21fc0e9ec7fdda30-2",
+      "name": "外牆帷幕安裝與氣密測試步驟",
+      "type": "heading",
+      "props": {
+        "text": "外牆帷幕安裝與氣密測試步驟",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#334155",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-21fc0e9ec7fdda30-3",
+      "name": "依序完成基準軸線放樣、單元吊掛調整、膠縫收邊與壓力箱測試（示範測試壓差為虛構模擬）。",
+      "type": "text",
+      "props": {
+        "text": "依序完成基準軸線放樣、單元吊掛調整、膠縫收邊與壓力箱測試（示範測試壓差為虛構模擬）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#475569",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-21fc0e9ec7fdda30-4",
+      "name": "帷幕牆氣密水密測試與安裝順序",
+      "type": "grid",
+      "props": {
+        "backgroundImage": ""
+      },
+      "style": {
+        "padding": "14px",
+        "margin": "0 0 20px 0",
+        "background": "#ffffff",
+        "color": "#1e293b",
+        "border": "1px solid #cbd5e1",
+        "borderRadius": "6px",
+        "display": "grid",
+        "gap": "12px",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))"
+      },
+      "children": [
+        {
+          "id": "n-21fc0e9ec7fdda30-5",
+          "name": "1. 放樣與預埋件校核",
+          "type": "text",
+          "props": {
+            "text": "1. 放樣與預埋件校核"
+          },
+          "style": {
+            "padding": "10px",
+            "margin": "0",
+            "background": "#f1f5f9",
+            "color": "#0f172a",
+            "border": "none",
+            "borderRadius": "4px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-21fc0e9ec7fdda30-6",
+          "name": "2. 氣密與水密抽驗紀錄（示範）",
+          "type": "text",
+          "props": {
+            "text": "2. 氣密與水密抽驗紀錄（示範）"
+          },
+          "style": {
+            "padding": "10px",
+            "margin": "0",
+            "background": "#f1f5f9",
+            "color": "#0f172a",
+            "border": "none",
+            "borderRadius": "4px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-21fc0e9ec7fdda30-7",
+      "name": "查看工地量測與檢驗器材",
+      "type": "button",
+      "props": {
+        "text": "查看工地量測與檢驗器材",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#334155",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

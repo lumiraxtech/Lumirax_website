@@ -1,0 +1,239 @@
+{
+  "id": "n-4c7ff496a0f13b1f-1",
+  "name": "低劑量成像與高訊噪比平衡",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#f0f9ff",
+    "color": "#0c4a6e"
+  },
+  "children": [
+    {
+      "id": "n-4c7ff496a0f13b1f-2",
+      "name": "在低劑量條件下保有判讀所需的清晰度",
+      "type": "heading",
+      "props": {
+        "text": "在低劑量條件下保有判讀所需的清晰度",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-4c7ff496a0f13b1f-3",
+      "name": "優化探測器靈敏度與降噪重建流程，兼顧受檢者安全與影像品質。",
+      "type": "text",
+      "props": {
+        "text": "優化探測器靈敏度與降噪重建流程，兼顧受檢者安全與影像品質。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#0369a1",
+        "margin": "0 auto 28px auto",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-4c7ff496a0f13b1f-4",
+      "name": "低劑量成像與高訊噪比平衡",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px",
+        "maxWidth": "960px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-4c7ff496a0f13b1f-5",
+          "name": "低劑量成像與高訊噪比平衡",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-4c7ff496a0f13b1f-6",
+              "name": "智慧降噪重建",
+              "type": "heading",
+              "props": {
+                "text": "智慧降噪重建",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-4c7ff496a0f13b1f-7",
+              "name": "抑制背景顆粒雜訊而不模糊細微結構邊緣。",
+              "type": "text",
+              "props": {
+                "text": "抑制背景顆粒雜訊而不模糊細微結構邊緣。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-4c7ff496a0f13b1f-8",
+          "name": "低劑量成像與高訊噪比平衡",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-4c7ff496a0f13b1f-9",
+              "name": "依體型與部位調適",
+              "type": "heading",
+              "props": {
+                "text": "依體型與部位調適",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-4c7ff496a0f13b1f-10",
+              "name": "協助臨床端在追蹤複查時維持一致且合宜的成像條件。",
+              "type": "text",
+              "props": {
+                "text": "協助臨床端在追蹤複查時維持一致且合宜的成像條件。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-4c7ff496a0f13b1f-11",
+      "name": "低劑量成像與高訊噪比平衡",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-4c7ff496a0f13b1f-12",
+          "name": "查看醫療成像設備",
+          "type": "button",
+          "props": {
+            "text": "查看醫療成像設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

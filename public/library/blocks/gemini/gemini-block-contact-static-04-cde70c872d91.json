@@ -1,0 +1,199 @@
+{
+  "id": "n-ebb99d481feb4dbd-1",
+  "name": "高精密儀器售後維保與備件聯繫",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#181c22",
+    "color": "#f1f5f9",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-ebb99d481feb4dbd-2",
+      "name": "高精密儀器售後維保與備件聯繫",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "start"
+      },
+      "children": [
+        {
+          "id": "n-ebb99d481feb4dbd-3",
+          "name": "高精密儀器售後維保與備件聯繫",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-ebb99d481feb4dbd-4",
+              "name": "售後維保與現場工程支援",
+              "type": "heading",
+              "props": {
+                "text": "售後維保與現場工程支援",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ebb99d481feb4dbd-5",
+              "name": "涵蓋光學模組校準、真空密封檢測、備件調度與控制軟體版本更新，提供設備序號快速立案服務。",
+              "type": "text",
+              "props": {
+                "text": "涵蓋光學模組校準、真空密封檢測、備件調度與控制軟體版本更新，提供設備序號快速立案服務。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-ebb99d481feb4dbd-6",
+              "name": "維保信箱：service-desk@example-metrology.org｜客服專線：(03) 6500-0880",
+              "type": "text",
+              "props": {
+                "text": "維保信箱：service-desk@example-metrology.org｜客服專線：(03) 6500-0880"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#93c5fd"
+              },
+              "children": []
+            },
+            {
+              "id": "n-ebb99d481feb4dbd-7",
+              "name": "高精密儀器售後維保與備件聯繫",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-ebb99d481feb4dbd-8",
+                  "name": "建立維保案件",
+                  "type": "button",
+                  "props": {
+                    "text": "建立維保案件",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 20px",
+                    "background": "#2563eb",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-ebb99d481feb4dbd-9",
+                  "name": "下載控制軟體",
+                  "type": "button",
+                  "props": {
+                    "text": "下載控制軟體",
+                    "href": "/software"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 20px",
+                    "background": "#262d37",
+                    "color": "#e2e8f0",
+                    "border": "1px solid #3f4a5a",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-ebb99d481feb4dbd-10",
+          "name": "精密儀器工程師進行模組檢測與校準作業",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-09.png",
+            "alt": "精密儀器工程師進行模組檢測與校準作業"
+          },
+          "style": {
+            "width": "100%",
+            "height": "220px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

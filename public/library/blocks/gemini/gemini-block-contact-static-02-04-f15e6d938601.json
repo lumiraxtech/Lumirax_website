@@ -1,0 +1,193 @@
+{
+  "id": "n-4b5a039ee2c8436b-1",
+  "name": "計量標準件與感測器校準報價頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#0f1c2e",
+    "color": "#e2e8f0",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-4b5a039ee2c8436b-2",
+      "name": "計量標準件與感測器校準報價頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "32px",
+        "maxWidth": "1120px",
+        "margin": "0 auto"
+      },
+      "children": [
+        {
+          "id": "n-4b5a039ee2c8436b-3",
+          "name": "計量標準件與感測器校準報價頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-4b5a039ee2c8436b-4",
+              "name": "儀器校準報價與溯源服務",
+              "type": "heading",
+              "props": {
+                "text": "儀器校準報價與溯源服務",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-4b5a039ee2c8436b-5",
+              "name": "依設備型號、量測範圍與交件時程提供校準報價單與量測不確定度說明。",
+              "type": "text",
+              "props": {
+                "text": "依設備型號、量測範圍與交件時程提供校準報價單與量測不確定度說明。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-4b5a039ee2c8436b-6",
+              "name": "校準報價信箱：cal-quote@example-metrology.org｜(03) 6500-1490",
+              "type": "text",
+              "props": {
+                "text": "校準報價信箱：cal-quote@example-metrology.org｜(03) 6500-1490"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#93c5fd"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-4b5a039ee2c8436b-7",
+          "name": "計量標準件與感測器校準報價頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px",
+            "padding": "22px",
+            "background": "#16273f",
+            "border": "1px solid #2b4568",
+            "borderRadius": "8px"
+          },
+          "children": [
+            {
+              "id": "n-4b5a039ee2c8436b-8",
+              "name": "提供單機送校、批次合約校準與現場重點查核預約。",
+              "type": "text",
+              "props": {
+                "text": "提供單機送校、批次合約校準與現場重點查核預約。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#e2e8f0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-4b5a039ee2c8436b-9",
+              "name": "索取校準報價",
+              "type": "button",
+              "props": {
+                "text": "索取校準報價",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 18px",
+                "background": "#3b82f6",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600"
+              },
+              "children": []
+            },
+            {
+              "id": "n-4b5a039ee2c8436b-10",
+              "name": "校準軟體模組",
+              "type": "button",
+              "props": {
+                "text": "校準軟體模組",
+                "href": "/software"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 18px",
+                "background": "transparent",
+                "color": "#bfdbfe",
+                "border": "1px solid #3b82f6",
+                "borderRadius": "6px",
+                "fontSize": "14px"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

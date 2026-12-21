@@ -1,0 +1,162 @@
+{
+  "id": "n-d1631a3349d6ded9-1",
+  "name": "藝廊開放與檔期調整公告",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "62px 32px",
+    "background": "#fff7ed",
+    "color": "#292524"
+  },
+  "children": [
+    {
+      "id": "n-d1631a3349d6ded9-2",
+      "name": "藝廊開放與檔期調整公告",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "980px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-d1631a3349d6ded9-3",
+          "name": "公告分流 · 展廳開放",
+          "type": "text",
+          "props": {
+            "text": "公告分流 · 展廳開放"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#c2410c"
+          },
+          "children": []
+        },
+        {
+          "id": "n-d1631a3349d6ded9-4",
+          "name": "一樓展廳布展期間局部休館，二樓常設空間照常開放",
+          "type": "heading",
+          "props": {
+            "text": "一樓展廳布展期間局部休館，二樓常設空間照常開放",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "27px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#1c1917"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-d1631a3349d6ded9-5",
+          "name": "一般觀眾可至二樓欣賞典藏作品；學校與藝文團體如需專人導覽，請提前於線上預約時段。",
+          "type": "text",
+          "props": {
+            "text": "一般觀眾可至二樓欣賞典藏作品；學校與藝文團體如需專人導覽，請提前於線上預約時段。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#44403c"
+          },
+          "children": []
+        },
+        {
+          "id": "n-d1631a3349d6ded9-6",
+          "name": "預約展廳參觀洽詢",
+          "type": "button",
+          "props": {
+            "text": "預約展廳參觀洽詢",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#c2410c",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "按鍵觸覺點擊微壓定",
+            "trigger": "click",
+            "duration": 350,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 5,
+                "scale": 0.95,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.35
+              },
+              {
+                "x": 0,
+                "y": -2,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": -1,
+                "scale": 1.01,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "font-caveat",
+  "name": "Caveat",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Caveat caveat 手寫 協作白板手寫批註、建築草圖旁白與隨性筆記文字 英文 字體",
+  "path": "/library/fonts/families/caveat/family.css",
+  "sha256": "8e8ef0e6403c42253c56961e8051e8cee836b137a14c938ac78c92fdffbd0058",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/caveat",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Caveat",
+    "css": "/library/fonts/families/caveat/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/caveat/family.css",
+      "/library/fonts/families/caveat/caveat-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/caveat/caveat-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/caveat/caveat-cyrillic-400-normal.woff2",
+      "/library/fonts/families/caveat/caveat-cyrillic-400-normal.woff",
+      "/library/fonts/families/caveat/caveat-latin-ext-400-normal.woff2",
+      "/library/fonts/families/caveat/caveat-latin-ext-400-normal.woff",
+      "/library/fonts/families/caveat/caveat-latin-400-normal.woff2",
+      "/library/fonts/families/caveat/caveat-latin-400-normal.woff",
+      "/library/fonts/families/caveat/caveat-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/caveat/caveat-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/caveat/caveat-cyrillic-700-normal.woff2",
+      "/library/fonts/families/caveat/caveat-cyrillic-700-normal.woff",
+      "/library/fonts/families/caveat/caveat-latin-ext-700-normal.woff2",
+      "/library/fonts/families/caveat/caveat-latin-ext-700-normal.woff",
+      "/library/fonts/families/caveat/caveat-latin-700-normal.woff2",
+      "/library/fonts/families/caveat/caveat-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-caveat.txt",
+    "package": "@fontsource/caveat",
+    "version": "5.3.1",
+    "integrity": "sha512-iLWolDy4/kxYfQBOOfiTDNqTCKuGon5sU29GDXPyYJbR3FZABOpjQf+FTnEFhv7yCIY6klQZ1ex6oBi3umnSsQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 16,
+    "countsAs": 1,
+    "description": "手寫 · 協作白板手寫批註、建築草圖旁白與隨性筆記文字",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "id": "n-a8b3ab1249ae754f-1",
+  "name": "食材庫存預警與備料消耗追蹤",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#f7fee7",
+    "color": "#1a2e05"
+  },
+  "children": [
+    {
+      "id": "n-a8b3ab1249ae754f-2",
+      "name": "精準掌握備料節奏，降低食材損耗",
+      "type": "heading",
+      "props": {
+        "text": "精準掌握備料節奏，降低食材損耗",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-a8b3ab1249ae754f-3",
+      "name": "結合歷史銷售節奏與即時點餐消耗，協助廚房在新鮮度與備料量間取得平衡。",
+      "type": "text",
+      "props": {
+        "text": "結合歷史銷售節奏與即時點餐消耗，協助廚房在新鮮度與備料量間取得平衡。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#3f6212",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-a8b3ab1249ae754f-4",
+      "name": "食材庫存預警與備料消耗追蹤",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-a8b3ab1249ae754f-5",
+          "name": "食材庫存預警與備料消耗追蹤",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "22px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-a8b3ab1249ae754f-6",
+              "name": "售罄前即時提醒",
+              "type": "heading",
+              "props": {
+                "text": "售罄前即時提醒",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#4d7c0f",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-a8b3ab1249ae754f-7",
+              "name": "熱門品項接近安全存量時提前通知，方便及時調整菜單或補備。",
+              "type": "text",
+              "props": {
+                "text": "熱門品項接近安全存量時提前通知，方便及時調整菜單或補備。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#374151",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-a8b3ab1249ae754f-8",
+          "name": "食材庫存預警與備料消耗追蹤",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "22px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-a8b3ab1249ae754f-9",
+              "name": "每日消耗對照",
+              "type": "heading",
+              "props": {
+                "text": "每日消耗對照",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#4d7c0f",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-a8b3ab1249ae754f-10",
+              "name": "檢視各時段用量差異，讓採購與前置作業更貼近實際需求。",
+              "type": "text",
+              "props": {
+                "text": "檢視各時段用量差異，讓採購與前置作業更貼近實際需求。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#374151",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-a8b3ab1249ae754f-11",
+      "name": "前往餐飲營運軟體",
+      "type": "button",
+      "props": {
+        "text": "前往餐飲營運軟體",
+        "href": "/software"
+      },
+      "style": {
+        "background": "#4d7c0f",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

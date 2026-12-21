@@ -1,0 +1,301 @@
+{
+  "id": "n-11285081dfe04a18-1",
+  "name": "客製化導入規劃與駐場調校服務",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#fffbeb",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-11285081dfe04a18-2",
+      "name": "貼合現場條件的導入與調校服務",
+      "type": "heading",
+      "props": {
+        "text": "貼合現場條件的導入與調校服務",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-11285081dfe04a18-3",
+      "name": "每個產線與機房環境皆有差異，我們協助完成前期評估、現場調優與交接。",
+      "type": "text",
+      "props": {
+        "text": "每個產線與機房環境皆有差異，我們協助完成前期評估、現場調優與交接。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#57534e",
+        "margin": "0 auto 32px auto",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-11285081dfe04a18-4",
+      "name": "客製化導入規劃與駐場調校服務",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "20px",
+        "maxWidth": "1060px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-11285081dfe04a18-5",
+          "name": "客製化導入規劃與駐場調校服務",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-11285081dfe04a18-6",
+              "name": "需求與環境盤點",
+              "type": "heading",
+              "props": {
+                "text": "需求與環境盤點",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#b45309",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-11285081dfe04a18-7",
+              "name": "釐清目標吞吐、空間限制與既有設備介面，擬定務實時程。",
+              "type": "text",
+              "props": {
+                "text": "釐清目標吞吐、空間限制與既有設備介面，擬定務實時程。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#292524",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-11285081dfe04a18-8",
+          "name": "客製化導入規劃與駐場調校服務",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-11285081dfe04a18-9",
+              "name": "現場基準調校",
+              "type": "heading",
+              "props": {
+                "text": "現場基準調校",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#b45309",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-11285081dfe04a18-10",
+              "name": "依據實際工作負載調整排程與散熱參數，發揮穩健表現。",
+              "type": "text",
+              "props": {
+                "text": "依據實際工作負載調整排程與散熱參數，發揮穩健表現。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#292524",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-11285081dfe04a18-11",
+          "name": "客製化導入規劃與駐場調校服務",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-11285081dfe04a18-12",
+              "name": "操作與維運移交",
+              "type": "heading",
+              "props": {
+                "text": "操作與維運移交",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#b45309",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-11285081dfe04a18-13",
+              "name": "提供實作課程與手冊，讓內部團隊能獨立日常操作與排查。",
+              "type": "text",
+              "props": {
+                "text": "提供實作課程與手冊，讓內部團隊能獨立日常操作與排查。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#292524",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-11285081dfe04a18-14",
+      "name": "客製化導入規劃與駐場調校服務",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-11285081dfe04a18-15",
+          "name": "預約導入諮詢",
+          "type": "button",
+          "props": {
+            "text": "預約導入諮詢",
+            "href": "/contact"
+          },
+          "style": {
+            "background": "#b45309",
+            "color": "#ffffff",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

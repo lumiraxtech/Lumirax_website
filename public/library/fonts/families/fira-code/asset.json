@@ -1,0 +1,59 @@
+{
+  "id": "font-fira-code",
+  "name": "Fira Code",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Fira Code fira-code 英文 字體 英文字型 monospace",
+  "path": "/library/fonts/families/fira-code/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/fira-code",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "dcf981189bffecc3e19d4b759601af5681c54fd8841d99f26e8e01fb1d90a55a",
+  "meta": {
+    "family": "Fira Code",
+    "css": "/library/fonts/families/fira-code/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/fira-code/family.css",
+      "/library/fonts/families/fira-code/fira-code-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/fira-code/fira-code-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/fira-code/fira-code-cyrillic-400-normal.woff2",
+      "/library/fonts/families/fira-code/fira-code-cyrillic-400-normal.woff",
+      "/library/fonts/families/fira-code/fira-code-greek-ext-400-normal.woff2",
+      "/library/fonts/families/fira-code/fira-code-greek-ext-400-normal.woff",
+      "/library/fonts/families/fira-code/fira-code-greek-400-normal.woff2",
+      "/library/fonts/families/fira-code/fira-code-greek-400-normal.woff",
+      "/library/fonts/families/fira-code/fira-code-symbols2-400-normal.woff2",
+      "/library/fonts/families/fira-code/fira-code-symbols2-400-normal.woff",
+      "/library/fonts/families/fira-code/fira-code-latin-ext-400-normal.woff2",
+      "/library/fonts/families/fira-code/fira-code-latin-ext-400-normal.woff",
+      "/library/fonts/families/fira-code/fira-code-latin-400-normal.woff2",
+      "/library/fonts/families/fira-code/fira-code-latin-400-normal.woff",
+      "/library/fonts/families/fira-code/fira-code-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/fira-code/fira-code-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/fira-code/fira-code-cyrillic-700-normal.woff2",
+      "/library/fonts/families/fira-code/fira-code-cyrillic-700-normal.woff",
+      "/library/fonts/families/fira-code/fira-code-greek-ext-700-normal.woff2",
+      "/library/fonts/families/fira-code/fira-code-greek-ext-700-normal.woff",
+      "/library/fonts/families/fira-code/fira-code-greek-700-normal.woff2",
+      "/library/fonts/families/fira-code/fira-code-greek-700-normal.woff",
+      "/library/fonts/families/fira-code/fira-code-symbols2-700-normal.woff2",
+      "/library/fonts/families/fira-code/fira-code-symbols2-700-normal.woff",
+      "/library/fonts/families/fira-code/fira-code-latin-ext-700-normal.woff2",
+      "/library/fonts/families/fira-code/fira-code-latin-ext-700-normal.woff",
+      "/library/fonts/families/fira-code/fira-code-latin-700-normal.woff2",
+      "/library/fonts/families/fira-code/fira-code-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-fira-code.txt",
+    "package": "@fontsource/fira-code",
+    "version": "5.3.1",
+    "integrity": "sha512-8wNl/W7XnXCLCK7NP53+Va3MMfiyrynTX9Zqx08U3GRYmVpZgXM5lCFdFM/9cfsHJ/b8tIpSVzKnch502O7cBQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 28
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "font-permanent-marker",
+  "name": "Permanent Marker",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Permanent Marker permanent-marker 展示 街頭餐飲手寫看板、電競塗鴉視覺與粗獷麥克筆標註 英文 字體",
+  "path": "/library/fonts/families/permanent-marker/family.css",
+  "sha256": "9252d0bf26ac614164dfc41ac15fa5d35dd21615a449edfa0e21d9dae394cb27",
+  "license": "Apache-2.0",
+  "source": "https://fontsource.org/fonts/permanent-marker",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Permanent Marker",
+    "css": "/library/fonts/families/permanent-marker/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/permanent-marker/family.css",
+      "/library/fonts/families/permanent-marker/permanent-marker-latin-400-normal.woff2",
+      "/library/fonts/families/permanent-marker/permanent-marker-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-permanent-marker.txt",
+    "package": "@fontsource/permanent-marker",
+    "version": "5.3.1",
+    "integrity": "sha512-SFmKIu0K0K5kV1nXKgkQy/xvWv9bxaTu4+Dtylo9tbE0PQZYgyR2L1Q5au0jX8oou+YK81hpwILA9z7/fgSy5w==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 2,
+    "countsAs": 1,
+    "description": "展示 · 街頭餐飲手寫看板、電競塗鴉視覺與粗獷麥克筆標註",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

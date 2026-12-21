@@ -1,0 +1,49 @@
+{
+  "id": "polyhaven-model-metal_toolbox",
+  "name": "金屬工具箱 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "金屬工具箱 現場工程師裝備展示、隨行維修工具收納視覺 vintage rustic garage workshop metal storage shed construction carpentry tool chest 三維 產品 實物",
+  "path": "/library/models/polyhaven/metal_toolbox/c7f9826fac78171c.glb",
+  "sha256": "c7f9826fac78171c1d36dc42c98addedbae261857c71baa92178a8944652e4b9",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/metal_toolbox",
+  "author": "Mateusz Sadek",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/metal_toolbox/c7f9826fac78171c.glb",
+    "cover": "/library/models/polyhaven/metal_toolbox/preview.png",
+    "countsAs": 1,
+    "description": "現場工程師裝備展示、隨行維修工具收納視覺",
+    "sourceModelId": "metal_toolbox",
+    "polycount": 14228,
+    "meshCount": 6,
+    "partNames": [
+      "metal_toolbox",
+      "metal_toolbox_tray",
+      "metal_toolbox_handle",
+      "metal_toolbox_handle_latch_l",
+      "metal_toolbox_handle_latch_r",
+      "metal_toolbox_lid"
+    ],
+    "sourceHashes": {
+      "gltf": "9b8d240f1e41e83119771a063e4f4b4bb9ddfefd47f9f5baeda998107aa135c5",
+      "metal_toolbox.bin": "fe5551028e5b398c78c86911abf549010f83831c30b01593ca3eb3d8ba7ceae7",
+      "textures/metal_toolbox_nor_gl_1k.jpg": "7ba19a233bcfff9c3d95b62c3a992c8e19cb2d6355c98d6e12bdc756a8af44cf",
+      "textures/metal_toolbox_diff_1k.jpg": "21e1d21880e49db3fde0457d53b78a70db61234a201da9f0181dd0880b110473",
+      "textures/metal_toolbox_arm_1k.jpg": "97676b2324b105b710904b20bfdeb32bfce3c6b4ccaaf215827b37961fc22763"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "fd0e5d7b95ab4f3566011e46b889b19382ec22baf942312e74054cee5b98c8b7",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

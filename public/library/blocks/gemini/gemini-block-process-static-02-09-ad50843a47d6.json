@@ -1,0 +1,128 @@
+{
+  "id": "n-d45c36749c3b6200-1",
+  "name": "射頻天線近場掃描與方向圖量測順序",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#111317",
+    "color": "#e5e7eb",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-d45c36749c3b6200-2",
+      "name": "天線近場掃描與方向圖量測流程",
+      "type": "heading",
+      "props": {
+        "text": "天線近場掃描與方向圖量測流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#34d399",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-d45c36749c3b6200-3",
+      "name": "校準探頭距離與頻段 → 執行二維掃描網格 → 轉換遠場方向圖（增益數值為虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "校準探頭距離與頻段 → 執行二維掃描網格 → 轉換遠場方向圖（增益數值為虛構示範）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#9ca3af",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-d45c36749c3b6200-4",
+      "name": "射頻測試與量測儀器示範畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-13.png",
+        "alt": "射頻測試與量測儀器示範畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#1f242d",
+        "border": "1px solid #374151",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "215px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-d45c36749c3b6200-5",
+      "name": "查看射頻與測試設備",
+      "type": "button",
+      "props": {
+        "text": "查看射頻與測試設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#10b981",
+        "color": "#062016",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

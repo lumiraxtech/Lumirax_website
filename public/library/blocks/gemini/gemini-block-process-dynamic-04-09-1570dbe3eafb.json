@@ -1,0 +1,180 @@
+{
+  "id": "n-b70233ac05449f05-1",
+  "name": "自動化排程衝突排解分頁與插單摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#111827",
+    "color": "#f3f4f6",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-b70233ac05449f05-2",
+      "name": "產線排程衝突排解與交接流程",
+      "type": "heading",
+      "props": {
+        "text": "產線排程衝突排解與交接流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#34d399",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-b70233ac05449f05-3",
+      "name": "自動化排程衝突排解分頁與插單摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "輸入與時間",
+            "body": "匯入工單優先級與機台可用時段，排程重算窗口示範為每 30 分鐘（虛構）。"
+          },
+          {
+            "title": "驗證與責任",
+            "body": "檢核機台負荷率與交期風險，由生管主管確認後下發工單（虛構）。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 14px 0",
+        "background": "#1f2937",
+        "color": "#f3f4f6",
+        "border": "1px solid #374151",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "指標卡分步升起",
+        "trigger": "entrance",
+        "duration": 1600,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "linear",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 120,
+            "scale": 0.95,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 64,
+            "scale": 0.97,
+            "opacity": 0.55,
+            "rotate": 0,
+            "blur": 3,
+            "offset": 0.36
+          },
+          {
+            "x": 0,
+            "y": 64,
+            "scale": 0.97,
+            "opacity": 0.55,
+            "rotate": 0,
+            "blur": 3,
+            "offset": 0.54
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-b70233ac05449f05-4",
+      "name": "自動化排程衝突排解分頁與插單摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外規則：高優先急件插單",
+            "body": "急件插入時自動評估受影響工單交期並標記需協調之客戶批次。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 18px 0",
+        "background": "#172030",
+        "color": "#a7f3d0",
+        "border": "1px solid #065f46",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-b70233ac05449f05-5",
+      "name": "探索排程管理軟體",
+      "type": "button",
+      "props": {
+        "text": "探索排程管理軟體",
+        "href": "/software"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#10b981",
+        "color": "#062016",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

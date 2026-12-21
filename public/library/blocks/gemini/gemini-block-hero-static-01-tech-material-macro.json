@@ -1,0 +1,187 @@
+{
+  "id": "n-8f26f7d9d0ca256a-1",
+  "name": "精密機構材質微距橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "60px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#12161f",
+    "color": "#f1f5f9"
+  },
+  "children": [
+    {
+      "id": "n-8f26f7d9d0ca256a-2",
+      "name": "精密機構材質微距橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "end"
+      },
+      "children": [
+        {
+          "id": "n-8f26f7d9d0ca256a-3",
+          "name": "以精密表面工藝定義硬體可靠性",
+          "type": "heading",
+          "props": {
+            "text": "以精密表面工藝定義硬體可靠性",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 40,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-8f26f7d9d0ca256a-4",
+          "name": "從微米級公差控制到低熱漂移結構，每一組元件皆為長期穩定運作而打造。",
+          "type": "text",
+          "props": {
+            "text": "從微米級公差控制到低熱漂移結構，每一組元件皆為長期穩定運作而打造。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#94a3b8",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-8f26f7d9d0ca256a-5",
+      "name": "精密科技設備金屬表面與光學結構細節",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-02.png",
+        "alt": "精密科技設備金屬表面與光學結構細節"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-8f26f7d9d0ca256a-6",
+      "name": "精密機構材質微距橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr auto",
+        "gap": "20px",
+        "padding": "4px 0 0 0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-8f26f7d9d0ca256a-7",
+          "name": "支援自動化產線整合、遠端診斷與模組化維護。",
+          "type": "text",
+          "props": {
+            "text": "支援自動化產線整合、遠端診斷與模組化維護。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.5,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-8f26f7d9d0ca256a-8",
+          "name": "檢視設備規格",
+          "type": "button",
+          "props": {
+            "text": "檢視設備規格",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#22d3ee",
+            "color": "#082f49",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

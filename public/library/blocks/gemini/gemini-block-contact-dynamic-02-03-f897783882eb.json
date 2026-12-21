@@ -1,0 +1,216 @@
+{
+  "id": "n-54876d7eed8f3c22-1",
+  "name": "雷射干涉微距校準諮詢動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#101b2b",
+    "color": "#f8fafc",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-54876d7eed8f3c22-2",
+      "name": "雷射干涉微距校準諮詢動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-54876d7eed8f3c22-3",
+          "name": "雷射干涉微距校準諮詢動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-54876d7eed8f3c22-4",
+              "name": "雷射干涉位移校準與諮詢",
+              "type": "heading",
+              "props": {
+                "text": "雷射干涉位移校準與諮詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-54876d7eed8f3c22-5",
+              "name": "協助消除空氣折射率漂移與光路對準誤差，支援多軸工作台精度驗證。",
+              "type": "text",
+              "props": {
+                "text": "協助消除空氣折射率漂移與光路對準誤差，支援多軸工作台精度驗證。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-54876d7eed8f3c22-6",
+              "name": "interfero-cal@example-nanometrology.org｜(03) 6500-7340",
+              "type": "text",
+              "props": {
+                "text": "interfero-cal@example-nanometrology.org｜(03) 6500-7340"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#60a5fa"
+              },
+              "children": []
+            },
+            {
+              "id": "n-54876d7eed8f3c22-7",
+              "name": "預約位移校準",
+              "type": "button",
+              "props": {
+                "text": "預約位移校準",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 20px",
+                "background": "#3b82f6",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-54876d7eed8f3c22-8",
+          "name": "雷射干涉儀光學量測鏡組",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-06.png",
+            "alt": "雷射干涉儀光學量測鏡組"
+          },
+          "style": {
+            "width": "100%",
+            "height": "210px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "干涉儀載台分段循環",
+            "trigger": "loop",
+            "duration": 3100,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": -8,
+                "scale": 1.01,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.28
+              },
+              {
+                "x": 16,
+                "y": -8,
+                "scale": 1.01,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.46
+              },
+              {
+                "x": -6,
+                "y": 4,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

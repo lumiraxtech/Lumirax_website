@@ -1,0 +1,1376 @@
+{
+  "id": "orbita",
+  "schemaVersion": 1,
+  "name": "AERIS 晶澈量測 · 靜態精選",
+  "brand": "AERIS 晶澈量測",
+  "tagline": "以光學干涉與微位移量測校準產線每一微米。",
+  "theme": {
+    "dark": "#111827",
+    "accent": "#0057B8",
+    "background": "#F7F9FC",
+    "font": "Consolas,\"Microsoft JhengHei\",monospace",
+    "radius": 8
+  },
+  "pages": [
+    {
+      "id": "aeris-page-0",
+      "name": "首頁",
+      "slug": "",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "首頁｜AERIS 晶澈量測",
+        "description": "AERIS 晶澈量測實驗室型錄首頁，呈現光學檢測設備與即時工程指標。"
+      },
+      "nodes": [
+        {
+          "id": "aeris-0-1",
+          "name": "首頁",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "aeris-0-2",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "56px 24px",
+                "background": "#FFFFFF",
+                "color": "#111827",
+                "display": "grid",
+                "gap": "28px",
+                "gridTemplateColumns": "1.15fr 0.85fr",
+                "alignItems": "center"
+              },
+              "children": [
+                {
+                  "id": "aeris-0-3",
+                  "name": "首頁",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "14px",
+                    "maxWidth": "580px"
+                  },
+                  "children": [
+                    {
+                      "id": "aeris-0-4",
+                      "name": "次奈米光學量測模組",
+                      "type": "heading",
+                      "props": {
+                        "text": "次奈米光學量測模組",
+                        "level": 1
+                      },
+                      "style": {
+                        "fontSize": "38px",
+                        "fontWeight": "700",
+                        "lineHeight": "1.2",
+                        "letterSpacing": "-0.02em",
+                        "color": "#111827"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 38
+                        }
+                      }
+                    },
+                    {
+                      "id": "aeris-0-5",
+                      "name": "0.15 nm 重複精度｜12 吋晶圓與微機電封裝線上抽檢系統。",
+                      "type": "text",
+                      "props": {
+                        "text": "0.15 nm 重複精度｜12 吋晶圓與微機電封裝線上抽檢系統。"
+                      },
+                      "style": {
+                        "fontSize": "15px",
+                        "lineHeight": "1.6",
+                        "color": "#374151"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "aeris-0-6",
+                      "name": "瀏覽量測儀器型錄",
+                      "type": "button",
+                      "props": {
+                        "text": "瀏覽量測儀器型錄",
+                        "href": "/discover"
+                      },
+                      "style": {
+                        "padding": "12px 20px",
+                        "background": "#0057B8",
+                        "color": "#FFFFFF",
+                        "borderRadius": "4px",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "display": "inline-block"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "aeris-0-7",
+                  "name": "光學晶圓檢測設備於潔淨量測台運作",
+                  "type": "image",
+                  "props": {
+                    "src": "/library/generated/gemini-wafer-inspection.png",
+                    "alt": "光學晶圓檢測設備於潔淨量測台運作"
+                  },
+                  "style": {
+                    "width": "100%",
+                    "height": "320px",
+                    "objectFit": "cover",
+                    "borderRadius": "6px",
+                    "border": "1px solid #D1D5DB"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "height": "auto",
+                      "maxHeight": 430
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "aeris-0-8",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "44px 24px",
+                "background": "#F7F9FC",
+                "color": "#111827",
+                "display": "grid",
+                "gap": "20px"
+              },
+              "children": [
+                {
+                  "id": "aeris-0-9",
+                  "name": "關鍵量測尺度規格",
+                  "type": "heading",
+                  "props": {
+                    "text": "關鍵量測尺度規格",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "24px",
+                    "fontWeight": "700",
+                    "color": "#111827"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "aeris-0-10",
+                  "name": "首頁",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "16px",
+                    "gridTemplateColumns": "repeat(3, 1fr)"
+                  },
+                  "children": [
+                    {
+                      "id": "aeris-0-11",
+                      "name": "[SCALE-01] 掃描行程 300 × 300 mm，定位抖動小於 1.2 nm。",
+                      "type": "text",
+                      "props": {
+                        "text": "[SCALE-01] 掃描行程 300 × 300 mm，定位抖動小於 1.2 nm。"
+                      },
+                      "style": {
+                        "padding": "18px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #E5E7EB",
+                        "borderRadius": "4px",
+                        "fontSize": "14px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "aeris-0-12",
+                      "name": "[SCALE-02] 雙頻雷射干涉回授，取樣頻率達 50 kHz。",
+                      "type": "text",
+                      "props": {
+                        "text": "[SCALE-02] 雙頻雷射干涉回授，取樣頻率達 50 kHz。"
+                      },
+                      "style": {
+                        "padding": "18px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #E5E7EB",
+                        "borderRadius": "4px",
+                        "fontSize": "14px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "aeris-0-13",
+                      "name": "[SCALE-03] 溫度漂移補償範圍 18°C 至 26°C，解析度 0.05 nm。",
+                      "type": "text",
+                      "props": {
+                        "text": "[SCALE-03] 溫度漂移補償範圍 18°C 至 26°C，解析度 0.05 nm。"
+                      },
+                      "style": {
+                        "padding": "18px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #E5E7EB",
+                        "borderRadius": "4px",
+                        "fontSize": "14px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "aeris-0-14",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "44px 24px",
+                "background": "#0F172A",
+                "color": "#F8FAFC",
+                "display": "grid",
+                "gap": "16px"
+              },
+              "children": [
+                {
+                  "id": "aeris-0-15",
+                  "name": "預約產線樣品量測驗證",
+                  "type": "heading",
+                  "props": {
+                    "text": "預約產線樣品量測驗證",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "24px",
+                    "fontWeight": "700",
+                    "color": "#F8FAFC"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "aeris-0-16",
+                  "name": "提供晶圓片、光罩或感測模組寄送量測與原始干涉數據報告。",
+                  "type": "text",
+                  "props": {
+                    "text": "提供晶圓片、光罩或感測模組寄送量測與原始干涉數據報告。"
+                  },
+                  "style": {
+                    "fontSize": "14px",
+                    "lineHeight": "1.6",
+                    "color": "#CBD5E1"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "aeris-0-17",
+                  "name": "前往聯絡與樣測申請",
+                  "type": "button",
+                  "props": {
+                    "text": "前往聯絡與樣測申請",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "padding": "11px 18px",
+                    "background": "#0057B8",
+                    "color": "#FFFFFF",
+                    "borderRadius": "4px",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "aeris-page-1",
+      "name": "儀器型錄",
+      "slug": "discover",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "儀器型錄｜AERIS 晶澈量測",
+        "description": "展示四款核心光電量測與環境測試設備，附工程註解與規格摘要。"
+      },
+      "nodes": [
+        {
+          "id": "aeris-1-1",
+          "name": "儀器型錄",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "aeris-1-2",
+              "name": "儀器型錄",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#FFFFFF",
+                "color": "#111827",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "aeris-1-3",
+                  "name": "精密量測儀器型錄",
+                  "type": "heading",
+                  "props": {
+                    "text": "精密量測儀器型錄",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "700",
+                    "color": "#111827"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "aeris-1-4",
+                  "name": "四款模組化光學與環境量測單元，支援機台整合與離線校正。",
+                  "type": "text",
+                  "props": {
+                    "text": "四款模組化光學與環境量測單元，支援機台整合與離線校正。"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "color": "#374151"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "aeris-1-5",
+              "name": "儀器型錄",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#F7F9FC",
+                "color": "#111827",
+                "display": "grid",
+                "gap": "24px",
+                "gridTemplateColumns": "repeat(2, 1fr)"
+              },
+              "children": [
+                {
+                  "id": "aeris-1-6",
+                  "name": "儀器型錄",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "20px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #D1D5DB",
+                    "borderRadius": "6px",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "aeris-1-7",
+                      "name": "晶圓微距探針台進行微區電性與光學量測",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-technology-14.png",
+                        "alt": "晶圓微距探針台進行微區電性與光學量測"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover",
+                        "borderRadius": "4px"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "aeris-1-8",
+                      "name": "AER-P10 微距探針量測台",
+                      "type": "heading",
+                      "props": {
+                        "text": "AER-P10 微距探針量測台",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "aeris-1-9",
+                      "name": "註解：微米級探針接觸力控 0.2–5.0 gf，適用於微焊墊與光波導測試。",
+                      "type": "text",
+                      "props": {
+                        "text": "註解：微米級探針接觸力控 0.2–5.0 gf，適用於微焊墊與光波導測試。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#4B5563"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "aeris-1-10",
+                  "name": "儀器型錄",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "20px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #D1D5DB",
+                    "borderRadius": "6px",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "aeris-1-11",
+                      "name": "工廠邊緣運算設備機箱與散熱模組",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-technology-04.png",
+                        "alt": "工廠邊緣運算設備機箱與散熱模組"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover",
+                        "borderRadius": "4px"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "aeris-1-12",
+                      "name": "AER-E40 產線邊緣擷取盒",
+                      "type": "heading",
+                      "props": {
+                        "text": "AER-E40 產線邊緣擷取盒",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "aeris-1-13",
+                      "name": "註解：支援 10GbE 影像串流與硬體時間戳同步，單機延遲低於 1.8 ms。",
+                      "type": "text",
+                      "props": {
+                        "text": "註解：支援 10GbE 影像串流與硬體時間戳同步，單機延遲低於 1.8 ms。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#4B5563"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "aeris-1-14",
+                  "name": "儀器型錄",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "20px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #D1D5DB",
+                    "borderRadius": "6px",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "aeris-1-15",
+                      "name": "耐候環境試驗箱內部溫濕度測試艙",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-technology-39.jpeg",
+                        "alt": "耐候環境試驗箱內部溫濕度測試艙"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover",
+                        "borderRadius": "4px"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "aeris-1-16",
+                      "name": "AER-C80 熱應力光學艙",
+                      "type": "heading",
+                      "props": {
+                        "text": "AER-C80 熱應力光學艙",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "aeris-1-17",
+                      "name": "註解：溫控範圍 -40°C 至 +125°C，艙內配置低畸變石英觀測窗。",
+                      "type": "text",
+                      "props": {
+                        "text": "註解：溫控範圍 -40°C 至 +125°C，艙內配置低畸變石英觀測窗。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#4B5563"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "aeris-1-18",
+                  "name": "儀器型錄",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "20px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #D1D5DB",
+                    "borderRadius": "6px",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "aeris-1-19",
+                      "name": "離岸風機發電機與高扭力感測結構",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-technology-24.png",
+                        "alt": "離岸風機發電機與高扭力感測結構"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover",
+                        "borderRadius": "4px"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "aeris-1-20",
+                      "name": "AER-V20 應變光纖擷取儀",
+                      "type": "heading",
+                      "props": {
+                        "text": "AER-V20 應變光纖擷取儀",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "aeris-1-21",
+                      "name": "註解：抗電磁干擾光纖解調模組，適用於大型旋轉機組與結構監測。",
+                      "type": "text",
+                      "props": {
+                        "text": "註解：抗電磁干擾光纖解調模組，適用於大型旋轉機組與結構監測。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#4B5563"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "aeris-1-22",
+              "name": "儀器型錄",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "36px 24px",
+                "background": "#FFFFFF",
+                "color": "#111827",
+                "display": "grid",
+                "gap": "14px"
+              },
+              "children": [
+                {
+                  "id": "aeris-1-23",
+                  "name": "了解量測校正方法論",
+                  "type": "heading",
+                  "props": {
+                    "text": "了解量測校正方法論",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "aeris-1-24",
+                  "name": "閱讀晶澈量測工程故事",
+                  "type": "button",
+                  "props": {
+                    "text": "閱讀晶澈量測工程故事",
+                    "href": "/story"
+                  },
+                  "style": {
+                    "padding": "10px 18px",
+                    "background": "#0057B8",
+                    "color": "#FFFFFF",
+                    "borderRadius": "4px",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "aeris-page-2",
+      "name": "工程故事",
+      "slug": "story",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "工程故事｜AERIS 晶澈量測",
+        "description": "說明 AERIS 晶澈量測的溯源校準歷程與光學隔振工程。"
+      },
+      "nodes": [
+        {
+          "id": "aeris-2-1",
+          "name": "工程故事",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "aeris-2-2",
+              "name": "工程故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#FFFFFF",
+                "color": "#111827",
+                "display": "grid",
+                "gap": "14px"
+              },
+              "children": [
+                {
+                  "id": "aeris-2-3",
+                  "name": "從干涉條紋到可追溯尺度",
+                  "type": "heading",
+                  "props": {
+                    "text": "從干涉條紋到可追溯尺度",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "aeris-2-4",
+                  "name": "AERIS 晶澈量測成立於 2019 年，專注於消除高頻微振動與熱梯度對光學量測的干擾。",
+                  "type": "text",
+                  "props": {
+                    "text": "AERIS 晶澈量測成立於 2019 年，專注於消除高頻微振動與熱梯度對光學量測的干擾。"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "lineHeight": "1.65",
+                    "color": "#374151"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "aeris-2-5",
+              "name": "工程故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#F7F9FC",
+                "color": "#111827",
+                "display": "grid",
+                "gap": "18px"
+              },
+              "children": [
+                {
+                  "id": "aeris-2-6",
+                  "name": "三項工程實作里程碑",
+                  "type": "heading",
+                  "props": {
+                    "text": "三項工程實作里程碑",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "aeris-2-7",
+                  "name": "工程故事",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "14px",
+                    "gridTemplateColumns": "repeat(3, 1fr)"
+                  },
+                  "children": [
+                    {
+                      "id": "aeris-2-8",
+                      "name": "2019 零點五赫茲氣浮台：降低地板低頻微震對干涉光路的相位偏移。",
+                      "type": "text",
+                      "props": {
+                        "text": "2019 零點五赫茲氣浮台：降低地板低頻微震對干涉光路的相位偏移。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #E5E7EB",
+                        "borderRadius": "4px",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "aeris-2-9",
+                      "name": "2022 雙波長補償光頭：即時修正空氣折射率變化引起的量測漂移。",
+                      "type": "text",
+                      "props": {
+                        "text": "2022 雙波長補償光頭：即時修正空氣折射率變化引起的量測漂移。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #E5E7EB",
+                        "borderRadius": "4px",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "aeris-2-10",
+                      "name": "2025 自動化晶圓校準矩陣：單次載入完成 49 點平面度與線寬比對。",
+                      "type": "text",
+                      "props": {
+                        "text": "2025 自動化晶圓校準矩陣：單次載入完成 49 點平面度與線寬比對。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #E5E7EB",
+                        "borderRadius": "4px",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "aeris-2-11",
+              "name": "工程故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "36px 24px",
+                "background": "#FFFFFF",
+                "color": "#111827",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "aeris-2-12",
+                  "name": "預約技術工程師評估",
+                  "type": "heading",
+                  "props": {
+                    "text": "預約技術工程師評估",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "aeris-2-13",
+                  "name": "聯絡量測應用團隊",
+                  "type": "button",
+                  "props": {
+                    "text": "聯絡量測應用團隊",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "padding": "10px 18px",
+                    "background": "#0057B8",
+                    "color": "#FFFFFF",
+                    "borderRadius": "4px",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "aeris-page-3",
+      "name": "聯絡我們",
+      "slug": "contact",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "聯絡我們｜AERIS 晶澈量測",
+        "description": "提供 AERIS 晶澈量測示範實驗室地址、聯絡信箱與線上需求表單。"
+      },
+      "nodes": [
+        {
+          "id": "aeris-3-1",
+          "name": "聯絡我們",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "aeris-3-2",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#FFFFFF",
+                "color": "#111827",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "aeris-3-3",
+                  "name": "聯絡 AERIS 量測實驗室",
+                  "type": "heading",
+                  "props": {
+                    "text": "聯絡 AERIS 量測實驗室",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "aeris-3-4",
+                  "name": "示範地址：新竹科學園區光復示範路 18 號 4 樓｜電子郵件：service@aeris-metrology.example",
+                  "type": "text",
+                  "props": {
+                    "text": "示範地址：新竹科學園區光復示範路 18 號 4 樓｜電子郵件：service@aeris-metrology.example"
+                  },
+                  "style": {
+                    "fontSize": "14px",
+                    "lineHeight": "1.6",
+                    "color": "#374151"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "aeris-3-5",
+                  "name": "發送電子郵件至實驗室",
+                  "type": "button",
+                  "props": {
+                    "text": "發送電子郵件至實驗室",
+                    "href": "mailto:service@aeris-metrology.example"
+                  },
+                  "style": {
+                    "padding": "10px 16px",
+                    "background": "#FFFFFF",
+                    "color": "#0057B8",
+                    "border": "1px solid #0057B8",
+                    "borderRadius": "4px",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "aeris-3-6",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#F7F9FC",
+                "color": "#111827",
+                "display": "grid",
+                "gap": "16px",
+                "maxWidth": "680px"
+              },
+              "children": [
+                {
+                  "id": "aeris-3-7",
+                  "name": "聯絡我們",
+                  "type": "form",
+                  "props": {
+                    "title": "量測需求與設備諮詢單",
+                    "button": "送出量測需求",
+                    "success": "需求已儲存於本機示範工作區。"
+                  },
+                  "style": {
+                    "padding": "24px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #D1D5DB",
+                    "borderRadius": "6px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "aeris-3-8",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "32px 24px",
+                "background": "#FFFFFF",
+                "color": "#111827",
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "aeris-3-9",
+                  "name": "返回首頁或繼續瀏覽型錄",
+                  "type": "heading",
+                  "props": {
+                    "text": "返回首頁或繼續瀏覽型錄",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "20px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "aeris-3-10",
+                  "name": "回到 AERIS 首頁",
+                  "type": "button",
+                  "props": {
+                    "text": "回到 AERIS 首頁",
+                    "href": "/"
+                  },
+                  "style": {
+                    "padding": "10px 16px",
+                    "background": "#0057B8",
+                    "color": "#FFFFFF",
+                    "borderRadius": "4px",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "collections": {},
+  "components": [],
+  "settings": {
+    "siteUrl": "https://aeris.example",
+    "locale": "zh-Hant",
+    "contactEmail": "hello@orbita.example",
+    "navigation": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "儀器型錄",
+        "href": "/discover"
+      },
+      {
+        "label": "工程故事",
+        "href": "/story"
+      },
+      {
+        "label": "聯絡我們",
+        "href": "/contact"
+      }
+    ],
+    "fontCss": [],
+    "footerText": "AERIS 晶澈量測 · 虛構品牌原創範本",
+    "materialAttributions": []
+  }
+}

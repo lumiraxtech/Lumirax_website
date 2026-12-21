@@ -1,0 +1,177 @@
+{
+  "id": "n-03d997c39b6302db-1",
+  "name": "廚餘回收分類與堆肥循環處理流程",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#f6f5ee",
+    "color": "#1e2923",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-03d997c39b6302db-2",
+      "name": "廚餘分類瀝水與循環回收流程",
+      "type": "heading",
+      "props": {
+        "text": "廚餘分類瀝水與循環回收流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#2f4f3e",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-03d997c39b6302db-3",
+      "name": "餐後分類收集與瀝水 → 密封存放並記錄重量 → 交由回收循環處理（示範重量為虛構）。",
+      "type": "text",
+      "props": {
+        "text": "餐後分類收集與瀝水 → 密封存放並記錄重量 → 交由回收循環處理（示範重量為虛構）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#3f4d44",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-03d997c39b6302db-4",
+      "name": "餐飲空間與永續食材管理示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-dining-06.png",
+        "alt": "餐飲空間與永續食材管理示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#e7e5dc",
+        "border": "1px solid #b5b2a4",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "210px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "階台升起駐留",
+        "trigger": "scroll",
+        "duration": 1950,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 150,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 16,
+            "scale": 1,
+            "opacity": 0.95,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.58
+          },
+          {
+            "x": 0,
+            "y": 16,
+            "scale": 1,
+            "opacity": 0.95,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.76
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-03d997c39b6302db-5",
+      "name": "洽詢餐飲永續與合作",
+      "type": "button",
+      "props": {
+        "text": "洽詢餐飲永續與合作",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#2f4f3e",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

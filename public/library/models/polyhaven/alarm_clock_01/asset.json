@@ -1,0 +1,47 @@
+{
+  "id": "polyhaven-model-alarm_clock_01",
+  "name": "電子鬧鐘 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "電子鬧鐘 辦公桌擺件與智慧提醒概念展示、日常時間管理硬體 clock time alarm bedside old 90s watch blue aqua 三維 產品 實物",
+  "path": "/library/models/polyhaven/alarm_clock_01/d73e0d70d91d8d15.glb",
+  "sha256": "d73e0d70d91d8d159c7978630eb86d659055ec1d5fb2046ecda83f4456430e9a",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/alarm_clock_01",
+  "author": "Yann Kervran、James Ray Cock",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/alarm_clock_01/d73e0d70d91d8d15.glb",
+    "cover": "/library/models/polyhaven/alarm_clock_01/preview.png",
+    "countsAs": 1,
+    "description": "辦公桌擺件與智慧提醒概念展示、日常時間管理硬體",
+    "sourceModelId": "alarm_clock_01",
+    "polycount": 13006,
+    "meshCount": 4,
+    "partNames": [
+      "alarm_clock_01",
+      "houd_hand",
+      "minute_hand",
+      "second_hand"
+    ],
+    "sourceHashes": {
+      "gltf": "ca16e83e334e28f8eaf2bf1fbf8ce043b7e4fe5d0e171d01a264b12f5f42a78c",
+      "alarm_clock_01.bin": "74b589dc31596fe9350e8ef6d123571955d58cee9955060d831fa0f3055758c6",
+      "textures/alarm_clock_01_nor_gl_1k.jpg": "a0a7b35de5712e23d06832e49516ec0e1170aa159eb60ec9b2af0b0df2102fa4",
+      "textures/alarm_clock_01_diff_1k.jpg": "deb82094c2c1aa8cda0a0ce7192b193a81c5376743344503764abbcd2db19ac1",
+      "textures/alarm_clock_01_arm_1k.jpg": "99727eb8908dfea5aac2a2353af7ff60857e40c50b396d7efbe15df685fe4918"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "17febf7e5670e8cff723299e07217cbecacd97d5e7d876a0968254e12b8e2dc8",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

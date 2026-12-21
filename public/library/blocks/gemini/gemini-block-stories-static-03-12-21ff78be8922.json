@@ -1,0 +1,146 @@
+{
+  "id": "n-6e058d6e29dd2f3e-1",
+  "name": "測試治具設計與驗證故事誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-6e058d6e29dd2f3e-2",
+      "name": "測試治具設計與驗證故事誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.3fr 0.7fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-6e058d6e29dd2f3e-3",
+          "name": "測試治具定位與快速換線驗證",
+          "type": "heading",
+          "props": {
+            "text": "測試治具定位與快速換線驗證",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.25,
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-6e058d6e29dd2f3e-4",
+          "name": "預約治具諮詢",
+          "type": "button",
+          "props": {
+            "text": "預約治具諮詢",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-6e058d6e29dd2f3e-5",
+      "name": "自動化測試治具與工程設備畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-17.png",
+        "alt": "自動化測試治具與工程設備畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-6e058d6e29dd2f3e-6",
+      "name": "透過快拆定位與防呆設計，縮短多型號切換時間並維持量測基準一致。",
+      "type": "text",
+      "props": {
+        "text": "透過快拆定位與防呆設計，縮短多型號切換時間並維持量測基準一致。"
+      },
+      "style": {
+        "padding": "14px 18px",
+        "margin": "0",
+        "width": "100%",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": 1.6,
+        "borderRadius": "8px",
+        "background": "#ffffff",
+        "color": "#334155",
+        "textAlign": "left"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

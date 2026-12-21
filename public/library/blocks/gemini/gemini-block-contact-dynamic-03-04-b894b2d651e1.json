@@ -1,0 +1,260 @@
+{
+  "id": "n-c29fe211728d46aa-1",
+  "name": "雲端叢集服務涵蓋與分工窗口動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#111629",
+    "color": "#f8fafc",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-c29fe211728d46aa-2",
+      "name": "雲端叢集服務涵蓋與分工窗口動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-c29fe211728d46aa-3",
+          "name": "雲端叢集服務涵蓋與分工窗口動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-c29fe211728d46aa-4",
+              "name": "叢集服務涵蓋與分工窗口",
+              "type": "heading",
+              "props": {
+                "text": "叢集服務涵蓋與分工窗口",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-c29fe211728d46aa-5",
+              "name": "服務涵蓋混合雲拓撲、容錯排程與安全稽核；架構諮詢由方案團隊負責，日常維運由值班工程師全天候分流。",
+              "type": "text",
+              "props": {
+                "text": "服務涵蓋混合雲拓撲、容錯排程與安全稽核；架構諮詢由方案團隊負責，日常維運由值班工程師全天候分流。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-c29fe211728d46aa-6",
+              "name": "方案窗口：arch-desk@example-cloudscale.org｜維運值班：noc-duty@example-cloudscale.org",
+              "type": "text",
+              "props": {
+                "text": "方案窗口：arch-desk@example-cloudscale.org｜維運值班：noc-duty@example-cloudscale.org"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#a5b4fc"
+              },
+              "children": []
+            },
+            {
+              "id": "n-c29fe211728d46aa-7",
+              "name": "聯絡專線：(02) 7700-8620｜值班時段：每週一至週日 00:00–24:00",
+              "type": "text",
+              "props": {
+                "text": "聯絡專線：(02) 7700-8620｜值班時段：每週一至週日 00:00–24:00"
+              },
+              "style": {
+                "fontSize": "13px",
+                "color": "#94a3b8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-c29fe211728d46aa-8",
+              "name": "雲端叢集服務涵蓋與分工窗口動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-c29fe211728d46aa-9",
+                  "name": "對接分工窗口",
+                  "type": "button",
+                  "props": {
+                    "text": "對接分工窗口",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#4f46e5",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-c29fe211728d46aa-10",
+                  "name": "叢集管理軟體",
+                  "type": "button",
+                  "props": {
+                    "text": "叢集管理軟體",
+                    "href": "/software"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#1d2442",
+                    "color": "#e0e7ff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "角隅拉回鎖定",
+            "trigger": "scroll",
+            "duration": 1650,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -160,
+                "y": -100,
+                "scale": 0.92,
+                "opacity": 0.2,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 16,
+                "y": 10,
+                "scale": 1.02,
+                "opacity": 0.98,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.66
+              },
+              {
+                "x": -5,
+                "y": -3,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-c29fe211728d46aa-11",
+          "name": "雲端運算伺服器機櫃與網路架構",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-13.png",
+            "alt": "雲端運算伺服器機櫃與網路架構"
+          },
+          "style": {
+            "width": "100%",
+            "height": "210px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

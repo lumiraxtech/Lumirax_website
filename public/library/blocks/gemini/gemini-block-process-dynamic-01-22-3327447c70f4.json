@@ -1,0 +1,177 @@
+{
+  "id": "n-a6246f8f869ead5b-1",
+  "name": "電競場館舞台燈光與大螢幕切換序列",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#141416",
+    "color": "#f4f4f5",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-a6246f8f869ead5b-2",
+      "name": "舞台燈光 cue 點與螢幕切換順序",
+      "type": "heading",
+      "props": {
+        "text": "舞台燈光 cue 點與螢幕切換順序",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#fb923c",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-a6246f8f869ead5b-3",
+      "name": "啟動開場燈光與音效 → 切換對戰主畫面 → 結束後恢復場燈與轉場（示範為虛構）。",
+      "type": "text",
+      "props": {
+        "text": "啟動開場燈光與音效 → 切換對戰主畫面 → 結束後恢復場燈與轉場（示範為虛構）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#d4d4d8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-a6246f8f869ead5b-4",
+      "name": "電競舞台燈光與大螢幕示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-05.png",
+        "alt": "電競舞台燈光與大螢幕示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#1f1f23",
+        "border": "1px solid #7c2d12",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "210px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "卡規滑入對齊",
+        "trigger": "scroll",
+        "duration": 1650,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -150,
+            "y": 95,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": -22,
+            "y": 14,
+            "scale": 0.99,
+            "opacity": 0.92,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.52
+          },
+          {
+            "x": -22,
+            "y": 14,
+            "scale": 0.99,
+            "opacity": 0.92,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.68
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-a6246f8f869ead5b-5",
+      "name": "洽詢電競活動與合作",
+      "type": "button",
+      "props": {
+        "text": "洽詢電競活動與合作",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#f97316",
+        "color": "#141416",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

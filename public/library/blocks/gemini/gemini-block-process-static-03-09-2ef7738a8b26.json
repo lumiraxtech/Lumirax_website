@@ -1,0 +1,186 @@
+{
+  "id": "n-c9db03b8deac06b2-1",
+  "name": "電競賽事主機與網路壓測流程",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#090d16",
+    "color": "#f1f5f9"
+  },
+  "children": [
+    {
+      "id": "n-c9db03b8deac06b2-2",
+      "name": "賽前機台校調與網路穩定驗證",
+      "type": "heading",
+      "props": {
+        "text": "賽前機台校調與網路穩定驗證",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-c9db03b8deac06b2-3",
+      "name": "電競賽事主機與網路壓測流程",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, 1fr)",
+        "gap": "20px"
+      },
+      "children": [
+        {
+          "id": "n-c9db03b8deac06b2-4",
+          "name": "電競賽事主機與網路壓測流程",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "20px",
+            "background": "#111827",
+            "borderRadius": "8px",
+            "border": "1px solid #1e293b"
+          },
+          "children": [
+            {
+              "id": "n-c9db03b8deac06b2-5",
+              "name": "影像更新率與輸入延遲鎖定",
+              "type": "heading",
+              "props": {
+                "text": "影像更新率與輸入延遲鎖定",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#22d3ee",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-c9db03b8deac06b2-6",
+              "name": "統一顯示器更新率、色彩模式與驅動設定，排除背景常駐程式干擾。",
+              "type": "text",
+              "props": {
+                "text": "統一顯示器更新率、色彩模式與驅動設定，排除背景常駐程式干擾。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-c9db03b8deac06b2-7",
+          "name": "電競賽事主機與網路壓測流程",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "20px",
+            "background": "#111827",
+            "borderRadius": "8px",
+            "border": "1px solid #1e293b"
+          },
+          "children": [
+            {
+              "id": "n-c9db03b8deac06b2-8",
+              "name": "雙線備援與抖動監控",
+              "type": "heading",
+              "props": {
+                "text": "雙線備援與抖動監控",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#22d3ee",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-c9db03b8deac06b2-9",
+              "name": "測試主幹與備援光纖切換時間與封包遺失率，確保對戰連線平穩。",
+              "type": "text",
+              "props": {
+                "text": "測試主幹與備援光纖切換時間與封包遺失率，確保對戰連線平穩。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

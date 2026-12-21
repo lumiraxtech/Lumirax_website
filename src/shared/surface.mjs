@@ -1,0 +1,3 @@
+import{assetPath}from'./core.mjs';
+const imagePath=value=>{const path=assetPath(value);return /\.(?:png|jpe?g|webp)$/i.test(path)?path:'';};
+export function surfaceData(value){if(!value||typeof value!=='object')return null;const colorMap=imagePath(value.colorMap);if(!colorMap)return null;const number=(key,fallback,min,max)=>Number.isFinite(value[key])?Math.max(min,Math.min(max,value[key])):fallback;return {name:String(value.name||'材質').slice(0,160),colorMap,normalMap:imagePath(value.normalMap),roughnessMap:imagePath(value.roughnessMap),metalnessMap:imagePath(value.metalnessMap),roughness:number('roughness',1,0,1),metalness:number('metalness',0,0,1),normalStrength:number('normalStrength',0.65,0,2)};}

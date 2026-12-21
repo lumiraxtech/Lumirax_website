@@ -1,0 +1,48 @@
+{
+  "id": "polyhaven-model-medical_box",
+  "name": "醫療急救箱 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "醫療急救箱 企業醫護室與緊急救護展示、急救物資與健康安全 worn metal green medical first aid storage scratched 三維 產品 實物",
+  "path": "/library/models/polyhaven/medical_box/ab25d7861aa76717.glb",
+  "sha256": "ab25d7861aa76717c4c51b7a6e596570718ec99094b23eda74d513f09826d835",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/medical_box",
+  "author": "Ulan Cabanilla",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/medical_box/ab25d7861aa76717.glb",
+    "cover": "/library/models/polyhaven/medical_box/preview.png",
+    "countsAs": 1,
+    "description": "企業醫護室與緊急救護展示、急救物資與健康安全",
+    "sourceModelId": "medical_box",
+    "polycount": 3718,
+    "meshCount": 5,
+    "partNames": [
+      "medical_box_latch",
+      "medical_box_latch_rings",
+      "medical_box_lid",
+      "medical_box",
+      "medical_box_handle"
+    ],
+    "sourceHashes": {
+      "gltf": "ae52391cf95b6ec6505530ad00c098a5bafb173f39371296da3ce9db6808f01f",
+      "medical_box.bin": "0104f7edd5da4cd1847bf4b3c23d6d4af14c16670827387b1f33048c554da189",
+      "textures/medical_box_nor_gl_1k.jpg": "9afa38d3139b6cd9c022e371e3c53d2e8c21ab6cb2326a08e9457c506d82058c",
+      "textures/medical_box_diff_1k.jpg": "64627e4be15f9a83a2d160b62e54bb9963f225c2312671b3d6d82928f7de19a9",
+      "textures/medical_box_arm_1k.jpg": "eb61c506d05506fabd141a1a0caa130e305f81bb75847ab5dba7eaf621ad49c4"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "b2a6f51b892bffeca1d5fa229129fce2d7cda7332922d68af9ada4f88622ba34",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

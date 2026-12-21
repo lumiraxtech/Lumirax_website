@@ -1,0 +1,219 @@
+{
+  "id": "n-340291c18f29b3b8-1",
+  "name": "製程可追溯：批號履歷與參數快照綁定",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#0f172a",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-340291c18f29b3b8-2",
+      "name": "完整綁定批號與製程參數，追溯有憑有據",
+      "type": "heading",
+      "props": {
+        "text": "完整綁定批號與製程參數，追溯有憑有據",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-340291c18f29b3b8-3",
+      "name": "將生產條件與檢測結果串聯至單一履歷，出現良率波動時快速圈定範圍。",
+      "type": "text",
+      "props": {
+        "text": "將生產條件與檢測結果串聯至單一履歷，出現良率波動時快速圈定範圍。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#94a3b8",
+        "margin": "0 0 24px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-340291c18f29b3b8-4",
+      "name": "精密製程監控與履歷追蹤系統",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-30.png",
+        "alt": "精密製程監控與履歷追蹤系統"
+      },
+      "style": {
+        "width": "100%",
+        "height": "260px",
+        "objectFit": "cover",
+        "borderRadius": "8px",
+        "margin": "0 0 22px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "晶圓載台步進循環",
+        "trigger": "loop",
+        "duration": 2600,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "linear",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 18,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.3
+          },
+          {
+            "x": 18,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.45
+          },
+          {
+            "x": 18,
+            "y": -14,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.75
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-340291c18f29b3b8-5",
+      "name": "・關鍵站點參數自動快照，避免事後憑記憶推估\n・快速關聯同批原料與設備，縮小排查影響範圍\n・匯出結構化履歷報表，支援客戶與內稽查驗",
+      "type": "text",
+      "props": {
+        "text": "・關鍵站點參數自動快照，避免事後憑記憶推估\n・快速關聯同批原料與設備，縮小排查影響範圍\n・匯出結構化履歷報表，支援客戶與內稽查驗"
+      },
+      "style": {
+        "fontSize": "14px",
+        "lineHeight": "1.85",
+        "color": "#e2e8f0",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "卡規滑入對齊",
+        "trigger": "scroll",
+        "duration": 1650,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": -150,
+            "y": 95,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": -22,
+            "y": 14,
+            "scale": 0.99,
+            "opacity": 0.92,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.52
+          },
+          {
+            "x": -22,
+            "y": 14,
+            "scale": 0.99,
+            "opacity": 0.92,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.68
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-340291c18f29b3b8-6",
+      "name": "了解製造與追溯軟體",
+      "type": "button",
+      "props": {
+        "text": "了解製造與追溯軟體",
+        "href": "/software"
+      },
+      "style": {
+        "background": "#38bdf8",
+        "color": "#0f172a",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-vintage_spacecraft_instrument",
+  "name": "復古航太儀表 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "復古航太儀表 航太科技與硬體設備展示、精密儀器控制面板概念呈現 vintage analog retro weathered russian labels cyrillic classic rocket space 三維 產品 實物",
+  "path": "/library/models/polyhaven/vintage_spacecraft_instrument/0d6e2d3899f168af.glb",
+  "sha256": "0d6e2d3899f168afb86e487e4198082a73e40e0ccd669c2b9384faab60966999",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/vintage_spacecraft_instrument",
+  "author": "Michał Wiśniewski",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/vintage_spacecraft_instrument/0d6e2d3899f168af.glb",
+    "cover": "/library/models/polyhaven/vintage_spacecraft_instrument/preview.png",
+    "countsAs": 1,
+    "description": "航太科技與硬體設備展示、精密儀器控制面板概念呈現",
+    "sourceModelId": "vintage_spacecraft_instrument",
+    "polycount": 13279,
+    "meshCount": 1,
+    "partNames": [
+      "vintage_spacecraft_instrument"
+    ],
+    "sourceHashes": {
+      "gltf": "2ba2b104710ea62a2e39815e86effd6f40a1bdd787902ed4f3dc91a0bea88f96",
+      "vintage_spacecraft_instrument.bin": "db5ce4010cef968778a8d27cf53cbcd9f96af8f770c0da3ce49e49b5a0f709d6",
+      "textures/vintage_spacecraft_instrument_nor_gl_1k.jpg": "78cda94c22ff39758761e0f2c4d67c82846f3981549dad4bccf2f5f8df8c0283",
+      "textures/vintage_spacecraft_instrument_diff_1k.jpg": "00beca6621b91592a17b9146cd59ce70fb63926f94f62074d62d65a10c021f0e",
+      "textures/vintage_spacecraft_instrument_arm_1k.jpg": "4fcb32adabc7a129206dc42f41c5ad1d285048ce97066bdee94472151806fe3d"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "895dca79249aa680bda0be02205a6cbabfabf823a651b332e4cdf7463a8eef54",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

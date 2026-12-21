@@ -1,0 +1,207 @@
+{
+  "id": "n-dcc5460e50074ce7-1",
+  "name": "主廚海港乾貨產地採訪",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "70px 32px",
+    "background": "#f0f9ff",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-dcc5460e50074ce7-2",
+      "name": "主廚海港乾貨產地採訪",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 1fr",
+        "gap": "38px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-dcc5460e50074ce7-3",
+          "name": "海味餐飲料理擺盤與精緻用餐場景",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-dining-10.png",
+            "alt": "海味餐飲料理擺盤與精緻用餐場景"
+          },
+          "style": {
+            "width": "100%",
+            "height": "345px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "展館雙軸分步進場",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 160,
+                "y": 90,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 90,
+                "scale": 0.97,
+                "opacity": 0.72,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.44
+              },
+              {
+                "x": 0,
+                "y": 18,
+                "scale": 0.99,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.74
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-dcc5460e50074ce7-4",
+          "name": "主廚海港乾貨產地採訪",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "15px"
+          },
+          "children": [
+            {
+              "id": "n-dcc5460e50074ce7-5",
+              "name": "主廚產地採訪 · 海洋乾貨",
+              "type": "text",
+              "props": {
+                "text": "主廚產地採訪 · 海洋乾貨"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#0369a1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-dcc5460e50074ce7-6",
+              "name": "海風日曬凝聚鮮味分子，低溫浸潤讓高湯清澈而不腥",
+              "type": "heading",
+              "props": {
+                "text": "海風日曬凝聚鮮味分子，低溫浸潤讓高湯清澈而不腥",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#0c4a6e"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-dcc5460e50074ce7-7",
+              "name": "記錄主廚掌握浸泡水溫與火候的細節，讓海味乾貨成為冬季燉飯與湯品的靈魂。",
+              "type": "text",
+              "props": {
+                "text": "記錄主廚掌握浸泡水溫與火候的細節，讓海味乾貨成為冬季燉飯與湯品的靈魂。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#334155"
+              },
+              "children": []
+            },
+            {
+              "id": "n-dcc5460e50074ce7-8",
+              "name": "洽詢季節餐飲預約",
+              "type": "button",
+              "props": {
+                "text": "洽詢季節餐飲預約",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "12px 22px",
+                "background": "#0369a1",
+                "color": "#ffffff",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

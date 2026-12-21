@@ -1,0 +1,386 @@
+{
+  "id": "n-1a76ff7480d4b92f-1",
+  "name": "晶圓暗場散射研發決策與證據誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#081220",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-1a76ff7480d4b92f-2",
+      "name": "晶圓暗場散射研發決策與證據誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "16px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-1a76ff7480d4b92f-3",
+          "name": "晶圓暗場散射研發決策與證據誌",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/cpu.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-1a76ff7480d4b92f-4",
+          "name": "暗場散射模組：光路決策與試驗證據",
+          "type": "heading",
+          "props": {
+            "text": "暗場散射模組：光路決策與試驗證據",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-1a76ff7480d4b92f-5",
+          "name": "查看檢測設備",
+          "type": "button",
+          "props": {
+            "text": "查看檢測設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-1a76ff7480d4b92f-6",
+      "name": "晶圓暗場散射研發決策與證據誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.1fr 0.9fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "start"
+      },
+      "children": [
+        {
+          "id": "n-1a76ff7480d4b92f-7",
+          "name": "晶圓暗場散射研發決策與證據誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "14px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-1a76ff7480d4b92f-8",
+              "name": "晶圓暗場光學檢測平台與量測鏡頭",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-wafer-inspection.png",
+                "alt": "晶圓暗場光學檢測平台與量測鏡頭"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "10px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              },
+              "motion": {
+                "preset": "none",
+                "name": "推軌放大後撤",
+                "trigger": "scroll",
+                "duration": 1950,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "smooth",
+                "keyframes": [
+                  {
+                    "x": 40,
+                    "y": 50,
+                    "scale": 0.88,
+                    "opacity": 0.3,
+                    "rotate": 0,
+                    "blur": 7,
+                    "offset": 0
+                  },
+                  {
+                    "x": 8,
+                    "y": 8,
+                    "scale": 1.15,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.52
+                  },
+                  {
+                    "x": 2,
+                    "y": 2,
+                    "scale": 1.04,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.8
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-1a76ff7480d4b92f-9",
+              "name": "在低對比微粒辨識中，照明角度與散射收集孔徑決定了背景雜訊底線。",
+              "type": "text",
+              "props": {
+                "text": "在低對比微粒辨識中，照明角度與散射收集孔徑決定了背景雜訊底線。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-1a76ff7480d4b92f-10",
+          "name": "晶圓暗場散射研發決策與證據誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "14px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-1a76ff7480d4b92f-11",
+              "name": "晶圓暗場散射研發決策與證據誌",
+              "type": "tabs",
+              "props": {
+                "presentation": "content",
+                "items": [
+                  {
+                    "title": "研發決策",
+                    "body": "捨棄單一高功率斜射，改採雙側對稱照明降低晶粒邊緣眩光。"
+                  },
+                  {
+                    "title": "材料取捨",
+                    "body": "鏡筒內壁改用低反射消光處理，犧牲部分加工彈性換取更乾淨暗場。"
+                  },
+                  {
+                    "title": "試驗反思",
+                    "body": "微粒信噪比提升後，可縮短重複掃描次數並維持穩定檢出率。"
+                  }
+                ]
+              },
+              "style": {
+                "padding": "16px",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "background": "#102036"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "多段步進推入",
+                "trigger": "entrance",
+                "duration": 1400,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 140,
+                    "y": 0,
+                    "scale": 0.94,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 6,
+                    "offset": 0
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.45
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.65
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-1a76ff7480d4b92f-12",
+              "name": "晶圓暗場散射研發決策與證據誌",
+              "type": "accordion",
+              "props": {
+                "items": [
+                  {
+                    "title": "微震隔離驗證紀錄",
+                    "body": "在載台加速與減速區間加入穩定等待窗，消除高倍取像的細微邊緣拖影。"
+                  },
+                  {
+                    "title": "跨批次比對觀察",
+                    "body": "針對不同表面粗糙度樣本建立基準曲線，降低誤報與人工複判負擔。"
+                  }
+                ]
+              },
+              "style": {
+                "padding": "12px",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "background": "#122640"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "id": "n-fc24fd3ec4b0abd6-1",
+  "name": "物理治療師人物訪談",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#ffffff",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-fc24fd3ec4b0abd6-2",
+      "name": "物理治療師人物訪談",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.15fr",
+        "gap": "36px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-fc24fd3ec4b0abd6-3",
+          "name": "物理治療師人物訪談",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-fc24fd3ec4b0abd6-4",
+              "name": "人物訪談 · 復健照護",
+              "type": "text",
+              "props": {
+                "text": "人物訪談 · 復健照護"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#0d9488"
+              },
+              "children": []
+            },
+            {
+              "id": "n-fc24fd3ec4b0abd6-5",
+              "name": "「把復健動作拆成每天能完成的小目標，比一次做得很累更重要」",
+              "type": "heading",
+              "props": {
+                "text": "「把復健動作拆成每天能完成的小目標，比一次做得很累更重要」",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "27px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#0f172a"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              },
+              "motion": {
+                "preset": "none",
+                "name": "卡規滑入對齊",
+                "trigger": "scroll",
+                "duration": 1650,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": -150,
+                    "y": 95,
+                    "scale": 0.95,
+                    "opacity": 0.25,
+                    "rotate": 0,
+                    "blur": 5,
+                    "offset": 0
+                  },
+                  {
+                    "x": -22,
+                    "y": 14,
+                    "scale": 0.99,
+                    "opacity": 0.92,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.52
+                  },
+                  {
+                    "x": -22,
+                    "y": 14,
+                    "scale": 0.99,
+                    "opacity": 0.92,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.68
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-fc24fd3ec4b0abd6-6",
+              "name": "分享如何透過動作品質回饋與階段性檢核，協助個案建立安全且可持續的訓練節奏。",
+              "type": "text",
+              "props": {
+                "text": "分享如何透過動作品質回饋與階段性檢核，協助個案建立安全且可持續的訓練節奏。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#334155"
+              },
+              "children": []
+            },
+            {
+              "id": "n-fc24fd3ec4b0abd6-7",
+              "name": "聯繫復健照護諮詢",
+              "type": "button",
+              "props": {
+                "text": "聯繫復健照護諮詢",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "background": "#0d9488",
+                "color": "#ffffff",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-fc24fd3ec4b0abd6-8",
+          "name": "醫療復健與健康評估空間畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-medical-01.png",
+            "alt": "醫療復健與健康評估空間畫面"
+          },
+          "style": {
+            "width": "100%",
+            "height": "325px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

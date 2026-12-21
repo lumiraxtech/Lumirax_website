@@ -1,0 +1,216 @@
+{
+  "id": "n-863793f02f2aa9c8-1",
+  "name": "晶圓探針接觸測試分頁與壓痕摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#0b192c",
+    "color": "#e2e8f0",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-863793f02f2aa9c8-2",
+      "name": "晶圓探針接觸量測與回撤流程",
+      "type": "heading",
+      "props": {
+        "text": "晶圓探針接觸量測與回撤流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#38bdf8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-863793f02f2aa9c8-3",
+      "name": "晶圓探針接觸測試分頁與壓痕摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "輸入與時間",
+            "body": "載入測試程式與探針卡設定，單晶圓量測時間示範為 14 分鐘（虛構）。"
+          },
+          {
+            "title": "驗證與責任",
+            "body": "核對接觸阻抗與良率統計，由測試工程師確認後交接下一批（虛構）。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 14px 0",
+        "background": "#112240",
+        "color": "#e2e8f0",
+        "border": "1px solid #1e3a5f",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-863793f02f2aa9c8-4",
+      "name": "晶圓探針接觸測試分頁與壓痕摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外處置：接觸阻抗偏高",
+            "body": "特定針位阻抗異常時執行針尖清潔並重測，仍異常則標記待修整。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 16px 0",
+        "background": "#0e223d",
+        "color": "#bae6fd",
+        "border": "1px solid #164e63",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-863793f02f2aa9c8-5",
+      "name": "精密光學與探針量測桌面證據",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-04.png",
+        "alt": "精密光學與探針量測桌面證據"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 18px 0",
+        "background": "#112240",
+        "border": "1px solid #1e3a5f",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "180px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "載台掃描回撤歸位循環",
+        "trigger": "loop",
+        "duration": 3400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 18,
+            "y": -8,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 2,
+            "blur": 0,
+            "offset": 0.38
+          },
+          {
+            "x": -7,
+            "y": 4,
+            "scale": 0.99,
+            "opacity": 1,
+            "rotate": -1,
+            "blur": 0,
+            "offset": 0.68
+          },
+          {
+            "x": -3,
+            "y": 2,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.88
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-863793f02f2aa9c8-6",
+      "name": "查看測試與量測設備",
+      "type": "button",
+      "props": {
+        "text": "查看測試與量測設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#0284c7",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

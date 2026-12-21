@@ -1,0 +1,160 @@
+{
+  "id": "n-2e7a02b2db7074cb-1",
+  "name": "臨床影像引言與判讀誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f0f7fa",
+    "color": "#0c2d48"
+  },
+  "children": [
+    {
+      "id": "n-2e7a02b2db7074cb-2",
+      "name": "臨床影像引言與判讀誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-2e7a02b2db7074cb-3",
+          "name": "臨床影像引言與判讀誌",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/microscope.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-2e7a02b2db7074cb-4",
+          "name": "臨床影像判讀與歷次追蹤",
+          "type": "heading",
+          "props": {
+            "text": "臨床影像判讀與歷次追蹤",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#0c2d48",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-2e7a02b2db7074cb-5",
+          "name": "了解分析軟體",
+          "type": "button",
+          "props": {
+            "text": "了解分析軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-2e7a02b2db7074cb-6",
+      "name": "「清晰的歷次比對視圖，讓醫療團隊在繁忙臨床節奏中更快掌握變化重點。」",
+      "type": "text",
+      "props": {
+        "text": "「清晰的歷次比對視圖，讓醫療團隊在繁忙臨床節奏中更快掌握變化重點。」"
+      },
+      "style": {
+        "padding": "14px 20px",
+        "margin": "0",
+        "width": "100%",
+        "fontSize": 16,
+        "fontWeight": 500,
+        "lineHeight": 1.6,
+        "borderRadius": "8px",
+        "background": "#ffffff",
+        "color": "#0284c7",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-2e7a02b2db7074cb-7",
+      "name": "醫療影像與精密檢測設備畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-medical-01.png",
+        "alt": "醫療影像與精密檢測設備畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

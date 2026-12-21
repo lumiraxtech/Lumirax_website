@@ -1,0 +1,160 @@
+{
+  "id": "n-5827531c0925f405-1",
+  "name": "山城建築剖面導讀橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.38fr 0.62fr",
+    "gap": "40px",
+    "padding": "60px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "stretch",
+    "background": "#f3efe6",
+    "color": "#232522"
+  },
+  "children": [
+    {
+      "id": "n-5827531c0925f405-2",
+      "name": "山城建築剖面導讀橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "16px",
+        "padding": "28px",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "background": "#e8e3d8",
+        "alignItems": "start"
+      },
+      "children": [
+        {
+          "id": "n-5827531c0925f405-3",
+          "name": "山城建築剖面導讀橫幅",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/building-2.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-5827531c0925f405-4",
+          "name": "順應山坡高差的層疊剖面",
+          "type": "heading",
+          "props": {
+            "text": "順應山坡高差的層疊剖面",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 34,
+            "fontWeight": 500,
+            "lineHeight": 1.24,
+            "color": "#1d201c",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-5827531c0925f405-5",
+          "name": "高程台地承接晨霧與日照，中段挑檐遮蔽強光，下緣步道連結坡地植栽與微氣候通風。",
+          "type": "text",
+          "props": {
+            "text": "高程台地承接晨霧與日照，中段挑檐遮蔽強光，下緣步道連結坡地植栽與微氣候通風。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.65,
+            "color": "#454a43",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-5827531c0925f405-6",
+          "name": "了解空間系統",
+          "type": "button",
+          "props": {
+            "text": "了解空間系統",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "8px 0 0 0",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "4px",
+            "background": "#394d3f",
+            "color": "#f8f7f3",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-5827531c0925f405-7",
+      "name": "山間湖畔草坡、木質小屋與層疊山巒",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-03.png",
+        "alt": "山間湖畔草坡、木質小屋與層疊山巒"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

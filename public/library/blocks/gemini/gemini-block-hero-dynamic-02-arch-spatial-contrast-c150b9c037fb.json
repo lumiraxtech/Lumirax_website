@@ -1,0 +1,338 @@
+{
+  "id": "n-00530f31f7602f6a-1",
+  "name": "建築空間與系統雙欄橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "28px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#efede7",
+    "color": "#222422"
+  },
+  "children": [
+    {
+      "id": "n-00530f31f7602f6a-2",
+      "name": "建築空間美學與智慧環境管理雙軌並進",
+      "type": "heading",
+      "props": {
+        "text": "建築空間美學與智慧環境管理雙軌並進",
+        "level": 1
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 36,
+        "fontWeight": 600,
+        "lineHeight": 1.22,
+        "color": "#222422",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 38
+        }
+      }
+    },
+    {
+      "id": "n-00530f31f7602f6a-3",
+      "name": "建築空間與系統雙欄橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-00530f31f7602f6a-4",
+          "name": "建築空間與系統雙欄橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#faf9f6"
+          },
+          "children": [
+            {
+              "id": "n-00530f31f7602f6a-5",
+              "name": "現代建築空間與光影場景",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-architecture-06.png",
+                "alt": "現代建築空間與光影場景"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "6px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-00530f31f7602f6a-6",
+              "name": "精準配置遮陽與採光設備，維持室內光影柔和與舒適。",
+              "type": "text",
+              "props": {
+                "text": "精準配置遮陽與採光設備，維持室內光影柔和與舒適。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#454845",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-00530f31f7602f6a-7",
+              "name": "查看空間設備",
+              "type": "button",
+              "props": {
+                "text": "查看空間設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.2,
+                "borderRadius": "4px",
+                "background": "#2d3a30",
+                "color": "#f9f8f4",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "立面升起左移",
+            "trigger": "scroll",
+            "duration": 2100,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 60,
+                "y": 150,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 42,
+                "y": 12,
+                "scale": 0.99,
+                "opacity": 0.9,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.5
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-00530f31f7602f6a-8",
+          "name": "建築空間與系統雙欄橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#faf9f6"
+          },
+          "children": [
+            {
+              "id": "n-00530f31f7602f6a-9",
+              "name": "現代清水混凝土住宅外觀與自然光",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-architecture-01.png",
+                "alt": "現代清水混凝土住宅外觀與自然光"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "6px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-00530f31f7602f6a-10",
+              "name": "即時監測溫溼度與能源使用，協助空間長期穩定運作。",
+              "type": "text",
+              "props": {
+                "text": "即時監測溫溼度與能源使用，協助空間長期穩定運作。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#454845",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-00530f31f7602f6a-11",
+              "name": "了解管理平台",
+              "type": "button",
+              "props": {
+                "text": "了解管理平台",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.2,
+                "borderRadius": "4px",
+                "background": "#4a5d4e",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "中庭斜滑調平",
+            "trigger": "scroll",
+            "duration": 2050,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 165,
+                "y": -90,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 6,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 36,
+                "y": -18,
+                "scale": 0.99,
+                "opacity": 0.88,
+                "rotate": 2,
+                "blur": 2,
+                "offset": 0.56
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "id": "n-ec3c04b966728bd3-1",
+  "name": "季節食材與出餐流程誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#faf8f5",
+    "color": "#231f1e"
+  },
+  "children": [
+    {
+      "id": "n-ec3c04b966728bd3-2",
+      "name": "當季食材與備餐節奏實錄",
+      "type": "heading",
+      "props": {
+        "text": "當季食材與備餐節奏實錄",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#231f1e",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-ec3c04b966728bd3-3",
+      "name": "季節食材與出餐流程誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-ec3c04b966728bd3-4",
+          "name": "餐飲空間與美食擺盤畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-dining-02.png",
+            "alt": "餐飲空間與美食擺盤畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-ec3c04b966728bd3-5",
+          "name": "季節食材與出餐流程誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-ec3c04b966728bd3-6",
+              "name": "依季節食材特性調整火候與備餐順序，讓每一道料理保有自然口感。",
+              "type": "text",
+              "props": {
+                "text": "依季節食材特性調整火候與備餐順序，讓每一道料理保有自然口感。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#524a46",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-ec3c04b966728bd3-7",
+              "name": "查看餐飲設備",
+              "type": "button",
+              "props": {
+                "text": "查看餐飲設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#7c2d12",
+                "color": "#fffaf5",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "n-46d9f2613f5ec3cf-1",
+  "name": "劇場聲音設計創作短報",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "66px 32px",
+    "background": "#2a1215",
+    "color": "#fdf2f2"
+  },
+  "children": [
+    {
+      "id": "n-46d9f2613f5ec3cf-2",
+      "name": "劇場聲音設計創作短報",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "36px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-46d9f2613f5ec3cf-3",
+          "name": "劇場聲音設計創作短報",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-46d9f2613f5ec3cf-4",
+              "name": "製作短報 · 聲音與空間",
+              "type": "text",
+              "props": {
+                "text": "製作短報 · 聲音與空間"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "600",
+                "color": "#fda4af"
+              },
+              "children": []
+            },
+            {
+              "id": "n-46d9f2613f5ec3cf-5",
+              "name": "環繞揚聲器陣列讓觀眾席成為敘事的一部分",
+              "type": "heading",
+              "props": {
+                "text": "環繞揚聲器陣列讓觀眾席成為敘事的一部分",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-46d9f2613f5ec3cf-6",
+              "name": "排練階段調整低頻反射與移動音軌定位，讓細膩環境聲響在開放場域中仍具層次。",
+              "type": "text",
+              "props": {
+                "text": "排練階段調整低頻反射與移動音軌定位，讓細膩環境聲響在開放場域中仍具層次。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#fecdd3"
+              },
+              "children": []
+            },
+            {
+              "id": "n-46d9f2613f5ec3cf-7",
+              "name": "查看音響與舞台設備",
+              "type": "button",
+              "props": {
+                "text": "查看音響與舞台設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "background": "#fda4af",
+                "color": "#2a1215",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "700",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-46d9f2613f5ec3cf-8",
+          "name": "劇場舞台燈光與空間排練現場",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-04.png",
+            "alt": "劇場舞台燈光與空間排練現場"
+          },
+          "style": {
+            "width": "100%",
+            "height": "320px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

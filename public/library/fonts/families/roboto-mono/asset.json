@@ -1,0 +1,64 @@
+{
+  "id": "font-roboto-mono",
+  "name": "Roboto Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Roboto Mono roboto-mono 等寬 伺服器監控數據、醫療儀器數值與等寬表格欄位 英文 字體",
+  "path": "/library/fonts/families/roboto-mono/family.css",
+  "sha256": "15b47e707aae5e663c27f2bfc49f7f81c5924ead504b0011f19481486bbf4877",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/roboto-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Roboto Mono",
+    "css": "/library/fonts/families/roboto-mono/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/roboto-mono/family.css",
+      "/library/fonts/families/roboto-mono/roboto-mono-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/roboto-mono/roboto-mono-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/roboto-mono/roboto-mono-cyrillic-400-normal.woff2",
+      "/library/fonts/families/roboto-mono/roboto-mono-cyrillic-400-normal.woff",
+      "/library/fonts/families/roboto-mono/roboto-mono-greek-400-normal.woff2",
+      "/library/fonts/families/roboto-mono/roboto-mono-greek-400-normal.woff",
+      "/library/fonts/families/roboto-mono/roboto-mono-vietnamese-400-normal.woff2",
+      "/library/fonts/families/roboto-mono/roboto-mono-vietnamese-400-normal.woff",
+      "/library/fonts/families/roboto-mono/roboto-mono-latin-ext-400-normal.woff2",
+      "/library/fonts/families/roboto-mono/roboto-mono-latin-ext-400-normal.woff",
+      "/library/fonts/families/roboto-mono/roboto-mono-latin-400-normal.woff2",
+      "/library/fonts/families/roboto-mono/roboto-mono-latin-400-normal.woff",
+      "/library/fonts/families/roboto-mono/roboto-mono-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/roboto-mono/roboto-mono-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/roboto-mono/roboto-mono-cyrillic-700-normal.woff2",
+      "/library/fonts/families/roboto-mono/roboto-mono-cyrillic-700-normal.woff",
+      "/library/fonts/families/roboto-mono/roboto-mono-greek-700-normal.woff2",
+      "/library/fonts/families/roboto-mono/roboto-mono-greek-700-normal.woff",
+      "/library/fonts/families/roboto-mono/roboto-mono-vietnamese-700-normal.woff2",
+      "/library/fonts/families/roboto-mono/roboto-mono-vietnamese-700-normal.woff",
+      "/library/fonts/families/roboto-mono/roboto-mono-latin-ext-700-normal.woff2",
+      "/library/fonts/families/roboto-mono/roboto-mono-latin-ext-700-normal.woff",
+      "/library/fonts/families/roboto-mono/roboto-mono-latin-700-normal.woff2",
+      "/library/fonts/families/roboto-mono/roboto-mono-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-roboto-mono.txt",
+    "package": "@fontsource/roboto-mono",
+    "version": "5.3.1",
+    "integrity": "sha512-yjxz2b7hK2UgC+cL2GTslEH5lQwSiG9kjryGvUek1lySCq/3Z04k4CqDeho0CAEo/v9zGDXK7HFZ/F3tt47HsA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 24,
+    "countsAs": 1,
+    "description": "等寬 · 伺服器監控數據、醫療儀器數值與等寬表格欄位",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

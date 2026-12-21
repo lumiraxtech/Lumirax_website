@@ -1,0 +1,304 @@
+{
+  "id": "n-281e1c544af1811e-1",
+  "name": "高密度運算熱點試驗與反思誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0d1626",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-281e1c544af1811e-2",
+      "name": "原始問題：密集算力下機櫃後側溫升過快",
+      "type": "heading",
+      "props": {
+        "text": "原始問題：密集算力下機櫃後側溫升過快",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-281e1c544af1811e-3",
+      "name": "高密度運算熱點試驗與反思誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-281e1c544af1811e-4",
+          "name": "高密度運算熱點試驗與反思誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "10px",
+            "padding": "18px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#15233a"
+          },
+          "children": [
+            {
+              "id": "n-281e1c544af1811e-5",
+              "name": "決策分歧：全速拉高風扇會增加噪音與功耗，放慢任務則影響排程吞吐。",
+              "type": "text",
+              "props": {
+                "text": "決策分歧：全速拉高風扇會增加噪音與功耗，放慢任務則影響排程吞吐。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "color": "#38bdf8",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-281e1c544af1811e-6",
+              "name": "試驗證據：分區導流搭配動態佇列分配後，核心溫度曲線更平緩且重算次數減少。",
+              "type": "text",
+              "props": {
+                "text": "試驗證據：分區導流搭配動態佇列分配後，核心溫度曲線更平緩且重算次數減少。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#e2e8f0",
+                "textAlign": "left"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "多段步進推入",
+                "trigger": "entrance",
+                "duration": 1400,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 140,
+                    "y": 0,
+                    "scale": 0.94,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 6,
+                    "offset": 0
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.45
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.65
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-281e1c544af1811e-7",
+              "name": "結果反思與延伸線索：熱管理與排程同步後，下一步將延伸至跨機櫃能效預測。",
+              "type": "text",
+              "props": {
+                "text": "結果反思與延伸線索：熱管理與排程同步後，下一步將延伸至跨機櫃能效預測。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#94a3b8",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-281e1c544af1811e-8",
+              "name": "探索調度軟體",
+              "type": "button",
+              "props": {
+                "text": "探索調度軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#38bdf8",
+                "color": "#061220",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-281e1c544af1811e-9",
+          "name": "高密度運算節點與硬體設備畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-01.png",
+            "alt": "高密度運算節點與硬體設備畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "推軌放大後撤",
+            "trigger": "scroll",
+            "duration": 1950,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 40,
+                "y": 50,
+                "scale": 0.88,
+                "opacity": 0.3,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 8,
+                "y": 8,
+                "scale": 1.15,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.52
+              },
+              {
+                "x": 2,
+                "y": 2,
+                "scale": 1.04,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.8
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

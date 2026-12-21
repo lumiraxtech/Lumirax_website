@@ -1,0 +1,45 @@
+{
+  "id": "polyhaven-model-industrial_microscope",
+  "name": "工業顯微鏡 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "工業顯微鏡 精密製造與光學檢測展示、品管實驗室與微觀分析場景 lab laboratory science testing equipment optical 三維 產品 實物",
+  "path": "/library/models/polyhaven/industrial_microscope/cd5dfdb4980094a2.glb",
+  "sha256": "cd5dfdb4980094a28efadbeceeb0a0315d7445ab96475703ae5da47fcfee0a54",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/industrial_microscope",
+  "author": "Lukas Walzer",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/industrial_microscope/cd5dfdb4980094a2.glb",
+    "cover": "/library/models/polyhaven/industrial_microscope/preview.png",
+    "countsAs": 1,
+    "description": "精密製造與光學檢測展示、品管實驗室與微觀分析場景",
+    "sourceModelId": "industrial_microscope",
+    "polycount": 16598,
+    "meshCount": 2,
+    "partNames": [
+      "industrial_microscope_cable",
+      "industrial_microscope"
+    ],
+    "sourceHashes": {
+      "gltf": "91151cd484cf8f991c822f53a48487b8fa0a228cd7ccf63fbba625e1d70abb2a",
+      "industrial_microscope.bin": "a99e95a04673b96f7d6eb8cd68e204a76abde77c7dad3bcaea79e55219aeea40",
+      "textures/industrial_microscope_nor_gl_1k.jpg": "ae31cce984a953bef60919c56bbc0b159cafeab96145f264937b6188e5b987ec",
+      "textures/industrial_microscope_diff_1k.jpg": "a870e4533ae2f24c217c0744097436e7914946ffbda88ee054d0ee5c03054973",
+      "textures/industrial_microscope_arm_1k.jpg": "01f0df732a82c90f552be5ba08ab7a58fdb62d63b2989fa7333f23e75322949e"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "583d0b38b230b6cd6c5c6b413263c4a232f15fe8f91eb11e144c73388b5f52e0",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

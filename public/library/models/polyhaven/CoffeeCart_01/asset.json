@@ -1,0 +1,49 @@
+{
+  "id": "polyhaven-model-CoffeeCart_01",
+  "name": "咖啡餐車 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "咖啡餐車 餐飲創業與企業咖啡吧展示、行動餐飲與空間佈置 table metal shelf plastic cart coffee portable wheels tea coffee maker mobile catering 三維 產品 實物",
+  "path": "/library/models/polyhaven/CoffeeCart_01/aa06cbe3625f5478.glb",
+  "sha256": "aa06cbe3625f5478d22c377e8c353d5bf9ea2cee6f2f147698ea6c2ae0ea7bc8",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/CoffeeCart_01",
+  "author": "Joe Seabuhr",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/CoffeeCart_01/aa06cbe3625f5478.glb",
+    "cover": "/library/models/polyhaven/CoffeeCart_01/preview.png",
+    "countsAs": 1,
+    "description": "餐飲創業與企業咖啡吧展示、行動餐飲與空間佈置",
+    "sourceModelId": "CoffeeCart_01",
+    "polycount": 27659,
+    "meshCount": 3,
+    "partNames": [
+      "CoffeeCart_01_cart",
+      "CoffeeCart_01_props",
+      "CoffeeCart_01_mugs"
+    ],
+    "sourceHashes": {
+      "gltf": "3f4e7e79e751662a767c22b21c34dfb6f7d414d56dda60a236ad7d621d211934",
+      "CoffeeCart_01.bin": "0c0f9ed417ba85208c7f42b674ee3ce99a7e6fb63e67c7ea8d312304c470db50",
+      "textures/CoffeeCart_01_cart_nor_gl_1k.jpg": "160121cfeb3e9a6a029fd6b7be0e282c1f99abeb1b34d197dbc99d9fcaeea1f7",
+      "textures/CoffeeCart_01_cart_diff_1k.jpg": "654ead6c2e651e6aa3a9166e9b94333f41b33e31fcd9c75b4058e40744108bcb",
+      "textures/CoffeeCart_01_cart_arm_1k.jpg": "7481660c7b4b0c676c9143a9ae497dfa6da2c509a0e1db8080c0dfb498279175",
+      "textures/CoffeeCart_01_props_nor_gl_1k.jpg": "8546f2ba3cfb14e9aef8e24e695a30117b03076071f11d877c15007793b3ca9e",
+      "textures/CoffeeCart_01_props_diff_1k.jpg": "2583de82b450923b75eb62b9e24fca9c252969fd249e91e7bbbbf3cfbad5e703",
+      "textures/CoffeeCart_01_props_arm_1k.jpg": "8bc6a844a23d1ccb441d40e912adf8c38c6a3f7daf468598ae990a90d73733e8"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "12d9a198ea8cb725512c0da0d72c79d96b75a5448656821546d86d8262f72864",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

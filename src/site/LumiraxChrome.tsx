@@ -1,0 +1,61 @@
+import {useEffect,useRef,useState} from 'react';
+import {ArrowRight,ArrowUpRight,ChevronDown,Menu,X,Search,ArrowUp} from 'lucide-react';
+import type {Project,Page} from '../shared/types';
+import {assetPath} from '../shared/core.mjs';
+import whiteLogoSvg from './assets/lumirax-logo-white.svg?raw';
+
+// Bundle the existing transparent white company mark with the site runtime so
+// previews and exported sites share the same footer without an external file.
+const whiteLogo='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(whiteLogoSvg);
+type Props={project:Project;page:Page;link:(path:string)=>string};
+export function LumiraxHeader({project,page,link}:Props){
+ const [open,setOpen]=useState<number|null>(null),[mobile,setMobile]=useState(false),[search,setSearch]=useState(false),[query,setQuery]=useState('');
+ const header=useRef<HTMLElement>(null),buttons=useRef<Array<HTMLButtonElement|null>>([]),searchButton=useRef<HTMLButtonElement>(null),mobileButton=useRef<HTMLButtonElement>(null);
+ const navigation=project.settings.navigation||[];
+ useEffect(()=>{setOpen(null);setMobile(false);},[page.id]);
+ useEffect(()=>{
+  if(!location.hash)return;
+  let id:string;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}
+  // The preview loads its document asynchronously, after the browser's native
+  // fragment navigation. Restore that destination once the site has mounted.
+  const frame=requestAnimationFrame(()=>{
+   const target=document.getElementById(id);
+   if(target?.closest('.site-lumirax main'))target.scrollIntoView({block:'start',behavior:'instant'});
+  });
+  return()=>cancelAnimationFrame(frame);
+ },[page.id]);
+ useEffect(()=>{const close=(e:PointerEvent)=>{if(!header.current?.contains(e.target as Node)){setOpen(null);setSearch(false);}};document.addEventListener('pointerdown',close);return()=>document.removeEventListener('pointerdown',close);},[]);
+ const results=query.trim()?project.pages.filter(p=>(p.name+' '+p.seo.description).toLowerCase().includes(query.trim().toLowerCase())).slice(0,8):[];
+ return <header className="lx-header" ref={header} onKeyDown={e=>{if(e.key==='Escape'&&(open!==null||search||mobile)){e.preventDefault();if(open!==null){buttons.current[open]?.focus();setOpen(null);}else if(search){searchButton.current?.focus();setSearch(false);}else{mobileButton.current?.focus();setMobile(false);}}}}>
+  <div className="lx-utility"><span>SEE BEYOND THE SURFACE.</span><div><a href={link('/documents')}>產品文件</a><a href="tel:+886222260186">+886 2 2226 0186</a><span>繁體中文</span></div></div>
+  <div className="lx-nav-row"><a className="lx-brand" href={link('/')} aria-label="洸研科技 首頁"><img src={assetPath(project.settings.logo)} alt="LUMIRAX 洸研科技股份有限公司"/></a>
+   <nav className={'lx-nav'+(mobile?' is-open':'')} aria-label="主選單" onClick={e=>{if((e.target as Element).closest('a')){setOpen(null);setMobile(false);setSearch(false);}}}>
+    {navigation.map((item:any,i:number)=><div className="lx-nav-item" key={item.href}>
+     <div className="lx-nav-control"><a href={link(item.href)} aria-current={'/'+page.slug===item.href?'page':undefined}>{item.label}</a>{item.groups?.length>0&&<button ref={el=>{buttons.current[i]=el;}} aria-label={'展開'+item.label} aria-expanded={open===i} aria-controls={'lx-menu-'+i} onClick={()=>{setSearch(false);setOpen(open===i?null:i);}}><ChevronDown size={14}/></button>}</div>
+     {item.groups?.length>0&&<div className="lx-mega" id={'lx-menu-'+i} hidden={open!==i}>
+      <div className="lx-mega-heading"><div><span>EXPLORE LUMIRAX</span><h2>{item.label}</h2></div><a href={link(item.href)}>探索全部{item.label}<ArrowUpRight size={18}/></a></div>
+      <div className={'lx-mega-grid'+(item.groups.some((g:any)=>g.image)?' lx-product-menu':'')} style={{gridTemplateColumns:`repeat(${item.groups.length},minmax(0,1fr))`}}>
+       {item.groups.map((group:any,j:number)=><section className="lx-menu-group" key={j}>
+        {assetPath(group.image)&&<img src={assetPath(group.image)} alt={group.label+'產品示意'}/>}
+        <div><h3>{group.href?<a href={link(group.href)}>{group.label}</a>:group.label}</h3>{group.items.map((child:any)=><a className="lx-menu-link" key={child.href} href={link(child.href)}><span>{child.label}{child.description&&<small>{child.description}</small>}</span><ArrowUpRight size={16}/></a>)}</div>
+       </section>)}
+      </div>
+     </div>}
+    </div>)}
+   </nav>
+   <div className="lx-nav-actions"><button ref={searchButton} aria-label="搜尋網站" aria-expanded={search} onClick={()=>{setSearch(!search);setOpen(null);}}><Search size={21}/></button><button ref={mobileButton} className="lx-mobile-toggle" aria-label={mobile?'關閉選單':'開啟選單'} aria-expanded={mobile} onClick={()=>setMobile(!mobile)}>{mobile?<X/>:<Menu/>}</button></div>
+  </div>
+  {search&&<section className="lx-search"><label htmlFor="lx-search-input">您想了解什麼？</label><input autoFocus id="lx-search-input" type="search" placeholder="搜尋產品、產業、技術或支援" value={query} onChange={e=>setQuery(e.target.value)}/><div role="status">{query&&results.length===0?'找不到相關頁面，請試試其他關鍵字。':''}</div>{results.map(p=><a key={p.id} href={link('/'+p.slug)}>{p.name}<ArrowRight size={16}/></a>)}</section>}
+  {open!==null&&<button className="lx-menu-backdrop" aria-label="收合分類選單" onClick={()=>setOpen(null)}/>}
+ </header>;
+}
+export function LumiraxFooter({project,link}:Props){
+ const contact=project.settings.companyContact||{};
+ const logo=assetPath(project.settings.logo);
+ const footerLogo=logo==='/library/lumirax/logo-horizontal.png'?whiteLogo:logo;
+ return <footer className="lx-footer"><div className="lx-footer-lead"><div><span>SEE BEYOND THE SURFACE.</span><h2>看見不可見。</h2></div><a href={link('/inquiry')}>與洸研開始對話<ArrowUpRight size={24}/></a></div>
+  <div className="lx-footer-grid"><div><a className="lx-brand" href={link('/')}><img src={footerLogo} alt="LUMIRAX 洸研科技股份有限公司"/></a><p>從材料訊號到智慧決策。<br/>檢測／分析全端服務專家。</p><a href="mailto:official.team@lumiraxtech.com">official.team@lumiraxtech.com</a><a href="tel:+886222260186">+886 2 2226 0186</a>{contact.address&&<address className="lx-company-address">{contact.address}</address>}{contact.businessHours&&<p className="lx-company-hours">營業時間：{contact.businessHours}</p>}</div>
+  {(project.settings.navigation||[]).filter((i:any)=>i.href!=='/').map((item:any)=><div key={item.href}><h3><a href={link(item.href)}>{item.label}</a></h3>{(item.groups||[]).flatMap((g:any)=>g.items).map((child:any)=><a key={child.href} href={link(child.href)}>{child.label}</a>)}</div>)}</div>
+  <div className="lx-footer-bottom"><span>© {new Date().getFullYear()} 洸研科技股份有限公司</span><span>本機設計預覽 · 示範內容待確認</span><a href={link('/policy-privacy')}>隱私權條款</a><button onClick={()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})} aria-label="回到頂端"><ArrowUp size={18}/></button></div>
+ </footer>;
+}

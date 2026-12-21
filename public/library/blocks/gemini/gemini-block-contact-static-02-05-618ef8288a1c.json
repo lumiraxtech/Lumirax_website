@@ -1,0 +1,198 @@
+{
+  "id": "n-ea362a163c444e64-1",
+  "name": "雲端與邊緣架構國際業務洽詢頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#121524",
+    "color": "#f8fafc",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-ea362a163c444e64-2",
+      "name": "雲端與邊緣架構國際業務洽詢頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "36px",
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-ea362a163c444e64-3",
+          "name": "雲端與邊緣架構國際業務洽詢頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-ea362a163c444e64-4",
+              "name": "國際業務與跨區部署洽詢",
+              "type": "heading",
+              "props": {
+                "text": "國際業務與跨區部署洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ea362a163c444e64-5",
+              "name": "支援多區域節點規劃、企業授權評估與跨時區技術對接，由國際商務團隊協助安排簡報。",
+              "type": "text",
+              "props": {
+                "text": "支援多區域節點規劃、企業授權評估與跨時區技術對接，由國際商務團隊協助安排簡報。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-ea362a163c444e64-6",
+              "name": "國際業務信箱：global-sales@example-cloudscale.org｜+886-2-7700-1805",
+              "type": "text",
+              "props": {
+                "text": "國際業務信箱：global-sales@example-cloudscale.org｜+886-2-7700-1805"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#a5b4fc"
+              },
+              "children": []
+            },
+            {
+              "id": "n-ea362a163c444e64-7",
+              "name": "雲端與邊緣架構國際業務洽詢頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-ea362a163c444e64-8",
+                  "name": "聯繫國際業務",
+                  "type": "button",
+                  "props": {
+                    "text": "聯繫國際業務",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 20px",
+                    "background": "#4f46e5",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-ea362a163c444e64-9",
+                  "name": "平台軟體總覽",
+                  "type": "button",
+                  "props": {
+                    "text": "平台軟體總覽",
+                    "href": "/software"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "11px 20px",
+                    "background": "#1e223b",
+                    "color": "#e0e7ff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-ea362a163c444e64-10",
+          "name": "伺服器機房運算節點與網路配線",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-12.png",
+            "alt": "伺服器機房運算節點與網路配線"
+          },
+          "style": {
+            "width": "100%",
+            "height": "215px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

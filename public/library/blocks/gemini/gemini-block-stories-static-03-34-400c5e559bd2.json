@@ -1,0 +1,146 @@
+{
+  "id": "n-70e3080afc93cb63-1",
+  "name": "競技零件演進與效能旁註誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0b0e14",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-70e3080afc93cb63-2",
+      "name": "競技硬體零件與散熱演進",
+      "type": "heading",
+      "props": {
+        "text": "競技硬體零件與散熱演進",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 700,
+        "lineHeight": 1.22,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-70e3080afc93cb63-3",
+      "name": "電競硬體與精密零件配置畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-04.png",
+        "alt": "電競硬體與精密零件配置畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-70e3080afc93cb63-4",
+      "name": "競技零件演進與效能旁註誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "20px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-70e3080afc93cb63-5",
+          "name": "旁註：優化電路路徑與熱傳導介面，有助降低高負載下的降頻與波動。",
+          "type": "text",
+          "props": {
+            "text": "旁註：優化電路路徑與熱傳導介面，有助降低高負載下的降頻與波動。"
+          },
+          "style": {
+            "padding": "14px 18px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "borderRadius": "8px",
+            "background": "#151a24",
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-70e3080afc93cb63-6",
+          "name": "查看硬體型錄",
+          "type": "button",
+          "props": {
+            "text": "查看硬體型錄",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#ef4444",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

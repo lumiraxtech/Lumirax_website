@@ -1,0 +1,154 @@
+{
+  "id": "n-32de6373ae002306-1",
+  "name": "年度重大政策與法規遵循索引",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-32de6373ae002306-2",
+      "name": "年度重大政策與法規遵循索引",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1040px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-32de6373ae002306-3",
+          "name": "重大公告索引 · 治理與合規",
+          "type": "text",
+          "props": {
+            "text": "重大公告索引 · 治理與合規"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "letterSpacing": "1.2px",
+            "color": "#1d4ed8"
+          },
+          "children": []
+        },
+        {
+          "id": "n-32de6373ae002306-4",
+          "name": "核心制度更新與年度稽核重點索引",
+          "type": "heading",
+          "props": {
+            "text": "核心制度更新與年度稽核重點索引",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "29px",
+            "fontWeight": "700",
+            "lineHeight": "1.25",
+            "color": "#0f172a"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-32de6373ae002306-5",
+          "name": "01 / 跨境資料傳輸加密與金鑰託管分級基準修訂（自 2027 年第一季起適用）",
+          "type": "text",
+          "props": {
+            "text": "01 / 跨境資料傳輸加密與金鑰託管分級基準修訂（自 2027 年第一季起適用）"
+          },
+          "style": {
+            "padding": "14px 18px",
+            "background": "#ffffff",
+            "border": "1px solid #cbd5e1",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "color": "#1e293b"
+          },
+          "children": []
+        },
+        {
+          "id": "n-32de6373ae002306-6",
+          "name": "02 / 供應鏈軟體物料清單（SBOM）交付與漏洞通報時效規範",
+          "type": "text",
+          "props": {
+            "text": "02 / 供應鏈軟體物料清單（SBOM）交付與漏洞通報時效規範"
+          },
+          "style": {
+            "padding": "14px 18px",
+            "background": "#ffffff",
+            "border": "1px solid #cbd5e1",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "color": "#1e293b"
+          },
+          "children": []
+        },
+        {
+          "id": "n-32de6373ae002306-7",
+          "name": "03 / 營運持續演練與跨可用區災難復原驗收指標",
+          "type": "text",
+          "props": {
+            "text": "03 / 營運持續演練與跨可用區災難復原驗收指標"
+          },
+          "style": {
+            "padding": "14px 18px",
+            "background": "#ffffff",
+            "border": "1px solid #cbd5e1",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "color": "#1e293b"
+          },
+          "children": []
+        },
+        {
+          "id": "n-32de6373ae002306-8",
+          "name": "洽詢合規與法務窗口",
+          "type": "button",
+          "props": {
+            "text": "洽詢合規與法務窗口",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#1d4ed8",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

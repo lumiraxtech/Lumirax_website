@@ -1,0 +1,125 @@
+{
+  "id": "n-bf9495de2ad4f3fe-1",
+  "name": "儲能與電力電子測試中心聯絡頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#17181c",
+    "color": "#f9fafb",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-bf9495de2ad4f3fe-2",
+      "name": "儲能與電力電子測試中心聯絡頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.3fr auto",
+        "gap": "28px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center",
+        "padding": "28px",
+        "background": "#202329",
+        "borderRadius": "10px"
+      },
+      "children": [
+        {
+          "id": "n-bf9495de2ad4f3fe-3",
+          "name": "儲能與電力電子測試中心聯絡頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-bf9495de2ad4f3fe-4",
+              "name": "電力電子測試台預約與洽詢",
+              "type": "heading",
+              "props": {
+                "text": "電力電子測試台預約與洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "24px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-bf9495de2ad4f3fe-5",
+              "name": "協助安排轉換效率、熱循環與瞬態響應測試時段｜power-test@example-gridlab.org｜(06) 5050-1288",
+              "type": "text",
+              "props": {
+                "text": "協助安排轉換效率、熱循環與瞬態響應測試時段｜power-test@example-gridlab.org｜(06) 5050-1288"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d1d5db"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-bf9495de2ad4f3fe-6",
+          "name": "預約測試台",
+          "type": "button",
+          "props": {
+            "text": "預約測試台",
+            "href": "/contact"
+          },
+          "style": {
+            "display": "inline-flex",
+            "alignItems": "center",
+            "justifyContent": "center",
+            "padding": "12px 22px",
+            "background": "#f59e0b",
+            "color": "#111827",
+            "borderRadius": "6px",
+            "fontSize": "14px",
+            "fontWeight": "700"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

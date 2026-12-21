@@ -1,0 +1,52 @@
+{
+  "id": "font-dancing-script",
+  "name": "Dancing Script",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Dancing Script dancing-script 手寫 下午茶餐飲品牌、文創賀卡與活潑手寫裝飾文字 英文 字體",
+  "path": "/library/fonts/families/dancing-script/family.css",
+  "sha256": "2a5cf5bfaefa7997e72cbb49e4317f01838ee04178e5eecd2f056462ff0993f6",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/dancing-script",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Dancing Script",
+    "css": "/library/fonts/families/dancing-script/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/dancing-script/family.css",
+      "/library/fonts/families/dancing-script/dancing-script-vietnamese-400-normal.woff2",
+      "/library/fonts/families/dancing-script/dancing-script-vietnamese-400-normal.woff",
+      "/library/fonts/families/dancing-script/dancing-script-latin-ext-400-normal.woff2",
+      "/library/fonts/families/dancing-script/dancing-script-latin-ext-400-normal.woff",
+      "/library/fonts/families/dancing-script/dancing-script-latin-400-normal.woff2",
+      "/library/fonts/families/dancing-script/dancing-script-latin-400-normal.woff",
+      "/library/fonts/families/dancing-script/dancing-script-vietnamese-700-normal.woff2",
+      "/library/fonts/families/dancing-script/dancing-script-vietnamese-700-normal.woff",
+      "/library/fonts/families/dancing-script/dancing-script-latin-ext-700-normal.woff2",
+      "/library/fonts/families/dancing-script/dancing-script-latin-ext-700-normal.woff",
+      "/library/fonts/families/dancing-script/dancing-script-latin-700-normal.woff2",
+      "/library/fonts/families/dancing-script/dancing-script-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-dancing-script.txt",
+    "package": "@fontsource/dancing-script",
+    "version": "5.3.1",
+    "integrity": "sha512-BwWzi5Q+zNZkjrGdO0Ttwjnp5VgM6O3tSyeiyZzZFhTmXI2l2CLC3cpqYwBnstcCYezylbgK6dJPbwur6NkW2Q==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "手寫 · 下午茶餐飲品牌、文創賀卡與活潑手寫裝飾文字",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

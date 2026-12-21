@@ -1,0 +1,11 @@
+import {readFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {openDatabase,getProject,saveProject,putAsset} from '../server/db.mjs';
+import {expandDemo} from '../src/shared/expansion-seed.mjs';
+const config=JSON.parse(await readFile('qa/current-expansion.json','utf8'));
+const directory=resolve(config.directory),base=resolve('qa');
+if(!directory.startsWith(base+'\\'))throw new Error('只允許隔離測試目錄');
+const db=openDatabase(resolve(directory,'studio.sqlite')),before=getProject(db),next=expandDemo(before.project);
+if(JSON.stringify(next.project)!==JSON.stringify(before.project))saveProject(db,next.project,before.revision,'追加 GLB 效果展示');
+const source=openDatabase();const asset=source.prepare("SELECT * FROM assets WHERE id='original-glb-station'").get();if(asset)putAsset(db,{...asset,meta:JSON.parse(asset.meta)});source.close();
+console.log(JSON.stringify({directory,revision:getProject(db).revision,pages:next.project.pages.length}));db.close();

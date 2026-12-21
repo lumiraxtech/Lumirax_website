@@ -1,0 +1,210 @@
+{
+  "id": "n-5f45b1ba25c267f7-1",
+  "name": "材料耐候：天然石材與礦物塗料抗風化",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#ffffff",
+    "color": "#18181b"
+  },
+  "children": [
+    {
+      "id": "n-5f45b1ba25c267f7-2",
+      "name": "透氣耐候的礦物與石材表面，歷久沉穩",
+      "type": "heading",
+      "props": {
+        "text": "透氣耐候的礦物與石材表面，歷久沉穩",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-5f45b1ba25c267f7-3",
+      "name": "兼顧水氣排出與抗紫外線穩定度，減少表面起泡、剝落與褪色。",
+      "type": "text",
+      "props": {
+        "text": "兼顧水氣排出與抗紫外線穩定度，減少表面起泡、剝落與褪色。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#52525b",
+        "margin": "0 0 24px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-5f45b1ba25c267f7-4",
+      "name": "建築石材與礦物表面空間光影",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-05.png",
+        "alt": "建築石材與礦物表面空間光影"
+      },
+      "style": {
+        "width": "100%",
+        "height": "260px",
+        "objectFit": "cover",
+        "borderRadius": "6px",
+        "margin": "0 0 22px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "展館雙軸分步進場",
+        "trigger": "entrance",
+        "duration": 1600,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "linear",
+        "keyframes": [
+          {
+            "x": 160,
+            "y": 90,
+            "scale": 0.94,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 90,
+            "scale": 0.97,
+            "opacity": 0.72,
+            "rotate": 0,
+            "blur": 3,
+            "offset": 0.44
+          },
+          {
+            "x": 0,
+            "y": 18,
+            "scale": 0.99,
+            "opacity": 0.95,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.74
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-5f45b1ba25c267f7-5",
+      "name": "・良好透氣性有助牆體濕氣散逸，降低鼓包風險\n・無機顏料抗日照能力佳，色澤隨時間柔和變化\n・表面紋理自然，細微使用痕跡不易顯得突兀",
+      "type": "text",
+      "props": {
+        "text": "・良好透氣性有助牆體濕氣散逸，降低鼓包風險\n・無機顏料抗日照能力佳，色澤隨時間柔和變化\n・表面紋理自然，細微使用痕跡不易顯得突兀"
+      },
+      "style": {
+        "fontSize": "14px",
+        "lineHeight": "1.85",
+        "color": "#27272a",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "階台升起駐留",
+        "trigger": "scroll",
+        "duration": 1950,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 150,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 7,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 16,
+            "scale": 1,
+            "opacity": 0.95,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.58
+          },
+          {
+            "x": 0,
+            "y": 16,
+            "scale": 1,
+            "opacity": 0.95,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.76
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-5f45b1ba25c267f7-6",
+      "name": "預約建材與設計諮詢",
+      "type": "button",
+      "props": {
+        "text": "預約建材與設計諮詢",
+        "href": "/contact"
+      },
+      "style": {
+        "background": "#18181b",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "6px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

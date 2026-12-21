@@ -1,0 +1,167 @@
+{
+  "id": "n-d1b3a4a4f517bdd1-1",
+  "name": "運算伺服器解剖圖文說明",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.05fr 0.95fr",
+    "gap": "32px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-d1b3a4a4f517bdd1-2",
+      "name": "高密度運算伺服器與機構細節",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-01.png",
+        "alt": "高密度運算伺服器與機構細節"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-d1b3a4a4f517bdd1-3",
+      "name": "運算伺服器解剖圖文說明",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-d1b3a4a4f517bdd1-4",
+          "name": "運算節點內部結構解析",
+          "type": "heading",
+          "props": {
+            "text": "運算節點內部結構解析",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.25,
+            "color": "#0f172a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-d1b3a4a4f517bdd1-5",
+          "name": "01 直通風道與冷板散熱：維持高負載核心溫度均衡。",
+          "type": "text",
+          "props": {
+            "text": "01 直通風道與冷板散熱：維持高負載核心溫度均衡。"
+          },
+          "style": {
+            "padding": "12px 16px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.5,
+            "borderRadius": "6px",
+            "background": "#ffffff",
+            "color": "#1e293b",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-d1b3a4a4f517bdd1-6",
+          "name": "02 冗餘模組電源與低延遲互連：確保叢集連續穩定運作。",
+          "type": "text",
+          "props": {
+            "text": "02 冗餘模組電源與低延遲互連：確保叢集連續穩定運作。"
+          },
+          "style": {
+            "padding": "12px 16px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.5,
+            "borderRadius": "6px",
+            "background": "#ffffff",
+            "color": "#1e293b",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-d1b3a4a4f517bdd1-7",
+          "name": "檢視硬體架構",
+          "type": "button",
+          "props": {
+            "text": "檢視硬體架構",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0f172a",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

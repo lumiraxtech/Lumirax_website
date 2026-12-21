@@ -1,0 +1,59 @@
+{
+  "id": "font-lora",
+  "name": "Lora",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Lora lora 英文 字體 英文字型 serif",
+  "path": "/library/fonts/families/lora/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/lora",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "af39edc08a106c60eb9c53118318c582dc02f10c8377a9c4bf73a2f9be077b62",
+  "meta": {
+    "family": "Lora",
+    "css": "/library/fonts/families/lora/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/lora/family.css",
+      "/library/fonts/families/lora/lora-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/lora/lora-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/lora/lora-cyrillic-400-normal.woff2",
+      "/library/fonts/families/lora/lora-cyrillic-400-normal.woff",
+      "/library/fonts/families/lora/lora-math-400-normal.woff2",
+      "/library/fonts/families/lora/lora-math-400-normal.woff",
+      "/library/fonts/families/lora/lora-symbols-400-normal.woff2",
+      "/library/fonts/families/lora/lora-symbols-400-normal.woff",
+      "/library/fonts/families/lora/lora-vietnamese-400-normal.woff2",
+      "/library/fonts/families/lora/lora-vietnamese-400-normal.woff",
+      "/library/fonts/families/lora/lora-latin-ext-400-normal.woff2",
+      "/library/fonts/families/lora/lora-latin-ext-400-normal.woff",
+      "/library/fonts/families/lora/lora-latin-400-normal.woff2",
+      "/library/fonts/families/lora/lora-latin-400-normal.woff",
+      "/library/fonts/families/lora/lora-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/lora/lora-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/lora/lora-cyrillic-700-normal.woff2",
+      "/library/fonts/families/lora/lora-cyrillic-700-normal.woff",
+      "/library/fonts/families/lora/lora-math-700-normal.woff2",
+      "/library/fonts/families/lora/lora-math-700-normal.woff",
+      "/library/fonts/families/lora/lora-symbols-700-normal.woff2",
+      "/library/fonts/families/lora/lora-symbols-700-normal.woff",
+      "/library/fonts/families/lora/lora-vietnamese-700-normal.woff2",
+      "/library/fonts/families/lora/lora-vietnamese-700-normal.woff",
+      "/library/fonts/families/lora/lora-latin-ext-700-normal.woff2",
+      "/library/fonts/families/lora/lora-latin-ext-700-normal.woff",
+      "/library/fonts/families/lora/lora-latin-700-normal.woff2",
+      "/library/fonts/families/lora/lora-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-lora.txt",
+    "package": "@fontsource/lora",
+    "version": "5.3.1",
+    "integrity": "sha512-0hXt42iaD/kCVHxBi5Txxc09vHsaAvOAaaFkVNmEYRcrccfdbYyJjBts2A6HjTuD+2MkThQM3O7UVAoIBR3nXg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 28
+  }
+}

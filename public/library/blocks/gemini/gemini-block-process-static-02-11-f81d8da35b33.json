@@ -1,0 +1,128 @@
+{
+  "id": "n-718f3a4152de6f2e-1",
+  "name": "拆除混凝土骨材回收分類與再生配比",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#e7e5e4",
+    "color": "#1c1917",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-718f3a4152de6f2e-2",
+      "name": "營建骨材回收分類與再生循環",
+      "type": "heading",
+      "props": {
+        "text": "營建骨材回收分類與再生循環",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#44403c",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-718f3a4152de6f2e-3",
+      "name": "回收塊料破碎 → 除雜與粒徑分級 → 再生配比試拌與抗壓抽測（示範比例為虛構）。",
+      "type": "text",
+      "props": {
+        "text": "回收塊料破碎 → 除雜與粒徑分級 → 再生配比試拌與抗壓抽測（示範比例為虛構）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#57534e",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-718f3a4152de6f2e-4",
+      "name": "建築材料與結構空間示範畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-03.png",
+        "alt": "建築材料與結構空間示範畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#d6d3d1",
+        "border": "1px solid #a8a29e",
+        "borderRadius": "6px",
+        "display": "block",
+        "width": "100%",
+        "height": "215px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-718f3a4152de6f2e-5",
+      "name": "洽詢綠色建材與工程諮詢",
+      "type": "button",
+      "props": {
+        "text": "洽詢綠色建材與工程諮詢",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#292524",
+        "color": "#fafaf9",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

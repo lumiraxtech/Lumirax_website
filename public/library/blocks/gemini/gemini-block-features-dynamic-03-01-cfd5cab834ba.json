@@ -1,0 +1,284 @@
+{
+  "id": "n-d75604de397c21c6-1",
+  "name": "設備錯誤復原：檢查點回滾與狀態重建",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#0b1120",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-d75604de397c21c6-2",
+      "name": "中斷後迅速接續，避免整段作業重來",
+      "type": "heading",
+      "props": {
+        "text": "中斷後迅速接續，避免整段作業重來",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-d75604de397c21c6-3",
+      "name": "定時保存關鍵狀態快照，遇到節點逾時或瞬斷時可從最近安全點接續。",
+      "type": "text",
+      "props": {
+        "text": "定時保存關鍵狀態快照，遇到節點逾時或瞬斷時可從最近安全點接續。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#94a3b8",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-d75604de397c21c6-4",
+      "name": "設備錯誤復原：檢查點回滾與狀態重建",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.1fr 1fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-d75604de397c21c6-5",
+          "name": "設備錯誤復原：檢查點回滾與狀態重建",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-d75604de397c21c6-6",
+              "name": "快照節流：平衡保存頻率與寫入開銷，降低正常執行負擔。",
+              "type": "text",
+              "props": {
+                "text": "快照節流：平衡保存頻率與寫入開銷，降低正常執行負擔。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e2e8f0",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-d75604de397c21c6-7",
+              "name": "孤兒工作回收：清理卡住的任務並重新指派至健康工作佇列。",
+              "type": "text",
+              "props": {
+                "text": "孤兒工作回收：清理卡住的任務並重新指派至健康工作佇列。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e2e8f0",
+                "margin": "0"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "多段步進推入",
+                "trigger": "entrance",
+                "duration": 1400,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 140,
+                    "y": 0,
+                    "scale": 0.94,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 6,
+                    "offset": 0
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.45
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.65
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-d75604de397c21c6-8",
+              "name": "恢復事件留存：記錄中斷原因與恢復耗時，方便後續根因分析。",
+              "type": "text",
+              "props": {
+                "text": "恢復事件留存：記錄中斷原因與恢復耗時，方便後續根因分析。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e2e8f0",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-d75604de397c21c6-9",
+          "name": "系統節點狀態監測與復原架構",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-26.png",
+            "alt": "系統節點狀態監測與復原架構"
+          },
+          "style": {
+            "width": "100%",
+            "height": "280px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-d75604de397c21c6-10",
+      "name": "查看容錯與排程軟體",
+      "type": "button",
+      "props": {
+        "text": "查看容錯與排程軟體",
+        "href": "/software"
+      },
+      "style": {
+        "background": "#f59e0b",
+        "color": "#0b1120",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "按鍵觸覺點擊微壓定",
+        "trigger": "click",
+        "duration": 350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "scale": 0.95,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.35
+          },
+          {
+            "x": 0,
+            "y": -2,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.78
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

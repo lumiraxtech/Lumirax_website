@@ -1,0 +1,124 @@
+{
+  "id": "n-bf896c14dcc15d7c-1",
+  "name": "研發實驗室全景疊字橫幅",
+  "type": "section",
+  "props": {
+    "backgroundImage": "/library/generated/gemini-technology-16.png"
+  },
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "72px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0c1829",
+    "color": "#ffffff"
+  },
+  "children": [
+    {
+      "id": "n-bf896c14dcc15d7c-2",
+      "name": "研發實驗室全景疊字橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "28px 32px",
+        "margin": "0",
+        "width": "100%",
+        "maxWidth": 760,
+        "borderRadius": "10px",
+        "background": "#0f1e34"
+      },
+      "children": [
+        {
+          "id": "n-bf896c14dcc15d7c-3",
+          "name": "從原型驗證到量產部署的工程夥伴",
+          "type": "heading",
+          "props": {
+            "text": "從原型驗證到量產部署的工程夥伴",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-bf896c14dcc15d7c-4",
+          "name": "提供客製化測試治具、光學模組與資料分析工具，縮短技術導入週期。",
+          "type": "text",
+          "props": {
+            "text": "提供客製化測試治具、光學模組與資料分析工具，縮短技術導入週期。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-bf896c14dcc15d7c-5",
+          "name": "預約技術評估",
+          "type": "button",
+          "props": {
+            "text": "預約技術評估",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

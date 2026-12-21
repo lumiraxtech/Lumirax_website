@@ -1,0 +1,39 @@
+{
+  "id": "font-dm-sans",
+  "name": "DM Sans",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "DM Sans dm-sans 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/dm-sans/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/dm-sans",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "97b2e3db9d6866f121b798ab6bee5a29399a307ac14d0c143b3d2ae78fe8f30a",
+  "meta": {
+    "family": "DM Sans",
+    "css": "/library/fonts/families/dm-sans/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/dm-sans/family.css",
+      "/library/fonts/families/dm-sans/dm-sans-latin-ext-400-normal.woff2",
+      "/library/fonts/families/dm-sans/dm-sans-latin-ext-400-normal.woff",
+      "/library/fonts/families/dm-sans/dm-sans-latin-400-normal.woff2",
+      "/library/fonts/families/dm-sans/dm-sans-latin-400-normal.woff",
+      "/library/fonts/families/dm-sans/dm-sans-latin-ext-700-normal.woff2",
+      "/library/fonts/families/dm-sans/dm-sans-latin-ext-700-normal.woff",
+      "/library/fonts/families/dm-sans/dm-sans-latin-700-normal.woff2",
+      "/library/fonts/families/dm-sans/dm-sans-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-dm-sans.txt",
+    "package": "@fontsource/dm-sans",
+    "version": "5.3.1",
+    "integrity": "sha512-qe5M3z4+aqz7XsfqUCCNnLDnjb1K/NbejQMdgtEECgT2skQLzFpStZrJFPkNRUoNhZaejt6xba57uA+FRyEzJg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8
+  }
+}

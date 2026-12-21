@@ -1,0 +1,34 @@
+{
+  "id": "font-bebas-neue",
+  "name": "Bebas Neue",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Bebas Neue bebas-neue 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/bebas-neue/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/bebas-neue",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "47f313b575ba0140c24c5641e889c448d9bcbf135ccd471eae8c2cc0c3627f80",
+  "meta": {
+    "family": "Bebas Neue",
+    "css": "/library/fonts/families/bebas-neue/family.css",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/bebas-neue/family.css",
+      "/library/fonts/families/bebas-neue/bebas-neue-latin-ext-400-normal.woff2",
+      "/library/fonts/families/bebas-neue/bebas-neue-latin-ext-400-normal.woff",
+      "/library/fonts/families/bebas-neue/bebas-neue-latin-400-normal.woff2",
+      "/library/fonts/families/bebas-neue/bebas-neue-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-bebas-neue.txt",
+    "package": "@fontsource/bebas-neue",
+    "version": "5.3.1",
+    "integrity": "sha512-HGNIidfZwrosUnhuajVMR76AsXsvCXqIAs4/dHcNri/kWXmKBKu08304SgqAIx3FVhLAimwpioSsBgNQGEFC8w==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 4
+  }
+}

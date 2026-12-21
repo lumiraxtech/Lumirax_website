@@ -1,0 +1,387 @@
+{
+  "id": "n-93606f260bd49798-1",
+  "name": "電競輸入延遲：高輪詢回報與去抖平衡",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#09090b",
+    "color": "#fafafa"
+  },
+  "children": [
+    {
+      "id": "n-93606f260bd49798-2",
+      "name": "電競輸入延遲：更快捕捉每次點擊與移動",
+      "type": "heading",
+      "props": {
+        "text": "電競輸入延遲：更快捕捉每次點擊與移動",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-93606f260bd49798-3",
+      "name": "縮短按鍵與游標訊號送達主機的時間，同時兼顧防誤觸去抖穩定度。",
+      "type": "text",
+      "props": {
+        "text": "縮短按鍵與游標訊號送達主機的時間，同時兼顧防誤觸去抖穩定度。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#a1a1aa",
+        "margin": "0 0 24px 0",
+        "maxWidth": "680px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-93606f260bd49798-4",
+      "name": "電競輸入延遲：高輪詢回報與去抖平衡",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "18px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-93606f260bd49798-5",
+          "name": "電競輸入延遲：高輪詢回報與去抖平衡",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#18181b",
+            "border": "1px solid #9333ea",
+            "borderRadius": "10px",
+            "padding": "20px",
+            "display": "grid",
+            "gap": "6px"
+          },
+          "children": [
+            {
+              "id": "n-93606f260bd49798-6",
+              "name": "反應證據",
+              "type": "heading",
+              "props": {
+                "text": "反應證據",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#c084fc",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-93606f260bd49798-7",
+              "name": "高輪詢間隔縮短輸入等待窗口，快速連點與微調更跟手。",
+              "type": "text",
+              "props": {
+                "text": "高輪詢間隔縮短輸入等待窗口，快速連點與微調更跟手。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e4e4e7",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "按鍵觸覺點擊微壓定",
+            "trigger": "click",
+            "duration": 350,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 5,
+                "scale": 0.95,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.35
+              },
+              {
+                "x": 0,
+                "y": -2,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": -1,
+                "scale": 1.01,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-93606f260bd49798-8",
+          "name": "電競輸入延遲：高輪詢回報與去抖平衡",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#18181b",
+            "border": "1px solid #f59e0b",
+            "borderRadius": "10px",
+            "padding": "20px",
+            "display": "grid",
+            "gap": "6px"
+          },
+          "children": [
+            {
+              "id": "n-93606f260bd49798-9",
+              "name": "限制條件",
+              "type": "heading",
+              "props": {
+                "text": "限制條件",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-93606f260bd49798-10",
+              "name": "最高回報率會加快無線耗電並增加主機中斷處理負擔，日常可調降。",
+              "type": "text",
+              "props": {
+                "text": "最高回報率會加快無線耗電並增加主機中斷處理負擔，日常可調降。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e4e4e7",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-93606f260bd49798-11",
+          "name": "電競輸入延遲：高輪詢回報與去抖平衡",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#18181b",
+            "border": "1px solid #06b6d4",
+            "borderRadius": "10px",
+            "padding": "20px",
+            "display": "grid",
+            "gap": "6px"
+          },
+          "children": [
+            {
+              "id": "n-93606f260bd49798-12",
+              "name": "使用情境",
+              "type": "heading",
+              "props": {
+                "text": "使用情境",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#22d3ee",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-93606f260bd49798-13",
+              "name": "適合節奏緊湊的競技對戰、高刷新率螢幕與訓練場練習。",
+              "type": "text",
+              "props": {
+                "text": "適合節奏緊湊的競技對戰、高刷新率螢幕與訓練場練習。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e4e4e7",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "載台掃描回撤歸位循環",
+            "trigger": "loop",
+            "duration": 3400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 18,
+                "y": -8,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 2,
+                "blur": 0,
+                "offset": 0.38
+              },
+              {
+                "x": -7,
+                "y": 4,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": -1,
+                "blur": 0,
+                "offset": 0.68
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.88
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-93606f260bd49798-14",
+      "name": "查看電競裝備系列",
+      "type": "button",
+      "props": {
+        "text": "查看電競裝備系列",
+        "href": "/equipment"
+      },
+      "style": {
+        "background": "#9333ea",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

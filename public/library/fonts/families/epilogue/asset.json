@@ -1,0 +1,52 @@
+{
+  "id": "font-epilogue",
+  "name": "Epilogue",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Epilogue epilogue 無襯線 建築事務所作品集標題、設計工作室官網與品牌敘事段落 英文 字體",
+  "path": "/library/fonts/families/epilogue/family.css",
+  "sha256": "b9b71b6bb3667021a663f76f770d5683f8d4ef50e0c27fe27e124b8ec0ae9866",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/epilogue",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Epilogue",
+    "css": "/library/fonts/families/epilogue/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/epilogue/family.css",
+      "/library/fonts/families/epilogue/epilogue-vietnamese-400-normal.woff2",
+      "/library/fonts/families/epilogue/epilogue-vietnamese-400-normal.woff",
+      "/library/fonts/families/epilogue/epilogue-latin-ext-400-normal.woff2",
+      "/library/fonts/families/epilogue/epilogue-latin-ext-400-normal.woff",
+      "/library/fonts/families/epilogue/epilogue-latin-400-normal.woff2",
+      "/library/fonts/families/epilogue/epilogue-latin-400-normal.woff",
+      "/library/fonts/families/epilogue/epilogue-vietnamese-700-normal.woff2",
+      "/library/fonts/families/epilogue/epilogue-vietnamese-700-normal.woff",
+      "/library/fonts/families/epilogue/epilogue-latin-ext-700-normal.woff2",
+      "/library/fonts/families/epilogue/epilogue-latin-ext-700-normal.woff",
+      "/library/fonts/families/epilogue/epilogue-latin-700-normal.woff2",
+      "/library/fonts/families/epilogue/epilogue-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-epilogue.txt",
+    "package": "@fontsource/epilogue",
+    "version": "5.3.1",
+    "integrity": "sha512-yP6VNEpBSAEuZGBRbUyXbdPEMB/vXKe+ZavlXxlxigJldzDgP2wowBrUZBI3jJppPghJHA/LixX1D9Ue8XHiwg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "無襯線 · 建築事務所作品集標題、設計工作室官網與品牌敘事段落",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

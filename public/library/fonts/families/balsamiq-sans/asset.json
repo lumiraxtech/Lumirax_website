@@ -1,0 +1,56 @@
+{
+  "id": "font-balsamiq-sans",
+  "name": "Balsamiq Sans",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Balsamiq Sans balsamiq-sans 無襯線 產品線框原型示意、創意工作坊筆記與輕鬆隨性註解 英文 字體",
+  "path": "/library/fonts/families/balsamiq-sans/family.css",
+  "sha256": "872decab8e9ddc017c470233f192531261311e733f837b8445e14cb6763bf0f8",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/balsamiq-sans",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Balsamiq Sans",
+    "css": "/library/fonts/families/balsamiq-sans/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/balsamiq-sans/family.css",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-cyrillic-400-normal.woff2",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-cyrillic-400-normal.woff",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-latin-ext-400-normal.woff2",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-latin-ext-400-normal.woff",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-latin-400-normal.woff2",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-latin-400-normal.woff",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-cyrillic-700-normal.woff2",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-cyrillic-700-normal.woff",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-latin-ext-700-normal.woff2",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-latin-ext-700-normal.woff",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-latin-700-normal.woff2",
+      "/library/fonts/families/balsamiq-sans/balsamiq-sans-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-balsamiq-sans.txt",
+    "package": "@fontsource/balsamiq-sans",
+    "version": "5.3.1",
+    "integrity": "sha512-Yq/P3nzi3jUoznp3JetEvtmCc3iLe2Yj84FHOkIPP3cHyDgyO5Y06xHRqMCrF6ETRmownUMP2KEVG6KuBlwuJg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 16,
+    "countsAs": 1,
+    "description": "無襯線 · 產品線框原型示意、創意工作坊筆記與輕鬆隨性註解",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

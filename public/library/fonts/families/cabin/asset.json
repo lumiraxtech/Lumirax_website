@@ -1,0 +1,52 @@
+{
+  "id": "font-cabin",
+  "name": "Cabin",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Cabin cabin 無襯線 手作烘焙餐飲官網、文創選物店與溫潤人文風格內文 英文 字體",
+  "path": "/library/fonts/families/cabin/family.css",
+  "sha256": "23351b97cb9e25af701d80f915cb5744b8809b9bdd2ba16f195972397dc04422",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/cabin",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Cabin",
+    "css": "/library/fonts/families/cabin/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/cabin/family.css",
+      "/library/fonts/families/cabin/cabin-vietnamese-400-normal.woff2",
+      "/library/fonts/families/cabin/cabin-vietnamese-400-normal.woff",
+      "/library/fonts/families/cabin/cabin-latin-ext-400-normal.woff2",
+      "/library/fonts/families/cabin/cabin-latin-ext-400-normal.woff",
+      "/library/fonts/families/cabin/cabin-latin-400-normal.woff2",
+      "/library/fonts/families/cabin/cabin-latin-400-normal.woff",
+      "/library/fonts/families/cabin/cabin-vietnamese-700-normal.woff2",
+      "/library/fonts/families/cabin/cabin-vietnamese-700-normal.woff",
+      "/library/fonts/families/cabin/cabin-latin-ext-700-normal.woff2",
+      "/library/fonts/families/cabin/cabin-latin-ext-700-normal.woff",
+      "/library/fonts/families/cabin/cabin-latin-700-normal.woff2",
+      "/library/fonts/families/cabin/cabin-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-cabin.txt",
+    "package": "@fontsource/cabin",
+    "version": "5.3.1",
+    "integrity": "sha512-ujCgWKiY+ZENH4nuauyHxDghcBWLMkyl0Ek8mjWikrhSaQvX8TAA3WdhzP0bSOt477H1bNAkXSFKXu47/H4PvQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "無襯線 · 手作烘焙餐飲官網、文創選物店與溫潤人文風格內文",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

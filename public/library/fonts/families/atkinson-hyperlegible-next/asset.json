@@ -1,0 +1,48 @@
+{
+  "id": "font-atkinson-hyperlegible-next",
+  "name": "Atkinson Hyperlegible Next",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Atkinson Hyperlegible Next atkinson-hyperlegible-next 無襯線 數位醫療系統、臨床照護儀表板與易讀性優先的產品文案 英文 字體",
+  "path": "/library/fonts/families/atkinson-hyperlegible-next/family.css",
+  "sha256": "4a72ec51224ae3b7a327986c33383c3a2baccb1c8af296f695a1950aeba730ca",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/atkinson-hyperlegible-next",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Atkinson Hyperlegible Next",
+    "css": "/library/fonts/families/atkinson-hyperlegible-next/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/atkinson-hyperlegible-next/family.css",
+      "/library/fonts/families/atkinson-hyperlegible-next/atkinson-hyperlegible-next-latin-ext-400-normal.woff2",
+      "/library/fonts/families/atkinson-hyperlegible-next/atkinson-hyperlegible-next-latin-ext-400-normal.woff",
+      "/library/fonts/families/atkinson-hyperlegible-next/atkinson-hyperlegible-next-latin-400-normal.woff2",
+      "/library/fonts/families/atkinson-hyperlegible-next/atkinson-hyperlegible-next-latin-400-normal.woff",
+      "/library/fonts/families/atkinson-hyperlegible-next/atkinson-hyperlegible-next-latin-ext-700-normal.woff2",
+      "/library/fonts/families/atkinson-hyperlegible-next/atkinson-hyperlegible-next-latin-ext-700-normal.woff",
+      "/library/fonts/families/atkinson-hyperlegible-next/atkinson-hyperlegible-next-latin-700-normal.woff2",
+      "/library/fonts/families/atkinson-hyperlegible-next/atkinson-hyperlegible-next-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-atkinson-hyperlegible-next.txt",
+    "package": "@fontsource/atkinson-hyperlegible-next",
+    "version": "5.3.1",
+    "integrity": "sha512-1rns40sm/+KEdu4BfW71d5UTU/+VzuilnIyPSs/kWNl0hzJs43MPhzD9FlUopzNWK+zLOILcYFauymy8tLJN/A==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "無襯線 · 數位醫療系統、臨床照護儀表板與易讀性優先的產品文案",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

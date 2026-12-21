@@ -1,0 +1,246 @@
+{
+  "id": "n-706536d2f8cddf55-1",
+  "name": "建築空間採光與遮陽決策誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f3efe6",
+    "color": "#232321"
+  },
+  "children": [
+    {
+      "id": "n-706536d2f8cddf55-2",
+      "name": "建築空間採光與遮陽決策誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-706536d2f8cddf55-3",
+          "name": "建築空間採光與遮陽決策誌",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/building-2.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-706536d2f8cddf55-4",
+          "name": "原始問題：午後西向日照提升室內熱負荷",
+          "type": "heading",
+          "props": {
+            "text": "原始問題：午後西向日照提升室內熱負荷",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 500,
+            "lineHeight": 1.25,
+            "color": "#1e1e1c",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-706536d2f8cddf55-5",
+          "name": "了解空間系統",
+          "type": "button",
+          "props": {
+            "text": "了解空間系統",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "4px",
+            "background": "#3f4a3c",
+            "color": "#f9f7f2",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-706536d2f8cddf55-6",
+      "name": "現代清水混凝土住宅與清晨自然光",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-01.png",
+        "alt": "現代清水混凝土住宅與清晨自然光"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "立面升起左移",
+        "trigger": "scroll",
+        "duration": 2100,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 60,
+            "y": 150,
+            "scale": 0.95,
+            "opacity": 0.25,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 42,
+            "y": 12,
+            "scale": 0.99,
+            "opacity": 0.9,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.5
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-706536d2f8cddf55-7",
+      "name": "建築空間採光與遮陽決策誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "18px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-706536d2f8cddf55-8",
+          "name": "決策分歧：大面玻璃視野開闊但熱負荷高，改以挑檐與退縮開窗濾除直射光。",
+          "type": "text",
+          "props": {
+            "text": "決策分歧：大面玻璃視野開闊但熱負荷高，改以挑檐與退縮開窗濾除直射光。"
+          },
+          "style": {
+            "padding": "14px 16px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "lineHeight": 1.55,
+            "borderRadius": "8px",
+            "background": "#faf8f3",
+            "color": "#2f3a31",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-706536d2f8cddf55-9",
+          "name": "結果反思與延伸線索：室內光感更柔和且降溫需求下降，後續將追蹤夏季全時段數據。",
+          "type": "text",
+          "props": {
+            "text": "結果反思與延伸線索：室內光感更柔和且降溫需求下降，後續將追蹤夏季全時段數據。"
+          },
+          "style": {
+            "padding": "14px 16px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 14,
+            "fontWeight": 400,
+            "lineHeight": 1.55,
+            "borderRadius": "8px",
+            "background": "#faf8f3",
+            "color": "#454845",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "font-azeret-mono",
+  "name": "Azeret Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Azeret Mono azeret-mono 等寬 現代科技品牌數據、建築幾何圖表與俐落等寬標題 英文 字體",
+  "path": "/library/fonts/families/azeret-mono/family.css",
+  "sha256": "8148d6046c345cf2eb4128834775bfae031cf9cac944d577f3a1f64e31b236fe",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/azeret-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Azeret Mono",
+    "css": "/library/fonts/families/azeret-mono/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/azeret-mono/family.css",
+      "/library/fonts/families/azeret-mono/azeret-mono-latin-ext-400-normal.woff2",
+      "/library/fonts/families/azeret-mono/azeret-mono-latin-ext-400-normal.woff",
+      "/library/fonts/families/azeret-mono/azeret-mono-latin-400-normal.woff2",
+      "/library/fonts/families/azeret-mono/azeret-mono-latin-400-normal.woff",
+      "/library/fonts/families/azeret-mono/azeret-mono-latin-ext-700-normal.woff2",
+      "/library/fonts/families/azeret-mono/azeret-mono-latin-ext-700-normal.woff",
+      "/library/fonts/families/azeret-mono/azeret-mono-latin-700-normal.woff2",
+      "/library/fonts/families/azeret-mono/azeret-mono-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-azeret-mono.txt",
+    "package": "@fontsource/azeret-mono",
+    "version": "5.3.1",
+    "integrity": "sha512-GPYDUxRJCjTF/3oAqG/m8iS4cuf0Lk6FMd4hGd/SN2G0jJ9F3C2YBYh2LD2tDjtyfEbgAKiJSg+kVslOSo7krA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "等寬 · 現代科技品牌數據、建築幾何圖表與俐落等寬標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

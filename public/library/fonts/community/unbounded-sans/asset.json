@@ -1,0 +1,43 @@
+{
+  "id": "community-font-unbounded-sans",
+  "name": "無界黑（Unbounded Sans / 标小智无界黑）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "無界黑（Unbounded Sans / 标小智无界黑） 厚重寬扁展示黑體（基於 Dela Gothic One 補齊簡體與 GB/T 2312） 中文 字體 開源 zh-CN",
+  "path": "/library/fonts/community/unbounded-sans/family.css",
+  "sha256": "84c3e6d7e5539142c0d80311c687ee097d8e1c5c9b83177fd3c77c15ffa8b347",
+  "license": "OFL-1.1",
+  "source": "https://github.com/maoken-fonts/unbounded-sans",
+  "author": "maoken-fonts",
+  "meta": {
+    "family": "WebsiteFont-unbounded-sans",
+    "css": "/library/fonts/community/unbounded-sans/family.css",
+    "folder": "中文",
+    "languageLabel": "簡體中文",
+    "verifiedHanCharacters": 11775,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/unbounded-sans/family.css",
+      "/library/fonts/community/unbounded-sans/f24018e8dce1e726.otf"
+    ],
+    "licensePath": "/library/licenses/community-unbounded-sans-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "厚重寬扁展示黑體（基於 Dela Gothic One 補齊簡體與 GB/T 2312）",
+    "sourceFile": "fonts/UnboundedSans-Regular.otf",
+    "fontSha256": "f24018e8dce1e7260da9a15f5232adf8e9f4149eaa82c1dc8f80ee71438d9629",
+    "licenseFile": "OFL.txt",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-002.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

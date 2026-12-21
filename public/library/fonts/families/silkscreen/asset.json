@@ -1,0 +1,48 @@
+{
+  "id": "font-silkscreen",
+  "name": "Silkscreen",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Silkscreen silkscreen 展示 像素風電競徽章、獨立遊戲介面與點陣科技感標籤 英文 字體",
+  "path": "/library/fonts/families/silkscreen/family.css",
+  "sha256": "d51749aeb44b267b06ddae26eb22e6b298981ad2b2b8d5d9944d925b8545cf78",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/silkscreen",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Silkscreen",
+    "css": "/library/fonts/families/silkscreen/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/silkscreen/family.css",
+      "/library/fonts/families/silkscreen/silkscreen-latin-ext-400-normal.woff2",
+      "/library/fonts/families/silkscreen/silkscreen-latin-ext-400-normal.woff",
+      "/library/fonts/families/silkscreen/silkscreen-latin-400-normal.woff2",
+      "/library/fonts/families/silkscreen/silkscreen-latin-400-normal.woff",
+      "/library/fonts/families/silkscreen/silkscreen-latin-ext-700-normal.woff2",
+      "/library/fonts/families/silkscreen/silkscreen-latin-ext-700-normal.woff",
+      "/library/fonts/families/silkscreen/silkscreen-latin-700-normal.woff2",
+      "/library/fonts/families/silkscreen/silkscreen-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-silkscreen.txt",
+    "package": "@fontsource/silkscreen",
+    "version": "5.3.1",
+    "integrity": "sha512-NsQhXTDd00V2kmK4QdQs5SQBg6zM2aUM67yp5V2fBAiE95yYO5yR7WMJj7rC/N5tyCesZdzJBzWvcQcgvxFGXw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "展示 · 像素風電競徽章、獨立遊戲介面與點陣科技感標籤",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

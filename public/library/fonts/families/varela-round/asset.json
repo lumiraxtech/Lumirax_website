@@ -1,0 +1,47 @@
+{
+  "id": "font-varela-round",
+  "name": "Varela Round",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Varela Round varela-round 無襯線 兒童健康應用程式、甜點餐飲品牌與圓角友善按鈕文字 英文 字體",
+  "path": "/library/fonts/families/varela-round/family.css",
+  "sha256": "31bfc7ad51fe712520018be0a68c7aadfc0a581fa48bcd8ab7ce40a48d8c12a1",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/varela-round",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Varela Round",
+    "css": "/library/fonts/families/varela-round/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/varela-round/family.css",
+      "/library/fonts/families/varela-round/varela-round-hebrew-400-normal.woff2",
+      "/library/fonts/families/varela-round/varela-round-hebrew-400-normal.woff",
+      "/library/fonts/families/varela-round/varela-round-vietnamese-400-normal.woff2",
+      "/library/fonts/families/varela-round/varela-round-vietnamese-400-normal.woff",
+      "/library/fonts/families/varela-round/varela-round-latin-ext-400-normal.woff2",
+      "/library/fonts/families/varela-round/varela-round-latin-ext-400-normal.woff",
+      "/library/fonts/families/varela-round/varela-round-latin-400-normal.woff2",
+      "/library/fonts/families/varela-round/varela-round-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-varela-round.txt",
+    "package": "@fontsource/varela-round",
+    "version": "5.3.1",
+    "integrity": "sha512-hjaPScNemIqr8WtI0yjIaHwU685uxT1sAw61E9h/rEGi29O5y4lVdMHHXs2brfx0lTFVZ2m1bO59CUi6fY8emQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "無襯線 · 兒童健康應用程式、甜點餐飲品牌與圓角友善按鈕文字",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

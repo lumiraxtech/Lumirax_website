@@ -1,0 +1,50 @@
+{
+  "id": "polyhaven-model-korean_fire_extinguisher_01",
+  "name": "滅火器 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "滅火器 辦公室與機房消防安全展示、緊急應變設備配置 fire saftey fireman extinguisher emergency equipment red firefighting asian utility infrastructure 三維 產品 實物",
+  "path": "/library/models/polyhaven/korean_fire_extinguisher_01/12f1644556ff5532.glb",
+  "sha256": "12f1644556ff55328cd25fbb01da0853739b03a43625e46cd4a8290086d7876f",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+  "author": "UM JOORIN",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/korean_fire_extinguisher_01/12f1644556ff5532.glb",
+    "cover": "/library/models/polyhaven/korean_fire_extinguisher_01/preview.png",
+    "countsAs": 1,
+    "description": "辦公室與機房消防安全展示、緊急應變設備配置",
+    "sourceModelId": "korean_fire_extinguisher_01",
+    "polycount": 9913,
+    "meshCount": 1,
+    "partNames": [
+      "korean_fire_extinguisher_01"
+    ],
+    "sourceHashes": {
+      "gltf": "565f9e41909165c2bead24b722746e29ba55e8eb5e541f61fe0d1ef7e66d2ecf",
+      "korean_fire_extinguisher_01.bin": "a460dd65b63477bb641196d77393258af0c8a6e2a64728156cb45d92658c86bd",
+      "textures/korean_fire_extinguisher_01_body_nor_gl_1k.jpg": "b6ba7a7cafa04557c93dc63b44260b635863f0a95f8ba1445b75758dac3443d3",
+      "textures/korean_fire_extinguisher_01_body_diff_1k.jpg": "2d874513cfb6d7485b67e936ee32e7af14992da6a5eedf980dbdfc32a2119987",
+      "textures/korean_fire_extinguisher_01_body_arm_1k.jpg": "2c8fa0a85d5acc5f4e784ecefd8bfd16e1aafd112e553bfcece0c81c9b129eea",
+      "textures/korean_fire_extinguisher_01_glass_nor_gl_1k.jpg": "3b299c54cb9b6f72d4f79e6ecd2f8cfcc618292c87881de1d17892b5ca668896",
+      "textures/korean_fire_extinguisher_01_glass_diff_1k.jpg": "ca7e49959126aa51e2d4ab440aeb9f7ff17a8a6d025b116f6327f2343ee041af",
+      "textures/korean_fire_extinguisher_01_glass_arm_1k.jpg": "412712fddc3654d801949889f78c9ee92d8855624a1fe1057be29a38e766bda0",
+      "textures/korean_fire_extinguisher_01_paper_nor_gl_1k.jpg": "caaa26dd438e827e994c69605091d58ecc6a152813ece776cc561e0b24a8433a",
+      "textures/korean_fire_extinguisher_01_paper_diff_1k.jpg": "2d56948aa72a9bad6133db3e6b17fa0df1a56cdf25db4b7e21e6ceb21999a038",
+      "textures/korean_fire_extinguisher_01_paper_arm_1k.jpg": "542b45184bb0ea66cdd2f180792148c45d45862a12f1ac341f798e53029015b9"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "55d5334f2e06fe4b4885ba3f1290d1e4614f4c6838ef33054e047f79bbb6c8ae",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

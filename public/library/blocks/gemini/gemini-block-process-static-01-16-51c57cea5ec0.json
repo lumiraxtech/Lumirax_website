@@ -1,0 +1,128 @@
+{
+  "id": "n-1670d8a4e69df74b-1",
+  "name": "展覽策展動線規劃與展品裝卸順序",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#ffffff",
+    "color": "#18181b",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-1670d8a4e69df74b-2",
+      "name": "特展動線規劃與布展進場順序",
+      "type": "heading",
+      "props": {
+        "text": "特展動線規劃與布展進場順序",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#18181b",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-1670d8a4e69df74b-3",
+      "name": "先確認主視覺動線與緩衝空間，再依脆弱度安排展品進場與燈光角度微調。",
+      "type": "text",
+      "props": {
+        "text": "先確認主視覺動線與緩衝空間，再依脆弱度安排展品進場與燈光角度微調。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#52525b",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-1670d8a4e69df74b-4",
+      "name": "文創展場空間與作品展示示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-02.png",
+        "alt": "文創展場空間與作品展示示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#f4f4f5",
+        "border": "1px solid #d4d4d8",
+        "borderRadius": "6px",
+        "display": "block",
+        "width": "100%",
+        "height": "220px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-1670d8a4e69df74b-5",
+      "name": "預約策展與空間規劃諮詢",
+      "type": "button",
+      "props": {
+        "text": "預約策展與空間規劃諮詢",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#18181b",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

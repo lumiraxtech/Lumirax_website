@@ -1,0 +1,309 @@
+{
+  "id": "n-6689635bf78d19f8-1",
+  "name": "高精密加工設備預防性保養",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#18181b",
+    "color": "#fafafa"
+  },
+  "children": [
+    {
+      "id": "n-6689635bf78d19f8-2",
+      "name": "設備預防性保養與狀態指標",
+      "type": "heading",
+      "props": {
+        "text": "設備預防性保養與狀態指標",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-6689635bf78d19f8-3",
+      "name": "高精密加工設備預防性保養",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, 1fr)",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-6689635bf78d19f8-4",
+          "name": "高精密加工設備預防性保養",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "20px",
+            "background": "#27272a",
+            "borderRadius": "8px",
+            "border": "1px solid #3f3f46"
+          },
+          "children": [
+            {
+              "id": "n-6689635bf78d19f8-5",
+              "name": "每 250 工時",
+              "type": "text",
+              "props": {
+                "text": "每 250 工時"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-6689635bf78d19f8-6",
+              "name": "冷卻液濾心與導電度",
+              "type": "heading",
+              "props": {
+                "text": "冷卻液濾心與導電度",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-6689635bf78d19f8-7",
+              "name": "量測循環流量與溫度穩定度，更換前置濾網避免微粒堵塞管路。",
+              "type": "text",
+              "props": {
+                "text": "量測循環流量與溫度穩定度，更換前置濾網避免微粒堵塞管路。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d8",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-6689635bf78d19f8-8",
+          "name": "高精密加工設備預防性保養",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "20px",
+            "background": "#27272a",
+            "borderRadius": "8px",
+            "border": "1px solid #3f3f46"
+          },
+          "children": [
+            {
+              "id": "n-6689635bf78d19f8-9",
+              "name": "每 1,000 工時",
+              "type": "text",
+              "props": {
+                "text": "每 1,000 工時"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-6689635bf78d19f8-10",
+              "name": "滑軌潤滑與背隙量測",
+              "type": "heading",
+              "props": {
+                "text": "滑軌潤滑與背隙量測",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-6689635bf78d19f8-11",
+              "name": "清潔防塵刮刷片並補充指定黏度油脂，記錄各軸定位重複精度。",
+              "type": "text",
+              "props": {
+                "text": "清潔防塵刮刷片並補充指定黏度油脂，記錄各軸定位重複精度。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d8",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-6689635bf78d19f8-12",
+          "name": "高精密加工設備預防性保養",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "20px",
+            "background": "#27272a",
+            "borderRadius": "8px",
+            "border": "1px solid #3f3f46"
+          },
+          "children": [
+            {
+              "id": "n-6689635bf78d19f8-13",
+              "name": "每 3,000 工時",
+              "type": "text",
+              "props": {
+                "text": "每 3,000 工時"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#fbbf24",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-6689635bf78d19f8-14",
+              "name": "主軸頻譜與幾何校正",
+              "type": "heading",
+              "props": {
+                "text": "主軸頻譜與幾何校正",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-6689635bf78d19f8-15",
+              "name": "進行加速度計頻譜分析與垂直度校正，提前排除軸承早期磨耗。",
+              "type": "text",
+              "props": {
+                "text": "進行加速度計頻譜分析與垂直度校正，提前排除軸承早期磨耗。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d4d4d8",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-6689635bf78d19f8-16",
+      "name": "檢視設備清單",
+      "type": "button",
+      "props": {
+        "text": "檢視設備清單",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "10px 18px",
+        "background": "#f59e0b",
+        "color": "#18181b",
+        "borderRadius": "6px",
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "margin": "24px 0 0 0"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

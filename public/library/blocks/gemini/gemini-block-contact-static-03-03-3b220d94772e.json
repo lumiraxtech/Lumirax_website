@@ -1,0 +1,208 @@
+{
+  "id": "n-928a1447b68d7ba1-1",
+  "name": "文創策展與合作提案收件說明",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "70px 32px",
+    "background": "#fffaf3",
+    "color": "#292524"
+  },
+  "children": [
+    {
+      "id": "n-928a1447b68d7ba1-2",
+      "name": "策展合作與創作提案收件",
+      "type": "heading",
+      "props": {
+        "text": "策展合作與創作提案收件",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 12px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-928a1447b68d7ba1-3",
+      "name": "歡迎獨立創作者、設計團隊與文化場館洽談主題展演、工作坊與聯名企劃。",
+      "type": "text",
+      "props": {
+        "text": "歡迎獨立創作者、設計團隊與文化場館洽談主題展演、工作坊與聯名企劃。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#57534e",
+        "margin": "0 0 24px 0"
+      },
+      "children": []
+    },
+    {
+      "id": "n-928a1447b68d7ba1-4",
+      "name": "文創策展與合作提案收件說明",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.1fr 0.9fr",
+        "gap": "24px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-928a1447b68d7ba1-5",
+          "name": "文創策展與合作提案收件說明",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "22px",
+            "background": "#ffffff",
+            "borderRadius": "8px",
+            "border": "1px solid #e7e5e4"
+          },
+          "children": [
+            {
+              "id": "n-928a1447b68d7ba1-6",
+              "name": "提案建議包含重點",
+              "type": "heading",
+              "props": {
+                "text": "提案建議包含重點",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#9a3412",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-928a1447b68d7ba1-7",
+              "name": "1. 策展主軸或創作脈絡與代表作品媒材說明。",
+              "type": "text",
+              "props": {
+                "text": "1. 策展主軸或創作脈絡與代表作品媒材說明。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-928a1447b68d7ba1-8",
+              "name": "2. 期望檔期、展場空間需求、電力或互動裝置條件。",
+              "type": "text",
+              "props": {
+                "text": "2. 期望檔期、展場空間需求、電力或互動裝置條件。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-928a1447b68d7ba1-9",
+              "name": "3. 觀眾互動或延伸教育推廣活動構想。",
+              "type": "text",
+              "props": {
+                "text": "3. 觀眾互動或延伸教育推廣活動構想。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-928a1447b68d7ba1-10",
+              "name": "寄送合作提案",
+              "type": "button",
+              "props": {
+                "text": "寄送合作提案",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "background": "#9a3412",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "margin": "6px 0 0 0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-928a1447b68d7ba1-11",
+          "name": "文創工作室創作材料與展演構想桌面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-02.png",
+            "alt": "文創工作室創作材料與展演構想桌面"
+          },
+          "style": {
+            "width": "100%",
+            "height": "260px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

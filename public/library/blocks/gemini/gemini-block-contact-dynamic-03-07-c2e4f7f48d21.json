@@ -1,0 +1,207 @@
+{
+  "id": "n-d593fa05b83fe16e-1",
+  "name": "建築基地勘查前置條件與分工窗口動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#23211f",
+    "color": "#f5f3ef",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-d593fa05b83fe16e-2",
+      "name": "建築基地勘查前置條件與分工窗口動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-d593fa05b83fe16e-3",
+          "name": "建築基地勘查前置條件與分工窗口動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-d593fa05b83fe16e-4",
+              "name": "基地勘查前置條件與分工窗口",
+              "type": "heading",
+              "props": {
+                "text": "基地勘查前置條件與分工窗口",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "500",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-d593fa05b83fe16e-5",
+              "name": "勘查前請備妥地籍位置、基地現況照片與預期空間用途；設計委託由主持建築師窗口洽談，現場勘查由規劃組安排（週一至週五 09:00–17:30）。",
+              "type": "text",
+              "props": {
+                "text": "勘查前請備妥地籍位置、基地現況照片與預期空間用途；設計委託由主持建築師窗口洽談，現場勘查由規劃組安排（週一至週五 09:00–17:30）。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.7",
+                "color": "#d6d1c7"
+              },
+              "children": []
+            },
+            {
+              "id": "n-d593fa05b83fe16e-6",
+              "name": "委託洽詢：commission@example-civicarch.org｜勘查排程：survey@example-civicarch.org｜(02) 770",
+              "type": "text",
+              "props": {
+                "text": "委託洽詢：commission@example-civicarch.org｜勘查排程：survey@example-civicarch.org｜(02) 7700-9015"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#e5c07b"
+              },
+              "children": []
+            },
+            {
+              "id": "n-d593fa05b83fe16e-7",
+              "name": "預約勘查與諮詢",
+              "type": "button",
+              "props": {
+                "text": "預約勘查與諮詢",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 22px",
+                "background": "#d6c3a5",
+                "color": "#1b1917",
+                "borderRadius": "4px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-d593fa05b83fe16e-8",
+          "name": "現代混凝土建築立面與戶外階梯空間",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-01.png",
+            "alt": "現代混凝土建築立面與戶外階梯空間"
+          },
+          "style": {
+            "width": "100%",
+            "height": "225px",
+            "objectFit": "cover",
+            "borderRadius": "4px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "階台升起駐留",
+            "trigger": "scroll",
+            "duration": 1950,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 150,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.58
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.76
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

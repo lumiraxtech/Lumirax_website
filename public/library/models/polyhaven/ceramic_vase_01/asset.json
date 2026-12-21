@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-ceramic_vase_01",
+  "name": "陶瓷花瓶 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "陶瓷花瓶 文創空間與辦公室軟裝展示、工藝器皿與美學擺飾 pot clean tall modern fancy decor 三維 產品 實物",
+  "path": "/library/models/polyhaven/ceramic_vase_01/87084135ff033291.glb",
+  "sha256": "87084135ff033291b7f2958d00e5a4f963706d393eed1b2039a8712ed7de2f71",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/ceramic_vase_01",
+  "author": "James Ray Cock",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/ceramic_vase_01/87084135ff033291.glb",
+    "cover": "/library/models/polyhaven/ceramic_vase_01/preview.png",
+    "countsAs": 1,
+    "description": "文創空間與辦公室軟裝展示、工藝器皿與美學擺飾",
+    "sourceModelId": "ceramic_vase_01",
+    "polycount": 2548,
+    "meshCount": 1,
+    "partNames": [
+      "ceramic_vase_01"
+    ],
+    "sourceHashes": {
+      "gltf": "4e2c69eb5bbccf86e9fbf92af438464669d804c1f0eae041ee28651a5b57d91e",
+      "ceramic_vase_01.bin": "56ffadcafff3f56538d04b0b43c06c9704baeec2ac3ec286ef01c313c82906f0",
+      "textures/ceramic_vase_01_nor_gl_1k.jpg": "c35b59d15e0f08db44b0bc8a5870bc65ae781819e5abf0447996d0faf05b7722",
+      "textures/ceramic_vase_01_diff_1k.jpg": "5f7d22178b74a59fe92aa0ccc958b897e2fb80df514eb28b97000097c0e71beb",
+      "textures/ceramic_vase_01_arm_1k.jpg": "121469880a7900513717685e9035dfc1b04613f85c778ab4e9dba98c1675d660"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "5db66542e77301c450d217c0e76ce264c1b505435c2df909f2512fa15de80cd9",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

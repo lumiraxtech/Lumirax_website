@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-concrete_road_barrier",
+  "name": "水泥護欄 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "水泥護欄 廠區動線規劃與交通安全展示、園區邊界與防護設施 road barrier traffic barrier safety barrier wall road road block blockade partition infrastructure 三維 產品 實物",
+  "path": "/library/models/polyhaven/concrete_road_barrier/08b92b79c85fd7d1.glb",
+  "sha256": "08b92b79c85fd7d1df315be3351bac7be5008257b307b077d8af26a28b619643",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/concrete_road_barrier",
+  "author": "Amal Kumar",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/concrete_road_barrier/08b92b79c85fd7d1.glb",
+    "cover": "/library/models/polyhaven/concrete_road_barrier/preview.png",
+    "countsAs": 1,
+    "description": "廠區動線規劃與交通安全展示、園區邊界與防護設施",
+    "sourceModelId": "concrete_road_barrier",
+    "polycount": 80776,
+    "meshCount": 1,
+    "partNames": [
+      "concrete_road_barrier"
+    ],
+    "sourceHashes": {
+      "gltf": "c371e87d303fff3f0c9fbe88520f7837514364e5c66aac3244e115ffa673d061",
+      "concrete_road_barrier.bin": "64a4f9bc6e4af64d714a252c3c13428c430a60569deba3d52ca6b7dd3aa70d8c",
+      "textures/concrete_road_barrier_nor_gl_1k.jpg": "c1072f51ff5c3d7158f0fbb0aa26e82b816b745b9f03639c4816832af2b37c52",
+      "textures/concrete_road_barrier_diff_1k.jpg": "88b2d79829ffec7b11ac4d9c8554328f30b665d2c17f634197fde4f1ca8696fe",
+      "textures/concrete_road_barrier_arm_1k.jpg": "b940847648012f2db8c24b16e07ad1e39b3bd33ea493203364deca209606e4b4"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "2930a78c1a1934d5ed21c642883a94bfe2407bb5c388681d290ca9a8d37867ee",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-circuit_board",
+  "name": "電路板 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "電路板 科技公司硬體架構展示、半導體與電子研發視覺導覽 computer components chip motherboard pc hardware connectors wiring power supply circuit power electrical 三維 產品 實物",
+  "path": "/library/models/polyhaven/circuit_board/04cb258b39fc5445.glb",
+  "sha256": "04cb258b39fc54457529114831f1a723e28438ff23efb25c31f0467d4200873d",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/circuit_board",
+  "author": "Benny Weimer",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/circuit_board/04cb258b39fc5445.glb",
+    "cover": "/library/models/polyhaven/circuit_board/preview.png",
+    "countsAs": 1,
+    "description": "科技公司硬體架構展示、半導體與電子研發視覺導覽",
+    "sourceModelId": "circuit_board",
+    "polycount": 14430,
+    "meshCount": 1,
+    "partNames": [
+      "circuit_board"
+    ],
+    "sourceHashes": {
+      "gltf": "ecba88dcee1fbb42564b5f5fd6a1924af3c9fa7e6bf4f4d1c22dd2fa593b71eb",
+      "circuit_board.bin": "66b45f7311906705cef1625085fa8413818e145773be3560bf8cee26cb5d4108",
+      "textures/circuit_board_nor_gl_1k.jpg": "eeb181c69783c68e255f13294a98f63f720b43a10ca5065fc476491363057831",
+      "textures/circuit_board_diff_1k.jpg": "c0481417d7cb35b5d6f2376a93ec8c7b609499b5f57a34d28e090e3ab9094544",
+      "textures/circuit_board_arm_1k.jpg": "f6f1b9136f52dd83e37632b5458649766f7ad4b3ff4e968f70ed26361af01dc5"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "ef3cc94f8eccf4f6cec34e22652c0858a68db21622fc53ecd1318d5830b67846",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

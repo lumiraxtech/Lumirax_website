@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-gamepad",
+  "name": "遊戲控制器 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "遊戲控制器 電競外設與互動操作展示、無線手把與遊戲設備 game video tv living room lounge 80's indoor games entertainment gaming controller nintendo joystick console xbox playstation remote 三維 產品 實物",
+  "path": "/library/models/polyhaven/gamepad/2aa5387722d4ceb0.glb",
+  "sha256": "2aa5387722d4ceb086b799c102562bffec85b30e9397a07197daae3ee3f201a8",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/gamepad",
+  "author": "Josh Dean",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/gamepad/2aa5387722d4ceb0.glb",
+    "cover": "/library/models/polyhaven/gamepad/preview.png",
+    "countsAs": 1,
+    "description": "電競外設與互動操作展示、無線手把與遊戲設備",
+    "sourceModelId": "gamepad",
+    "polycount": 9546,
+    "meshCount": 1,
+    "partNames": [
+      "gamepad"
+    ],
+    "sourceHashes": {
+      "gltf": "30eabe08b4c76013efb27322ef8834ba915dd0ff46950ebf69390e7fbeef3dea",
+      "gamepad.bin": "f1bf4c355880932ae321d0ee7221767d0f9b9a0f3d00522424847ce21462b701",
+      "textures/gamepad_nor_gl_1k.jpg": "90b7eb4ce8578797c2e5386f979c306a247a8a280ba980eb5380828dcb42edd8",
+      "textures/gamepad_diff_1k.jpg": "d66b82f9790c304efaae5b0dc45a1dffd57ff64ec57d57d7e5a2fe1b1b067b5c",
+      "textures/gamepad_arm_1k.jpg": "cb5481bb081c12a92213a5decbe41112788896fe4e1810ee74f086e45e4cf5f1"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "b86f84613eb1caeb576e5116124164b2c21ccff9ef7281a57eb342e160d33aa2",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "polyhaven-model-power_box_01",
+  "name": "電力控制箱 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "電力控制箱 工業自動化與能源管理展示、機房配電與基礎設施視覺 box electrical power wiring db board circuit breakers board switch prop modern damaged utility infrastructure 三維 產品 實物",
+  "path": "/library/models/polyhaven/power_box_01/f6e818dfb1b7890f.glb",
+  "sha256": "f6e818dfb1b7890f3162ae13da48de8701cd525e86845c88cc08a5f5cf36e8cf",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/power_box_01",
+  "author": "Rico Cilliers、Yann Kervran",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/power_box_01/f6e818dfb1b7890f.glb",
+    "cover": "/library/models/polyhaven/power_box_01/preview.png",
+    "countsAs": 1,
+    "description": "工業自動化與能源管理展示、機房配電與基礎設施視覺",
+    "sourceModelId": "power_box_01",
+    "polycount": 21272,
+    "meshCount": 2,
+    "partNames": [
+      "power_box_01_door",
+      "power_box_01_box"
+    ],
+    "sourceHashes": {
+      "gltf": "edb54e68fb1229e9f59906459d782c2ddc576f6bd1141cf09ad864f48d7cb93b",
+      "power_box_01.bin": "b46efdf668ec2d4e04ff51604b5f1486caf20df632f442aab62601718058db05",
+      "textures/power_box_01_nor_gl_1k.jpg": "199b6fe93776aa0934f7bc36d8c82f1b4db9be9243e82e0cb3727bbcf25d85f1",
+      "textures/power_box_01_diff_1k.jpg": "845c425ebc0ded263a7d49909e2c26710dd6160da11c0ca44aebd723f4f6f168",
+      "textures/power_box_01_arm_1k.jpg": "4601e901e2f7c1584ab5ecf65e0e192a99a4be86da505527f1622658e1b1e527"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "fd93949ba0773b8b3fe4ecd7d3a10b265705a0ad1860f23de223626a90eefadb",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

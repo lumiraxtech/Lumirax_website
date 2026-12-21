@@ -1,0 +1,41 @@
+{
+  "id": "font-share-tech",
+  "name": "Share Tech",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Share Tech share-tech 無襯線 物聯網監控面板、科技實驗室官網與工程參數標註 英文 字體",
+  "path": "/library/fonts/families/share-tech/family.css",
+  "sha256": "f4e273c93d09537594947f7b7762d2ebd73a9d50ea5351af3155b1a85d6f860a",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/share-tech",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Share Tech",
+    "css": "/library/fonts/families/share-tech/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/share-tech/family.css",
+      "/library/fonts/families/share-tech/share-tech-latin-400-normal.woff2",
+      "/library/fonts/families/share-tech/share-tech-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-share-tech.txt",
+    "package": "@fontsource/share-tech",
+    "version": "5.3.1",
+    "integrity": "sha512-umvIiWm5TdLtv7tmUi6Uc7ly6Ts/IN/0R2DeZbYBGS/lsxoOPTsFVpZ/Je7UYM4TX0akYzMuYU/7uDMiBlJrVA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 2,
+    "countsAs": 1,
+    "description": "無襯線 · 物聯網監控面板、科技實驗室官網與工程參數標註",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

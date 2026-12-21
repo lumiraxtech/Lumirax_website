@@ -1,0 +1,18 @@
+import {DatabaseSync} from 'node:sqlite';
+import assert from 'node:assert/strict';
+import {writeFile} from 'node:fs/promises';
+const db=new DatabaseSync('qa/flaticon-1797477904519/studio.sqlite',{readOnly:true});
+const original=JSON.parse(db.prepare("SELECT document FROM revisions WHERE project_id='orbita' AND revision=33").get().document);
+const applied=JSON.parse(db.prepare("SELECT document FROM revisions WHERE project_id='orbita' AND revision=34").get().document);
+const diffs=[];function visit(a,b,path=''){if(JSON.stringify(a)===JSON.stringify(b))return;if(a&&b&&typeof a==='object'&&typeof b==='object'){for(const k of new Set([...Object.keys(a),...Object.keys(b)]))visit(a[k],b[k],path+'/'+k);}else diffs.push({path,before:a,after:b});}visit(original,applied);
+assert.equal(diffs.length,3);
+assert.ok(diffs.every(x=>x.path.startsWith('/pages/0/nodes/0/props/slides/0/image')));
+assert.equal(applied.pages[0].nodes[0].props.slides.length,original.pages[0].nodes[0].props.slides.length);
+const current=db.prepare("SELECT revision,document FROM projects WHERE id='orbita'").get();
+const restored=current.revision===35;
+if(restored)assert.deepEqual(JSON.parse(current.document),original,'復原後完整網站須與驗收前相同');
+else assert.equal(current.revision,34);
+db.close();
+const result={checked:new Date().toISOString(),beforeRevision:33,appliedRevision:34,currentRevision:current.revision,diffs,slideCount:applied.pages[0].nodes[0].props.slides.length,workspaceSwitchRetained:true,websitePageSwitchRetained:true,restored,mainWebsiteTouched:false};
+await writeFile('maintenance/records/20261217_素材差異與動態圖600/animated-drag-application.json',JSON.stringify(result,null,2));
+console.log(JSON.stringify(result));

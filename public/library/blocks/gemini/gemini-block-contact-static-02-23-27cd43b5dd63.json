@@ -1,0 +1,158 @@
+{
+  "id": "n-b3de56c5f5b25243-1",
+  "name": "餐飲外燴與企業餐飲供應頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#221a16",
+    "color": "#faf5ef",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-b3de56c5f5b25243-2",
+      "name": "餐飲外燴與企業餐飲供應頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-b3de56c5f5b25243-3",
+          "name": "餐飲外燴與企業餐飲供應頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-b3de56c5f5b25243-4",
+              "name": "企業餐飲供應與外燴服務",
+              "type": "heading",
+              "props": {
+                "text": "企業餐飲供應與外燴服務",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "500",
+                "color": "#fffaf5"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-b3de56c5f5b25243-5",
+              "name": "針對發表會、研討會與團隊聚餐提供現製餐點供應與保溫配送規劃。",
+              "type": "text",
+              "props": {
+                "text": "針對發表會、研討會與團隊聚餐提供現製餐點供應與保溫配送規劃。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.7",
+                "color": "#e5d9cb"
+              },
+              "children": []
+            },
+            {
+              "id": "n-b3de56c5f5b25243-6",
+              "name": "供應信箱：catering@example-diningroom.org｜(02) 7700-6115",
+              "type": "text",
+              "props": {
+                "text": "供應信箱：catering@example-diningroom.org｜(02) 7700-6115"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#f3c68f"
+              },
+              "children": []
+            },
+            {
+              "id": "n-b3de56c5f5b25243-7",
+              "name": "洽詢餐飲供應",
+              "type": "button",
+              "props": {
+                "text": "洽詢餐飲供應",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 22px",
+                "background": "#d99b52",
+                "color": "#1c140e",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-b3de56c5f5b25243-8",
+          "name": "精緻餐飲外燴餐盤與飲品陳列",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-dining-03.png",
+            "alt": "精緻餐飲外燴餐盤與飲品陳列"
+          },
+          "style": {
+            "width": "100%",
+            "height": "220px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

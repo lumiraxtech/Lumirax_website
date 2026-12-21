@@ -1,0 +1,52 @@
+{
+  "id": "font-archivo",
+  "name": "Archivo",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Archivo archivo 無襯線 建築空間導覽、工業設計品牌與電競賽事資訊標題 英文 字體",
+  "path": "/library/fonts/families/archivo/family.css",
+  "sha256": "b644f14ef5ee12681f9180480f2c032052231cee812262e5a9022b092e882005",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/archivo",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Archivo",
+    "css": "/library/fonts/families/archivo/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/archivo/family.css",
+      "/library/fonts/families/archivo/archivo-vietnamese-400-normal.woff2",
+      "/library/fonts/families/archivo/archivo-vietnamese-400-normal.woff",
+      "/library/fonts/families/archivo/archivo-latin-ext-400-normal.woff2",
+      "/library/fonts/families/archivo/archivo-latin-ext-400-normal.woff",
+      "/library/fonts/families/archivo/archivo-latin-400-normal.woff2",
+      "/library/fonts/families/archivo/archivo-latin-400-normal.woff",
+      "/library/fonts/families/archivo/archivo-vietnamese-700-normal.woff2",
+      "/library/fonts/families/archivo/archivo-vietnamese-700-normal.woff",
+      "/library/fonts/families/archivo/archivo-latin-ext-700-normal.woff2",
+      "/library/fonts/families/archivo/archivo-latin-ext-700-normal.woff",
+      "/library/fonts/families/archivo/archivo-latin-700-normal.woff2",
+      "/library/fonts/families/archivo/archivo-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-archivo.txt",
+    "package": "@fontsource/archivo",
+    "version": "5.3.1",
+    "integrity": "sha512-SLs+3vQMMo7NFsXwt+gP+ufJnpuCQHRetBGzPqMyIalxUIkb9s2R6KZXIv8SwON8ujPYT4qBAPh3SO8wKm0ffw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "無襯線 · 建築空間導覽、工業設計品牌與電競賽事資訊標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

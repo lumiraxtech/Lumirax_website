@@ -1,0 +1,185 @@
+{
+  "id": "n-d06116a402bfa408-1",
+  "name": "冷凍電鏡科研入口橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "28px",
+    "padding": "56px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0c1826",
+    "color": "#f1f5f9"
+  },
+  "children": [
+    {
+      "id": "n-d06116a402bfa408-2",
+      "name": "冷凍電鏡科研入口橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "36px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-d06116a402bfa408-3",
+          "name": "冷凍電鏡科研入口橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "14px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-d06116a402bfa408-4",
+              "name": "冷凍電鏡科研入口橫幅",
+              "type": "icon",
+              "props": {
+                "src": "/library/icons/lucide/microscope.svg",
+                "size": 32
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-d06116a402bfa408-5",
+              "name": "低溫電子顯微結構解析入口",
+              "type": "heading",
+              "props": {
+                "text": "低溫電子顯微結構解析入口",
+                "level": 1
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 38,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "color": "#ffffff",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 38
+                }
+              }
+            },
+            {
+              "id": "n-d06116a402bfa408-6",
+              "name": "查看檢測設備",
+              "type": "button",
+              "props": {
+                "text": "查看檢測設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "12px 24px",
+                "margin": "4px 0 0 0",
+                "fontSize": 15,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#38bdf8",
+                "color": "#061320",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-d06116a402bfa408-7",
+          "name": "冷凍電鏡與精密低溫科研儀器畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-medical-01.png",
+            "alt": "冷凍電鏡與精密低溫科研儀器畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-d06116a402bfa408-8",
+      "name": "透過液氮低溫保存與高靈敏電子探測器，在近原子尺度記錄生物大分子與複合材料構象，支援跨團隊影像重建與可追溯實驗歸檔。",
+      "type": "text",
+      "props": {
+        "text": "透過液氮低溫保存與高靈敏電子探測器，在近原子尺度記錄生物大分子與複合材料構象，支援跨團隊影像重建與可追溯實驗歸檔。"
+      },
+      "style": {
+        "padding": "18px 22px",
+        "margin": "0",
+        "width": "100%",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeight": 1.65,
+        "borderRadius": "8px",
+        "background": "#142438",
+        "color": "#cbd5e1",
+        "textAlign": "left"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

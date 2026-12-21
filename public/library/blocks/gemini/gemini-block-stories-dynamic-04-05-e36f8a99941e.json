@@ -1,0 +1,334 @@
+{
+  "id": "n-39254dd80bdde578-1",
+  "name": "電競散熱與聲壓取捨試驗誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0c0f17",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-39254dd80bdde578-2",
+      "name": "電競散熱與聲壓取捨試驗誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-39254dd80bdde578-3",
+          "name": "電競散熱與聲壓取捨試驗誌",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/gamepad-2.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-39254dd80bdde578-4",
+          "name": "散熱效率與聲壓平衡的研發實錄",
+          "type": "heading",
+          "props": {
+            "text": "散熱效率與聲壓平衡的研發實錄",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.22,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-39254dd80bdde578-5",
+          "name": "探索競技設備",
+          "type": "button",
+          "props": {
+            "text": "探索競技設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#ef4444",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-39254dd80bdde578-6",
+      "name": "電競散熱與聲壓取捨試驗誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.1fr 0.9fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "start"
+      },
+      "children": [
+        {
+          "id": "n-39254dd80bdde578-7",
+          "name": "電競硬體與散熱結構特寫",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-02.png",
+            "alt": "電競硬體與散熱結構特寫"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "探針卡微傾放大",
+            "trigger": "scroll",
+            "duration": 1850,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 75,
+                "y": 45,
+                "scale": 0.9,
+                "opacity": 0.25,
+                "rotate": 8,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 15,
+                "y": 8,
+                "scale": 1.1,
+                "opacity": 0.96,
+                "rotate": 2,
+                "blur": 0,
+                "offset": 0.52
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-39254dd80bdde578-8",
+          "name": "電競散熱與聲壓取捨試驗誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "14px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-39254dd80bdde578-9",
+              "name": "電競散熱與聲壓取捨試驗誌",
+              "type": "tabs",
+              "props": {
+                "presentation": "content",
+                "items": [
+                  {
+                    "title": "散熱取捨",
+                    "body": "加大導熱接觸面與風道順暢度，避免僅靠極端高轉速硬壓溫度。"
+                  },
+                  {
+                    "title": "聲壓控制",
+                    "body": "在低至中負載區間保持平穩低噪，減少長時間對戰的聽覺疲勞。"
+                  },
+                  {
+                    "title": "試驗反思",
+                    "body": "溫升曲線更平緩後，效能輸出更可預期，幀率波動明顯收斂。"
+                  }
+                ]
+              },
+              "style": {
+                "padding": "16px",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "background": "#161c29"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "多段步進推入",
+                "trigger": "entrance",
+                "duration": 1400,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 140,
+                    "y": 0,
+                    "scale": 0.94,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 6,
+                    "offset": 0
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.45
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.65
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-39254dd80bdde578-10",
+              "name": "電競散熱與聲壓取捨試驗誌",
+              "type": "accordion",
+              "props": {
+                "items": [
+                  {
+                    "title": "連續負載測試觀察",
+                    "body": "經多輪高負載循環測試後，核心溫度與散熱器表面均溫表現穩定。"
+                  },
+                  {
+                    "title": "模式切換延伸",
+                    "body": "結合軟體設定檔，可依競技對戰或安靜創作需求快速切換。"
+                  }
+                ]
+              },
+              "style": {
+                "padding": "12px",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "background": "#1c2333"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

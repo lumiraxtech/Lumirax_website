@@ -1,0 +1,45 @@
+{
+  "id": "font-russo-one",
+  "name": "Russo One",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Russo One russo-one 展示 電競賽事橫幅、賽車與硬體效能宣傳主標題 英文 字體",
+  "path": "/library/fonts/families/russo-one/family.css",
+  "sha256": "2dbe05737c56bc9836a9e4ae28d8e7c50eafc382955df531c85dcd969138eeef",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/russo-one",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Russo One",
+    "css": "/library/fonts/families/russo-one/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/russo-one/family.css",
+      "/library/fonts/families/russo-one/russo-one-cyrillic-400-normal.woff2",
+      "/library/fonts/families/russo-one/russo-one-cyrillic-400-normal.woff",
+      "/library/fonts/families/russo-one/russo-one-latin-ext-400-normal.woff2",
+      "/library/fonts/families/russo-one/russo-one-latin-ext-400-normal.woff",
+      "/library/fonts/families/russo-one/russo-one-latin-400-normal.woff2",
+      "/library/fonts/families/russo-one/russo-one-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-russo-one.txt",
+    "package": "@fontsource/russo-one",
+    "version": "5.3.1",
+    "integrity": "sha512-+KMKhGlKfnsNmiFoF8gldTDI4PznXH96uWWFwBQ3NeCQNefTkGzKd9OB9Q+Cy23fNaTx5qCJh0UkVv1cV32BIw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 6,
+    "countsAs": 1,
+    "description": "展示 · 電競賽事橫幅、賽車與硬體效能宣傳主標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

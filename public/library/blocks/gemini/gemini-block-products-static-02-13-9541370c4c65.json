@@ -1,0 +1,143 @@
+{
+  "id": "n-732eb07c86be5864-1",
+  "name": "建築環境感測與維運交付",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.1fr 0.9fr",
+    "gap": "32px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f2f0ea",
+    "color": "#222922"
+  },
+  "children": [
+    {
+      "id": "n-732eb07c86be5864-2",
+      "name": "現代建築空間與光影場景",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-06.png",
+        "alt": "現代建築空間與光影場景"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-732eb07c86be5864-3",
+      "name": "建築環境感測與維運交付",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-732eb07c86be5864-4",
+          "name": "空間環境監測與長期維運",
+          "type": "heading",
+          "props": {
+            "text": "空間環境監測與長期維運",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 500,
+            "lineHeight": 1.25,
+            "color": "#222922",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-732eb07c86be5864-5",
+          "name": "提供室內空氣品質、溫溼度與能耗趨勢監測，維持舒適場域。",
+          "type": "text",
+          "props": {
+            "text": "提供室內空氣品質、溫溼度與能耗趨勢監測，維持舒適場域。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#455046",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-732eb07c86be5864-6",
+          "name": "查看空間設備",
+          "type": "button",
+          "props": {
+            "text": "查看空間設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#3b5242",
+            "color": "#f7f6f2",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

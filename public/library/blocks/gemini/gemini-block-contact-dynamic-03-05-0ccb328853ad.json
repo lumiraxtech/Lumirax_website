@@ -1,0 +1,256 @@
+{
+  "id": "n-f7e71520738348cb-1",
+  "name": "晶圓吸盤交付前置條件與檢驗窗口動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#171c24",
+    "color": "#f8fafc",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-f7e71520738348cb-2",
+      "name": "晶圓吸盤交付前置條件與檢驗窗口動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-f7e71520738348cb-3",
+          "name": "晶圓夾持吸盤與表面平整度檢測",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-15.png",
+            "alt": "晶圓夾持吸盤與表面平整度檢測"
+          },
+          "style": {
+            "width": "100%",
+            "height": "205px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-f7e71520738348cb-4",
+          "name": "晶圓吸盤交付前置條件與檢驗窗口動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-f7e71520738348cb-5",
+              "name": "吸盤交付前置與檢驗窗口",
+              "type": "heading",
+              "props": {
+                "text": "吸盤交付前置與檢驗窗口",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-f7e71520738348cb-6",
+              "name": "訂製前需確認安裝孔位圖、真空壓力範圍與工作溫度；量測報告隨附出廠交付，工程洽詢時段為週一至週五 08:30–17:30。",
+              "type": "text",
+              "props": {
+                "text": "訂製前需確認安裝孔位圖、真空壓力範圍與工作溫度；量測報告隨附出廠交付，工程洽詢時段為週一至週五 08:30–17:30。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-f7e71520738348cb-7",
+              "name": "檢驗窗口：chuck-qa@example-wafertech.org｜(03) 6500-8750",
+              "type": "text",
+              "props": {
+                "text": "檢驗窗口：chuck-qa@example-wafertech.org｜(03) 6500-8750"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#60a5fa"
+              },
+              "children": []
+            },
+            {
+              "id": "n-f7e71520738348cb-8",
+              "name": "晶圓吸盤交付前置條件與檢驗窗口動態頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "n-f7e71520738348cb-9",
+                  "name": "核對交付規格",
+                  "type": "button",
+                  "props": {
+                    "text": "核對交付規格",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#2563eb",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-f7e71520738348cb-10",
+                  "name": "查看相關設備",
+                  "type": "button",
+                  "props": {
+                    "text": "查看相關設備",
+                    "href": "/equipment"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#232a36",
+                    "color": "#e2e8f0",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "載台掃描回撤歸位循環",
+            "trigger": "loop",
+            "duration": 3400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 18,
+                "y": -8,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 2,
+                "blur": 0,
+                "offset": 0.38
+              },
+              {
+                "x": -7,
+                "y": 4,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": -1,
+                "blur": 0,
+                "offset": 0.68
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.88
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

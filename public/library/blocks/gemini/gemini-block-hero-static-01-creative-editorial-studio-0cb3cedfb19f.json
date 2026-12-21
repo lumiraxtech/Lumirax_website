@@ -1,0 +1,143 @@
+{
+  "id": "n-bddd1d85e95367c5-1",
+  "name": "跨媒材內容工作室橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.1fr 0.9fr",
+    "gap": "36px",
+    "padding": "56px 52px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#1c1917",
+    "color": "#fafaf9"
+  },
+  "children": [
+    {
+      "id": "n-bddd1d85e95367c5-2",
+      "name": "跨媒材內容工作室橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-bddd1d85e95367c5-3",
+          "name": "串聯影像、文本與互動的內容工作台",
+          "type": "heading",
+          "props": {
+            "text": "串聯影像、文本與互動的內容工作台",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.22,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-bddd1d85e95367c5-4",
+          "name": "簡化跨團隊素材管理與版本校對，讓敘事重心回到故事本身。",
+          "type": "text",
+          "props": {
+            "text": "簡化跨團隊素材管理與版本校對，讓敘事重心回到故事本身。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#d6d3d1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-bddd1d85e95367c5-5",
+          "name": "洽談內容合作",
+          "type": "button",
+          "props": {
+            "text": "洽談內容合作",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#f59e0b",
+            "color": "#1c1917",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-bddd1d85e95367c5-6",
+      "name": "創意工作室與視覺媒材展示",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-02.png",
+        "alt": "創意工作室與視覺媒材展示"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

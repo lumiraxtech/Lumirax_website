@@ -1,0 +1,60 @@
+{
+  "id": "font-mulish",
+  "name": "Mulish",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Mulish mulish 無襯線 精品餐飲品牌介紹、健康生活網站與圓潤柔和的段落文字 英文 字體",
+  "path": "/library/fonts/families/mulish/family.css",
+  "sha256": "b7bc4f6177a6a2160afb957c518f4e6304ae8bee537c206f218b69eb211d67c2",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/mulish",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Mulish",
+    "css": "/library/fonts/families/mulish/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/mulish/family.css",
+      "/library/fonts/families/mulish/mulish-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/mulish/mulish-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/mulish/mulish-cyrillic-400-normal.woff2",
+      "/library/fonts/families/mulish/mulish-cyrillic-400-normal.woff",
+      "/library/fonts/families/mulish/mulish-vietnamese-400-normal.woff2",
+      "/library/fonts/families/mulish/mulish-vietnamese-400-normal.woff",
+      "/library/fonts/families/mulish/mulish-latin-ext-400-normal.woff2",
+      "/library/fonts/families/mulish/mulish-latin-ext-400-normal.woff",
+      "/library/fonts/families/mulish/mulish-latin-400-normal.woff2",
+      "/library/fonts/families/mulish/mulish-latin-400-normal.woff",
+      "/library/fonts/families/mulish/mulish-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/mulish/mulish-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/mulish/mulish-cyrillic-700-normal.woff2",
+      "/library/fonts/families/mulish/mulish-cyrillic-700-normal.woff",
+      "/library/fonts/families/mulish/mulish-vietnamese-700-normal.woff2",
+      "/library/fonts/families/mulish/mulish-vietnamese-700-normal.woff",
+      "/library/fonts/families/mulish/mulish-latin-ext-700-normal.woff2",
+      "/library/fonts/families/mulish/mulish-latin-ext-700-normal.woff",
+      "/library/fonts/families/mulish/mulish-latin-700-normal.woff2",
+      "/library/fonts/families/mulish/mulish-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-mulish.txt",
+    "package": "@fontsource/mulish",
+    "version": "5.3.1",
+    "integrity": "sha512-W8ZrGEzA0bb7WtdX4yG0lP5cWj+6dpmqLwEB0ScQfWrSP8Dbc8tHak0fGWIgNnTnBrMcRckIelhszUKJPvv0gQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 20,
+    "countsAs": 1,
+    "description": "無襯線 · 精品餐飲品牌介紹、健康生活網站與圓潤柔和的段落文字",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "font-questrial",
+  "name": "Questrial",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Questrial questrial 無襯線 現代建築空間簡介、簡約咖啡館官網與幾何純淨標題 英文 字體",
+  "path": "/library/fonts/families/questrial/family.css",
+  "sha256": "5a2df6a5c4c75fd00125d8256a19b5a4ac2eb514452cb9de73d10fb96b2d021a",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/questrial",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Questrial",
+    "css": "/library/fonts/families/questrial/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/questrial/family.css",
+      "/library/fonts/families/questrial/questrial-vietnamese-400-normal.woff2",
+      "/library/fonts/families/questrial/questrial-vietnamese-400-normal.woff",
+      "/library/fonts/families/questrial/questrial-latin-ext-400-normal.woff2",
+      "/library/fonts/families/questrial/questrial-latin-ext-400-normal.woff",
+      "/library/fonts/families/questrial/questrial-latin-400-normal.woff2",
+      "/library/fonts/families/questrial/questrial-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-questrial.txt",
+    "package": "@fontsource/questrial",
+    "version": "5.3.1",
+    "integrity": "sha512-dOicOxeo8AkivM3WgeqlV+5Ow/LI8+30exEqPLeXLl7Z8C8BmUabQ4om/VyPn/MTNZtvyDNQMZyIILItwUGT7g==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 6,
+    "countsAs": 1,
+    "description": "無襯線 · 現代建築空間簡介、簡約咖啡館官網與幾何純淨標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

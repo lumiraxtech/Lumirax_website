@@ -1,0 +1,52 @@
+{
+  "id": "font-fraunces",
+  "name": "Fraunces",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Fraunces fraunces 襯線 精品餐飲品牌主標、文創展覽邀請卡與富有溫度的復古標題 英文 字體",
+  "path": "/library/fonts/families/fraunces/family.css",
+  "sha256": "64363d25888ff828a5afc0eef6cc2f11c74e7b2297947063b9c1363027df404c",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/fraunces",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Fraunces",
+    "css": "/library/fonts/families/fraunces/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/fraunces/family.css",
+      "/library/fonts/families/fraunces/fraunces-vietnamese-400-normal.woff2",
+      "/library/fonts/families/fraunces/fraunces-vietnamese-400-normal.woff",
+      "/library/fonts/families/fraunces/fraunces-latin-ext-400-normal.woff2",
+      "/library/fonts/families/fraunces/fraunces-latin-ext-400-normal.woff",
+      "/library/fonts/families/fraunces/fraunces-latin-400-normal.woff2",
+      "/library/fonts/families/fraunces/fraunces-latin-400-normal.woff",
+      "/library/fonts/families/fraunces/fraunces-vietnamese-700-normal.woff2",
+      "/library/fonts/families/fraunces/fraunces-vietnamese-700-normal.woff",
+      "/library/fonts/families/fraunces/fraunces-latin-ext-700-normal.woff2",
+      "/library/fonts/families/fraunces/fraunces-latin-ext-700-normal.woff",
+      "/library/fonts/families/fraunces/fraunces-latin-700-normal.woff2",
+      "/library/fonts/families/fraunces/fraunces-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-fraunces.txt",
+    "package": "@fontsource/fraunces",
+    "version": "5.3.2",
+    "integrity": "sha512-l14CWHpshd4LpLBQKL9EqVq7i7MD3ku3VZHjmSuH5UVaGSA6jl1zEWoNroEuRslzJHOcoP8CIz8zOru+5oWReQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "襯線 · 精品餐飲品牌主標、文創展覽邀請卡與富有溫度的復古標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

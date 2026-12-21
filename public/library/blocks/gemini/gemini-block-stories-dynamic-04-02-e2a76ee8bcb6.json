@@ -1,0 +1,334 @@
+{
+  "id": "n-00ad580c274eb11e-1",
+  "name": "清水混凝土與木格柵材料取捨誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f3efe6",
+    "color": "#232321"
+  },
+  "children": [
+    {
+      "id": "n-00ad580c274eb11e-2",
+      "name": "清水混凝土與木格柵材料取捨誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-00ad580c274eb11e-3",
+          "name": "清水混凝土與木格柵材料取捨誌",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/building-2.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-00ad580c274eb11e-4",
+          "name": "立面材質取捨：混凝土、石材與木格柵",
+          "type": "heading",
+          "props": {
+            "text": "立面材質取捨：混凝土、石材與木格柵",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 500,
+            "lineHeight": 1.25,
+            "color": "#1e1e1c",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-00ad580c274eb11e-5",
+          "name": "了解空間系統",
+          "type": "button",
+          "props": {
+            "text": "了解空間系統",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "4px",
+            "background": "#3f4a3c",
+            "color": "#f9f7f2",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-00ad580c274eb11e-6",
+      "name": "清水混凝土與木格柵材料取捨誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.95fr 1.05fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "start"
+      },
+      "children": [
+        {
+          "id": "n-00ad580c274eb11e-7",
+          "name": "清水混凝土與木格柵材料取捨誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "14px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-00ad580c274eb11e-8",
+              "name": "清水混凝土與木格柵材料取捨誌",
+              "type": "tabs",
+              "props": {
+                "presentation": "content",
+                "items": [
+                  {
+                    "title": "材料取捨",
+                    "body": "主體採混凝土維持結構與溫差緩衝，局部木格柵柔化光線而不增加全立面保養負擔。"
+                  },
+                  {
+                    "title": "採光決策",
+                    "body": "以挑檐深度與開窗比例過濾直射強光，保留室內全天柔和的自然採光。"
+                  },
+                  {
+                    "title": "空間反思",
+                    "body": "減少繁複裝飾後，牆面與光影的推移成為空間最清晰的日常尺度。"
+                  }
+                ]
+              },
+              "style": {
+                "padding": "16px",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "background": "#faf8f3"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "腔門側滑卡合",
+                "trigger": "entrance",
+                "duration": 1300,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 240,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 4,
+                    "offset": 0
+                  },
+                  {
+                    "x": -14,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 0.98,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.68
+                  },
+                  {
+                    "x": 6,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.85
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-00ad580c274eb11e-9",
+              "name": "清水混凝土與木格柵材料取捨誌",
+              "type": "accordion",
+              "props": {
+                "items": [
+                  {
+                    "title": "季節日照觀察",
+                    "body": "夏至與冬至日照角度不同，挑檐與格柵間距可降低午後室內熱負荷累積。"
+                  },
+                  {
+                    "title": "表面耐候維護",
+                    "body": "定期檢視排水縫與木作防護層，維持立面色澤與結構邊緣整潔。"
+                  }
+                ]
+              },
+              "style": {
+                "padding": "12px",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "background": "#ebe6da"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-00ad580c274eb11e-10",
+          "name": "現代清水混凝土住宅與清晨自然光",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-01.png",
+            "alt": "現代清水混凝土住宅與清晨自然光"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "立面升起左移",
+            "trigger": "scroll",
+            "duration": 2100,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 60,
+                "y": 150,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 42,
+                "y": 12,
+                "scale": 0.99,
+                "opacity": 0.9,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.5
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

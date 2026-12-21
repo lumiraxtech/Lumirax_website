@@ -1,0 +1,469 @@
+{
+  "id": "n-ee6b5872583839e6-1",
+  "name": "效能指標：無線低延遲連線與抗干擾穩定度",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#09090b",
+    "color": "#fafafa"
+  },
+  "children": [
+    {
+      "id": "n-ee6b5872583839e6-2",
+      "name": "無線自由移動，連線依然穩如疾風",
+      "type": "heading",
+      "props": {
+        "text": "無線自由移動，連線依然穩如疾風",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-ee6b5872583839e6-3",
+      "name": "在多裝置與賽事場域中維持穩定傳輸，擺脫線材束縛卻不犧牲反應速度。",
+      "type": "text",
+      "props": {
+        "text": "在多裝置與賽事場域中維持穩定傳輸，擺脫線材束縛卻不犧牲反應速度。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#a1a1aa",
+        "margin": "0 auto 28px auto",
+        "maxWidth": "640px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-ee6b5872583839e6-4",
+      "name": "效能指標：無線低延遲連線與抗干擾穩定度",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "18px",
+        "maxWidth": "1040px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-ee6b5872583839e6-5",
+          "name": "效能指標：無線低延遲連線與抗干擾穩定度",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#18181b",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "border": "1px solid #9333ea",
+            "display": "grid",
+            "gap": "6px"
+          },
+          "children": [
+            {
+              "id": "n-ee6b5872583839e6-6",
+              "name": "動態頻道避干擾",
+              "type": "heading",
+              "props": {
+                "text": "動態頻道避干擾",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "700",
+                "color": "#c084fc",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ee6b5872583839e6-7",
+              "name": "自動避開擁擠頻段，減少訊號封包延遲。",
+              "type": "text",
+              "props": {
+                "text": "自動避開擁擠頻段，減少訊號封包延遲。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e4e4e7",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "載台掃描回撤歸位循環",
+            "trigger": "loop",
+            "duration": 3400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 18,
+                "y": -8,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 2,
+                "blur": 0,
+                "offset": 0.38
+              },
+              {
+                "x": -7,
+                "y": 4,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": -1,
+                "blur": 0,
+                "offset": 0.68
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.88
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-ee6b5872583839e6-8",
+          "name": "效能指標：無線低延遲連線與抗干擾穩定度",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#18181b",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "border": "1px solid #06b6d4",
+            "display": "grid",
+            "gap": "6px"
+          },
+          "children": [
+            {
+              "id": "n-ee6b5872583839e6-9",
+              "name": "即時同步回報",
+              "type": "heading",
+              "props": {
+                "text": "即時同步回報",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "700",
+                "color": "#22d3ee",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ee6b5872583839e6-10",
+              "name": "快速捕捉細微位移與點擊，貼近有線操作感。",
+              "type": "text",
+              "props": {
+                "text": "快速捕捉細微位移與點擊，貼近有線操作感。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e4e4e7",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "載台掃描回撤歸位循環",
+            "trigger": "loop",
+            "duration": 3400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 18,
+                "y": -8,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 2,
+                "blur": 0,
+                "offset": 0.38
+              },
+              {
+                "x": -7,
+                "y": 4,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": -1,
+                "blur": 0,
+                "offset": 0.68
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.88
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-ee6b5872583839e6-11",
+          "name": "效能指標：無線低延遲連線與抗干擾穩定度",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#18181b",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "border": "1px solid #9333ea",
+            "display": "grid",
+            "gap": "6px"
+          },
+          "children": [
+            {
+              "id": "n-ee6b5872583839e6-12",
+              "name": "有線充電同步玩",
+              "type": "heading",
+              "props": {
+                "text": "有線充電同步玩",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "700",
+                "color": "#c084fc",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ee6b5872583839e6-13",
+              "name": "電量吃緊時插線即可邊充邊戰，不中斷對局。",
+              "type": "text",
+              "props": {
+                "text": "電量吃緊時插線即可邊充邊戰，不中斷對局。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#e4e4e7",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "按鍵觸覺點擊微壓定",
+            "trigger": "click",
+            "duration": 350,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 5,
+                "scale": 0.95,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.35
+              },
+              {
+                "x": 0,
+                "y": -2,
+                "scale": 1.02,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.78
+              },
+              {
+                "x": 0,
+                "y": -1,
+                "scale": 1.01,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-ee6b5872583839e6-14",
+      "name": "效能指標：無線低延遲連線與抗干擾穩定度",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-ee6b5872583839e6-15",
+          "name": "選購無線電競裝備",
+          "type": "button",
+          "props": {
+            "text": "選購無線電競裝備",
+            "href": "/equipment"
+          },
+          "style": {
+            "background": "#9333ea",
+            "color": "#ffffff",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "700"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

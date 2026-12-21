@@ -1,0 +1,375 @@
+{
+  "id": "n-ea6104c5db889041-1",
+  "name": "資料校驗：欄位規則、重複擋截與時序核對",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#ffffff",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-ea6104c5db889041-2",
+      "name": "資料校驗：在進入分析前擋下格式與時序異常",
+      "type": "heading",
+      "props": {
+        "text": "資料校驗：在進入分析前擋下格式與時序異常",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-ea6104c5db889041-3",
+      "name": "自動比對必要欄位、數值範圍與時間戳順序，減少下游報表失真。",
+      "type": "text",
+      "props": {
+        "text": "自動比對必要欄位、數值範圍與時間戳順序，減少下游報表失真。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#475569",
+        "margin": "0 0 24px 0",
+        "maxWidth": "680px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-ea6104c5db889041-4",
+      "name": "資料校驗：欄位規則、重複擋截與時序核對",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "18px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-ea6104c5db889041-5",
+          "name": "資料校驗：欄位規則、重複擋截與時序核對",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#eef2ff",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "6px"
+          },
+          "children": [
+            {
+              "id": "n-ea6104c5db889041-6",
+              "name": "攔截證據",
+              "type": "heading",
+              "props": {
+                "text": "攔截證據",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#4338ca",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ea6104c5db889041-7",
+              "name": "於匯入階段標記缺漏與亂序封包，避免錯誤數值混入統計基線。",
+              "type": "text",
+              "props": {
+                "text": "於匯入階段標記缺漏與亂序封包，避免錯誤數值混入統計基線。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#1e293b",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-ea6104c5db889041-8",
+          "name": "資料校驗：欄位規則、重複擋截與時序核對",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#eef2ff",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "6px"
+          },
+          "children": [
+            {
+              "id": "n-ea6104c5db889041-9",
+              "name": "限制條件",
+              "type": "heading",
+              "props": {
+                "text": "限制條件",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#b45309",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ea6104c5db889041-10",
+              "name": "嚴格規則可能增加隔離佇列積壓，需定期檢視並修正上游來源。",
+              "type": "text",
+              "props": {
+                "text": "嚴格規則可能增加隔離佇列積壓，需定期檢視並修正上游來源。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#1e293b",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-ea6104c5db889041-11",
+          "name": "資料校驗：欄位規則、重複擋截與時序核對",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#eef2ff",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "6px"
+          },
+          "children": [
+            {
+              "id": "n-ea6104c5db889041-12",
+              "name": "使用情境",
+              "type": "heading",
+              "props": {
+                "text": "使用情境",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#047857",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ea6104c5db889041-13",
+              "name": "適用於多來源感測匯流、交易對帳與模型訓練資料準備。",
+              "type": "text",
+              "props": {
+                "text": "適用於多來源感測匯流、交易對帳與模型訓練資料準備。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#1e293b",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-ea6104c5db889041-14",
+      "name": "了解資料治理軟體",
+      "type": "button",
+      "props": {
+        "text": "了解資料治理軟體",
+        "href": "/software"
+      },
+      "style": {
+        "background": "#4f46e5",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "按鍵觸覺點擊微壓定",
+        "trigger": "click",
+        "duration": 350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "scale": 0.95,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.35
+          },
+          {
+            "x": 0,
+            "y": -2,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.78
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

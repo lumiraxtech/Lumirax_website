@@ -1,0 +1,213 @@
+{
+  "id": "n-62e8383fb386a5b7-1",
+  "name": "數位孿生模擬與實驗追蹤研發流",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#0f172a",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-62e8383fb386a5b7-2",
+      "name": "先模擬再部署，提升研發驗證效率",
+      "type": "heading",
+      "props": {
+        "text": "先模擬再部署，提升研發驗證效率",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-62e8383fb386a5b7-3",
+      "name": "在數位孿生環境重現邊界情境，並完整記錄每次調整的超參數與輸出結果。",
+      "type": "text",
+      "props": {
+        "text": "在數位孿生環境重現邊界情境，並完整記錄每次調整的超參數與輸出結果。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#94a3b8",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-62e8383fb386a5b7-4",
+      "name": "數位孿生模擬與實驗追蹤研發流",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.15fr",
+        "gap": "32px",
+        "alignItems": "center",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-62e8383fb386a5b7-5",
+          "name": "數位孿生模擬與實驗追蹤研發流",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-62e8383fb386a5b7-6",
+              "name": "高擬真邊界情境測試",
+              "type": "heading",
+              "props": {
+                "text": "高擬真邊界情境測試",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#38bdf8",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-62e8383fb386a5b7-7",
+              "name": "安全測試罕見異常與極端條件，降低實體場域試錯成本。",
+              "type": "text",
+              "props": {
+                "text": "安全測試罕見異常與極端條件，降低實體場域試錯成本。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-62e8383fb386a5b7-8",
+              "name": "實驗歷程完整對照",
+              "type": "heading",
+              "props": {
+                "text": "實驗歷程完整對照",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#38bdf8",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-62e8383fb386a5b7-9",
+              "name": "快速比較不同版本在準確率、延遲與資源消耗上的取捨。",
+              "type": "text",
+              "props": {
+                "text": "快速比較不同版本在準確率、延遲與資源消耗上的取捨。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#cbd5e1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-62e8383fb386a5b7-10",
+          "name": "研發工程師進行模擬分析與系統測試",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-16.png",
+            "alt": "研發工程師進行模擬分析與系統測試"
+          },
+          "style": {
+            "width": "100%",
+            "height": "300px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-62e8383fb386a5b7-11",
+      "name": "與技術團隊交流",
+      "type": "button",
+      "props": {
+        "text": "與技術團隊交流",
+        "href": "/contact"
+      },
+      "style": {
+        "background": "#0284c7",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

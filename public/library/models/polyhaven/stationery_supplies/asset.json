@@ -1,0 +1,52 @@
+{
+  "id": "polyhaven-model-stationery_supplies",
+  "name": "文具用品組 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "文具用品組 企業辦公環境展示、桌面整理與行政耗材視覺 pen pencil eraser stationery art supplies writing office desk 三維 產品 實物",
+  "path": "/library/models/polyhaven/stationery_supplies/dd6de304142ae7fa.glb",
+  "sha256": "dd6de304142ae7fafeca072a33dc1836ba51c5c67b8ef7946c2310a2764d81e5",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/stationery_supplies",
+  "author": "Mateusz Sadek",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/stationery_supplies/dd6de304142ae7fa.glb",
+    "cover": "/library/models/polyhaven/stationery_supplies/preview.png",
+    "countsAs": 1,
+    "description": "企業辦公環境展示、桌面整理與行政耗材視覺",
+    "sourceModelId": "stationery_supplies",
+    "polycount": 4412,
+    "meshCount": 9,
+    "partNames": [
+      "stationery_supplies_pen_red",
+      "stationery_supplies_pencilcup",
+      "stationery_supplies_eraser",
+      "stationery_supplies_pencil_new_a",
+      "stationery_supplies_pencil_new_b",
+      "stationery_supplies_pencil_used",
+      "stationery_supplies_pencil_old",
+      "stationery_supplies_pen_fancy",
+      "stationery_supplies_pen_blue"
+    ],
+    "sourceHashes": {
+      "gltf": "9f5ef7799af1193e5d794cc02eb6add2d2eb7e80bc1974930fae76b3cd7ce9a9",
+      "stationery_supplies.bin": "475d839c3569551710607cfc71416aa50a3715cd02d56da8c86271982feacb6e",
+      "textures/stationery_supplies_nor_gl_1k.jpg": "23c332f95ca9cafc24f51a1ad54ca81548d3ab60559401e793fdec00cbe7952c",
+      "textures/stationery_supplies_diff_1k.jpg": "a70e92052b2da3457a6059aec0fa83bc01bf0d376be814661cee0b49e4abb9ad",
+      "textures/stationery_supplies_arm_1k.jpg": "b7b00e07f043d9928aa4b6dc6a3feede9c870e6e810ae75b54692171cfba6052"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "245f450e5374d01da783b8f71f92efe0d26506814e45978035dc5dd505fb9b09",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

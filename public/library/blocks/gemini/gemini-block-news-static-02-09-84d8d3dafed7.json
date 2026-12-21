@@ -1,0 +1,158 @@
+{
+  "id": "n-97da2f82e2898a89-1",
+  "name": "無人載具感知實驗室開放日",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "70px 32px",
+    "background": "#0f172a",
+    "color": "#f1f5f9"
+  },
+  "children": [
+    {
+      "id": "n-97da2f82e2898a89-2",
+      "name": "無人載具感知實驗室開放日",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 1fr",
+        "gap": "38px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-97da2f82e2898a89-3",
+          "name": "自主移動載具感測模組與測試場域畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-17.png",
+            "alt": "自主移動載具感測模組與測試場域畫面"
+          },
+          "style": {
+            "width": "100%",
+            "height": "340px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-97da2f82e2898a89-4",
+          "name": "無人載具感知實驗室開放日",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "15px"
+          },
+          "children": [
+            {
+              "id": "n-97da2f82e2898a89-5",
+              "name": "實驗室開放日 · 感知系統",
+              "type": "text",
+              "props": {
+                "text": "實驗室開放日 · 感知系統"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#38bdf8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-97da2f82e2898a89-6",
+              "name": "低光源與雨霧環境下的感測器融合實況演示",
+              "type": "heading",
+              "props": {
+                "text": "低光源與雨霧環境下的感測器融合實況演示",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-97da2f82e2898a89-7",
+              "name": "現場展示光達點雲、毫米波雷達與視覺特徵校準流程，並開放工程師現場交流。",
+              "type": "text",
+              "props": {
+                "text": "現場展示光達點雲、毫米波雷達與視覺特徵校準流程，並開放工程師現場交流。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-97da2f82e2898a89-8",
+              "name": "洽詢參訪與合作",
+              "type": "button",
+              "props": {
+                "text": "洽詢參訪與合作",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "12px 20px",
+                "background": "#0ea5e9",
+                "color": "#ffffff",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "display": "inline-block",
+                "maxWidth": "195px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "id": "n-71e8df7434090e4d-1",
+  "name": "咖啡豆烘焙曲線升溫與杯測風味紀錄",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#f7f3ee",
+    "color": "#271c19",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-71e8df7434090e4d-2",
+      "name": "烘焙階段與杯測風味紀錄流程",
+      "type": "heading",
+      "props": {
+        "text": "烘焙階段與杯測風味紀錄流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#78350f",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-71e8df7434090e4d-3",
+      "name": "入豆回溫 → 脫水與轉黃 → 一爆後發展時間掌控（曲線數值為虛構示範）→ 養豆後杯測紀錄。",
+      "type": "text",
+      "props": {
+        "text": "入豆回溫 → 脫水與轉黃 → 一爆後發展時間掌控（曲線數值為虛構示範）→ 養豆後杯測紀錄。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#451a03",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-71e8df7434090e4d-4",
+      "name": "咖啡豆烘焙曲線升溫與杯測風味紀錄",
+      "type": "grid",
+      "props": {
+        "backgroundImage": ""
+      },
+      "style": {
+        "padding": "14px",
+        "margin": "0 0 20px 0",
+        "background": "#ffffff",
+        "color": "#271c19",
+        "border": "1px solid #e7e5e4",
+        "borderRadius": "6px",
+        "display": "grid",
+        "gap": "12px",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))"
+      },
+      "children": [
+        {
+          "id": "n-71e8df7434090e4d-5",
+          "name": "階段一：火力與風門曲線記錄",
+          "type": "text",
+          "props": {
+            "text": "階段一：火力與風門曲線記錄"
+          },
+          "style": {
+            "padding": "10px",
+            "margin": "0",
+            "background": "#fef3c7",
+            "color": "#78350f",
+            "border": "none",
+            "borderRadius": "4px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-71e8df7434090e4d-6",
+          "name": "階段二：冷卻與風味香氣評註",
+          "type": "text",
+          "props": {
+            "text": "階段二：冷卻與風味香氣評註"
+          },
+          "style": {
+            "padding": "10px",
+            "margin": "0",
+            "background": "#fef3c7",
+            "color": "#78350f",
+            "border": "none",
+            "borderRadius": "4px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-71e8df7434090e4d-7",
+      "name": "查看烘焙與品管設備",
+      "type": "button",
+      "props": {
+        "text": "查看烘焙與品管設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#78350f",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "id": "n-585529c245e140e9-1",
+  "name": "高效能主機實測與調校誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#10141d",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-585529c245e140e9-2",
+      "name": "高效能主機實測與調校誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-585529c245e140e9-3",
+          "name": "連續負載下的效能與溫控觀察",
+          "type": "heading",
+          "props": {
+            "text": "連續負載下的效能與溫控觀察",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.22,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-585529c245e140e9-4",
+          "name": "了解調校軟體",
+          "type": "button",
+          "props": {
+            "text": "了解調校軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#06b6d4",
+            "color": "#041c24",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-585529c245e140e9-5",
+      "name": "高效能電競主機與散熱設備",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-05.png",
+        "alt": "高效能電競主機與散熱設備"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-585529c245e140e9-6",
+      "name": "透過即時監測與模式切換，讓玩家與創作者在不同場景中保有穩定輸出。",
+      "type": "text",
+      "props": {
+        "text": "透過即時監測與模式切換，讓玩家與創作者在不同場景中保有穩定輸出。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 15,
+        "fontWeight": 400,
+        "lineHeight": 1.6,
+        "color": "#cbd5e1",
+        "textAlign": "left"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

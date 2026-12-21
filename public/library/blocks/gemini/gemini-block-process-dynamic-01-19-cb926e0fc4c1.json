@@ -1,0 +1,177 @@
+{
+  "id": "n-f2709e2a96b6e6da-1",
+  "name": "臨床影像歸檔同步與調閱權限檢核",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#0a192f",
+    "color": "#e2e8f0",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-f2709e2a96b6e6da-2",
+      "name": "影像歸檔同步與調閱紀錄流程",
+      "type": "heading",
+      "props": {
+        "text": "影像歸檔同步與調閱紀錄流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#38bdf8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-f2709e2a96b6e6da-3",
+      "name": "影像序列傳送至歸檔節點 → 比對張數與中繼資料 → 留存調閱軌跡（示範筆數為虛構）。",
+      "type": "text",
+      "props": {
+        "text": "影像序列傳送至歸檔節點 → 比對張數與中繼資料 → 留存調閱軌跡（示範筆數為虛構）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#94a3b8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "指標卡分步升起",
+        "trigger": "entrance",
+        "duration": 1600,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "linear",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 120,
+            "scale": 0.95,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 64,
+            "scale": 0.97,
+            "opacity": 0.55,
+            "rotate": 0,
+            "blur": 3,
+            "offset": 0.36
+          },
+          {
+            "x": 0,
+            "y": 64,
+            "scale": 0.97,
+            "opacity": 0.55,
+            "rotate": 0,
+            "blur": 3,
+            "offset": 0.54
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-f2709e2a96b6e6da-4",
+      "name": "醫療影像與數位系統示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-medical-05.png",
+        "alt": "醫療影像與數位系統示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#112240",
+        "border": "1px solid #1d4ed8",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "210px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-f2709e2a96b6e6da-5",
+      "name": "洽詢醫療資訊與合作",
+      "type": "button",
+      "props": {
+        "text": "洽詢醫療資訊與合作",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#38bdf8",
+        "color": "#0a192f",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

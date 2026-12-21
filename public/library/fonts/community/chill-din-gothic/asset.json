@@ -1,0 +1,43 @@
+{
+  "id": "community-font-chill-din-gothic",
+  "name": "寒蟬德黑體（ChillDIN Gothic）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "寒蟬德黑體（ChillDIN Gothic） 工業風德體搭配中文字體標點與排版整合 中文 字體 開源 both",
+  "path": "/library/fonts/community/chill-din-gothic/family.css",
+  "sha256": "dc5740416cd8642f18a3892401eb4f863ffef914ccb8108b7e1f76d6d131754a",
+  "license": "OFL-1.1",
+  "source": "https://github.com/Warren2060/ChillDIN-ChillDINGothic",
+  "author": "Warren2060",
+  "meta": {
+    "family": "WebsiteFont-chill-din-gothic",
+    "css": "/library/fonts/community/chill-din-gothic/family.css",
+    "folder": "中文",
+    "languageLabel": "中文／漢字",
+    "verifiedHanCharacters": 27558,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/chill-din-gothic/family.css",
+      "/library/fonts/community/chill-din-gothic/b65c47c4807e30c0.otf"
+    ],
+    "licensePath": "/library/licenses/community-chill-din-gothic-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "工業風德體搭配中文字體標點與排版整合",
+    "sourceFile": "ChillDINGothic v1.300_Std/ChillDINGothic_Std.otf",
+    "fontSha256": "b65c47c4807e30c0821f8bee0fee5f7ff7d17322bf556c8487cbfaf8ea773682",
+    "licenseFile": "license",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-002.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

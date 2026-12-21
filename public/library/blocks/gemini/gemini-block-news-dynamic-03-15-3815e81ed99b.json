@@ -1,0 +1,194 @@
+{
+  "id": "n-e248072c5bb028db-1",
+  "name": "展覽燈光色溫與照度資料註解",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#1c1917",
+    "color": "#fafaf9"
+  },
+  "children": [
+    {
+      "id": "n-e248072c5bb028db-2",
+      "name": "展覽燈光色溫與照度資料註解",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1040px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-e248072c5bb028db-3",
+          "name": "資料註解 · 展場照明設計",
+          "type": "text",
+          "props": {
+            "text": "資料註解 · 展場照明設計"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#fbbf24"
+          },
+          "children": []
+        },
+        {
+          "id": "n-e248072c5bb028db-4",
+          "name": "不同媒材作品對照度與色溫的敏感度差異說明",
+          "type": "heading",
+          "props": {
+            "text": "不同媒材作品對照度與色溫的敏感度差異說明",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#ffffff"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-e248072c5bb028db-5",
+          "name": "研究摘要：紙本水墨、天然染織與油畫對光線的耐受度不同，展場照明需在觀眾辨識細節與作品保存之間取得平衡。",
+          "type": "text",
+          "props": {
+            "text": "研究摘要：紙本水墨、天然染織與油畫對光線的耐受度不同，展場照明需在觀眾辨識細節與作品保存之間取得平衡。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#e7e5e4"
+          },
+          "children": []
+        },
+        {
+          "id": "n-e248072c5bb028db-6",
+          "name": "資料註解：展場光束角與投射距離需依展品尺寸調整，避免局部過亮造成眩光或表面反光。",
+          "type": "text",
+          "props": {
+            "text": "資料註解：展場光束角與投射距離需依展品尺寸調整，避免局部過亮造成眩光或表面反光。"
+          },
+          "style": {
+            "padding": "16px 20px",
+            "background": "#292524",
+            "border": "1px solid #44403c",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "lineHeight": "1.65",
+            "color": "#fde68a"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "卡規滑入對齊",
+            "trigger": "scroll",
+            "duration": 1650,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -150,
+                "y": 95,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": -22,
+                "y": 14,
+                "scale": 0.99,
+                "opacity": 0.92,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.52
+              },
+              {
+                "x": -22,
+                "y": 14,
+                "scale": 0.99,
+                "opacity": 0.92,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.68
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-e248072c5bb028db-7",
+          "name": "旁註：暖色溫有助於營造沉靜氛圍，中性白光則利於呈現精準色彩層次。",
+          "type": "text",
+          "props": {
+            "text": "旁註：暖色溫有助於營造沉靜氛圍，中性白光則利於呈現精準色彩層次。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#a8a29e"
+          },
+          "children": []
+        },
+        {
+          "id": "n-e248072c5bb028db-8",
+          "name": "查看展演與燈光設備",
+          "type": "button",
+          "props": {
+            "text": "查看展演與燈光設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#f59e0b",
+            "color": "#1c1917",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

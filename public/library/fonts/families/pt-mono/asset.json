@@ -1,0 +1,47 @@
+{
+  "id": "font-pt-mono",
+  "name": "PT Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "PT Mono pt-mono 等寬 餐飲點單憑證、文件編號與經典打字機等寬文字 英文 字體",
+  "path": "/library/fonts/families/pt-mono/family.css",
+  "sha256": "9b12d23df0b072e479596729780cc93749dcbef3f4dccd0144b6376aed53635f",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/pt-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "PT Mono",
+    "css": "/library/fonts/families/pt-mono/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/pt-mono/family.css",
+      "/library/fonts/families/pt-mono/pt-mono-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/pt-mono/pt-mono-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/pt-mono/pt-mono-cyrillic-400-normal.woff2",
+      "/library/fonts/families/pt-mono/pt-mono-cyrillic-400-normal.woff",
+      "/library/fonts/families/pt-mono/pt-mono-latin-ext-400-normal.woff2",
+      "/library/fonts/families/pt-mono/pt-mono-latin-ext-400-normal.woff",
+      "/library/fonts/families/pt-mono/pt-mono-latin-400-normal.woff2",
+      "/library/fonts/families/pt-mono/pt-mono-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-pt-mono.txt",
+    "package": "@fontsource/pt-mono",
+    "version": "5.3.1",
+    "integrity": "sha512-z1NCY/2NsJGYKCge6xEdtez3GZOhQbxc+ermvVfvGCDkXsUw+c3tpMG1u49cl3FYLaQYhui+ffkhV2mVP+L4Fg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "等寬 · 餐飲點單憑證、文件編號與經典打字機等寬文字",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

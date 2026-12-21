@@ -1,0 +1,136 @@
+{
+  "id": "n-a88cdcab566943b5-1",
+  "name": "運算機房全幅疊字橫幅",
+  "type": "section",
+  "props": {
+    "backgroundImage": "/library/generated/gemini-technology-10.png"
+  },
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.62fr 0.38fr",
+    "gap": "32px",
+    "padding": "72px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#09111e",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-a88cdcab566943b5-2",
+      "name": "運算機房全幅疊字橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "16px",
+        "padding": "32px",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "12px",
+        "background": "#0f1c2e"
+      },
+      "children": [
+        {
+          "id": "n-a88cdcab566943b5-3",
+          "name": "高密度運算節點與智慧調度",
+          "type": "heading",
+          "props": {
+            "text": "高密度運算節點與智慧調度",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-a88cdcab566943b5-4",
+          "name": "整合分散式算力排程、動態功耗管理與即時健康監測，支撐高負載 AI 推論與模擬任務。",
+          "type": "text",
+          "props": {
+            "text": "整合分散式算力排程、動態功耗管理與即時健康監測，支撐高負載 AI 推論與模擬任務。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-a88cdcab566943b5-5",
+          "name": "探索調度軟體",
+          "type": "button",
+          "props": {
+            "text": "探索調度軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#22d3ee",
+            "color": "#06202a",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-a88cdcab566943b5-6",
+      "name": "運算機房全幅疊字橫幅",
+      "type": "spacer",
+      "props": {},
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "height": 240
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

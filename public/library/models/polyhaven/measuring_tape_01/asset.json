@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-measuring_tape_01",
+  "name": "捲尺 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "捲尺 空間量測與機櫃規劃展示、工程施工與尺寸校準 tape ruler measure tool toolbox woodwork 三維 產品 實物",
+  "path": "/library/models/polyhaven/measuring_tape_01/b9b0a0e4034c00fc.glb",
+  "sha256": "b9b0a0e4034c00fce5a732f303d4d67b5440ddafc834a2c2ce00a9772d6fcf50",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/measuring_tape_01",
+  "author": "Kuutti Siitonen",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/measuring_tape_01/b9b0a0e4034c00fc.glb",
+    "cover": "/library/models/polyhaven/measuring_tape_01/preview.png",
+    "countsAs": 1,
+    "description": "空間量測與機櫃規劃展示、工程施工與尺寸校準",
+    "sourceModelId": "measuring_tape_01",
+    "polycount": 2868,
+    "meshCount": 1,
+    "partNames": [
+      "measuring_tape_01"
+    ],
+    "sourceHashes": {
+      "gltf": "f4d36918fcbe3de138fbf7a0c5cc1ab2c7c049db6a5e7ee24673d78d3d9ed74d",
+      "measuring_tape_01.bin": "9255ba5bde1df6dcbfd7103577809c4af44525fed7d2b41d17ff83ead712dfc6",
+      "textures/measuring_tape_01_nor_gl_1k.jpg": "956bf080bb51987c2d3929e9b68fdea4e36f47c9fbf0b7dfe08260d5410f6c27",
+      "textures/measuring_tape_01_diff_1k.jpg": "7b66c2a9a5e794336d1456dd9de684ea94bf80a0f8b821c36a0fc2cdf0804052",
+      "textures/measuring_tape_01_arm_1k.jpg": "721fa78a93d9727250123b16a8389ed815801f923bc07e6eb2e5568c5aa5f9d0"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "368a2302b3546db79ab81d2dba3b47c50a55e8024e2a99027b46aa10ee618148",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

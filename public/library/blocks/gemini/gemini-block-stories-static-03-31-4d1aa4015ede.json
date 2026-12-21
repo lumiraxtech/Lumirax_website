@@ -1,0 +1,160 @@
+{
+  "id": "n-dab5f98ef5c568ca-1",
+  "name": "賽事硬體引言與幀率實錄誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0c0f17",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-dab5f98ef5c568ca-2",
+      "name": "賽事硬體引言與幀率實錄誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-dab5f98ef5c568ca-3",
+          "name": "賽事硬體引言與幀率實錄誌",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/gamepad-2.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-dab5f98ef5c568ca-4",
+          "name": "高強度對戰下的幀率與散熱實錄",
+          "type": "heading",
+          "props": {
+            "text": "高強度對戰下的幀率與散熱實錄",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 700,
+            "lineHeight": 1.22,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-dab5f98ef5c568ca-5",
+          "name": "探索競技設備",
+          "type": "button",
+          "props": {
+            "text": "探索競技設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#ef4444",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-dab5f98ef5c568ca-6",
+      "name": "「關鍵時刻的畫面流暢與即時回饋，來自紮實的供電與散熱設計。」",
+      "type": "text",
+      "props": {
+        "text": "「關鍵時刻的畫面流暢與即時回饋，來自紮實的供電與散熱設計。」"
+      },
+      "style": {
+        "padding": "14px 20px",
+        "margin": "0",
+        "width": "100%",
+        "fontSize": 16,
+        "fontWeight": 500,
+        "lineHeight": 1.6,
+        "borderRadius": "8px",
+        "background": "#161c29",
+        "color": "#f97316",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-dab5f98ef5c568ca-7",
+      "name": "高效能電競與硬體設備畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-gaming-01.png",
+        "alt": "高效能電競與硬體設備畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

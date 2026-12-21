@@ -1,0 +1,308 @@
+{
+  "id": "n-b2d7f49f706a19b1-1",
+  "name": "藝術委託交付物與校稿清單",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f6f3ec",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-b2d7f49f706a19b1-2",
+      "name": "藝術委託交付物與校稿清單",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr",
+        "gap": "12px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-b2d7f49f706a19b1-3",
+          "name": "藝術委託交付物與校稿清單",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/palette.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-b2d7f49f706a19b1-4",
+          "name": "藝術與出版委託交付物說明",
+          "type": "heading",
+          "props": {
+            "text": "藝術與出版委託交付物說明",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#1c1917",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-b2d7f49f706a19b1-5",
+      "name": "藝術委託交付物與校稿清單",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.9fr 1.1fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-b2d7f49f706a19b1-6",
+          "name": "藝術委託交付物與校稿清單",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "22px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#fffdf8"
+          },
+          "children": [
+            {
+              "id": "n-b2d7f49f706a19b1-7",
+              "name": "交付物包含概念草圖、色彩打樣樣張、高解析版面檔案與展演播放清單。",
+              "type": "text",
+              "props": {
+                "text": "交付物包含概念草圖、色彩打樣樣張、高解析版面檔案與展演播放清單。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#44403c",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-b2d7f49f706a19b1-8",
+              "name": "洽談委託製作",
+              "type": "button",
+              "props": {
+                "text": "洽談委託製作",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#9a3412",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "案例先回撤再迎入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 90,
+                "y": 40,
+                "scale": 0.96,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": 132,
+                "y": 62,
+                "scale": 0.94,
+                "opacity": 0.45,
+                "rotate": 0,
+                "blur": 4,
+                "offset": 0.26
+              },
+              {
+                "x": -16,
+                "y": -6,
+                "scale": 1.01,
+                "opacity": 0.96,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.72
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-b2d7f49f706a19b1-9",
+          "name": "文創委託作品與視覺設計畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-01.png",
+            "alt": "文創委託作品與視覺設計畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "推軌放大後撤",
+            "trigger": "scroll",
+            "duration": 1950,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": 40,
+                "y": 50,
+                "scale": 0.88,
+                "opacity": 0.3,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 8,
+                "y": 8,
+                "scale": 1.15,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.52
+              },
+              {
+                "x": 2,
+                "y": 2,
+                "scale": 1.04,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.8
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

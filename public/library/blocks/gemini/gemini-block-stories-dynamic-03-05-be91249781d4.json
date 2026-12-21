@@ -1,0 +1,264 @@
+{
+  "id": "n-4bb692fba34342f0-1",
+  "name": "光學量測基準漂移與校準誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0b1423",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-4bb692fba34342f0-2",
+      "name": "原始問題：跨機台量測基準存在微小偏差",
+      "type": "heading",
+      "props": {
+        "text": "原始問題：跨機台量測基準存在微小偏差",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-4bb692fba34342f0-3",
+      "name": "光學量測基準漂移與校準誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-4bb692fba34342f0-4",
+          "name": "光學量測平台與精密儀器畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-04.png",
+            "alt": "光學量測平台與精密儀器畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "載台推進定格回退",
+            "trigger": "scroll",
+            "duration": 1900,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "smooth",
+            "keyframes": [
+              {
+                "x": -170,
+                "y": 0,
+                "scale": 0.96,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": -18,
+                "y": 0,
+                "scale": 1.03,
+                "opacity": 0.96,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.44
+              },
+              {
+                "x": -18,
+                "y": 0,
+                "scale": 1.03,
+                "opacity": 0.96,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.64
+              },
+              {
+                "x": 12,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-4bb692fba34342f0-5",
+          "name": "光學量測基準漂移與校準誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "10px",
+            "padding": "18px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "background": "#122238"
+          },
+          "children": [
+            {
+              "id": "n-4bb692fba34342f0-6",
+              "name": "決策分歧：每次量測前人工重校耗時，僅靠軟體補償則受限於環境光變異。",
+              "type": "text",
+              "props": {
+                "text": "決策分歧：每次量測前人工重校耗時，僅靠軟體補償則受限於環境光變異。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 500,
+                "lineHeight": 1.55,
+                "color": "#38bdf8",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-4bb692fba34342f0-7",
+              "name": "試驗證據：導入參考件自動校準後，跨機台比對差異收斂至可接受範圍。",
+              "type": "text",
+              "props": {
+                "text": "試驗證據：導入參考件自動校準後，跨機台比對差異收斂至可接受範圍。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#e2e8f0",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-4bb692fba34342f0-8",
+              "name": "結果反思與延伸線索：基準一致化後，下一步將建立定期自動漂移預警。",
+              "type": "text",
+              "props": {
+                "text": "結果反思與延伸線索：基準一致化後，下一步將建立定期自動漂移預警。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#94a3b8",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-4bb692fba34342f0-9",
+              "name": "聯繫工程團隊",
+              "type": "button",
+              "props": {
+                "text": "聯繫工程團隊",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "4px 0 0 0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#38bdf8",
+                "color": "#061220",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "id": "n-f494ac5032b1e0f8-1",
+  "name": "山林木構與自然場域橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.9fr 1.1fr",
+    "gap": "40px",
+    "padding": "64px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f2f0ea",
+    "color": "#222922"
+  },
+  "children": [
+    {
+      "id": "n-f494ac5032b1e0f8-2",
+      "name": "山林木構與自然場域橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-f494ac5032b1e0f8-3",
+          "name": "融入山林晨霧的木構空間設計",
+          "type": "heading",
+          "props": {
+            "text": "融入山林晨霧的木構空間設計",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 500,
+            "lineHeight": 1.25,
+            "color": "#222922",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-f494ac5032b1e0f8-4",
+          "name": "以低干擾工法與天然材質營造靜謐居所，兼顧生態友善與日常營運效率。",
+          "type": "text",
+          "props": {
+            "text": "以低干擾工法與天然材質營造靜謐居所，兼顧生態友善與日常營運效率。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.65,
+            "color": "#455046",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-f494ac5032b1e0f8-5",
+          "name": "探索場域方案",
+          "type": "button",
+          "props": {
+            "text": "探索場域方案",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#3b5242",
+            "color": "#f7f6f2",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-f494ac5032b1e0f8-6",
+      "name": "山間湖畔木質現代小屋與晨霧景觀",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-03.png",
+        "alt": "山間湖畔木質現代小屋與晨霧景觀"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

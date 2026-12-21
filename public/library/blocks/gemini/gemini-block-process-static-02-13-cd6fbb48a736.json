@@ -1,0 +1,128 @@
+{
+  "id": "n-2d27a17de5661d25-1",
+  "name": "屋頂防水層鋪設與蓄水試漏驗收流程",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#fafaf9",
+    "color": "#292524",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-2d27a17de5661d25-2",
+      "name": "屋頂防水施工與蓄水試漏流程",
+      "type": "heading",
+      "props": {
+        "text": "屋頂防水施工與蓄水試漏流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#57534e",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-2d27a17de5661d25-3",
+      "name": "基面乾燥與洩水坡度確認 → 防水層搭接施作 → 蓄水測試與天花板巡檢（時數為虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "基面乾燥與洩水坡度確認 → 防水層搭接施作 → 蓄水測試與天花板巡檢（時數為虛構示範）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#78716c",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-2d27a17de5661d25-4",
+      "name": "建築屋頂與立面細節示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-04.png",
+        "alt": "建築屋頂與立面細節示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#f5f5f4",
+        "border": "1px solid #d6d3d1",
+        "borderRadius": "6px",
+        "display": "block",
+        "width": "100%",
+        "height": "210px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-2d27a17de5661d25-5",
+      "name": "洽詢建築檢測與工程服務",
+      "type": "button",
+      "props": {
+        "text": "洽詢建築檢測與工程服務",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#44403c",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

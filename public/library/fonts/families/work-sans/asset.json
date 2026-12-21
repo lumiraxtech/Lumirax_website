@@ -1,0 +1,43 @@
+{
+  "id": "font-work-sans",
+  "name": "Work Sans",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Work Sans work-sans 英文 字體 英文字型 sans-serif",
+  "path": "/library/fonts/families/work-sans/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/work-sans",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "5d3ffe8c28bf4753f2388b860b0afc8a13ef794aa8ff1d71ff5551e78b99383b",
+  "meta": {
+    "family": "Work Sans",
+    "css": "/library/fonts/families/work-sans/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/work-sans/family.css",
+      "/library/fonts/families/work-sans/work-sans-vietnamese-400-normal.woff2",
+      "/library/fonts/families/work-sans/work-sans-vietnamese-400-normal.woff",
+      "/library/fonts/families/work-sans/work-sans-latin-ext-400-normal.woff2",
+      "/library/fonts/families/work-sans/work-sans-latin-ext-400-normal.woff",
+      "/library/fonts/families/work-sans/work-sans-latin-400-normal.woff2",
+      "/library/fonts/families/work-sans/work-sans-latin-400-normal.woff",
+      "/library/fonts/families/work-sans/work-sans-vietnamese-700-normal.woff2",
+      "/library/fonts/families/work-sans/work-sans-vietnamese-700-normal.woff",
+      "/library/fonts/families/work-sans/work-sans-latin-ext-700-normal.woff2",
+      "/library/fonts/families/work-sans/work-sans-latin-ext-700-normal.woff",
+      "/library/fonts/families/work-sans/work-sans-latin-700-normal.woff2",
+      "/library/fonts/families/work-sans/work-sans-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-work-sans.txt",
+    "package": "@fontsource/work-sans",
+    "version": "5.3.1",
+    "integrity": "sha512-2bYoPZx4c6sN6gX3BpvUB/Qf0RCiI0doaTAFgrrifIww1p+mt3rV6HcKG3YF9DN79+BmxDDZ3I9brPfsridelg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "n-4120945c5409168e-1",
+  "name": "次世代系統工程研討會重點",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "64px 32px",
+    "background": "#ffffff",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-4120945c5409168e-2",
+      "name": "次世代系統工程研討會重點",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1020px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-4120945c5409168e-3",
+          "name": "工程研討會 · 會後重點",
+          "type": "text",
+          "props": {
+            "text": "工程研討會 · 會後重點"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#2563eb"
+          },
+          "children": []
+        },
+        {
+          "id": "n-4120945c5409168e-4",
+          "name": "從晶片模擬到系統驗證：縮短軟硬體整合週期的實務做法",
+          "type": "heading",
+          "props": {
+            "text": "從晶片模擬到系統驗證：縮短軟硬體整合週期的實務做法",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#0f172a"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-4120945c5409168e-5",
+          "name": "講者分享虛擬原型提早跑驅動程式與工作負載測試的方法，讓硬體回版前即可發現瓶頸。",
+          "type": "text",
+          "props": {
+            "text": "講者分享虛擬原型提早跑驅動程式與工作負載測試的方法，讓硬體回版前即可發現瓶頸。"
+          },
+          "style": {
+            "fontSize": "15px",
+            "lineHeight": "1.7",
+            "color": "#334155"
+          },
+          "children": []
+        },
+        {
+          "id": "n-4120945c5409168e-6",
+          "name": "了解驗證設備與軟體",
+          "type": "button",
+          "props": {
+            "text": "了解驗證設備與軟體",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#2563eb",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

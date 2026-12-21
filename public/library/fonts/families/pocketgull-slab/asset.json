@@ -1,0 +1,44 @@
+{
+  "id": "font-pocketgull-slab",
+  "name": "PocketGull Slab",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "PocketGull Slab pocketgull-slab 襯線 工業設計品牌、精釀餐飲標誌與厚實結構感標題 英文 字體",
+  "path": "/library/fonts/families/pocketgull-slab/family.css",
+  "sha256": "aaa97d8746861ee2b82aa930eb726acb7088867087932583e37e39dfa9b41759",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/pocketgull-slab",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "PocketGull Slab",
+    "css": "/library/fonts/families/pocketgull-slab/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/pocketgull-slab/family.css",
+      "/library/fonts/families/pocketgull-slab/pocketgull-slab-latin-400-normal.woff2",
+      "/library/fonts/families/pocketgull-slab/pocketgull-slab-latin-400-normal.woff",
+      "/library/fonts/families/pocketgull-slab/pocketgull-slab-latin-700-normal.woff2",
+      "/library/fonts/families/pocketgull-slab/pocketgull-slab-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-pocketgull-slab.txt",
+    "package": "@fontsource/pocketgull-slab",
+    "version": "5.2.2",
+    "integrity": "sha512-gzvC+YGoGBrjgJszWwY8WlVdE850hmv27Tts75SCBLjO6OafpxdNuLVgPgDOC04srQ65icrCUc9JmRwuL2gOlA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 4,
+    "countsAs": 1,
+    "description": "襯線 · 工業設計品牌、精釀餐飲標誌與厚實結構感標題",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

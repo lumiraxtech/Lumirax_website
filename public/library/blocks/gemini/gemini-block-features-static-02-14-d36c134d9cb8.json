@@ -1,0 +1,237 @@
+{
+  "id": "n-40c780ea2a566f3f-1",
+  "name": "在地文化轉譯與敘事器物設計",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "76px 24px",
+    "background": "#f5f3ff",
+    "color": "#1e1b4b"
+  },
+  "children": [
+    {
+      "id": "n-40c780ea2a566f3f-2",
+      "name": "把在地記憶帶入可觸碰的日常器物",
+      "type": "heading",
+      "props": {
+        "text": "把在地記憶帶入可觸碰的日常器物",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-40c780ea2a566f3f-3",
+      "name": "從聚落紋理、自然地景與民俗故事汲取靈感，轉化為兼具美感與實用的創作。",
+      "type": "text",
+      "props": {
+        "text": "從聚落紋理、自然地景與民俗故事汲取靈感，轉化為兼具美感與實用的創作。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.65",
+        "textAlign": "center",
+        "color": "#4c1d95",
+        "margin": "0 auto 32px auto",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-40c780ea2a566f3f-4",
+      "name": "在地文化轉譯與敘事器物設計",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 1fr",
+        "gap": "32px",
+        "alignItems": "center",
+        "maxWidth": "1080px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-40c780ea2a566f3f-5",
+          "name": "融合傳統紋理與當代設計的文創物件",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-04.png",
+            "alt": "融合傳統紋理與當代設計的文創物件"
+          },
+          "style": {
+            "width": "100%",
+            "height": "320px",
+            "objectFit": "cover",
+            "borderRadius": "12px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-40c780ea2a566f3f-6",
+          "name": "在地文化轉譯與敘事器物設計",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-40c780ea2a566f3f-7",
+              "name": "當代比例與使用情境",
+              "type": "heading",
+              "props": {
+                "text": "當代比例與使用情境",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "19px",
+                "fontWeight": "600",
+                "color": "#6d28d9",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-40c780ea2a566f3f-8",
+              "name": "保留文化辨識度的同時，調整尺寸與結構以契合現代居家與辦公空間。",
+              "type": "text",
+              "props": {
+                "text": "保留文化辨識度的同時，調整尺寸與結構以契合現代居家與辦公空間。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.65",
+                "color": "#312e81",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-40c780ea2a566f3f-9",
+              "name": "限量批次細緻把關",
+              "type": "heading",
+              "props": {
+                "text": "限量批次細緻把關",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "19px",
+                "fontWeight": "600",
+                "color": "#6d28d9",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-40c780ea2a566f3f-10",
+              "name": "每批作品皆附創作脈絡說明，讓收藏與贈禮更有溫度。",
+              "type": "text",
+              "props": {
+                "text": "每批作品皆附創作脈絡說明，讓收藏與贈禮更有溫度。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.65",
+                "color": "#312e81",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-40c780ea2a566f3f-11",
+      "name": "在地文化轉譯與敘事器物設計",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-40c780ea2a566f3f-12",
+          "name": "洽詢聯名與客製創作",
+          "type": "button",
+          "props": {
+            "text": "洽詢聯名與客製創作",
+            "href": "/contact"
+          },
+          "style": {
+            "background": "#6d28d9",
+            "color": "#ffffff",
+            "padding": "12px 26px",
+            "borderRadius": "999px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

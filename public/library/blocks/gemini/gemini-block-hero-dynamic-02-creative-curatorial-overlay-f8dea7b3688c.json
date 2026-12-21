@@ -1,0 +1,185 @@
+{
+  "id": "n-a76e98d394987fef-1",
+  "name": "文創策展全幅空間橫幅",
+  "type": "section",
+  "props": {
+    "backgroundImage": "/library/generated/gemini-creative-05.png"
+  },
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "68px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#1c1917",
+    "color": "#fafaf9"
+  },
+  "children": [
+    {
+      "id": "n-a76e98d394987fef-2",
+      "name": "文創策展全幅空間橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "28px 32px",
+        "margin": "0",
+        "width": "100%",
+        "maxWidth": 720,
+        "borderRadius": "10px",
+        "background": "#26211e"
+      },
+      "children": [
+        {
+          "id": "n-a76e98d394987fef-3",
+          "name": "讓每一次策展皆保有溫度與敘事張力",
+          "type": "heading",
+          "props": {
+            "text": "讓每一次策展皆保有溫度與敘事張力",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 37,
+            "fontWeight": 600,
+            "lineHeight": 1.24,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-a76e98d394987fef-4",
+          "name": "協助文化機構與創作者整合作品檔案、影像呈現與空間動線。",
+          "type": "text",
+          "props": {
+            "text": "協助文化機構與創作者整合作品檔案、影像呈現與空間動線。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#e7e5e4",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-a76e98d394987fef-5",
+          "name": "聯繫策展合作",
+          "type": "button",
+          "props": {
+            "text": "聯繫策展合作",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#f59e0b",
+            "color": "#1c1917",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "案例先回撤再迎入",
+        "trigger": "entrance",
+        "duration": 1400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 90,
+            "y": 40,
+            "scale": 0.96,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 5,
+            "offset": 0
+          },
+          {
+            "x": 132,
+            "y": 62,
+            "scale": 0.94,
+            "opacity": 0.45,
+            "rotate": 0,
+            "blur": 4,
+            "offset": 0.26
+          },
+          {
+            "x": -16,
+            "y": -6,
+            "scale": 1.01,
+            "opacity": 0.96,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.72
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-a76e98d394987fef-6",
+      "name": "文創策展全幅空間橫幅",
+      "type": "spacer",
+      "props": {},
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "height": 160
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

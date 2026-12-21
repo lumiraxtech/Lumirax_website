@@ -1,0 +1,47 @@
+{
+  "id": "polyhaven-model-binoculars",
+  "name": "雙筒望遠鏡 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "雙筒望遠鏡 光學設備與野外勘測展示、遠距觀測與探勘工具視覺 leather strap vintage antique optical 三維 產品 實物",
+  "path": "/library/models/polyhaven/binoculars/b30ac7d1c6f0bd5c.glb",
+  "sha256": "b30ac7d1c6f0bd5c22b54f4164793f004267afcfb31183fb5a3d2883f7997bc9",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/binoculars",
+  "author": "Derek Wight",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/binoculars/b30ac7d1c6f0bd5c.glb",
+    "cover": "/library/models/polyhaven/binoculars/preview.png",
+    "countsAs": 1,
+    "description": "光學設備與野外勘測展示、遠距觀測與探勘工具視覺",
+    "sourceModelId": "binoculars",
+    "polycount": 19248,
+    "meshCount": 4,
+    "partNames": [
+      "binoculars_left",
+      "binoculars_right",
+      "binoculars_column",
+      "binoculars_strap"
+    ],
+    "sourceHashes": {
+      "gltf": "57ef2cf82052bd919f932cfa36fc51b10e81ae0f02b3f65ee5bc9706ef2fb3bd",
+      "binoculars.bin": "79e17906e47ef698c39448769113ecce3a6fc825c44364e0e5eb9f3a6dd0c19c",
+      "textures/binoculars_nor_gl_1k.jpg": "285e7e4e424a0ace4e394687044b1a7fa7cfe53ae9cab4cf7a0ef276c66dfbc5",
+      "textures/binoculars_diff_1k.jpg": "a17d09d2a70d05efb9a7b5367e8d6e0672bf35fe0698617a59dfbf54f782da92",
+      "textures/binoculars_arm_1k.jpg": "ec3c49b2ed8dbdf5a37f8a887100a6cd4ea7230042c4dc68535e3678215b572c"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "a0bcb935eea88971b882cb3d68c0c6948acd287bf86b2767173cf3a6962d9c27",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

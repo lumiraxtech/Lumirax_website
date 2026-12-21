@@ -1,0 +1,43 @@
+{
+  "id": "font-monoton",
+  "name": "Monoton",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Monoton monoton 展示 霓虹燈風格酒吧餐飲、夜店活動海報與復古線條主標 英文 字體",
+  "path": "/library/fonts/families/monoton/family.css",
+  "sha256": "cf4923c255973f428bd412674caa812f8d744ae64e9b6a31cdf1d31e6459e9e3",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/monoton",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Monoton",
+    "css": "/library/fonts/families/monoton/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/monoton/family.css",
+      "/library/fonts/families/monoton/monoton-latin-ext-400-normal.woff2",
+      "/library/fonts/families/monoton/monoton-latin-ext-400-normal.woff",
+      "/library/fonts/families/monoton/monoton-latin-400-normal.woff2",
+      "/library/fonts/families/monoton/monoton-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-monoton.txt",
+    "package": "@fontsource/monoton",
+    "version": "5.3.1",
+    "integrity": "sha512-45Ftor3KVy3uoOrcKZpdPBMT0dWOqVfDCrVpLJPCqN12NzPXQbWpEGwkV7ZjvwE0jS4I4a++g0DL9AMBg5vGig==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 4,
+    "countsAs": 1,
+    "description": "展示 · 霓虹燈風格酒吧餐飲、夜店活動海報與復古線條主標",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

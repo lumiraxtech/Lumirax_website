@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-wheelchair_01",
+  "name": "輪椅 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "輪椅 醫療輔具與無障礙空間展示、照護設備與友善環境 infirmary hospital wheelchair medical clinic mobilityaid foldingwheelchair 三維 產品 實物",
+  "path": "/library/models/polyhaven/wheelchair_01/038b27ebfdf78170.glb",
+  "sha256": "038b27ebfdf78170b71e90f5250f093f10288ee39810e025a2b94ecd08a71229",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/wheelchair_01",
+  "author": "Garreth Dean",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/wheelchair_01/038b27ebfdf78170.glb",
+    "cover": "/library/models/polyhaven/wheelchair_01/preview.png",
+    "countsAs": 1,
+    "description": "醫療輔具與無障礙空間展示、照護設備與友善環境",
+    "sourceModelId": "wheelchair_01",
+    "polycount": 40252,
+    "meshCount": 1,
+    "partNames": [
+      "wheelchair_01"
+    ],
+    "sourceHashes": {
+      "gltf": "6a59d638ceb35e46fe543f4b8b5e94b00fe2c6f15045c1d3cd7d9f46de34f645",
+      "wheelchair_01.bin": "66c7c1779171228f1a4691ec572a0346a258f65a88ca71ecc72b81b3bc765996",
+      "textures/wheelchair_01_nor_gl_1k.jpg": "534469bf7bb00549fb383f533b7fcc0a7b4256fe59f42ec7495d1f121700f392",
+      "textures/wheelchair_01_diff_1k.jpg": "15be1e2a5bd86a4c20f99157e8337016f873d4e4f2d3effc656729430214ac00",
+      "textures/wheelchair_01_arm_1k.jpg": "29f5b9aab6d63ca1a218f8e34d03a78e9c92e8d643a8728978882223139c9192"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "602b195f471507b8fc3621a508c52a6500be2b9ba22fc8cb19a89a39ff003fe1",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

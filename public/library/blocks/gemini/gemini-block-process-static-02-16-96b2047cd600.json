@@ -1,0 +1,128 @@
+{
+  "id": "n-b0b39bf0e7217201-1",
+  "name": "剩餘布料與邊角料再製包袋打版順序",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#fffbf5",
+    "color": "#292524",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-b0b39bf0e7217201-2",
+      "name": "剩料拼組打版與縫製檢驗順序",
+      "type": "heading",
+      "props": {
+        "text": "剩料拼組打版與縫製檢驗順序",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#c2410c",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-b0b39bf0e7217201-3",
+      "name": "依材質厚度分區 → 拼合版型裁切 → 受力處加固車縫並抽檢線跡（示範批次為虛構）。",
+      "type": "text",
+      "props": {
+        "text": "依材質厚度分區 → 拼合版型裁切 → 受力處加固車縫並抽檢線跡（示範批次為虛構）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#57534e",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-b0b39bf0e7217201-4",
+      "name": "文創手作包袋與設計物件示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-04.png",
+        "alt": "文創手作包袋與設計物件示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#ffedd5",
+        "border": "1px solid #fdba74",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "210px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-b0b39bf0e7217201-5",
+      "name": "洽詢循環設計與製作",
+      "type": "button",
+      "props": {
+        "text": "洽詢循環設計與製作",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#c2410c",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

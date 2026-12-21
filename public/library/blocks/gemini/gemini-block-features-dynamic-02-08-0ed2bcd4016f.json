@@ -1,0 +1,254 @@
+{
+  "id": "n-6c9fab8421172df0-1",
+  "name": "散熱均溫：均溫板與高密度鰭片導熱",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#042f2e",
+    "color": "#f0fdfa"
+  },
+  "children": [
+    {
+      "id": "n-6c9fab8421172df0-2",
+      "name": "迅速攤平局部熱點，維持晶片穩定時脈",
+      "type": "heading",
+      "props": {
+        "text": "迅速攤平局部熱點，維持晶片穩定時脈",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-6c9fab8421172df0-3",
+      "name": "將集中熱量快速導向散熱鰭片陣列，減緩局部過熱造成的降頻。",
+      "type": "text",
+      "props": {
+        "text": "將集中熱量快速導向散熱鰭片陣列，減緩局部過熱造成的降頻。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#99f6e4",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-6c9fab8421172df0-4",
+      "name": "散熱均溫：均溫板與高密度鰭片導熱",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.15fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-6c9fab8421172df0-5",
+          "name": "散熱均溫：均溫板與高密度鰭片導熱",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-6c9fab8421172df0-6",
+              "name": "・快速二維熱擴散，降低核心溫差\n・低流阻鰭片排列，兼顧散熱與風壓需求\n・支援高密度機櫃長期連續負載",
+              "type": "text",
+              "props": {
+                "text": "・快速二維熱擴散，降低核心溫差\n・低流阻鰭片排列，兼顧散熱與風壓需求\n・支援高密度機櫃長期連續負載"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.85",
+                "color": "#ccfbf1",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-6c9fab8421172df0-7",
+              "name": "了解散熱與硬體設備",
+              "type": "button",
+              "props": {
+                "text": "了解散熱與硬體設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "background": "#14b8a6",
+                "color": "#042f2e",
+                "padding": "11px 22px",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "700"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "按鍵觸覺點擊微壓定",
+                "trigger": "click",
+                "duration": 350,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 5,
+                    "scale": 0.95,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.35
+                  },
+                  {
+                    "x": 0,
+                    "y": -2,
+                    "scale": 1.02,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 0.78
+                  },
+                  {
+                    "x": 0,
+                    "y": -1,
+                    "scale": 1.01,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-6c9fab8421172df0-8",
+          "name": "高效能散熱模組與運算硬體細節",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-24.png",
+            "alt": "高效能散熱模組與運算硬體細節"
+          },
+          "style": {
+            "width": "100%",
+            "height": "290px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "產品拉近回退鎖定",
+            "trigger": "entrance",
+            "duration": 1300,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -60,
+                "y": 35,
+                "scale": 0.84,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 8,
+                "offset": 0
+              },
+              {
+                "x": -10,
+                "y": 6,
+                "scale": 1.04,
+                "opacity": 0.96,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.64
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

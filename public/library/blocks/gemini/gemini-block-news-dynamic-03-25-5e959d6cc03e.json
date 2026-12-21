@@ -1,0 +1,195 @@
+{
+  "id": "n-a0dd3009de7a90f1-1",
+  "name": "節慶餐飲包場與訂位公告範圍",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "66px 32px",
+    "background": "#f0f9ff",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-a0dd3009de7a90f1-2",
+      "name": "節慶餐飲包場與訂位公告範圍",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1040px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "16px"
+      },
+      "children": [
+        {
+          "id": "n-a0dd3009de7a90f1-3",
+          "name": "公告適用範圍 · 節慶訂位與包場",
+          "type": "text",
+          "props": {
+            "text": "公告適用範圍 · 節慶訂位與包場"
+          },
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "700",
+            "color": "#0369a1"
+          },
+          "children": []
+        },
+        {
+          "id": "n-a0dd3009de7a90f1-4",
+          "name": "歲末聚餐與跨年時段菜單供應、用餐時限與包場洽詢說明",
+          "type": "heading",
+          "props": {
+            "text": "歲末聚餐與跨年時段菜單供應、用餐時限與包場洽詢說明",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "28px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#0c4a6e"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-a0dd3009de7a90f1-5",
+          "name": "公告適用範圍：適用於歲末聚餐高峰時段之晚餐與週末午間訂位；平日一般時段維持常態供餐安排。",
+          "type": "text",
+          "props": {
+            "text": "公告適用範圍：適用於歲末聚餐高峰時段之晚餐與週末午間訂位；平日一般時段維持常態供餐安排。"
+          },
+          "style": {
+            "padding": "16px 20px",
+            "background": "#e0f2fe",
+            "border": "1px solid #7dd3fc",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "1.65",
+            "color": "#0c4a6e"
+          },
+          "children": [],
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-a0dd3009de7a90f1-6",
+          "name": "旁註：如有飲食忌口、蔬食需求或多人併桌安排，建議於訂位時一併告知廚房備料。",
+          "type": "text",
+          "props": {
+            "text": "旁註：如有飲食忌口、蔬食需求或多人併桌安排，建議於訂位時一併告知廚房備料。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#334155"
+          },
+          "children": []
+        },
+        {
+          "id": "n-a0dd3009de7a90f1-7",
+          "name": "資料註解：包場方案可依聚餐人數與活動需求彈性調整菜色節奏。",
+          "type": "text",
+          "props": {
+            "text": "資料註解：包場方案可依聚餐人數與活動需求彈性調整菜色節奏。"
+          },
+          "style": {
+            "fontSize": "13px",
+            "lineHeight": "1.55",
+            "color": "#0369a1"
+          },
+          "children": []
+        },
+        {
+          "id": "n-a0dd3009de7a90f1-8",
+          "name": "立即洽詢訂位與包場",
+          "type": "button",
+          "props": {
+            "text": "立即洽詢訂位與包場",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "background": "#0369a1",
+            "color": "#ffffff",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "210px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

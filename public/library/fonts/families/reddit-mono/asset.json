@@ -1,0 +1,52 @@
+{
+  "id": "font-reddit-mono",
+  "name": "Reddit Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Reddit Mono reddit-mono 等寬 社群討論串程式碼、協作留言標籤與清晰等寬文字 英文 字體",
+  "path": "/library/fonts/families/reddit-mono/family.css",
+  "sha256": "a1cec0663b7cbfd9b12b8537eb5674c367b59777b7a3c9d2d0442b04e6e447d7",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/reddit-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Reddit Mono",
+    "css": "/library/fonts/families/reddit-mono/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/reddit-mono/family.css",
+      "/library/fonts/families/reddit-mono/reddit-mono-vietnamese-400-normal.woff2",
+      "/library/fonts/families/reddit-mono/reddit-mono-vietnamese-400-normal.woff",
+      "/library/fonts/families/reddit-mono/reddit-mono-latin-ext-400-normal.woff2",
+      "/library/fonts/families/reddit-mono/reddit-mono-latin-ext-400-normal.woff",
+      "/library/fonts/families/reddit-mono/reddit-mono-latin-400-normal.woff2",
+      "/library/fonts/families/reddit-mono/reddit-mono-latin-400-normal.woff",
+      "/library/fonts/families/reddit-mono/reddit-mono-vietnamese-700-normal.woff2",
+      "/library/fonts/families/reddit-mono/reddit-mono-vietnamese-700-normal.woff",
+      "/library/fonts/families/reddit-mono/reddit-mono-latin-ext-700-normal.woff2",
+      "/library/fonts/families/reddit-mono/reddit-mono-latin-ext-700-normal.woff",
+      "/library/fonts/families/reddit-mono/reddit-mono-latin-700-normal.woff2",
+      "/library/fonts/families/reddit-mono/reddit-mono-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-reddit-mono.txt",
+    "package": "@fontsource/reddit-mono",
+    "version": "5.3.1",
+    "integrity": "sha512-fI4bYRERaRv1iTkHr+qpu0ycYo3oUJuUscGiCe0BYCUwpXvMEbULsB0T/7vryEn1iB05MBgDWutB0A7eLNMTEg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "等寬 · 社群討論串程式碼、協作留言標籤與清晰等寬文字",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

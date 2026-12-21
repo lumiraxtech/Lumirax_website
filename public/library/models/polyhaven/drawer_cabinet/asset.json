@@ -1,0 +1,48 @@
+{
+  "id": "polyhaven-model-drawer_cabinet",
+  "name": "抽屜櫃 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "抽屜櫃 辦公室檔案與零件分類收納、整齊工作環境展示 wood furniture shelf drawer metal modern 三維 產品 實物",
+  "path": "/library/models/polyhaven/drawer_cabinet/1dbc3b0d9693443b.glb",
+  "sha256": "1dbc3b0d9693443b8cf514e89f15f586e6f9e3827bd8ab4170f205c2143ce957",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/drawer_cabinet",
+  "author": "Ulan Cabanilla",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/drawer_cabinet/1dbc3b0d9693443b.glb",
+    "cover": "/library/models/polyhaven/drawer_cabinet/preview.png",
+    "countsAs": 1,
+    "description": "辦公室檔案與零件分類收納、整齊工作環境展示",
+    "sourceModelId": "drawer_cabinet",
+    "polycount": 26406,
+    "meshCount": 5,
+    "partNames": [
+      "drawer_cabinet",
+      "drawer_cabinet_drawer_01",
+      "drawer_cabinet_drawer_02",
+      "drawer_cabinet_drawer_03",
+      "drawer_cabinet_drawer_04"
+    ],
+    "sourceHashes": {
+      "gltf": "899581e6a041644139a138f909c6ba001684cc55b5d1702e08f01094e20d0617",
+      "drawer_cabinet.bin": "3460b9fe00ffbe779b7f7f2de3b159c214cfec275c06194add0eebd951ee14e9",
+      "textures/drawer_cabinet_nor_gl_1k.jpg": "26d0904ad341353e095ef619d157a5f416be014500475976f1144827cc849faa",
+      "textures/drawer_cabinet_diff_1k.jpg": "0fe270409b54a5609662dda14afaa94af4bd3267dcd83dd824e05fa880d96efb",
+      "textures/drawer_cabinet_arm_1k.jpg": "8f8eefaaadcee247204c5658c2f4d9cac598222336918b01eb48e4190317788c"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "5e1039f2b87db84aa91dfe295fdf5e766b738f598c11d80b61a79ca70663a2e9",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

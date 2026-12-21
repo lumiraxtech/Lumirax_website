@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-handsaw_wood",
+  "name": "木工手鋸 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "木工手鋸 模型製作與工坊裁切展示、實體原型與材料加工 wooden workshop shed woodwork worn metal carpentry garage saw 三維 產品 實物",
+  "path": "/library/models/polyhaven/handsaw_wood/89f0364fe4b7fab5.glb",
+  "sha256": "89f0364fe4b7fab5e6290f6e2fcbbd38ff8294dd849a240f6df64aa11764f273",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/handsaw_wood",
+  "author": "Konrad Szałankiewicz",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/handsaw_wood/89f0364fe4b7fab5.glb",
+    "cover": "/library/models/polyhaven/handsaw_wood/preview.png",
+    "countsAs": 1,
+    "description": "模型製作與工坊裁切展示、實體原型與材料加工",
+    "sourceModelId": "handsaw_wood",
+    "polycount": 2548,
+    "meshCount": 1,
+    "partNames": [
+      "handsaw_wood"
+    ],
+    "sourceHashes": {
+      "gltf": "b2815ea7de69c2cec56f16cbdf65822aa0380673c76039edac1f92b9a6c4da79",
+      "handsaw_wood.bin": "15563872e8c8e55bf24b00f1aafb9722d38d06f8c395bc7441914543761fc58b",
+      "textures/handsaw_wood_nor_gl_1k.jpg": "e6500ee722af2de1bce76d341c3a334588f83a426bc3bb3a1792b461c7016327",
+      "textures/handsaw_wood_diff_1k.jpg": "bf210b9862fc8d13e7ad6d2066c10d4aa577f50467ac75a25a1117f2b5935ed4",
+      "textures/handsaw_wood_arm_1k.jpg": "548e7436ec0cd42d8a4ad254187b76eb25947dabc5f4de56daeca89fb446372f"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "39892791e0537756eeb16567387fb3f36487bfb8e58211639fdd0226f0098b21",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

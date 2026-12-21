@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-portable_welding_cart",
+  "name": "移動式焊接推車 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "移動式焊接推車 重工製造與設備維護展示、焊機與工坊移動工作站 fuel welding cart gas torch oxygen tank acetylene tank hand truck cylinder hoses 三維 產品 實物",
+  "path": "/library/models/polyhaven/portable_welding_cart/13294de49c791dad.glb",
+  "sha256": "13294de49c791dad21b86b6a368753470a9dc2958fb50e8cdb966da2df791b65",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/portable_welding_cart",
+  "author": "Georgii Gorbunov",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/portable_welding_cart/13294de49c791dad.glb",
+    "cover": "/library/models/polyhaven/portable_welding_cart/preview.png",
+    "countsAs": 1,
+    "description": "重工製造與設備維護展示、焊機與工坊移動工作站",
+    "sourceModelId": "portable_welding_cart",
+    "polycount": 29418,
+    "meshCount": 1,
+    "partNames": [
+      "portable_welding_cart"
+    ],
+    "sourceHashes": {
+      "gltf": "2ee1f60ab9985755bd4a18bd6296bbfa60939909ffce802b6fd0dcbac3e6e113",
+      "portable_welding_cart.bin": "b5b073932eeb1d39f9b33893d5b96432e24a067000db8a15e53a0508516700a6",
+      "textures/portable_welding_cart_nor_gl_1k.jpg": "1ed87f8854486f3ba5fd426b1947584cdae3374e27f441ef46ef513fbfbc39a2",
+      "textures/portable_welding_cart_diff_1k.jpg": "3efec798f2f63c7dc68bd22deee74d12de0453195ee7f568f9e171d848624208",
+      "textures/portable_welding_cart_arm_1k.jpg": "6b5036f5ff4d8aa1b25da4aeb504a92d1a29373e22299080b3186b6385b6504d"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "2508b6348fdde2ae9f4216c34f3be1cdb0a01f64c7672ed8ea78e97217a95d1f",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

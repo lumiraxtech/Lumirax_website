@@ -1,0 +1,158 @@
+{
+  "id": "n-a8e6267bc5ff9135-1",
+  "name": "低碳建材試作與碳排觀點",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "66px 32px",
+    "background": "#f7f7f2",
+    "color": "#1f2937"
+  },
+  "children": [
+    {
+      "id": "n-a8e6267bc5ff9135-2",
+      "name": "低碳建材試作與碳排觀點",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "36px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-a8e6267bc5ff9135-3",
+          "name": "低碳建材試作與碳排觀點",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-a8e6267bc5ff9135-4",
+              "name": "營建觀點 · 材料實驗",
+              "type": "text",
+              "props": {
+                "text": "營建觀點 · 材料實驗"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#3f6212"
+              },
+              "children": []
+            },
+            {
+              "id": "n-a8e6267bc5ff9135-5",
+              "name": "從設計階段介入材料選用，比完工後加裝設備更具減碳槓桿",
+              "type": "heading",
+              "props": {
+                "text": "從設計階段介入材料選用，比完工後加裝設備更具減碳槓桿",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "27px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#111827"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-a8e6267bc5ff9135-6",
+              "name": "透過標準化模矩與可拆解乾式接頭，讓建築構件在未來改建時更容易回收再利用。",
+              "type": "text",
+              "props": {
+                "text": "透過標準化模矩與可拆解乾式接頭，讓建築構件在未來改建時更容易回收再利用。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#374151"
+              },
+              "children": []
+            },
+            {
+              "id": "n-a8e6267bc5ff9135-7",
+              "name": "查看營建模擬軟體",
+              "type": "button",
+              "props": {
+                "text": "查看營建模擬軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "background": "#3f6212",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-a8e6267bc5ff9135-8",
+          "name": "現代建築立面幾何線條與外遮陽百葉構造",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-04.png",
+            "alt": "現代建築立面幾何線條與外遮陽百葉構造"
+          },
+          "style": {
+            "width": "100%",
+            "height": "320px",
+            "objectFit": "cover",
+            "borderRadius": "6px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

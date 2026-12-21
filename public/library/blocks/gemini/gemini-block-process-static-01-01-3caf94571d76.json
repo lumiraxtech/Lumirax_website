@@ -1,0 +1,310 @@
+{
+  "id": "n-43efab4f929acbf6-1",
+  "name": "晶圓微影製程四階步進總覽",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "64px 28px",
+    "margin": "0",
+    "background": "#0b111a",
+    "color": "#e6edf7",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "24px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "letterSpacing": "0.02em",
+    "textAlign": "left",
+    "maxWidth": "100%",
+    "minHeight": "540px"
+  },
+  "children": [
+    {
+      "id": "n-43efab4f929acbf6-2",
+      "name": "01 · 矽晶圓微影曝光製程順序（示範數據）",
+      "type": "heading",
+      "props": {
+        "text": "01 · 矽晶圓微影曝光製程順序（示範數據）",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 12px 0",
+        "background": "transparent",
+        "color": "#58a6ff",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "lineHeight": "1.25",
+        "letterSpacing": "0.04em",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-43efab4f929acbf6-3",
+      "name": "以下數值皆為虛構模擬示範，用於檢視涂佈、對準、曝光與臨界尺寸量測之流程節奏。",
+      "type": "text",
+      "props": {
+        "text": "以下數值皆為虛構模擬示範，用於檢視涂佈、對準、曝光與臨界尺寸量測之流程節奏。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 28px 0",
+        "background": "transparent",
+        "color": "#9fb3c8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "1.6",
+        "textAlign": "left",
+        "maxWidth": "760px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-43efab4f929acbf6-4",
+      "name": "晶圓微影製程四階步進總覽",
+      "type": "grid",
+      "props": {
+        "backgroundImage": ""
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 28px 0",
+        "background": "transparent",
+        "display": "grid",
+        "gap": "18px",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "alignItems": "stretch"
+      },
+      "children": [
+        {
+          "id": "n-43efab4f929acbf6-5",
+          "name": "晶圓微影製程四階步進總覽",
+          "type": "grid",
+          "props": {
+            "backgroundImage": ""
+          },
+          "style": {
+            "padding": "20px",
+            "margin": "0",
+            "background": "#121b27",
+            "color": "#e6edf7",
+            "border": "1px solid #243447",
+            "borderRadius": "8px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-43efab4f929acbf6-6",
+              "name": "步驟 01 → 旋轉涂佈與烘烤 · 目標膜厚 110 nm（虛構示範）",
+              "type": "text",
+              "props": {
+                "text": "步驟 01 → 旋轉涂佈與烘烤 · 目標膜厚 110 nm（虛構示範）"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0 0 8px 0",
+                "background": "transparent",
+                "color": "#79c0ff",
+                "border": "none",
+                "borderRadius": "0px",
+                "display": "block",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "lineHeight": "1.4",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-43efab4f929acbf6-7",
+              "name": "完成光阻均勻成膜與軟烤溫度曲線穩定，進入光罩對準區段。",
+              "type": "text",
+              "props": {
+                "text": "完成光阻均勻成膜與軟烤溫度曲線穩定，進入光罩對準區段。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "background": "transparent",
+                "color": "#c9d6e3",
+                "border": "none",
+                "borderRadius": "0px",
+                "display": "block",
+                "fontSize": "15px",
+                "fontWeight": "400",
+                "lineHeight": "1.55",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-43efab4f929acbf6-8",
+          "name": "晶圓微影製程四階步進總覽",
+          "type": "grid",
+          "props": {
+            "backgroundImage": ""
+          },
+          "style": {
+            "padding": "20px",
+            "margin": "0",
+            "background": "#121b27",
+            "color": "#e6edf7",
+            "border": "1px solid #243447",
+            "borderRadius": "8px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-43efab4f929acbf6-9",
+              "name": "步驟 02 → 步進曝光與套刻 · 示範套刻誤差 1.4 nm",
+              "type": "text",
+              "props": {
+                "text": "步驟 02 → 步進曝光與套刻 · 示範套刻誤差 1.4 nm"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0 0 8px 0",
+                "background": "transparent",
+                "color": "#79c0ff",
+                "border": "none",
+                "borderRadius": "0px",
+                "display": "block",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "lineHeight": "1.4",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-43efab4f929acbf6-10",
+              "name": "依序掃描晶圓場域並記錄曝光劑量分佈，供後續顯影檢查比對。",
+              "type": "text",
+              "props": {
+                "text": "依序掃描晶圓場域並記錄曝光劑量分佈，供後續顯影檢查比對。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "background": "transparent",
+                "color": "#c9d6e3",
+                "border": "none",
+                "borderRadius": "0px",
+                "display": "block",
+                "fontSize": "15px",
+                "fontWeight": "400",
+                "lineHeight": "1.55",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-43efab4f929acbf6-11",
+      "name": "半導體光學微影與精密機台示範畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-01.png",
+        "alt": "半導體光學微影與精密機台示範畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 24px 0",
+        "background": "#121b27",
+        "border": "1px solid #243447",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "260px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-43efab4f929acbf6-12",
+      "name": "查看微影與量測設備",
+      "type": "button",
+      "props": {
+        "text": "查看微影與量測設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "12px 22px",
+        "margin": "0",
+        "background": "#1f6feb",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "lineHeight": "1.2",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

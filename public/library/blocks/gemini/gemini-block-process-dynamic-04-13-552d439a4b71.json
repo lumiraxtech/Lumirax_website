@@ -1,0 +1,180 @@
+{
+  "id": "n-b9589b1e4c262d2e-1",
+  "name": "建築鋼構螺栓扭力抽檢分頁與複鎖摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#f3f4f6",
+    "color": "#111827",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-b9589b1e4c262d2e-2",
+      "name": "鋼構接合螺栓扭力抽檢流程",
+      "type": "heading",
+      "props": {
+        "text": "鋼構接合螺栓扭力抽檢流程",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#1e3a8a",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-b9589b1e4c262d2e-3",
+      "name": "建築鋼構螺栓扭力抽檢分頁與複鎖摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "輸入與時間",
+            "body": "核對螺栓規格與設計扭力值，單節點抽檢耗時示範為 25 分鐘（虛構）。"
+          },
+          {
+            "title": "驗證與責任",
+            "body": "記錄扭力扳手讀值與標記色碼，由品檢與監造人員確認（虛構）。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 14px 0",
+        "background": "#ffffff",
+        "color": "#111827",
+        "border": "1px solid #d1d5db",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-b9589b1e4c262d2e-4",
+      "name": "建築鋼構螺栓扭力抽檢分頁與複鎖摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外處置：扭力不足或滑牙",
+            "body": "扭力未達標時擴大抽檢範圍，發現滑牙或瑕疵螺栓立即更換並重鎖。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 18px 0",
+        "background": "#e5e7eb",
+        "color": "#1f2937",
+        "border": "1px solid #9ca3af",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "按鍵觸覺點擊微壓定",
+        "trigger": "click",
+        "duration": 350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "scale": 0.95,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.35
+          },
+          {
+            "x": 0,
+            "y": -2,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.78
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-b9589b1e4c262d2e-5",
+      "name": "洽詢結構工程與檢測",
+      "type": "button",
+      "props": {
+        "text": "洽詢結構工程與檢測",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#1e3a8a",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

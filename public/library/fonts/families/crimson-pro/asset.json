@@ -1,0 +1,52 @@
+{
+  "id": "font-crimson-pro",
+  "name": "Crimson Pro",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Crimson Pro crimson-pro 襯線 文化評論專題、葡萄酒餐飲介紹與優雅編輯風內文 英文 字體",
+  "path": "/library/fonts/families/crimson-pro/family.css",
+  "sha256": "d29efd04893e25620b3024694ba1ea6f2990015b75c2ee6235c101f926e4dc56",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/crimson-pro",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Crimson Pro",
+    "css": "/library/fonts/families/crimson-pro/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/crimson-pro/family.css",
+      "/library/fonts/families/crimson-pro/crimson-pro-vietnamese-400-normal.woff2",
+      "/library/fonts/families/crimson-pro/crimson-pro-vietnamese-400-normal.woff",
+      "/library/fonts/families/crimson-pro/crimson-pro-latin-ext-400-normal.woff2",
+      "/library/fonts/families/crimson-pro/crimson-pro-latin-ext-400-normal.woff",
+      "/library/fonts/families/crimson-pro/crimson-pro-latin-400-normal.woff2",
+      "/library/fonts/families/crimson-pro/crimson-pro-latin-400-normal.woff",
+      "/library/fonts/families/crimson-pro/crimson-pro-vietnamese-700-normal.woff2",
+      "/library/fonts/families/crimson-pro/crimson-pro-vietnamese-700-normal.woff",
+      "/library/fonts/families/crimson-pro/crimson-pro-latin-ext-700-normal.woff2",
+      "/library/fonts/families/crimson-pro/crimson-pro-latin-ext-700-normal.woff",
+      "/library/fonts/families/crimson-pro/crimson-pro-latin-700-normal.woff2",
+      "/library/fonts/families/crimson-pro/crimson-pro-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-crimson-pro.txt",
+    "package": "@fontsource/crimson-pro",
+    "version": "5.3.1",
+    "integrity": "sha512-8BWpPLZ05un+zPJFj1x85TBY/3jfdZMOtjNCqItpIjOhQ11i4dT+pzvNm7G7eVA3TqtAxEbsQKxiIWPiqmgvmg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "襯線 · 文化評論專題、葡萄酒餐飲介紹與優雅編輯風內文",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

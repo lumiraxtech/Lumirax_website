@@ -1,0 +1,143 @@
+{
+  "id": "n-63ce70499fed9b9e-1",
+  "name": "結構體量與空間秩序橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.1fr 0.9fr",
+    "gap": "36px",
+    "padding": "60px 52px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#e8e6e1",
+    "color": "#1e201e"
+  },
+  "children": [
+    {
+      "id": "n-63ce70499fed9b9e-2",
+      "name": "結構體量與空間秩序橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-63ce70499fed9b9e-3",
+          "name": "精準構造與可持續空間配置",
+          "type": "heading",
+          "props": {
+            "text": "精準構造與可持續空間配置",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 37,
+            "fontWeight": 600,
+            "lineHeight": 1.22,
+            "color": "#1e201e",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-63ce70499fed9b9e-4",
+          "name": "結合環境感測與被動式設計策略，讓建築在不同季節皆維持舒適與低耗能。",
+          "type": "text",
+          "props": {
+            "text": "結合環境感測與被動式設計策略，讓建築在不同季節皆維持舒適與低耗能。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#434643",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-63ce70499fed9b9e-5",
+          "name": "諮詢專案合作",
+          "type": "button",
+          "props": {
+            "text": "諮詢專案合作",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "4px",
+            "background": "#1e201e",
+            "color": "#f5f4f0",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-63ce70499fed9b9e-6",
+      "name": "現代建築立面與結構線條攝影",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-02.png",
+        "alt": "現代建築立面與結構線條攝影"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

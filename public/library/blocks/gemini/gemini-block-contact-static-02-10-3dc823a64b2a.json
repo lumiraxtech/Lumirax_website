@@ -1,0 +1,158 @@
+{
+  "id": "n-00f6b9afd8d630ef-1",
+  "name": "顯示面板光學檢測設備展示頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#f1f4f8",
+    "color": "#0f172a",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-00f6b9afd8d630ef-2",
+      "name": "顯示面板光學檢測設備展示頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 0.85fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-00f6b9afd8d630ef-3",
+          "name": "顯示面板光學檢測設備展示頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-00f6b9afd8d630ef-4",
+              "name": "面板光學檢測設備洽詢",
+              "type": "heading",
+              "props": {
+                "text": "面板光學檢測設備洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#0f172a"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-00f6b9afd8d630ef-5",
+              "name": "針對微發光二極體、OLED 與車載顯示器均勻性量測提供樣機演示與光學鏡頭配置建議。",
+              "type": "text",
+              "props": {
+                "text": "針對微發光二極體、OLED 與車載顯示器均勻性量測提供樣機演示與光學鏡頭配置建議。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#475569"
+              },
+              "children": []
+            },
+            {
+              "id": "n-00f6b9afd8d630ef-6",
+              "name": "檢測洽詢信箱：display-aoi@example-vislab.org｜(04) 2350-2110",
+              "type": "text",
+              "props": {
+                "text": "檢測洽詢信箱：display-aoi@example-vislab.org｜(04) 2350-2110"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#1d4ed8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-00f6b9afd8d630ef-7",
+              "name": "預約樣機演示",
+              "type": "button",
+              "props": {
+                "text": "預約樣機演示",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 20px",
+                "background": "#0f172a",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-00f6b9afd8d630ef-8",
+          "name": "顯示面板光學檢測相機與測試架",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-28.png",
+            "alt": "顯示面板光學檢測相機與測試架"
+          },
+          "style": {
+            "width": "100%",
+            "height": "200px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "id": "n-40b4b524365a9bbc-1",
+  "name": "晶圓批次蝕刻終點偵測與過度蝕刻防呆",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#f1f5f9",
+    "color": "#0f172a",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-40b4b524365a9bbc-2",
+      "name": "蝕刻監測模組圖示",
+      "type": "icon",
+      "props": {
+        "src": "/library/generated/gemini-technology-27.png",
+        "size": 44,
+        "alt": "蝕刻監測模組圖示"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 12px 0",
+        "background": "#ffffff",
+        "border": "1px solid #cbd5e1",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "width": "44px",
+        "height": "44px",
+        "objectFit": "cover"
+      },
+      "children": []
+    },
+    {
+      "id": "n-40b4b524365a9bbc-3",
+      "name": "蝕刻終點光譜判讀與安全中止",
+      "type": "heading",
+      "props": {
+        "text": "蝕刻終點光譜判讀與安全中止",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#0369a1",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-40b4b524365a9bbc-4",
+      "name": "輸入：腔體氣體流量設定與光譜監測通道（示範波長為虛構）。",
+      "type": "text",
+      "props": {
+        "text": "輸入：腔體氣體流量設定與光譜監測通道（示範波長為虛構）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 12px 0",
+        "background": "transparent",
+        "color": "#334155",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-40b4b524365a9bbc-5",
+      "name": "步驟與時間：追蹤發射光強度轉折（示範 95 秒窗口）並執行過蝕刻緩衝。",
+      "type": "text",
+      "props": {
+        "text": "步驟與時間：追蹤發射光強度轉折（示範 95 秒窗口）並執行過蝕刻緩衝。"
+      },
+      "style": {
+        "padding": "10px 14px",
+        "margin": "0 0 12px 0",
+        "background": "#ffffff",
+        "color": "#0f172a",
+        "border": "1px solid #cbd5e1",
+        "borderRadius": "6px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "多段步進推入",
+        "trigger": "entrance",
+        "duration": 1400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 140,
+            "y": 0,
+            "scale": 0.94,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.45
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.65
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-40b4b524365a9bbc-6",
+      "name": "驗證與產出：量測蝕刻深度與側壁角度並寫入批號紀錄（虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "驗證與產出：量測蝕刻深度與側壁角度並寫入批號紀錄（虛構示範）。"
+      },
+      "style": {
+        "padding": "10px 14px",
+        "margin": "0 0 12px 0",
+        "background": "#ffffff",
+        "color": "#0369a1",
+        "border": "1px solid #7dd3fc",
+        "borderRadius": "6px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-40b4b524365a9bbc-7",
+      "name": "責任與例外：製程工程師負責終點門檻；未偵測到終點時依逾時保護停機。",
+      "type": "text",
+      "props": {
+        "text": "責任與例外：製程工程師負責終點門檻；未偵測到終點時依逾時保護停機。"
+      },
+      "style": {
+        "padding": "10px 14px",
+        "margin": "0 0 20px 0",
+        "background": "#fffbeb",
+        "color": "#92400e",
+        "border": "1px solid #fcd34d",
+        "borderRadius": "6px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-40b4b524365a9bbc-8",
+      "name": "洽詢製程與控制軟體",
+      "type": "button",
+      "props": {
+        "text": "洽詢製程與控制軟體",
+        "href": "/software"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#0369a1",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "按鍵觸覺點擊微壓定",
+        "trigger": "click",
+        "duration": 350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "scale": 0.95,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.35
+          },
+          {
+            "x": 0,
+            "y": -2,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.78
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

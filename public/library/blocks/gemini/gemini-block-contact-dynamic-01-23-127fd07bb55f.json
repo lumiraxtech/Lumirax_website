@@ -1,0 +1,207 @@
+{
+  "id": "n-d4a79eddd3d0ffeb-1",
+  "name": "季節產地食材供應合作動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#f3f1ea",
+    "color": "#1f2922",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-d4a79eddd3d0ffeb-2",
+      "name": "季節產地食材供應合作動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "0.85fr 1.15fr",
+        "gap": "32px",
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-d4a79eddd3d0ffeb-3",
+          "name": "當季新鮮蔬果與餐廳食材備料",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-dining-02.png",
+            "alt": "當季新鮮蔬果與餐廳食材備料"
+          },
+          "style": {
+            "width": "100%",
+            "height": "210px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-d4a79eddd3d0ffeb-4",
+          "name": "季節產地食材供應合作動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-d4a79eddd3d0ffeb-5",
+              "name": "當季產地食材供應合作",
+              "type": "heading",
+              "props": {
+                "text": "當季產地食材供應合作",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#18221b"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-d4a79eddd3d0ffeb-6",
+              "name": "歡迎在地農場、漁港與特色食材生產者洽詢季節採購與穩定供貨合作。",
+              "type": "text",
+              "props": {
+                "text": "歡迎在地農場、漁港與特色食材生產者洽詢季節採購與穩定供貨合作。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#425247"
+              },
+              "children": []
+            },
+            {
+              "id": "n-d4a79eddd3d0ffeb-7",
+              "name": "產地合作信箱：farm-supply@example-diningroom.org｜(03) 9500-6120",
+              "type": "text",
+              "props": {
+                "text": "產地合作信箱：farm-supply@example-diningroom.org｜(03) 9500-6120"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#2f4838"
+              },
+              "children": []
+            },
+            {
+              "id": "n-d4a79eddd3d0ffeb-8",
+              "name": "提交供應洽詢",
+              "type": "button",
+              "props": {
+                "text": "提交供應洽詢",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 20px",
+                "background": "#2d5a3c",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "階台升起駐留",
+            "trigger": "scroll",
+            "duration": 1950,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 150,
+                "scale": 0.95,
+                "opacity": 0.25,
+                "rotate": 0,
+                "blur": 7,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.58
+              },
+              {
+                "x": 0,
+                "y": 16,
+                "scale": 1,
+                "opacity": 0.95,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.76
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

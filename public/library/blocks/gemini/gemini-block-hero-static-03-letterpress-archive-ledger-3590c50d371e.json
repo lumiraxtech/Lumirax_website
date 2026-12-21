@@ -1,0 +1,211 @@
+{
+  "id": "n-b860aeead8ad49e0-1",
+  "name": "活字印刷工作室檔案橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "26px",
+    "padding": "56px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f6f2e9",
+    "color": "#241e19"
+  },
+  "children": [
+    {
+      "id": "n-b860aeead8ad49e0-2",
+      "name": "活字印刷工作室檔案橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.3fr 0.7fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-b860aeead8ad49e0-3",
+          "name": "活字印刷工作室檔案橫幅",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-b860aeead8ad49e0-4",
+              "name": "活字印刷工作室檔案橫幅",
+              "type": "icon",
+              "props": {
+                "src": "/library/icons/lucide/palette.svg",
+                "size": 32
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-b860aeead8ad49e0-5",
+              "name": "活字版模與手工印記檔案庫",
+              "type": "heading",
+              "props": {
+                "text": "活字版模與手工印記檔案庫",
+                "level": 1
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 37,
+                "fontWeight": 600,
+                "lineHeight": 1.22,
+                "color": "#241e19",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 38
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-b860aeead8ad49e0-6",
+          "name": "聯繫工作室",
+          "type": "button",
+          "props": {
+            "text": "聯繫工作室",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#8c3b19",
+            "color": "#fffdf9",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-b860aeead8ad49e0-7",
+      "name": "活字印刷工作室檔案橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "32px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-b860aeead8ad49e0-8",
+          "name": "創意工作室與印製視覺媒材畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-02.png",
+            "alt": "創意工作室與印製視覺媒材畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "8px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-b860aeead8ad49e0-9",
+          "name": "彙整字粒排組紀錄、油墨配比與棉紙壓紋樣本，保存實體出版與數位編排之間的版面韻律。",
+          "type": "text",
+          "props": {
+            "text": "彙整字粒排組紀錄、油墨配比與棉紙壓紋樣本，保存實體出版與數位編排之間的版面韻律。"
+          },
+          "style": {
+            "padding": "22px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.65,
+            "borderRadius": "8px",
+            "background": "#fffdf8",
+            "color": "#4a4037",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

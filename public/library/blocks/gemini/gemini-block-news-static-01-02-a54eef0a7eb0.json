@@ -1,0 +1,131 @@
+{
+  "id": "n-df8dd3a09b6c1aa9-1",
+  "name": "系統韌體維運公告欄",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "56px 28px",
+    "background": "#f8fafc",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-df8dd3a09b6c1aa9-2",
+      "name": "系統韌體維運公告欄",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "960px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-df8dd3a09b6c1aa9-3",
+          "name": "平台維運與版本發布重點公告",
+          "type": "heading",
+          "props": {
+            "text": "平台維運與版本發布重點公告",
+            "level": 2
+          },
+          "style": {
+            "fontSize": "26px",
+            "fontWeight": "700",
+            "lineHeight": "1.3",
+            "color": "#0f172a"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-df8dd3a09b6c1aa9-4",
+          "name": "【排程通知】核心節點將於週末凌晨進行安全修補與路由表優化，短暫連線重連約 30 秒。",
+          "type": "text",
+          "props": {
+            "text": "【排程通知】核心節點將於週末凌晨進行安全修補與路由表優化，短暫連線重連約 30 秒。"
+          },
+          "style": {
+            "padding": "16px 20px",
+            "background": "#ffffff",
+            "border": "1px solid #cbd5e1",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "lineHeight": "1.6",
+            "color": "#1e293b"
+          },
+          "children": []
+        },
+        {
+          "id": "n-df8dd3a09b6c1aa9-5",
+          "name": "【效能更新】分散式排程器強化批次任務隔離，高併發運算延遲平均下降 18%。",
+          "type": "text",
+          "props": {
+            "text": "【效能更新】分散式排程器強化批次任務隔離，高併發運算延遲平均下降 18%。"
+          },
+          "style": {
+            "padding": "16px 20px",
+            "background": "#ffffff",
+            "border": "1px solid #cbd5e1",
+            "borderRadius": "8px",
+            "fontSize": "15px",
+            "lineHeight": "1.6",
+            "color": "#1e293b"
+          },
+          "children": []
+        },
+        {
+          "id": "n-df8dd3a09b6c1aa9-6",
+          "name": "系統韌體維運公告欄",
+          "type": "spacer",
+          "props": {},
+          "style": {
+            "height": "8px"
+          },
+          "children": []
+        },
+        {
+          "id": "n-df8dd3a09b6c1aa9-7",
+          "name": "聯繫技術維運團隊",
+          "type": "button",
+          "props": {
+            "text": "聯繫技術維運團隊",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "background": "#0f172a",
+            "color": "#ffffff",
+            "borderRadius": "6px",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "display": "inline-block",
+            "maxWidth": "200px",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

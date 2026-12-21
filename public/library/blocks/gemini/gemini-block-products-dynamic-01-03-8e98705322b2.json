@@ -1,0 +1,338 @@
+{
+  "id": "n-fc1d92bbfad632b7-1",
+  "name": "精密光學對準與量測雙模組區",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "24px",
+    "padding": "48px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0e1726",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-fc1d92bbfad632b7-2",
+      "name": "光學對準硬體與即時分析軟體",
+      "type": "heading",
+      "props": {
+        "text": "光學對準硬體與即時分析軟體",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#ffffff",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-fc1d92bbfad632b7-3",
+      "name": "精密光學對準與量測雙模組區",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-fc1d92bbfad632b7-4",
+          "name": "精密光學對準與量測雙模組區",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#162338"
+          },
+          "children": [
+            {
+              "id": "n-fc1d92bbfad632b7-5",
+              "name": "精密光學對準模組與鏡頭組件",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-technology-02.png",
+                "alt": "精密光學對準模組與鏡頭組件"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-fc1d92bbfad632b7-6",
+              "name": "低熱膨脹光學座與自動對準機構，維持長期量測一致性。",
+              "type": "text",
+              "props": {
+                "text": "低熱膨脹光學座與自動對準機構，維持長期量測一致性。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-fc1d92bbfad632b7-7",
+              "name": "查看光學設備",
+              "type": "button",
+              "props": {
+                "text": "查看光學設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#38bdf8",
+                "color": "#061220",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "層次展開靠攏",
+            "trigger": "entrance",
+            "duration": 1200,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 95,
+                "y": 40,
+                "scale": 0.85,
+                "opacity": 0,
+                "rotate": -4,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": 18,
+                "y": 8,
+                "scale": 0.97,
+                "opacity": 0.9,
+                "rotate": -1,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-fc1d92bbfad632b7-8",
+          "name": "精密光學對準與量測雙模組區",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px",
+            "padding": "20px",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "background": "#162338"
+          },
+          "children": [
+            {
+              "id": "n-fc1d92bbfad632b7-9",
+              "name": "自動化量測與分析系統場景",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-technology-03.png",
+                "alt": "自動化量測與分析系統場景"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "8px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-fc1d92bbfad632b7-10",
+              "name": "自動比對量測基準與趨勢變化，加速產線品保與異常排除。",
+              "type": "text",
+              "props": {
+                "text": "自動比對量測基準與趨勢變化，加速產線品保與異常排除。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            },
+            {
+              "id": "n-fc1d92bbfad632b7-11",
+              "name": "了解分析軟體",
+              "type": "button",
+              "props": {
+                "text": "了解分析軟體",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "10px 18px",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": 1.2,
+                "borderRadius": "6px",
+                "background": "#0ea5e9",
+                "color": "#ffffff",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "層次展開靠攏",
+            "trigger": "entrance",
+            "duration": 1200,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 95,
+                "y": 40,
+                "scale": 0.85,
+                "opacity": 0,
+                "rotate": -4,
+                "blur": 5,
+                "offset": 0
+              },
+              {
+                "x": 18,
+                "y": 8,
+                "scale": 0.97,
+                "opacity": 0.9,
+                "rotate": -1,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

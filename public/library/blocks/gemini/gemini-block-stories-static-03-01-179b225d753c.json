@@ -1,0 +1,250 @@
+{
+  "id": "n-735f8661bbcc9f18-1",
+  "name": "晶圓量測章節引言與影像註解誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#081220",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-735f8661bbcc9f18-2",
+      "name": "晶圓量測章節引言與影像註解誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "16px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-735f8661bbcc9f18-3",
+          "name": "晶圓量測章節引言與影像註解誌",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/cpu.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-735f8661bbcc9f18-4",
+          "name": "章節 01｜晶圓表面缺陷追溯手記",
+          "type": "heading",
+          "props": {
+            "text": "章節 01｜晶圓表面缺陷追溯手記",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-735f8661bbcc9f18-5",
+          "name": "查看檢測設備",
+          "type": "button",
+          "props": {
+            "text": "查看檢測設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-735f8661bbcc9f18-6",
+      "name": "「當量測基準與成像節奏同步，微小的表面異常便不再隱身於大量批次資料之中。」",
+      "type": "text",
+      "props": {
+        "text": "「當量測基準與成像節奏同步，微小的表面異常便不再隱身於大量批次資料之中。」"
+      },
+      "style": {
+        "padding": "16px 22px",
+        "margin": "0",
+        "width": "100%",
+        "fontSize": 17,
+        "fontWeight": 500,
+        "lineHeight": 1.6,
+        "borderRadius": "8px",
+        "background": "#102036",
+        "color": "#38bdf8",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-735f8661bbcc9f18-7",
+      "name": "晶圓量測章節引言與影像註解誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "24px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "start"
+      },
+      "children": [
+        {
+          "id": "n-735f8661bbcc9f18-8",
+          "name": "晶圓量測章節引言與影像註解誌",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "10px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-735f8661bbcc9f18-9",
+              "name": "晶圓光學檢測平台與量測鏡頭",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-wafer-inspection.png",
+                "alt": "晶圓光學檢測平台與量測鏡頭"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "width": "100%",
+                "borderRadius": "10px",
+                "aspectRatio": "16 / 9"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-735f8661bbcc9f18-10",
+              "name": "圖說：無塵室光學成像模組在低震載台上擷取晶粒表面紋理，保留細微特徵邊緣。",
+              "type": "text",
+              "props": {
+                "text": "圖說：無塵室光學成像模組在低震載台上擷取晶粒表面紋理，保留細微特徵邊緣。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 14,
+                "fontWeight": 400,
+                "lineHeight": 1.55,
+                "color": "#94a3b8",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-735f8661bbcc9f18-11",
+          "name": "旁註：產線團隊透過自動對準與分級記錄，縮短跨站點比對耗時，讓製程調整更有依據。",
+          "type": "text",
+          "props": {
+            "text": "旁註：產線團隊透過自動對準與分級記錄，縮短跨站點比對耗時，讓製程調整更有依據。"
+          },
+          "style": {
+            "padding": "18px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.65,
+            "borderRadius": "8px",
+            "background": "#13243c",
+            "color": "#e2e8f0",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

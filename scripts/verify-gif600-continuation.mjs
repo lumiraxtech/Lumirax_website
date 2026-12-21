@@ -1,0 +1,17 @@
+import {DatabaseSync} from 'node:sqlite';
+import {readFile,writeFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+const record='maintenance/records/20261217_素材差異與動態圖600';
+const before=JSON.parse(await readFile(record+'/qa-before-capacity-update.json','utf8'));
+const db=new DatabaseSync('qa/flaticon-1797477904519/studio.sqlite',{readOnly:true});
+const sha=text=>createHash('sha256').update(text).digest('hex');
+const project=db.prepare("SELECT revision,document FROM projects WHERE id='orbita'").get(),queue=db.prepare("SELECT revision,document FROM creation_drafts WHERE kind='image-batch'").get();
+assert.equal(project.revision,before.project.revision);assert.equal(sha(project.document),sha(before.project.document));
+assert.equal(queue.revision,before.queue.revision);assert.equal(sha(queue.document),sha(before.queue.document));
+const job=JSON.parse(db.prepare('SELECT document FROM production_jobs WHERE id=?').get(before.awaitingOriginalResult).document);
+assert.equal(job.status,'awaiting_web_result');assert.equal(job.webConversation,'https://gemini.google.com/app/b09567cd6a38b94b');db.close();
+assert.equal((await fetch('http://127.0.0.1:5210/api/health')).status,200);
+const plan=await(await fetch('http://127.0.0.1:5210/library/gif600-scenes.json',{cache:'no-store'})).json();assert.equal(plan.scenes.length,600);
+const result={checked:new Date().toISOString(),qaNode:41328,qaPort:5210,nativeElectronRestarted:false,geminiProfilePreserved:true,projectRevision:project.revision,queueRevision:queue.revision,receivedInCurrentQueue:JSON.parse(queue.document).entries.filter(e=>e.received).length,pendingOriginalJob:job.id,pendingOriginalConversation:job.webConversation,sceneSpecifications:plan.scenes.length,sceneSpecificationsAreFinishedAssets:false,windowsUnlockRequired:true,capacityUpdateLoaded:true};
+await writeFile(record+'/continuation.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result));

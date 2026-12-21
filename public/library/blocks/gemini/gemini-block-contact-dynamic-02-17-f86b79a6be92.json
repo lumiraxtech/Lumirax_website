@@ -1,0 +1,207 @@
+{
+  "id": "n-bceeaf85ebaf04d1-1",
+  "name": "畫廊展間申請與檔期排程動態頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#f8f8f7",
+    "color": "#18181b",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-bceeaf85ebaf04d1-2",
+      "name": "畫廊展間申請與檔期排程動態頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-bceeaf85ebaf04d1-3",
+          "name": "畫廊展間申請與檔期排程動態頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-bceeaf85ebaf04d1-4",
+              "name": "展間檔期申請與策展洽詢",
+              "type": "heading",
+              "props": {
+                "text": "展間檔期申請與策展洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "500",
+                "color": "#111111"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-bceeaf85ebaf04d1-5",
+              "name": "歡迎獨立策展人與創作團隊洽詢展間檔期、空間規格與布展時程。",
+              "type": "text",
+              "props": {
+                "text": "歡迎獨立策展人與創作團隊洽詢展間檔期、空間規格與布展時程。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.7",
+                "color": "#52525b"
+              },
+              "children": []
+            },
+            {
+              "id": "n-bceeaf85ebaf04d1-6",
+              "name": "gallery-apply@example-gallery.org｜(02) 7700-9210",
+              "type": "text",
+              "props": {
+                "text": "gallery-apply@example-gallery.org｜(02) 7700-9210"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#27272a"
+              },
+              "children": []
+            },
+            {
+              "id": "n-bceeaf85ebaf04d1-7",
+              "name": "申請展間檔期",
+              "type": "button",
+              "props": {
+                "text": "申請展間檔期",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 22px",
+                "background": "#18181b",
+                "color": "#ffffff",
+                "borderRadius": "999px",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "多段步進推入",
+            "trigger": "entrance",
+            "duration": 1400,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": 140,
+                "y": 0,
+                "scale": 0.94,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.45
+              },
+              {
+                "x": 55,
+                "y": 0,
+                "scale": 0.98,
+                "opacity": 0.85,
+                "rotate": 0,
+                "blur": 1,
+                "offset": 0.65
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-bceeaf85ebaf04d1-8",
+          "name": "明亮展間空間與藝術作品陳列",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-02.png",
+            "alt": "明亮展間空間與藝術作品陳列"
+          },
+          "style": {
+            "width": "100%",
+            "height": "220px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "n-072ae753c863901a-1",
+  "name": "分散式系統工程研討會議程",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "70px 32px",
+    "background": "#090d16",
+    "color": "#e2e8f0"
+  },
+  "children": [
+    {
+      "id": "n-072ae753c863901a-2",
+      "name": "分散式系統工程研討會議程",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.15fr",
+        "gap": "38px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-072ae753c863901a-3",
+          "name": "分散式系統工程研討會議程",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-072ae753c863901a-4",
+              "name": "工程研討會 · 議程亮點",
+              "type": "text",
+              "props": {
+                "text": "工程研討會 · 議程亮點"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#38bdf8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-072ae753c863901a-5",
+              "name": "高吞吐佇列、共識協定與尾端延遲治理議程",
+              "type": "heading",
+              "props": {
+                "text": "高吞吐佇列、共識協定與尾端延遲治理議程",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-072ae753c863901a-6",
+              "name": "09:30 開幕專題：萬億級事件流背壓控制｜13:30 實務工作坊：跨機房狀態同步與故障注入演練。",
+              "type": "text",
+              "props": {
+                "text": "09:30 開幕專題：萬億級事件流背壓控制｜13:30 實務工作坊：跨機房狀態同步與故障注入演練。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#cbd5e1"
+              },
+              "children": []
+            },
+            {
+              "id": "n-072ae753c863901a-7",
+              "name": "探索研討會工具套件",
+              "type": "button",
+              "props": {
+                "text": "探索研討會工具套件",
+                "href": "/software"
+              },
+              "style": {
+                "padding": "12px 20px",
+                "background": "#0284c7",
+                "color": "#ffffff",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-072ae753c863901a-8",
+          "name": "工程團隊於技術研討會討論系統架構與監測畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-03.png",
+            "alt": "工程團隊於技術研討會討論系統架構與監測畫面"
+          },
+          "style": {
+            "width": "100%",
+            "height": "330px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

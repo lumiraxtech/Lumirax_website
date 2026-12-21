@@ -1,0 +1,217 @@
+{
+  "id": "n-e5b5a1e972d985b7-1",
+  "name": "彈性隔間與全生命週期空間適應",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#ffffff",
+    "color": "#18181b"
+  },
+  "children": [
+    {
+      "id": "n-e5b5a1e972d985b7-2",
+      "name": "隨時間調整格局的彈性建築空間",
+      "type": "heading",
+      "props": {
+        "text": "隨時間調整格局的彈性建築空間",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-e5b5a1e972d985b7-3",
+      "name": "將結構柱位與主幹管線清晰分區，讓內部隔間能因應團隊或生活型態變化重組。",
+      "type": "text",
+      "props": {
+        "text": "將結構柱位與主幹管線清晰分區，讓內部隔間能因應團隊或生活型態變化重組。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#52525b",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-e5b5a1e972d985b7-4",
+      "name": "彈性隔間與全生命週期空間適應",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-e5b5a1e972d985b7-5",
+          "name": "彈性隔間與全生命週期空間適應",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#fafafa",
+            "padding": "22px",
+            "borderRadius": "4px",
+            "border": "1px solid #e4e4e7",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-e5b5a1e972d985b7-6",
+              "name": "大跨距少柱干擾",
+              "type": "heading",
+              "props": {
+                "text": "大跨距少柱干擾",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-e5b5a1e972d985b7-7",
+              "name": "提升平面配置自由度，辦公、展示或居住機能切換更從容。",
+              "type": "text",
+              "props": {
+                "text": "提升平面配置自由度，辦公、展示或居住機能切換更從容。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#3f3f46",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-e5b5a1e972d985b7-8",
+          "name": "彈性隔間與全生命週期空間適應",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#fafafa",
+            "padding": "22px",
+            "borderRadius": "4px",
+            "border": "1px solid #e4e4e7",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-e5b5a1e972d985b7-9",
+              "name": "可重組構件降低拆除浪費",
+              "type": "heading",
+              "props": {
+                "text": "可重組構件降低拆除浪費",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-e5b5a1e972d985b7-10",
+              "name": "減少裝修變更時的營建廢棄物，延長空間可用年限。",
+              "type": "text",
+              "props": {
+                "text": "減少裝修變更時的營建廢棄物，延長空間可用年限。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#3f3f46",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-e5b5a1e972d985b7-11",
+      "name": "了解空間規劃軟體",
+      "type": "button",
+      "props": {
+        "text": "了解空間規劃軟體",
+        "href": "/software"
+      },
+      "style": {
+        "background": "#18181b",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "4px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

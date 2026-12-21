@@ -1,0 +1,158 @@
+{
+  "id": "n-447002ada66799d8-1",
+  "name": "檢驗試劑與耗材供應合作頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#eef4f8",
+    "color": "#0f2942",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-447002ada66799d8-2",
+      "name": "檢驗試劑與耗材供應合作頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.25fr 0.75fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-447002ada66799d8-3",
+          "name": "檢驗試劑與耗材供應合作頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-447002ada66799d8-4",
+              "name": "檢驗試劑與耗材供應合作",
+              "type": "heading",
+              "props": {
+                "text": "檢驗試劑與耗材供應合作",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#0b2545"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-447002ada66799d8-5",
+              "name": "支援研究機構與檢驗單位之試劑規格確認、批次文件提供與穩定供應排程。",
+              "type": "text",
+              "props": {
+                "text": "支援研究機構與檢驗單位之試劑規格確認、批次文件提供與穩定供應排程。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#334e68"
+              },
+              "children": []
+            },
+            {
+              "id": "n-447002ada66799d8-6",
+              "name": "試劑合作信箱：reagent-supply@example-biolab.org｜(02) 7700-4180",
+              "type": "text",
+              "props": {
+                "text": "試劑合作信箱：reagent-supply@example-biolab.org｜(02) 7700-4180"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#0f766e"
+              },
+              "children": []
+            },
+            {
+              "id": "n-447002ada66799d8-7",
+              "name": "洽詢試劑合作",
+              "type": "button",
+              "props": {
+                "text": "洽詢試劑合作",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 20px",
+                "background": "#0f766e",
+                "color": "#ffffff",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-447002ada66799d8-8",
+          "name": "實驗室試劑瓶組與分析工作台",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-medical-02.png",
+            "alt": "實驗室試劑瓶組與分析工作台"
+          },
+          "style": {
+            "width": "100%",
+            "height": "210px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

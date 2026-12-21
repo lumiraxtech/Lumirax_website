@@ -1,0 +1,158 @@
+{
+  "id": "n-90ee25e88651a38c-1",
+  "name": "精準復健穿戴感測觀點",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "66px 32px",
+    "background": "#ffffff",
+    "color": "#1e293b"
+  },
+  "children": [
+    {
+      "id": "n-90ee25e88651a38c-2",
+      "name": "精準復健穿戴感測觀點",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "36px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-90ee25e88651a38c-3",
+          "name": "精準復健穿戴感測觀點",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-90ee25e88651a38c-4",
+              "name": "臨床觀點 · 復健醫學",
+              "type": "text",
+              "props": {
+                "text": "臨床觀點 · 復健醫學"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#0d9488"
+              },
+              "children": []
+            },
+            {
+              "id": "n-90ee25e88651a38c-5",
+              "name": "客觀動作數據補足主觀疼痛量表，讓居家訓練更貼近處方",
+              "type": "heading",
+              "props": {
+                "text": "客觀動作數據補足主觀疼痛量表，讓居家訓練更貼近處方",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "27px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#0f172a"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-90ee25e88651a38c-6",
+              "name": "透過關節活動度與代償動作提醒，治療師能在回診時更快調整訓練強度與姿勢引導。",
+              "type": "text",
+              "props": {
+                "text": "透過關節活動度與代償動作提醒，治療師能在回診時更快調整訓練強度與姿勢引導。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#334155"
+              },
+              "children": []
+            },
+            {
+              "id": "n-90ee25e88651a38c-7",
+              "name": "檢視復健感測設備",
+              "type": "button",
+              "props": {
+                "text": "檢視復健感測設備",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "background": "#0d9488",
+                "color": "#ffffff",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-90ee25e88651a38c-8",
+          "name": "醫療實驗室精密儀器與健康監測設備",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-medical-04.png",
+            "alt": "醫療實驗室精密儀器與健康監測設備"
+          },
+          "style": {
+            "width": "100%",
+            "height": "320px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

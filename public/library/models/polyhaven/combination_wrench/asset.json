@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-combination_wrench",
+  "name": "梅花開口扳手 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "梅花開口扳手 機械鎖固與設備保養展示、精密緊固工具視覺 garage workshop construction scratched 三維 產品 實物",
+  "path": "/library/models/polyhaven/combination_wrench/7cdf055b23e73bbc.glb",
+  "sha256": "7cdf055b23e73bbcbefd650f5a7af63958a507d287c481d182c71aaca1dfef4e",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/combination_wrench",
+  "author": "BKS",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/combination_wrench/7cdf055b23e73bbc.glb",
+    "cover": "/library/models/polyhaven/combination_wrench/preview.png",
+    "countsAs": 1,
+    "description": "機械鎖固與設備保養展示、精密緊固工具視覺",
+    "sourceModelId": "combination_wrench",
+    "polycount": 1986,
+    "meshCount": 1,
+    "partNames": [
+      "combination_wrench"
+    ],
+    "sourceHashes": {
+      "gltf": "9a04c36b03f25550495c32e36522b603b23b30ad4eb5f55c1bb20cfc41d64444",
+      "combination_wrench.bin": "799674a7f462991b17badd71e32d51fe92b3f8d88156ad38663c1da8d441e8c3",
+      "textures/combination_wrench_nor_gl_1k.jpg": "08bcbb3b7ff3690c55b5368341843b43b2e8f7a1276315f38e1d7ec37107d8dd",
+      "textures/combination_wrench_diff_1k.jpg": "5cbfc5a8603d95cd310e299042d7e7a458e287dd6ca74a53228ff70c22d96071",
+      "textures/combination_wrench_arm_1k.jpg": "ab406ce49461fa36e197ded4fa7950ab5947237f7f6c17ed289271b51e493403"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "87d919d572c227744577e17d016f7dd2880f4dc238ca942ef3ff7dea794dc5b6",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

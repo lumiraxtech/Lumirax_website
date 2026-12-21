@@ -1,0 +1,208 @@
+{
+  "id": "n-60cb3df3f70ebf2e-1",
+  "name": "光學量測與自動報告匯出區",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "22px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#0b1423",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-60cb3df3f70ebf2e-2",
+      "name": "光學量測設備與數據擷取畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-15.png",
+        "alt": "光學量測設備與數據擷取畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "探針卡微傾放大",
+        "trigger": "scroll",
+        "duration": 1850,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "smooth",
+        "keyframes": [
+          {
+            "x": 75,
+            "y": 45,
+            "scale": 0.9,
+            "opacity": 0.25,
+            "rotate": 8,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 15,
+            "y": 8,
+            "scale": 1.1,
+            "opacity": 0.96,
+            "rotate": 2,
+            "blur": 0,
+            "offset": 0.52
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-60cb3df3f70ebf2e-3",
+      "name": "光學量測與自動報告匯出區",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.3fr 0.7fr",
+        "gap": "28px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-60cb3df3f70ebf2e-4",
+          "name": "光學量測與自動報告匯出區",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "8px",
+            "padding": "0",
+            "margin": "0",
+            "width": "100%"
+          },
+          "children": [
+            {
+              "id": "n-60cb3df3f70ebf2e-5",
+              "name": "自動化量測彙整與報表輸出",
+              "type": "heading",
+              "props": {
+                "text": "自動化量測彙整與報表輸出",
+                "level": 2
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 28,
+                "fontWeight": 600,
+                "lineHeight": 1.25,
+                "color": "#ffffff",
+                "textAlign": "left"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-60cb3df3f70ebf2e-6",
+              "name": "每次量測完成後自動生成統計摘要與異常清單，利於品保稽核與製程追蹤。",
+              "type": "text",
+              "props": {
+                "text": "每次量測完成後自動生成統計摘要與異常清單，利於品保稽核與製程追蹤。"
+              },
+              "style": {
+                "padding": "0",
+                "margin": "0",
+                "fontSize": 15,
+                "fontWeight": 400,
+                "lineHeight": 1.6,
+                "color": "#cbd5e1",
+                "textAlign": "left"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-60cb3df3f70ebf2e-7",
+          "name": "查看分析軟體",
+          "type": "button",
+          "props": {
+            "text": "查看分析軟體",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "11px 22px",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

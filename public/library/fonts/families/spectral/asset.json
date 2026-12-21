@@ -1,0 +1,60 @@
+{
+  "id": "font-spectral",
+  "name": "Spectral",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Spectral spectral 襯線 數位出版長文、研究報告與螢幕顯示最佳化襯線內文 英文 字體",
+  "path": "/library/fonts/families/spectral/family.css",
+  "sha256": "7b6a7fcdf02ca608897c50694b9c0c2024bd8cfd7e1962c1b310fbb62c91abe6",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/spectral",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Spectral",
+    "css": "/library/fonts/families/spectral/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/spectral/family.css",
+      "/library/fonts/families/spectral/spectral-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/spectral/spectral-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/spectral/spectral-cyrillic-400-normal.woff2",
+      "/library/fonts/families/spectral/spectral-cyrillic-400-normal.woff",
+      "/library/fonts/families/spectral/spectral-vietnamese-400-normal.woff2",
+      "/library/fonts/families/spectral/spectral-vietnamese-400-normal.woff",
+      "/library/fonts/families/spectral/spectral-latin-ext-400-normal.woff2",
+      "/library/fonts/families/spectral/spectral-latin-ext-400-normal.woff",
+      "/library/fonts/families/spectral/spectral-latin-400-normal.woff2",
+      "/library/fonts/families/spectral/spectral-latin-400-normal.woff",
+      "/library/fonts/families/spectral/spectral-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/spectral/spectral-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/spectral/spectral-cyrillic-700-normal.woff2",
+      "/library/fonts/families/spectral/spectral-cyrillic-700-normal.woff",
+      "/library/fonts/families/spectral/spectral-vietnamese-700-normal.woff2",
+      "/library/fonts/families/spectral/spectral-vietnamese-700-normal.woff",
+      "/library/fonts/families/spectral/spectral-latin-ext-700-normal.woff2",
+      "/library/fonts/families/spectral/spectral-latin-ext-700-normal.woff",
+      "/library/fonts/families/spectral/spectral-latin-700-normal.woff2",
+      "/library/fonts/families/spectral/spectral-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-spectral.txt",
+    "package": "@fontsource/spectral",
+    "version": "5.3.1",
+    "integrity": "sha512-WPB3I9NPvcM3JtgF7n06qC5G1xjC7DzeWHjVNSiTLZcgiO40ukGPupVPAerTYYTEM6/lPpKSD+8ate4TKsJHNw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 20,
+    "countsAs": 1,
+    "description": "襯線 · 數位出版長文、研究報告與螢幕顯示最佳化襯線內文",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "id": "n-98e8b6ad1ef3b495-1",
+  "name": "中央廚房設備與餐飲管理合作頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#262320",
+    "color": "#f5f2ed",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-98e8b6ad1ef3b495-2",
+      "name": "中央廚房設備與餐飲管理合作頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-98e8b6ad1ef3b495-3",
+          "name": "中央廚房設備與餐飲管理合作頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-98e8b6ad1ef3b495-4",
+              "name": "餐飲營運洽詢與廚房系統支援",
+              "type": "heading",
+              "props": {
+                "text": "餐飲營運洽詢與廚房系統支援",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-98e8b6ad1ef3b495-5",
+              "name": "涵蓋多店營運諮詢、商用廚房設備配置與出餐管理軟體說明，歡迎餐飲夥伴聯繫。",
+              "type": "text",
+              "props": {
+                "text": "涵蓋多店營運諮詢、商用廚房設備配置與出餐管理軟體說明，歡迎餐飲夥伴聯繫。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.6",
+                "color": "#d6cfc7"
+              },
+              "children": []
+            },
+            {
+              "id": "n-98e8b6ad1ef3b495-6",
+              "name": "營運信箱：ops-kitchen@example-diningroom.org｜(02) 7700-4560",
+              "type": "text",
+              "props": {
+                "text": "營運信箱：ops-kitchen@example-diningroom.org｜(02) 7700-4560"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#f6ad55"
+              },
+              "children": []
+            },
+            {
+              "id": "n-98e8b6ad1ef3b495-7",
+              "name": "中央廚房設備與餐飲管理合作頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "n-98e8b6ad1ef3b495-8",
+                  "name": "聯繫營運團隊",
+                  "type": "button",
+                  "props": {
+                    "text": "聯繫營運團隊",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#dd6b20",
+                    "color": "#ffffff",
+                    "borderRadius": "6px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-98e8b6ad1ef3b495-9",
+                  "name": "廚房設備一覽",
+                  "type": "button",
+                  "props": {
+                    "text": "廚房設備一覽",
+                    "href": "/equipment"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#38332e",
+                    "color": "#f5f2ed",
+                    "borderRadius": "6px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-98e8b6ad1ef3b495-10",
+          "name": "商用廚房料理台面與餐飲備餐設備",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-dining-11.png",
+            "alt": "商用廚房料理台面與餐飲備餐設備"
+          },
+          "style": {
+            "width": "100%",
+            "height": "195px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "id": "n-22f6b4a1f46471a1-1",
+  "name": "港灣文化中心建築導覽路線",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "70px 32px",
+    "background": "#f5f5f4",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-22f6b4a1f46471a1-2",
+      "name": "港灣文化中心建築導覽路線",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 1fr",
+        "gap": "38px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-22f6b4a1f46471a1-3",
+          "name": "現代文化建築開敞中庭與連通戶外步道視角",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-02.png",
+            "alt": "現代文化建築開敞中庭與連通戶外步道視角"
+          },
+          "style": {
+            "width": "100%",
+            "height": "350px",
+            "objectFit": "cover",
+            "borderRadius": "6px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-22f6b4a1f46471a1-4",
+          "name": "港灣文化中心建築導覽路線",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "15px"
+          },
+          "children": [
+            {
+              "id": "n-22f6b4a1f46471a1-5",
+              "name": "建築導覽 · 空間巡禮",
+              "type": "text",
+              "props": {
+                "text": "建築導覽 · 空間巡禮"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "letterSpacing": "1.4px",
+                "color": "#57534e"
+              },
+              "children": []
+            },
+            {
+              "id": "n-22f6b4a1f46471a1-6",
+              "name": "沿著緩坡屋頂步道望向海港，串聯展演廳與市民廣場",
+              "type": "heading",
+              "props": {
+                "text": "沿著緩坡屋頂步道望向海港，串聯展演廳與市民廣場",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#1c1917"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-22f6b4a1f46471a1-7",
+              "name": "導覽路線約 75 分鐘，帶您觀察混凝土清水模模板接縫、風廊導流與室內外高差銜接。",
+              "type": "text",
+              "props": {
+                "text": "導覽路線約 75 分鐘，帶您觀察混凝土清水模模板接縫、風廊導流與室內外高差銜接。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#44403c"
+              },
+              "children": []
+            },
+            {
+              "id": "n-22f6b4a1f46471a1-8",
+              "name": "預約團體建築導覽",
+              "type": "button",
+              "props": {
+                "text": "預約團體建築導覽",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "12px 22px",
+                "background": "#292524",
+                "color": "#fafaf9",
+                "borderRadius": "6px",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

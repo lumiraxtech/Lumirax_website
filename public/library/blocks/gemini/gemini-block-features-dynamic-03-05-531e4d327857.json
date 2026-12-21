@@ -1,0 +1,254 @@
+{
+  "id": "n-4cb7223c28fb8d7c-1",
+  "name": "臨床可追溯標記：檢體與處置全流程條碼核對",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#f0f9ff",
+    "color": "#0c4a6e"
+  },
+  "children": [
+    {
+      "id": "n-4cb7223c28fb8d7c-2",
+      "name": "每一步皆可核對與回溯，降低辨識錯置",
+      "type": "heading",
+      "props": {
+        "text": "每一步皆可核對與回溯，降低辨識錯置",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-4cb7223c28fb8d7c-3",
+      "name": "串聯檢體、醫囑與處置紀錄的唯一識別碼，讓跨站點交接更安心。",
+      "type": "text",
+      "props": {
+        "text": "串聯檢體、醫囑與處置紀錄的唯一識別碼，讓跨站點交接更安心。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#0369a1",
+        "margin": "0 0 24px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-4cb7223c28fb8d7c-4",
+      "name": "臨床可追溯標記：檢體與處置全流程條碼核對",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.15fr 1fr",
+        "gap": "28px",
+        "alignItems": "center",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-4cb7223c28fb8d7c-5",
+          "name": "臨床檢驗與醫療資訊核對作業",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-medical-05.png",
+            "alt": "臨床檢驗與醫療資訊核對作業"
+          },
+          "style": {
+            "width": "100%",
+            "height": "270px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "產品拉近回退鎖定",
+            "trigger": "entrance",
+            "duration": 1300,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "out",
+            "keyframes": [
+              {
+                "x": -60,
+                "y": 35,
+                "scale": 0.84,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 8,
+                "offset": 0
+              },
+              {
+                "x": -10,
+                "y": 6,
+                "scale": 1.04,
+                "opacity": 0.96,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.64
+              },
+              {
+                "x": -3,
+                "y": 2,
+                "scale": 0.99,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 0.84
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-4cb7223c28fb8d7c-6",
+          "name": "臨床可追溯標記：檢體與處置全流程條碼核對",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-4cb7223c28fb8d7c-7",
+              "name": "・掃碼即時比對身分與項目，異常立即警示\n・完整保留時間戳與經手站點，支援快速查核\n・減少人工抄寫轉錄造成的疏漏",
+              "type": "text",
+              "props": {
+                "text": "・掃碼即時比對身分與項目，異常立即警示\n・完整保留時間戳與經手站點，支援快速查核\n・減少人工抄寫轉錄造成的疏漏"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.85",
+                "color": "#1e293b",
+                "margin": "0"
+              },
+              "children": [],
+              "motion": {
+                "preset": "none",
+                "name": "多段步進推入",
+                "trigger": "entrance",
+                "duration": 1400,
+                "delay": 0,
+                "start": 10,
+                "end": 85,
+                "strength": 1,
+                "easing": "out",
+                "keyframes": [
+                  {
+                    "x": 140,
+                    "y": 0,
+                    "scale": 0.94,
+                    "opacity": 0,
+                    "rotate": 0,
+                    "blur": 6,
+                    "offset": 0
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.45
+                  },
+                  {
+                    "x": 55,
+                    "y": 0,
+                    "scale": 0.98,
+                    "opacity": 0.85,
+                    "rotate": 0,
+                    "blur": 1,
+                    "offset": 0.65
+                  },
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "scale": 1,
+                    "opacity": 1,
+                    "rotate": 0,
+                    "blur": 0,
+                    "offset": 1
+                  }
+                ]
+              }
+            },
+            {
+              "id": "n-4cb7223c28fb8d7c-8",
+              "name": "了解臨床追溯軟體",
+              "type": "button",
+              "props": {
+                "text": "了解臨床追溯軟體",
+                "href": "/software"
+              },
+              "style": {
+                "background": "#0284c7",
+                "color": "#ffffff",
+                "padding": "11px 22px",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "600"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

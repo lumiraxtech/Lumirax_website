@@ -1,0 +1,128 @@
+{
+  "id": "n-dacd0709419a7dc0-1",
+  "name": "建築結構施工里程碑與沉降觀測節點",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "60px 30px",
+    "margin": "0",
+    "background": "#eae6df",
+    "color": "#26231e",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "20px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.65",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-dacd0709419a7dc0-2",
+      "name": "主體工程施工里程碑與觀測節點",
+      "type": "heading",
+      "props": {
+        "text": "主體工程施工里程碑與觀測節點",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#5c4028",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-dacd0709419a7dc0-3",
+      "name": "以下里程碑與觀測數值為虛構示範：基坑開挖支撐 → 底板混凝土養護 → 鋼構吊裝 → 沉降點紀錄（示範 -2.1 mm）。",
+      "type": "text",
+      "props": {
+        "text": "以下里程碑與觀測數值為虛構示範：基坑開挖支撐 → 底板混凝土養護 → 鋼構吊裝 → 沉降點紀錄（示範 -2.1 mm）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 22px 0",
+        "background": "transparent",
+        "color": "#44403c",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-dacd0709419a7dc0-4",
+      "name": "現代混凝土與鋼構建築外觀示範",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-architecture-01.png",
+        "alt": "現代混凝土與鋼構建築外觀示範"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 22px 0",
+        "background": "#d6d0c4",
+        "border": "1px solid #a8a29e",
+        "borderRadius": "4px",
+        "display": "block",
+        "width": "100%",
+        "height": "240px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-dacd0709419a7dc0-5",
+      "name": "洽詢工程監造與工地量測",
+      "type": "button",
+      "props": {
+        "text": "洽詢工程監造與工地量測",
+        "href": "/contact"
+      },
+      "style": {
+        "padding": "12px 24px",
+        "margin": "0",
+        "background": "#5c4028",
+        "color": "#fafaf9",
+        "border": "none",
+        "borderRadius": "4px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

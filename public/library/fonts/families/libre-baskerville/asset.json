@@ -1,0 +1,39 @@
+{
+  "id": "font-libre-baskerville",
+  "name": "Libre Baskerville",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Libre Baskerville libre-baskerville 英文 字體 英文字型 serif",
+  "path": "/library/fonts/families/libre-baskerville/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/libre-baskerville",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "f1b57b8128b92b3ca9af3a3e7edff30f9845a758868fd4f255db3ab1f3371199",
+  "meta": {
+    "family": "Libre Baskerville",
+    "css": "/library/fonts/families/libre-baskerville/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/libre-baskerville/family.css",
+      "/library/fonts/families/libre-baskerville/libre-baskerville-latin-ext-400-normal.woff2",
+      "/library/fonts/families/libre-baskerville/libre-baskerville-latin-ext-400-normal.woff",
+      "/library/fonts/families/libre-baskerville/libre-baskerville-latin-400-normal.woff2",
+      "/library/fonts/families/libre-baskerville/libre-baskerville-latin-400-normal.woff",
+      "/library/fonts/families/libre-baskerville/libre-baskerville-latin-ext-700-normal.woff2",
+      "/library/fonts/families/libre-baskerville/libre-baskerville-latin-ext-700-normal.woff",
+      "/library/fonts/families/libre-baskerville/libre-baskerville-latin-700-normal.woff2",
+      "/library/fonts/families/libre-baskerville/libre-baskerville-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-libre-baskerville.txt",
+    "package": "@fontsource/libre-baskerville",
+    "version": "5.3.1",
+    "integrity": "sha512-U+fZ5mF52rvVFLKxrijvwPV6PBgZ2h5eD1ULvzc16RXnv0d6zX935qkTx0b684VuF04dN/t20WQXGHdr4F4Onw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8
+  }
+}

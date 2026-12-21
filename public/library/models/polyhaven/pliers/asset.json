@@ -1,0 +1,46 @@
+{
+  "id": "polyhaven-model-pliers",
+  "name": "尖嘴鉗／鋼絲鉗 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "尖嘴鉗／鋼絲鉗 線路整理與精密夾持展示、電子裝配與維修作業 rusted plastic metal combination pliers wire cutters hand tool 三維 產品 實物",
+  "path": "/library/models/polyhaven/pliers/6eec88fc896a0897.glb",
+  "sha256": "6eec88fc896a08973e3f494d6e1e624c67a08330acb275d9010334d65d1100fb",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/pliers",
+  "author": "PierreB3D",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/pliers/6eec88fc896a0897.glb",
+    "cover": "/library/models/polyhaven/pliers/preview.png",
+    "countsAs": 1,
+    "description": "線路整理與精密夾持展示、電子裝配與維修作業",
+    "sourceModelId": "pliers",
+    "polycount": 4540,
+    "meshCount": 3,
+    "partNames": [
+      "pliers_b",
+      "pliers_a",
+      "pliers_pin"
+    ],
+    "sourceHashes": {
+      "gltf": "7d347749569fc43cb256db9b077ba4eae16586c927b3ac8c3af119561a00bc34",
+      "pliers.bin": "df719ce479fb60a35d2424ef678b2c3a47f15d7c5968928da737614df7395ce8",
+      "textures/pliers_nor_gl_1k.jpg": "603a2b5b3b8731ea650378b966d858752d2ecf4b07f0a3446e81fe40b77fa644",
+      "textures/pliers_diff_1k.jpg": "57d3be6ebd943ef734b9073180f8bce5f30cb34e49e3bdcdd5a2eec231acc3a4",
+      "textures/pliers_arm_1k.jpg": "9b2727ee86ad98c170b6637618d45a347edc34001dbff493403c39b74b6212b6"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "4ce7c37fb468554103b3ead6e5fddb55201cac861049d9f6a8a4e858e669798f",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

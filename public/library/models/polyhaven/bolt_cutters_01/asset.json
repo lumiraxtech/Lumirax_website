@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-bolt_cutters_01",
+  "name": "斷線鉗 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "斷線鉗 線材剪斷與工業拆除展示、重型剪切工具視覺 metal worn used large workshop shed garage 三維 產品 實物",
+  "path": "/library/models/polyhaven/bolt_cutters_01/9b72344987c65689.glb",
+  "sha256": "9b72344987c65689515c5a21dc14c6753b82d67db69df2e85616f9f7d223e8a8",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/bolt_cutters_01",
+  "author": "Yann Kervran、Antanas Kep",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/bolt_cutters_01/9b72344987c65689.glb",
+    "cover": "/library/models/polyhaven/bolt_cutters_01/preview.png",
+    "countsAs": 1,
+    "description": "線材剪斷與工業拆除展示、重型剪切工具視覺",
+    "sourceModelId": "bolt_cutters_01",
+    "polycount": 6719,
+    "meshCount": 1,
+    "partNames": [
+      "bolt_cutters_01"
+    ],
+    "sourceHashes": {
+      "gltf": "eedd7c98341e85013c753af0406bac3b58d4e485a2730e611c08dcb4cc2f3a81",
+      "bolt_cutters_01.bin": "ca59727481d2edca3a3177966d816c2e074f7ee182cef94b7fc4b67d6ded8aa2",
+      "textures/bolt_cutters_01_nor_gl_1k.jpg": "49228dda2096f76534907f3b93b632a5129eda96d48e4102565fdb84ca74a5f1",
+      "textures/bolt_cutters_01_diff_1k.jpg": "e525175e4e94d2e7800dd24e8f1005ae0b34b06572cd71ef144b5fabe245fb24",
+      "textures/bolt_cutters_01_arm_1k.jpg": "1335d3c5e266be103dcf983c34450213d23796d66b1c7ba0bfc1026ee77041b2"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "097a6e61da01dfc60e6ed86ac5ef4558a11c701793295bbf7b799e5099d9944f",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

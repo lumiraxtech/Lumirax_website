@@ -1,0 +1,158 @@
+{
+  "id": "n-e314ced40bc96f50-1",
+  "name": "自主機器人倉儲測試報導",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "64px 32px",
+    "background": "#18181b",
+    "color": "#f4f4f5"
+  },
+  "children": [
+    {
+      "id": "n-e314ced40bc96f50-2",
+      "name": "自主機器人倉儲測試報導",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1160px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1.15fr",
+        "gap": "36px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-e314ced40bc96f50-3",
+          "name": "自主機器人倉儲測試報導",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-e314ced40bc96f50-4",
+              "name": "實測報導 · 智慧物流",
+              "type": "text",
+              "props": {
+                "text": "實測報導 · 智慧物流"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#fbbf24"
+              },
+              "children": []
+            },
+            {
+              "id": "n-e314ced40bc96f50-5",
+              "name": "多機群組路徑重規劃讓尖峰揀貨吞吐量提升",
+              "type": "heading",
+              "props": {
+                "text": "多機群組路徑重規劃讓尖峰揀貨吞吐量提升",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-e314ced40bc96f50-6",
+              "name": "結合光達定位與車隊排程演算法，在狹窄走道中降低交會等待並維持穩定節拍。",
+              "type": "text",
+              "props": {
+                "text": "結合光達定位與車隊排程演算法，在狹窄走道中降低交會等待並維持穩定節拍。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#d4d4d8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-e314ced40bc96f50-7",
+              "name": "查看機器人設備規格",
+              "type": "button",
+              "props": {
+                "text": "查看機器人設備規格",
+                "href": "/equipment"
+              },
+              "style": {
+                "padding": "12px 20px",
+                "background": "#f59e0b",
+                "color": "#18181b",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "700",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-e314ced40bc96f50-8",
+          "name": "自動化倉儲機器人於貨架通道運作",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-technology-24.png",
+            "alt": "自動化倉儲機器人於貨架通道運作"
+          },
+          "style": {
+            "width": "100%",
+            "height": "320px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "font-figtree",
+  "name": "Figtree",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Figtree figtree 無襯線 醫療照護平台、SaaS 產品介紹頁與親切清晰的段落內文 英文 字體",
+  "path": "/library/fonts/families/figtree/family.css",
+  "sha256": "364115c49818b3079ca1caa88b0ae7534eb3c02b82aae5ea6823b11e75159bde",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/figtree",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Figtree",
+    "css": "/library/fonts/families/figtree/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/figtree/family.css",
+      "/library/fonts/families/figtree/figtree-latin-ext-400-normal.woff2",
+      "/library/fonts/families/figtree/figtree-latin-ext-400-normal.woff",
+      "/library/fonts/families/figtree/figtree-latin-400-normal.woff2",
+      "/library/fonts/families/figtree/figtree-latin-400-normal.woff",
+      "/library/fonts/families/figtree/figtree-latin-ext-700-normal.woff2",
+      "/library/fonts/families/figtree/figtree-latin-ext-700-normal.woff",
+      "/library/fonts/families/figtree/figtree-latin-700-normal.woff2",
+      "/library/fonts/families/figtree/figtree-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-figtree.txt",
+    "package": "@fontsource/figtree",
+    "version": "5.3.1",
+    "integrity": "sha512-gFL+iWf8pq4tHWaeRzPyQlZZF/0hqDOUhkg1y+6pRmVFmOUGn7GqasNFTmlWoiolxzAvEVjUdHD39Qio8zcK8Q==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "無襯線 · 醫療照護平台、SaaS 產品介紹頁與親切清晰的段落內文",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

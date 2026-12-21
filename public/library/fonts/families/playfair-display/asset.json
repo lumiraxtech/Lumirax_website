@@ -1,0 +1,47 @@
+{
+  "id": "font-playfair-display",
+  "name": "Playfair Display",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Playfair Display playfair-display 英文 字體 英文字型 serif",
+  "path": "/library/fonts/families/playfair-display/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/playfair-display",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "620a5de4562812fde102e9ef12f7506c5dd43eb984e6b525ce8705c724808255",
+  "meta": {
+    "family": "Playfair Display",
+    "css": "/library/fonts/families/playfair-display/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/playfair-display/family.css",
+      "/library/fonts/families/playfair-display/playfair-display-cyrillic-400-normal.woff2",
+      "/library/fonts/families/playfair-display/playfair-display-cyrillic-400-normal.woff",
+      "/library/fonts/families/playfair-display/playfair-display-vietnamese-400-normal.woff2",
+      "/library/fonts/families/playfair-display/playfair-display-vietnamese-400-normal.woff",
+      "/library/fonts/families/playfair-display/playfair-display-latin-ext-400-normal.woff2",
+      "/library/fonts/families/playfair-display/playfair-display-latin-ext-400-normal.woff",
+      "/library/fonts/families/playfair-display/playfair-display-latin-400-normal.woff2",
+      "/library/fonts/families/playfair-display/playfair-display-latin-400-normal.woff",
+      "/library/fonts/families/playfair-display/playfair-display-cyrillic-700-normal.woff2",
+      "/library/fonts/families/playfair-display/playfair-display-cyrillic-700-normal.woff",
+      "/library/fonts/families/playfair-display/playfair-display-vietnamese-700-normal.woff2",
+      "/library/fonts/families/playfair-display/playfair-display-vietnamese-700-normal.woff",
+      "/library/fonts/families/playfair-display/playfair-display-latin-ext-700-normal.woff2",
+      "/library/fonts/families/playfair-display/playfair-display-latin-ext-700-normal.woff",
+      "/library/fonts/families/playfair-display/playfair-display-latin-700-normal.woff2",
+      "/library/fonts/families/playfair-display/playfair-display-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-playfair-display.txt",
+    "package": "@fontsource/playfair-display",
+    "version": "5.3.1",
+    "integrity": "sha512-PiMKXAJBm2zIICOFnOMVF/RR4i3ebwyrS/YSMq6w1qLEkQchKAJjHuDG73ikB0VPQ5yZk/h2K6tUxX+oFrubiQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 16
+  }
+}

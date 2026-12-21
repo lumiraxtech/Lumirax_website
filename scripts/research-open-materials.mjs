@@ -1,0 +1,3 @@
+import{writeFile,mkdir}from'node:fs/promises';
+const dir='maintenance/records/20261216_產業素材重整';await mkdir(dir,{recursive:true});
+for(const [type,param]of [['hdri','hdris'],['texture','textures']]){const r=await fetch('https://api.polyhaven.com/assets?t='+param,{headers:{'User-Agent':'Lumirax-WebsiteStudio/0.5 (local CC0 material catalog)'},signal:AbortSignal.timeout(30000)});if(!r.ok)throw Error(String(r.status));const data=await r.json();await writeFile(dir+'/polyhaven-'+type+'-index.json',JSON.stringify(data,null,2));const counts={};for(const v of Object.values(data))for(const c of v.categories||[])counts[c]=(counts[c]||0)+1;console.log(JSON.stringify({type,total:Object.keys(data).length,categories:counts}));}

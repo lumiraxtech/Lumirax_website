@@ -1,0 +1,227 @@
+{
+  "id": "n-8be24e4c7ddce22d-1",
+  "name": "高可用分散式叢集可靠度",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#ffffff",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-8be24e4c7ddce22d-2",
+      "name": "為連續運作打造的系統可靠度",
+      "type": "heading",
+      "props": {
+        "text": "為連續運作打造的系統可靠度",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 8px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-8be24e4c7ddce22d-3",
+      "name": "自動故障隔離與多副本同步機制，確保單一節點異常不中斷核心服務。",
+      "type": "text",
+      "props": {
+        "text": "自動故障隔離與多副本同步機制，確保單一節點異常不中斷核心服務。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#475569",
+        "margin": "0 0 32px 0"
+      },
+      "children": []
+    },
+    {
+      "id": "n-8be24e4c7ddce22d-4",
+      "name": "高可用分散式叢集可靠度",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px"
+      },
+      "children": [
+        {
+          "id": "n-8be24e4c7ddce22d-5",
+          "name": "高可用分散式叢集可靠度",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#f8fafc",
+            "border": "1px solid #e2e8f0",
+            "borderRadius": "10px",
+            "padding": "22px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-8be24e4c7ddce22d-6",
+              "name": "毫秒級主備切換",
+              "type": "heading",
+              "props": {
+                "text": "毫秒級主備切換",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#047857",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-8be24e4c7ddce22d-7",
+              "name": "心跳探測與狀態快照即時同步，異常節點於毫秒內脫離流量池。",
+              "type": "text",
+              "props": {
+                "text": "心跳探測與狀態快照即時同步，異常節點於毫秒內脫離流量池。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-8be24e4c7ddce22d-8",
+          "name": "高可用分散式叢集可靠度",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#f8fafc",
+            "border": "1px solid #e2e8f0",
+            "borderRadius": "10px",
+            "padding": "22px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-8be24e4c7ddce22d-9",
+              "name": "端到端校驗與自動修復",
+              "type": "heading",
+              "props": {
+                "text": "端到端校驗與自動修復",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#047857",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-8be24e4c7ddce22d-10",
+              "name": "背景巡檢比對資料完整性，偵測到靜默損毀時自動從健康副本重建。",
+              "type": "text",
+              "props": {
+                "text": "背景巡檢比對資料完整性，偵測到靜默損毀時自動從健康副本重建。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-8be24e4c7ddce22d-11",
+      "name": "高可用分散式叢集可靠度",
+      "type": "spacer",
+      "props": {},
+      "style": {
+        "height": "24px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-8be24e4c7ddce22d-12",
+      "name": "查看監控軟體方案",
+      "type": "button",
+      "props": {
+        "text": "查看監控軟體方案",
+        "href": "/software"
+      },
+      "style": {
+        "background": "#047857",
+        "color": "#ffffff",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

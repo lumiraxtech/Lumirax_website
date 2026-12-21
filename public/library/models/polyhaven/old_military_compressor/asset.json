@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-old_military_compressor",
+  "name": "老式氣壓壓縮機 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "老式氣壓壓縮機 氣動設備與工業動力展示、機械維護與車間能源系統 cart tank garage workshop construction automotive maintenance 三維 產品 實物",
+  "path": "/library/models/polyhaven/old_military_compressor/7d5dbe51980c849d.glb",
+  "sha256": "7d5dbe51980c849df8a1884983422d110d3df68e1333e68482bfff84ddd12ea8",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/old_military_compressor",
+  "author": "Brian Speight",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/old_military_compressor/7d5dbe51980c849d.glb",
+    "cover": "/library/models/polyhaven/old_military_compressor/preview.png",
+    "countsAs": 1,
+    "description": "氣動設備與工業動力展示、機械維護與車間能源系統",
+    "sourceModelId": "old_military_compressor",
+    "polycount": 79042,
+    "meshCount": 1,
+    "partNames": [
+      "old_military_compressor"
+    ],
+    "sourceHashes": {
+      "gltf": "dd43d023cf1005bc4f71fb6e32fc7f28aa648c40221478f570adf8b6341ad6be",
+      "old_military_compressor.bin": "cb4f99372897713112e468283fa399a4122adf145b8059c8d57b057def4408a3",
+      "textures/old_military_compressor_nor_gl_1k.jpg": "f7e289152c3edf5c4edd406ac470b9d69412dceb8c700a5d7b3e5e0cb7f6e7b8",
+      "textures/old_military_compressor_diff_1k.jpg": "cb02b7b02cee27c7f04187be26b9a9079a58725353c56726c939b051178424a4",
+      "textures/old_military_compressor_arm_1k.jpg": "41a93c81e36e45073de5985de94afde0bcd83ce68c00cea2f5398aafe015e4d2"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "6f6697db45fe604b8a6879b8c3692246edb31359718cd00e2eccfa218fe794f6",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

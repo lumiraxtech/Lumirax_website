@@ -1,0 +1,245 @@
+{
+  "id": "n-ef16e67caebe6cee-1",
+  "name": "自動化產線換模與首件檢驗",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-ef16e67caebe6cee-2",
+      "name": "換模對位暖機與首件量測放行",
+      "type": "heading",
+      "props": {
+        "text": "換模對位暖機與首件量測放行",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "29px",
+        "fontWeight": "700",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-ef16e67caebe6cee-3",
+      "name": "自動化產線換模與首件檢驗",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, 1fr)",
+        "gap": "18px"
+      },
+      "children": [
+        {
+          "id": "n-ef16e67caebe6cee-4",
+          "name": "自動化產線換模與首件檢驗",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "18px",
+            "background": "#ffffff",
+            "borderRadius": "8px",
+            "border": "1px solid #cbd5e1"
+          },
+          "children": [
+            {
+              "id": "n-ef16e67caebe6cee-5",
+              "name": "治具鎖固與零點歸位",
+              "type": "heading",
+              "props": {
+                "text": "治具鎖固與零點歸位",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#1e40af",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ef16e67caebe6cee-6",
+              "name": "確認定位銷扭力與感測器觸發位置，載入對應配方參數。",
+              "type": "text",
+              "props": {
+                "text": "確認定位銷扭力與感測器觸發位置，載入對應配方參數。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-ef16e67caebe6cee-7",
+          "name": "自動化產線換模與首件檢驗",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "18px",
+            "background": "#ffffff",
+            "borderRadius": "8px",
+            "border": "1px solid #cbd5e1"
+          },
+          "children": [
+            {
+              "id": "n-ef16e67caebe6cee-8",
+              "name": "熱機穩定後取首件",
+              "type": "heading",
+              "props": {
+                "text": "熱機穩定後取首件",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#1e40af",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ef16e67caebe6cee-9",
+              "name": "待設備進入穩態溫度再產出首批樣件，避免冷機尺寸偏差。",
+              "type": "text",
+              "props": {
+                "text": "待設備進入穩態溫度再產出首批樣件，避免冷機尺寸偏差。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-ef16e67caebe6cee-10",
+          "name": "自動化產線換模與首件檢驗",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "6px",
+            "padding": "18px",
+            "background": "#ffffff",
+            "borderRadius": "8px",
+            "border": "1px solid #cbd5e1"
+          },
+          "children": [
+            {
+              "id": "n-ef16e67caebe6cee-11",
+              "name": "全尺寸比對與量產放行",
+              "type": "heading",
+              "props": {
+                "text": "全尺寸比對與量產放行",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#1e40af",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-ef16e67caebe6cee-12",
+              "name": "關鍵公差全數落入規格區間並完成雙人複核，始准啟動連續生產。",
+              "type": "text",
+              "props": {
+                "text": "關鍵公差全數落入規格區間並完成雙人複核，始准啟動連續生產。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.55",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

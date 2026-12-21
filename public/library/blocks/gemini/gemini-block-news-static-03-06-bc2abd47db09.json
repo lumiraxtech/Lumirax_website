@@ -1,0 +1,157 @@
+{
+  "id": "n-9f43d9f141f15487-1",
+  "name": "清水混凝土與採光中庭建築導覽",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 32px",
+    "background": "#f2efe9",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-9f43d9f141f15487-2",
+      "name": "採光中庭與層疊露台建築導覽",
+      "type": "heading",
+      "props": {
+        "text": "採光中庭與層疊露台建築導覽",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-9f43d9f141f15487-3",
+      "name": "清水混凝土與採光中庭建築導覽",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "26px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-9f43d9f141f15487-4",
+          "name": "建築中庭自然採光與階梯空間",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-04.png",
+            "alt": "建築中庭自然採光與階梯空間"
+          },
+          "style": {
+            "width": "100%",
+            "height": "290px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        },
+        {
+          "id": "n-9f43d9f141f15487-5",
+          "name": "清水混凝土與採光中庭建築導覽",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-9f43d9f141f15487-6",
+              "name": "垂直導光與空氣對流",
+              "type": "heading",
+              "props": {
+                "text": "垂直導光與空氣對流",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "19px",
+                "fontWeight": "600",
+                "color": "#14532d",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-9f43d9f141f15487-7",
+              "name": "高窗天光灑落至地下閱覽層，搭配錯層露台與植栽帶，降低夏季直射熱負荷並引導自然氣流。",
+              "type": "text",
+              "props": {
+                "text": "高窗天光灑落至地下閱覽層，搭配錯層露台與植栽帶，降低夏季直射熱負荷並引導自然氣流。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-9f43d9f141f15487-8",
+              "name": "導覽亮點：結構柱網退縮創造無遮蔽視覺軸線，方便訪客辨識各樓層機能分區。",
+              "type": "text",
+              "props": {
+                "text": "導覽亮點：結構柱網退縮創造無遮蔽視覺軸線，方便訪客辨識各樓層機能分區。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#57534e",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

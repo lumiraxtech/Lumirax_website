@@ -1,0 +1,50 @@
+{
+  "id": "polyhaven-model-retro_multimeter",
+  "name": "復古萬用電表 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "復古萬用電表 科技公司實驗室量測展示、硬體測試與工程研發設備 old vintage antique analog engineering voltmeter ammeter 三維 產品 實物",
+  "path": "/library/models/polyhaven/retro_multimeter/996782a9de5f2e64.glb",
+  "sha256": "996782a9de5f2e64df8691da8c7e8972989cd20c0c36d39877ab06a2c2e8a76d",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/retro_multimeter",
+  "author": "elli moeller",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/retro_multimeter/996782a9de5f2e64.glb",
+    "cover": "/library/models/polyhaven/retro_multimeter/preview.png",
+    "countsAs": 1,
+    "description": "科技公司實驗室量測展示、硬體測試與工程研發設備",
+    "sourceModelId": "retro_multimeter",
+    "polycount": 13356,
+    "meshCount": 7,
+    "partNames": [
+      "retro_multimeter_LOD0",
+      "retro_multimeter_buttons_LOD0",
+      "retro_multimeter_handle_LOD0",
+      "retro_multimeter_dial_LOD0",
+      "retro_multimeter_knob_LOD0",
+      "retro_multimeter_cables_LOD0",
+      "retro_multimeter_needle_LOD0"
+    ],
+    "sourceHashes": {
+      "gltf": "47b51486a9fc1b5dab3449b3541e6bcbc3ae866e72372fcd8b67f3f45e803a97",
+      "retro_multimeter.bin": "c2d626778b59eaa5293f7c666433a5b0224cdb2dc38d005a056f95b2ab24b2e8",
+      "textures/retro_multimeter_nor_gl_1k.jpg": "d30fd3007cb35e62a0a5171d148df0dba3bee688e96c76d4ffbc314761fac183",
+      "textures/retro_multimeter_diff_1k.jpg": "46baf6d9026f3cc79cfe6105c20101ec4436f728ced143f1647931b6d68a2e3b",
+      "textures/retro_multimeter_arm_1k.jpg": "3fbf956cfc9830fb866535ad8c50a6923ffb848b06707c5d957bbb8d73385c46"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "bd39906aeed082f454560fb07618b0d568249a15bd0f3788401b6e49479e4ff1",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

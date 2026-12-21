@@ -1,0 +1,52 @@
+{
+  "id": "font-maven-pro",
+  "name": "Maven Pro",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Maven Pro maven-pro 無襯線 金融科技與協作工具介面、現代商業服務網站 英文 字體",
+  "path": "/library/fonts/families/maven-pro/family.css",
+  "sha256": "f15cbbb4dec2cd761f7e531641c9da65fe85d09c468bc90964871c008f555cb7",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/maven-pro",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Maven Pro",
+    "css": "/library/fonts/families/maven-pro/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/maven-pro/family.css",
+      "/library/fonts/families/maven-pro/maven-pro-vietnamese-400-normal.woff2",
+      "/library/fonts/families/maven-pro/maven-pro-vietnamese-400-normal.woff",
+      "/library/fonts/families/maven-pro/maven-pro-latin-ext-400-normal.woff2",
+      "/library/fonts/families/maven-pro/maven-pro-latin-ext-400-normal.woff",
+      "/library/fonts/families/maven-pro/maven-pro-latin-400-normal.woff2",
+      "/library/fonts/families/maven-pro/maven-pro-latin-400-normal.woff",
+      "/library/fonts/families/maven-pro/maven-pro-vietnamese-700-normal.woff2",
+      "/library/fonts/families/maven-pro/maven-pro-vietnamese-700-normal.woff",
+      "/library/fonts/families/maven-pro/maven-pro-latin-ext-700-normal.woff2",
+      "/library/fonts/families/maven-pro/maven-pro-latin-ext-700-normal.woff",
+      "/library/fonts/families/maven-pro/maven-pro-latin-700-normal.woff2",
+      "/library/fonts/families/maven-pro/maven-pro-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-maven-pro.txt",
+    "package": "@fontsource/maven-pro",
+    "version": "5.3.1",
+    "integrity": "sha512-OM/RiRIposRz/C1ovIfZOkOZszElXnJpBG5m3jvHCSjw7QVEyC76fkqRL6VIvJcsxfMUS98lL0JtCQm6lVczgQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "無襯線 · 金融科技與協作工具介面、現代商業服務網站",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

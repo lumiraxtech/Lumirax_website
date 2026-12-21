@@ -1,0 +1,146 @@
+{
+  "id": "n-60a772ce26bb4027-1",
+  "name": "展演空間旁註與動線誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f5f2eb",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-60a772ce26bb4027-2",
+      "name": "展演動線與視覺停留觀察",
+      "type": "heading",
+      "props": {
+        "text": "展演動線與視覺停留觀察",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "fontSize": 28,
+        "fontWeight": 600,
+        "lineHeight": 1.25,
+        "color": "#1c1917",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-60a772ce26bb4027-3",
+      "name": "文創展演空間與視覺展示畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-05.png",
+        "alt": "文創展演空間與視覺展示畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-60a772ce26bb4027-4",
+      "name": "展演空間旁註與動線誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "20px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-60a772ce26bb4027-5",
+          "name": "旁註：適當的過渡留白與燈光對比，能引導觀眾自然由遠景走向細節。",
+          "type": "text",
+          "props": {
+            "text": "旁註：適當的過渡留白與燈光對比，能引導觀眾自然由遠景走向細節。"
+          },
+          "style": {
+            "padding": "14px 18px",
+            "margin": "0",
+            "width": "100%",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "borderRadius": "8px",
+            "background": "#ffffff",
+            "color": "#44403c",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-60a772ce26bb4027-6",
+          "name": "洽談策展合作",
+          "type": "button",
+          "props": {
+            "text": "洽談策展合作",
+            "href": "/contact"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#9a3412",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

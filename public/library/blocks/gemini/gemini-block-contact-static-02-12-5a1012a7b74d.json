@@ -1,0 +1,199 @@
+{
+  "id": "n-556cf979da0efad1-1",
+  "name": "建築結構與耐震量測設備洽詢頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#f2efe9",
+    "color": "#24221f",
+    "padding": "64px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-556cf979da0efad1-2",
+      "name": "建築結構與耐震量測設備洽詢頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "32px",
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-556cf979da0efad1-3",
+          "name": "建築結構與耐震量測設備洽詢頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-556cf979da0efad1-4",
+              "name": "建築結構監測設備與系統",
+              "type": "heading",
+              "props": {
+                "text": "建築結構監測設備與系統",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#1c1a17"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-556cf979da0efad1-5",
+              "name": "涵蓋傾斜、應變與震動感測設備選型及連續監測軟體介面，協助工程顧問團隊掌握結構狀態。",
+              "type": "text",
+              "props": {
+                "text": "涵蓋傾斜、應變與震動感測設備選型及連續監測軟體介面，協助工程顧問團隊掌握結構狀態。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#4c473f"
+              },
+              "children": []
+            },
+            {
+              "id": "n-556cf979da0efad1-6",
+              "name": "工程信箱：struct-monitor@example-civicarch.org｜(04) 2350-2640",
+              "type": "text",
+              "props": {
+                "text": "工程信箱：struct-monitor@example-civicarch.org｜(04) 2350-2640"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#3f3a32"
+              },
+              "children": []
+            },
+            {
+              "id": "n-556cf979da0efad1-7",
+              "name": "建築結構與耐震量測設備洽詢頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "n-556cf979da0efad1-8",
+                  "name": "洽詢監測方案",
+                  "type": "button",
+                  "props": {
+                    "text": "洽詢監測方案",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#24221f",
+                    "color": "#f2efe9",
+                    "borderRadius": "4px",
+                    "fontSize": "14px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-556cf979da0efad1-9",
+                  "name": "監測軟體說明",
+                  "type": "button",
+                  "props": {
+                    "text": "監測軟體說明",
+                    "href": "/software"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 18px",
+                    "background": "#ffffff",
+                    "color": "#24221f",
+                    "border": "1px solid #c7c0b4",
+                    "borderRadius": "4px",
+                    "fontSize": "14px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-556cf979da0efad1-10",
+          "name": "建築結構柱梁與挑高空間視角",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-architecture-04.png",
+            "alt": "建築結構柱梁與挑高空間視角"
+          },
+          "style": {
+            "width": "100%",
+            "height": "205px",
+            "objectFit": "cover",
+            "borderRadius": "4px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

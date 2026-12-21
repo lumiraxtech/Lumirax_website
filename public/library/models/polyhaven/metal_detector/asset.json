@@ -1,0 +1,45 @@
+{
+  "id": "polyhaven-model-metal_detector",
+  "name": "金屬探測器 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "金屬探測器 工業檢測與安檢設備展示、感測器應用與工程勘查 detector exploration adventure treasure equipment archaeology technology 三維 產品 實物",
+  "path": "/library/models/polyhaven/metal_detector/f4c185d97b8c440b.glb",
+  "sha256": "f4c185d97b8c440be916620282659cca7e04e5c857e96b91087da3b33ea35b4f",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/metal_detector",
+  "author": "Kuutti Siitonen",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/metal_detector/f4c185d97b8c440b.glb",
+    "cover": "/library/models/polyhaven/metal_detector/preview.png",
+    "countsAs": 1,
+    "description": "工業檢測與安檢設備展示、感測器應用與工程勘查",
+    "sourceModelId": "metal_detector",
+    "polycount": 15518,
+    "meshCount": 1,
+    "partNames": [
+      "metal_detector"
+    ],
+    "sourceHashes": {
+      "gltf": "c6311c242020e98b3a8b4f79cf2d422b33706d1d33ece9d6bb3fc0eead7d442a",
+      "metal_detector.bin": "e43f2ffa1c7b6f5011c2a45f0c6b713966992627f78b3ccdfb750af5182c5c24",
+      "textures/metal_detector_emissive_1k.jpg": "4d5771bd14db78f5f01939d1ba3eddfe303509bb57cb134adda5196e4f2357d7",
+      "textures/metal_detector_nor_gl_1k.jpg": "6072e4866cec82de58f3dd60c376e630834bd8c21b871a997d879d212b20e347",
+      "textures/metal_detector_diff_1k.jpg": "92c69791bcbd044fc03218f0409c6f03838f0d5b3d7c36d4dc2295e021b69248",
+      "textures/metal_detector_arm_1k.jpg": "acffb3a5f74a3e6bb03c329d11018c51d93900b0f6eb2e3e5b03b3425752771c"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "0170daf6153c64b96aa880dadcf4d3c04104ab30d99ee66da38fe135451ec1dd",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "font-red-hat-display",
+  "name": "Red Hat Display",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Red Hat Display red-hat-display 無襯線 開源科技品牌形象頁、企業解決方案主標與活動海報 英文 字體",
+  "path": "/library/fonts/families/red-hat-display/family.css",
+  "sha256": "b7f0bd7cbe0c61651d20b0ce81f3197797740775617fba342ba9beeac9b7a958",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/red-hat-display",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Red Hat Display",
+    "css": "/library/fonts/families/red-hat-display/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/red-hat-display/family.css",
+      "/library/fonts/families/red-hat-display/red-hat-display-latin-ext-400-normal.woff2",
+      "/library/fonts/families/red-hat-display/red-hat-display-latin-ext-400-normal.woff",
+      "/library/fonts/families/red-hat-display/red-hat-display-latin-400-normal.woff2",
+      "/library/fonts/families/red-hat-display/red-hat-display-latin-400-normal.woff",
+      "/library/fonts/families/red-hat-display/red-hat-display-latin-ext-700-normal.woff2",
+      "/library/fonts/families/red-hat-display/red-hat-display-latin-ext-700-normal.woff",
+      "/library/fonts/families/red-hat-display/red-hat-display-latin-700-normal.woff2",
+      "/library/fonts/families/red-hat-display/red-hat-display-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-red-hat-display.txt",
+    "package": "@fontsource/red-hat-display",
+    "version": "5.3.1",
+    "integrity": "sha512-J7XCeXTDwWjK6yrrNHR56p7zZX/wD8FJiFmUT3qCA6XOOzI7U72GkhW0l9ms4dL7dHgI7h7OeWHLoTnCrBQlqA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "無襯線 · 開源科技品牌形象頁、企業解決方案主標與活動海報",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

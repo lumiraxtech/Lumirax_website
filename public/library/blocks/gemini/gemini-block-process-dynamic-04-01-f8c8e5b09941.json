@@ -1,0 +1,281 @@
+{
+  "id": "n-0d3306cbbbcd2e26-1",
+  "name": "光刻套刻量測分頁檢視與例外摺疊",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#09121e",
+    "color": "#e2e8f0",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-0d3306cbbbcd2e26-2",
+      "name": "光刻套刻量測階段與例外處置",
+      "type": "heading",
+      "props": {
+        "text": "光刻套刻量測階段與例外處置",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 8px 0",
+        "background": "transparent",
+        "color": "#38bdf8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "27px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-0d3306cbbbcd2e26-3",
+      "name": "責任交接：曝光工程師完成對準後交由量測組覆核（以下時程與公差皆為虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "責任交接：曝光工程師完成對準後交由量測組覆核（以下時程與公差皆為虛構示範）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 18px 0",
+        "background": "transparent",
+        "color": "#94a3b8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "14px",
+        "fontWeight": "500",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-0d3306cbbbcd2e26-4",
+      "name": "光刻套刻量測分頁檢視與例外摺疊",
+      "type": "tabs",
+      "props": {
+        "presentation": "content",
+        "items": [
+          {
+            "title": "輸入與時間",
+            "body": "載入套刻基準圖檔與晶圓批號，單片量測節拍示範為 45 秒（虛構模擬）。"
+          },
+          {
+            "title": "驗證與產出",
+            "body": "比對 X/Y 套刻殘差示範標籤（1.2 nm 虛構），輸出批次套刻分佈表。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "14px",
+        "margin": "0 0 16px 0",
+        "background": "#102036",
+        "color": "#e2e8f0",
+        "border": "1px solid #1e3a5f",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "多段步進推入",
+        "trigger": "entrance",
+        "duration": 1400,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 140,
+            "y": 0,
+            "scale": 0.94,
+            "opacity": 0,
+            "rotate": 0,
+            "blur": 6,
+            "offset": 0
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.45
+          },
+          {
+            "x": 55,
+            "y": 0,
+            "scale": 0.98,
+            "opacity": 0.85,
+            "rotate": 0,
+            "blur": 1,
+            "offset": 0.65
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-0d3306cbbbcd2e26-5",
+      "name": "光刻套刻量測分頁檢視與例外摺疊",
+      "type": "accordion",
+      "props": {
+        "items": [
+          {
+            "title": "例外條件：套刻殘差超標",
+            "body": "殘差超出示範門檻時暫停該晶圓放行，退回對準參數微調並重新抽測。"
+          },
+          {
+            "title": "例外條件：量測標記模糊",
+            "body": "影像對比度不足時切換備用照明條件，仍無法辨識則標記待人工複判。"
+          }
+        ]
+      },
+      "style": {
+        "padding": "12px",
+        "margin": "0 0 18px 0",
+        "background": "#0e1a2b",
+        "color": "#bae6fd",
+        "border": "1px solid #164e63",
+        "borderRadius": "8px",
+        "display": "block"
+      },
+      "children": []
+    },
+    {
+      "id": "n-0d3306cbbbcd2e26-6",
+      "name": "半導體光學微影與量測機台證據畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-01.png",
+        "alt": "半導體光學微影與量測機台證據畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#102036",
+        "border": "1px solid #1e3a5f",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "190px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-0d3306cbbbcd2e26-7",
+      "name": "查看光學量測設備",
+      "type": "button",
+      "props": {
+        "text": "查看光學量測設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#0284c7",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": [],
+      "motion": {
+        "preset": "none",
+        "name": "按鍵觸覺點擊微壓定",
+        "trigger": "click",
+        "duration": 350,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "out",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "scale": 0.95,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.35
+          },
+          {
+            "x": 0,
+            "y": -2,
+            "scale": 1.02,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.78
+          },
+          {
+            "x": 0,
+            "y": -1,
+            "scale": 1.01,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

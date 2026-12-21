@@ -1,0 +1,125 @@
+{
+  "id": "n-1d1a4066fa1403a4-1",
+  "name": "生醫數據軟體與國際合作頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#e6eef5",
+    "color": "#0f172a",
+    "padding": "60px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-1d1a4066fa1403a4-2",
+      "name": "生醫數據軟體與國際合作頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.3fr auto",
+        "gap": "24px",
+        "maxWidth": "1140px",
+        "margin": "0 auto",
+        "alignItems": "center",
+        "padding": "26px",
+        "background": "#ffffff",
+        "borderRadius": "10px"
+      },
+      "children": [
+        {
+          "id": "n-1d1a4066fa1403a4-3",
+          "name": "生醫數據軟體與國際合作頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-1d1a4066fa1403a4-4",
+              "name": "生醫分析軟體與國際合作洽詢",
+              "type": "heading",
+              "props": {
+                "text": "生醫分析軟體與國際合作洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "23px",
+                "fontWeight": "600",
+                "color": "#0f172a"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-1d1a4066fa1403a4-5",
+              "name": "提供研究數據處理流程說明與跨國合作窗口｜intl-biomed@example-biolab.org｜+886-2-7700-4490",
+              "type": "text",
+              "props": {
+                "text": "提供研究數據處理流程說明與跨國合作窗口｜intl-biomed@example-biolab.org｜+886-2-7700-4490"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#475569"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-1d1a4066fa1403a4-6",
+          "name": "洽詢軟體與合作",
+          "type": "button",
+          "props": {
+            "text": "洽詢軟體與合作",
+            "href": "/software"
+          },
+          "style": {
+            "display": "inline-flex",
+            "alignItems": "center",
+            "justifyContent": "center",
+            "padding": "12px 20px",
+            "background": "#0369a1",
+            "color": "#ffffff",
+            "borderRadius": "6px",
+            "fontSize": "14px",
+            "fontWeight": "600"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "font-dm-mono",
+  "name": "DM Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "DM Mono dm-mono 等寬 設計系統 Token 標示、時間戳記與現代科技數據標籤 英文 字體",
+  "path": "/library/fonts/families/dm-mono/family.css",
+  "sha256": "14edf1809e7bc942669d5eb23bb84c2a42be9988b67c7bf60de2cc8cc38ce3f9",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/dm-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "DM Mono",
+    "css": "/library/fonts/families/dm-mono/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/dm-mono/family.css",
+      "/library/fonts/families/dm-mono/dm-mono-latin-ext-400-normal.woff2",
+      "/library/fonts/families/dm-mono/dm-mono-latin-ext-400-normal.woff",
+      "/library/fonts/families/dm-mono/dm-mono-latin-400-normal.woff2",
+      "/library/fonts/families/dm-mono/dm-mono-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-dm-mono.txt",
+    "package": "@fontsource/dm-mono",
+    "version": "5.3.1",
+    "integrity": "sha512-yoXra+9ITIeHYnFfAxL99LyS3kbDsELwTDeO4V4S9NejRdZotGggEz40tr/a6zg0CO/pvLqw1FoySRgicng6Wg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 4,
+    "countsAs": 1,
+    "description": "等寬 · 設計系統 Token 標示、時間戳記與現代科技數據標籤",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

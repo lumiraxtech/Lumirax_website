@@ -1,0 +1,255 @@
+{
+  "id": "n-dcf74463b27d1c29-1",
+  "name": "隔震基礎與高層風振控制工程",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "76px 24px",
+    "background": "#f1f5f9",
+    "color": "#0f172a"
+  },
+  "children": [
+    {
+      "id": "n-dcf74463b27d1c29-2",
+      "name": "減緩地震與強風傳遞，穩定建築反應",
+      "type": "heading",
+      "props": {
+        "text": "減緩地震與強風傳遞，穩定建築反應",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-dcf74463b27d1c29-3",
+      "name": "透過隔震元件延長結構週期並配置阻尼器耗散能量，降低樓層加速度與搖晃感。",
+      "type": "text",
+      "props": {
+        "text": "透過隔震元件延長結構週期並配置阻尼器耗散能量，降低樓層加速度與搖晃感。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#475569",
+        "margin": "0 0 32px 0",
+        "maxWidth": "680px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-dcf74463b27d1c29-4",
+      "name": "隔震基礎與高層風振控制工程",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "24px",
+        "margin": "0 0 28px 0"
+      },
+      "children": [
+        {
+          "id": "n-dcf74463b27d1c29-5",
+          "name": "隔震基礎與高層風振控制工程",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "22px",
+            "borderRadius": "6px",
+            "border": "1px solid #cbd5e1",
+            "display": "grid",
+            "gap": "10px"
+          },
+          "children": [
+            {
+              "id": "n-dcf74463b27d1c29-6",
+              "name": "現代建築結構與立面細節",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-architecture-06.png",
+                "alt": "現代建築結構與立面細節"
+              },
+              "style": {
+                "width": "100%",
+                "height": "190px",
+                "objectFit": "cover",
+                "borderRadius": "4px"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-dcf74463b27d1c29-7",
+              "name": "隔震層位移與復位",
+              "type": "heading",
+              "props": {
+                "text": "隔震層位移與復位",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-dcf74463b27d1c29-8",
+              "name": "吸收地面水平運動，保護上部結構與室內裝修管線。",
+              "type": "text",
+              "props": {
+                "text": "吸收地面水平運動，保護上部結構與室內裝修管線。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-dcf74463b27d1c29-9",
+          "name": "隔震基礎與高層風振控制工程",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "22px",
+            "borderRadius": "6px",
+            "border": "1px solid #cbd5e1",
+            "display": "grid",
+            "gap": "10px"
+          },
+          "children": [
+            {
+              "id": "n-dcf74463b27d1c29-10",
+              "name": "阻尼耗能與風振抑制",
+              "type": "heading",
+              "props": {
+                "text": "阻尼耗能與風振抑制",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#0f766e",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-dcf74463b27d1c29-11",
+              "name": "將振動機械能轉化為熱能消散，提升高層空間日常居住舒適度。",
+              "type": "text",
+              "props": {
+                "text": "將振動機械能轉化為熱能消散，提升高層空間日常居住舒適度。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-dcf74463b27d1c29-12",
+              "name": "預留檢修通道與監測點位，方便長期結構健康追蹤。",
+              "type": "text",
+              "props": {
+                "text": "預留檢修通道與監測點位，方便長期結構健康追蹤。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#334155",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-dcf74463b27d1c29-13",
+      "name": "洽詢結構工程服務",
+      "type": "button",
+      "props": {
+        "text": "洽詢結構工程服務",
+        "href": "/contact"
+      },
+      "style": {
+        "background": "#0f766e",
+        "color": "#ffffff",
+        "padding": "12px 24px",
+        "borderRadius": "6px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "id": "n-fabed53075e202c6-1",
+  "name": "光柵分光模組分度循環與波長掃描",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#0d0f1a",
+    "color": "#e0e7ff",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "18px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-fabed53075e202c6-2",
+      "name": "光柵分度循環與波長掃描順序",
+      "type": "heading",
+      "props": {
+        "text": "光柵分度循環與波長掃描順序",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#818cf8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-fabed53075e202c6-3",
+      "name": "光柵角度步進切換 → 同步記錄光強訊號 → 輸出連續光譜曲線（解析度數值為虛構示範）。",
+      "type": "text",
+      "props": {
+        "text": "光柵角度步進切換 → 同步記錄光強訊號 → 輸出連續光譜曲線（解析度數值為虛構示範）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#a5b4fc",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-fabed53075e202c6-4",
+      "name": "光譜分析與光學模組示範畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-16.png",
+        "alt": "光譜分析與光學模組示範畫面"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#16192e",
+        "border": "1px solid #312e81",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "215px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      },
+      "motion": {
+        "preset": "none",
+        "name": "光柵分度步進循環",
+        "trigger": "loop",
+        "duration": 3000,
+        "delay": 0,
+        "start": 10,
+        "end": 85,
+        "strength": 1,
+        "easing": "linear",
+        "keyframes": [
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0
+          },
+          {
+            "x": 16,
+            "y": -6,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.28
+          },
+          {
+            "x": 16,
+            "y": -6,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.48
+          },
+          {
+            "x": -8,
+            "y": 4,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 0.78
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "opacity": 1,
+            "rotate": 0,
+            "blur": 0,
+            "offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "n-fabed53075e202c6-5",
+      "name": "探索光譜量測設備",
+      "type": "button",
+      "props": {
+        "text": "探索光譜量測設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#6366f1",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

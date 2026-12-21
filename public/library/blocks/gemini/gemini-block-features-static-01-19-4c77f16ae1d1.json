@@ -1,0 +1,215 @@
+{
+  "id": "n-95dfadd2363ed22d-1",
+  "name": "院內安全防護與合規稽核保障",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#ecfdf5",
+    "color": "#064e3b"
+  },
+  "children": [
+    {
+      "id": "n-95dfadd2363ed22d-2",
+      "name": "嚴格守護病歷隱私與系統安全",
+      "type": "heading",
+      "props": {
+        "text": "嚴格守護病歷隱私與系統安全",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-95dfadd2363ed22d-3",
+      "name": "從傳輸、儲存到操作軌跡層層把關，協助醫療院所落實資訊安全規範。",
+      "type": "text",
+      "props": {
+        "text": "從傳輸、儲存到操作軌跡層層把關，協助醫療院所落實資訊安全規範。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#065f46",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-95dfadd2363ed22d-4",
+      "name": "院內安全防護與合規稽核保障",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px",
+        "margin": "0 0 28px 0"
+      },
+      "children": [
+        {
+          "id": "n-95dfadd2363ed22d-5",
+          "name": "院內安全防護與合規稽核保障",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "22px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-95dfadd2363ed22d-6",
+              "name": "最小權限存取",
+              "type": "heading",
+              "props": {
+                "text": "最小權限存取",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-95dfadd2363ed22d-7",
+              "name": "依職務與照護關聯限制資料調閱範圍，降低越權風險。",
+              "type": "text",
+              "props": {
+                "text": "依職務與照護關聯限制資料調閱範圍，降低越權風險。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#1f2937",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-95dfadd2363ed22d-8",
+          "name": "院內安全防護與合規稽核保障",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#ffffff",
+            "padding": "22px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-95dfadd2363ed22d-9",
+              "name": "完整稽核日誌",
+              "type": "heading",
+              "props": {
+                "text": "完整稽核日誌",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-95dfadd2363ed22d-10",
+              "name": "每次查詢與變更皆留存時間與帳號紀錄，便於內部稽核。",
+              "type": "text",
+              "props": {
+                "text": "每次查詢與變更皆留存時間與帳號紀錄，便於內部稽核。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#1f2937",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-95dfadd2363ed22d-11",
+      "name": "洽詢資安與導入方案",
+      "type": "button",
+      "props": {
+        "text": "洽詢資安與導入方案",
+        "href": "/contact"
+      },
+      "style": {
+        "background": "#059669",
+        "color": "#ffffff",
+        "padding": "12px 24px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "600"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

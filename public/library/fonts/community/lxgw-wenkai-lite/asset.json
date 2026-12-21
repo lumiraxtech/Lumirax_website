@@ -1,0 +1,43 @@
+{
+  "id": "community-font-lxgw-wenkai-lite",
+  "name": "霞鶩文楷輕便版（LXGW WenKai Lite）",
+  "type": "font",
+  "category": "中文字型",
+  "tags": "霞鶩文楷輕便版（LXGW WenKai Lite） 精簡字集文楷（適合內嵌或輕量載入） 中文 字體 開源 both",
+  "path": "/library/fonts/community/lxgw-wenkai-lite/family.css",
+  "sha256": "5834702913876f199f8829340da45a08bb6536764364f687668d1f5a425fc5f7",
+  "license": "OFL-1.1",
+  "source": "https://github.com/lxgw/LxgwWenKai-Lite",
+  "author": "lxgw",
+  "meta": {
+    "family": "WebsiteFont-lxgw-wenkai-lite",
+    "css": "/library/fonts/community/lxgw-wenkai-lite/family.css",
+    "folder": "中文",
+    "languageLabel": "中文／漢字",
+    "verifiedHanCharacters": 19242,
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/community/lxgw-wenkai-lite/family.css",
+      "/library/fonts/community/lxgw-wenkai-lite/f799a538a3355877.ttf"
+    ],
+    "licensePath": "/library/licenses/community-lxgw-wenkai-lite-OFL.txt",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "fileCount": 1,
+    "countsAs": 1,
+    "description": "精簡字集文楷（適合內嵌或輕量載入）",
+    "sourceFile": "fonts/TTF/LXGWWenKaiLite-Regular.ttf",
+    "fontSha256": "f799a538a3355877e597a0ae04050e897932c9ae7689eb9227c2953c5dd549ea",
+    "licenseFile": "OFL.txt",
+    "productionEvidence": {
+      "reviewed": true,
+      "reference": "gemini-chinese-fonts-001.json",
+      "method": "Gemini協作審選；作者公開原檔、OFL原文、字型簽頭與cmap漢字支援核對；只取一個字重、不拆子集計數",
+      "date": "2026-12-17"
+    }
+  }
+}

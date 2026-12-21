@@ -1,0 +1,222 @@
+{
+  "id": "n-f5e6f2c94de7ce39-1",
+  "name": "空間聲學與照明設備展示預約頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#15171a",
+    "color": "#f3f4f6",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-f5e6f2c94de7ce39-2",
+      "name": "空間聲學與照明設備展示預約頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 1fr",
+        "gap": "32px",
+        "maxWidth": "1140px",
+        "margin": "0 auto"
+      },
+      "children": [
+        {
+          "id": "n-f5e6f2c94de7ce39-3",
+          "name": "空間聲學與照明設備展示預約頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-f5e6f2c94de7ce39-4",
+              "name": "光環境與聲學設備展示預約",
+              "type": "heading",
+              "props": {
+                "text": "光環境與聲學設備展示預約",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "25px",
+                "fontWeight": "600",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-f5e6f2c94de7ce39-5",
+              "name": "於示範空間體驗建築線性燈具演色表現與吸音模組量測，支援設計案事前排演。",
+              "type": "text",
+              "props": {
+                "text": "於示範空間體驗建築線性燈具演色表現與吸音模組量測，支援設計案事前排演。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#9ca3af"
+              },
+              "children": []
+            },
+            {
+              "id": "n-f5e6f2c94de7ce39-6",
+              "name": "預約信箱：spatial-lab@example-archspace.org｜(02) 7700-1388",
+              "type": "text",
+              "props": {
+                "text": "預約信箱：spatial-lab@example-archspace.org｜(02) 7700-1388"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#fcd34d"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-f5e6f2c94de7ce39-7",
+          "name": "空間聲學與照明設備展示預約頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "12px",
+            "padding": "20px",
+            "background": "#1f2328",
+            "border": "1px solid #323842",
+            "borderRadius": "6px"
+          },
+          "children": [
+            {
+              "id": "n-f5e6f2c94de7ce39-8",
+              "name": "室內建築中庭光影與結構層次",
+              "type": "image",
+              "props": {
+                "src": "/library/generated/gemini-architecture-06.png",
+                "alt": "室內建築中庭光影與結構層次"
+              },
+              "style": {
+                "width": "100%",
+                "height": "125px",
+                "objectFit": "cover",
+                "borderRadius": "4px"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "height": "auto",
+                  "maxHeight": 430
+                }
+              }
+            },
+            {
+              "id": "n-f5e6f2c94de7ce39-9",
+              "name": "空間聲學與照明設備展示預約頁尾",
+              "type": "grid",
+              "props": {},
+              "style": {
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "n-f5e6f2c94de7ce39-10",
+                  "name": "預約示範場次",
+                  "type": "button",
+                  "props": {
+                    "text": "預約示範場次",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 16px",
+                    "background": "#f59e0b",
+                    "color": "#111827",
+                    "borderRadius": "4px",
+                    "fontSize": "13px",
+                    "fontWeight": "600"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "n-f5e6f2c94de7ce39-11",
+                  "name": "照明設備清單",
+                  "type": "button",
+                  "props": {
+                    "text": "照明設備清單",
+                    "href": "/equipment"
+                  },
+                  "style": {
+                    "display": "inline-flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "padding": "10px 16px",
+                    "background": "#2b3038",
+                    "color": "#f3f4f6",
+                    "borderRadius": "4px",
+                    "fontSize": "13px"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

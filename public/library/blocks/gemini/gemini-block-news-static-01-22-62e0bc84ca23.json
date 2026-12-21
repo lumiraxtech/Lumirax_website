@@ -1,0 +1,158 @@
+{
+  "id": "n-e2c809c048d4431c-1",
+  "name": "高更新率螢幕延遲實測短報",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "64px 32px",
+    "background": "#120f24",
+    "color": "#ede9fe"
+  },
+  "children": [
+    {
+      "id": "n-e2c809c048d4431c-2",
+      "name": "高更新率螢幕延遲實測短報",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "36px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-e2c809c048d4431c-3",
+          "name": "高更新率螢幕延遲實測短報",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-e2c809c048d4431c-4",
+              "name": "硬體實測短報",
+              "type": "text",
+              "props": {
+                "text": "硬體實測短報"
+              },
+              "style": {
+                "fontSize": "13px",
+                "fontWeight": "700",
+                "color": "#38bdf8"
+              },
+              "children": []
+            },
+            {
+              "id": "n-e2c809c048d4431c-5",
+              "name": "動態畫面拖影抑制調校後，高速鏡頭平移更清晰",
+              "type": "heading",
+              "props": {
+                "text": "動態畫面拖影抑制調校後，高速鏡頭平移更清晰",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "27px",
+                "fontWeight": "700",
+                "lineHeight": "1.3",
+                "color": "#ffffff"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-e2c809c048d4431c-6",
+              "name": "實測在穩定高幀率輸出下，過驅動參數若設定過高反而會產生反向殘影，建議依場景微調。",
+              "type": "text",
+              "props": {
+                "text": "實測在穩定高幀率輸出下，過驅動參數若設定過高反而會產生反向殘影，建議依場景微調。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#ddd6fe"
+              },
+              "children": []
+            },
+            {
+              "id": "n-e2c809c048d4431c-7",
+              "name": "洽詢電競場館建置",
+              "type": "button",
+              "props": {
+                "text": "洽詢電競場館建置",
+                "href": "/contact"
+              },
+              "style": {
+                "padding": "11px 20px",
+                "background": "#38bdf8",
+                "color": "#082f49",
+                "borderRadius": "8px",
+                "fontSize": "14px",
+                "fontWeight": "700",
+                "display": "inline-block",
+                "maxWidth": "210px",
+                "textAlign": "center"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-e2c809c048d4431c-8",
+          "name": "電競桌機與高更新率顯示器競技配置",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-gaming-05.png",
+            "alt": "電競桌機與高更新率顯示器競技配置"
+          },
+          "style": {
+            "width": "100%",
+            "height": "320px",
+            "objectFit": "cover",
+            "borderRadius": "10px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

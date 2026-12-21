@@ -1,0 +1,44 @@
+{
+  "id": "polyhaven-model-plastic_crate_01",
+  "name": "塑膠物流箱 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "塑膠物流箱 倉儲周轉與零件搬運展示、標準化物流容器視覺 beverage crate milk crate storage crate box garage workshop retail 三維 產品 實物",
+  "path": "/library/models/polyhaven/plastic_crate_01/2463439dbea46e66.glb",
+  "sha256": "2463439dbea46e6626d5677087d1f94e884239666fce1e20529026d49c0e5011",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/plastic_crate_01",
+  "author": "PierreB3D",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/plastic_crate_01/2463439dbea46e66.glb",
+    "cover": "/library/models/polyhaven/plastic_crate_01/preview.png",
+    "countsAs": 1,
+    "description": "倉儲周轉與零件搬運展示、標準化物流容器視覺",
+    "sourceModelId": "plastic_crate_01",
+    "polycount": 18320,
+    "meshCount": 1,
+    "partNames": [
+      "plastic_crate_01"
+    ],
+    "sourceHashes": {
+      "gltf": "42556fc8e39e5834ebf474dff79d4c0524fd3074be6c86c0c6704a10be8b3756",
+      "plastic_crate_01.bin": "59b307238a27f304739aeef0b1c9622d1e4efb31a96d805d2cfc0c461f9bb06d",
+      "textures/plastic_crate_01_nor_gl_1k.jpg": "6f0c44778216d50672d6a23660b22dec8b96bb6e71518d699c24630c34cf9217",
+      "textures/plastic_crate_01_diff_1k.jpg": "d9109a42e397e39bbd7f42976d93122dbd5ccdef8ff64bce353571e1c1b994f6",
+      "textures/plastic_crate_01_arm_1k.jpg": "9a4af28d6fe8d5459a3c1a8706c0f8877221873ac9b83de580e6cfa63c3ecaa0"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "db50daed92f57c02e740328ce732ee4b3e53516ee34a5429fb4ee530418f0b64",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

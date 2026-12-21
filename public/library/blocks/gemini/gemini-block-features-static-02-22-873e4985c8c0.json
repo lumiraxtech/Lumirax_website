@@ -1,0 +1,301 @@
+{
+  "id": "n-47e72d3b817a307c-1",
+  "name": "直播場景切換與即時互動整合",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#111827",
+    "color": "#f9fafb"
+  },
+  "children": [
+    {
+      "id": "n-47e72d3b817a307c-2",
+      "name": "順暢切換實況畫面，兼顧遊戲幀率",
+      "type": "heading",
+      "props": {
+        "text": "順暢切換實況畫面，兼顧遊戲幀率",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-47e72d3b817a307c-3",
+      "name": "將鏡頭、戰局畫面與互動提示整合於單一工作流，降低轉播操作負擔。",
+      "type": "text",
+      "props": {
+        "text": "將鏡頭、戰局畫面與互動提示整合於單一工作流，降低轉播操作負擔。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#9ca3af",
+        "margin": "0 auto 28px auto",
+        "maxWidth": "640px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-47e72d3b817a307c-4",
+      "name": "直播場景切換與即時互動整合",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+        "gap": "18px",
+        "maxWidth": "1040px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-47e72d3b817a307c-5",
+          "name": "直播場景切換與即時互動整合",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#1f2937",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-47e72d3b817a307c-6",
+              "name": "一鍵場景轉場",
+              "type": "heading",
+              "props": {
+                "text": "一鍵場景轉場",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#f472b6",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-47e72d3b817a307c-7",
+              "name": "賽前分析、對戰畫面與賽後總結快速切換，節奏不卡頓。",
+              "type": "text",
+              "props": {
+                "text": "賽前分析、對戰畫面與賽後總結快速切換，節奏不卡頓。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d1d5db",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-47e72d3b817a307c-8",
+          "name": "直播場景切換與即時互動整合",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#1f2937",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-47e72d3b817a307c-9",
+              "name": "硬體編碼分流",
+              "type": "heading",
+              "props": {
+                "text": "硬體編碼分流",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#f472b6",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-47e72d3b817a307c-10",
+              "name": "減輕主運算核心負擔，維持高幀率畫面輸出與錄製。",
+              "type": "text",
+              "props": {
+                "text": "減輕主運算核心負擔，維持高幀率畫面輸出與錄製。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d1d5db",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-47e72d3b817a307c-11",
+          "name": "直播場景切換與即時互動整合",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#1f2937",
+            "padding": "20px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-47e72d3b817a307c-12",
+              "name": "精彩片段標記",
+              "type": "heading",
+              "props": {
+                "text": "精彩片段標記",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "17px",
+                "fontWeight": "600",
+                "color": "#f472b6",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-47e72d3b817a307c-13",
+              "name": "即時標註關鍵操作時間點，方便賽後剪輯與精華整理。",
+              "type": "text",
+              "props": {
+                "text": "即時標註關鍵操作時間點，方便賽後剪輯與精華整理。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#d1d5db",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-47e72d3b817a307c-14",
+      "name": "直播場景切換與即時互動整合",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-47e72d3b817a307c-15",
+          "name": "了解實況與分析軟體",
+          "type": "button",
+          "props": {
+            "text": "了解實況與分析軟體",
+            "href": "/software"
+          },
+          "style": {
+            "background": "#db2777",
+            "color": "#ffffff",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "700"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

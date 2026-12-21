@@ -1,0 +1,157 @@
+{
+  "id": "n-d2bbe85b81a6130e-1",
+  "name": "當代策展與創意工具橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr 1.1fr",
+    "gap": "40px",
+    "padding": "60px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f6f3ec",
+    "color": "#1c1917"
+  },
+  "children": [
+    {
+      "id": "n-d2bbe85b81a6130e-2",
+      "name": "當代策展與創意工具橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-d2bbe85b81a6130e-3",
+          "name": "當代策展與創意工具橫幅",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/palette.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-d2bbe85b81a6130e-4",
+          "name": "讓每一次創作皆保有獨特筆觸與節奏",
+          "type": "heading",
+          "props": {
+            "text": "讓每一次創作皆保有獨特筆觸與節奏",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#1c1917",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-d2bbe85b81a6130e-5",
+          "name": "結合數位工作流與策展思維，協助創作者與出版團隊整理、延伸並分享多元作品。",
+          "type": "text",
+          "props": {
+            "text": "結合數位工作流與策展思維，協助創作者與出版團隊整理、延伸並分享多元作品。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.65,
+            "color": "#44403c",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-d2bbe85b81a6130e-6",
+          "name": "查看創作平台",
+          "type": "button",
+          "props": {
+            "text": "查看創作平台",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#9a3412",
+            "color": "#fff7ed",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-d2bbe85b81a6130e-7",
+      "name": "文創與視覺設計作品場景",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-01.png",
+        "alt": "文創與視覺設計作品場景"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

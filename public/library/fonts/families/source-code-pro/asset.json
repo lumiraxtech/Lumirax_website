@@ -1,0 +1,59 @@
+{
+  "id": "font-source-code-pro",
+  "name": "Source Code Pro",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Source Code Pro source-code-pro 英文 字體 英文字型 monospace",
+  "path": "/library/fonts/families/source-code-pro/family.css",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/source-code-pro",
+  "author": "Fontsource / Google Fonts contributors",
+  "sha256": "3e3cd93c98902ec8b886f98aaa4189ac0c3abbb51a8bed102ff6272abdff6092",
+  "meta": {
+    "family": "Source Code Pro",
+    "css": "/library/fonts/families/source-code-pro/family.css",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/source-code-pro/family.css",
+      "/library/fonts/families/source-code-pro/source-code-pro-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/source-code-pro/source-code-pro-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/source-code-pro/source-code-pro-cyrillic-400-normal.woff2",
+      "/library/fonts/families/source-code-pro/source-code-pro-cyrillic-400-normal.woff",
+      "/library/fonts/families/source-code-pro/source-code-pro-greek-ext-400-normal.woff2",
+      "/library/fonts/families/source-code-pro/source-code-pro-greek-ext-400-normal.woff",
+      "/library/fonts/families/source-code-pro/source-code-pro-greek-400-normal.woff2",
+      "/library/fonts/families/source-code-pro/source-code-pro-greek-400-normal.woff",
+      "/library/fonts/families/source-code-pro/source-code-pro-vietnamese-400-normal.woff2",
+      "/library/fonts/families/source-code-pro/source-code-pro-vietnamese-400-normal.woff",
+      "/library/fonts/families/source-code-pro/source-code-pro-latin-ext-400-normal.woff2",
+      "/library/fonts/families/source-code-pro/source-code-pro-latin-ext-400-normal.woff",
+      "/library/fonts/families/source-code-pro/source-code-pro-latin-400-normal.woff2",
+      "/library/fonts/families/source-code-pro/source-code-pro-latin-400-normal.woff",
+      "/library/fonts/families/source-code-pro/source-code-pro-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/source-code-pro/source-code-pro-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/source-code-pro/source-code-pro-cyrillic-700-normal.woff2",
+      "/library/fonts/families/source-code-pro/source-code-pro-cyrillic-700-normal.woff",
+      "/library/fonts/families/source-code-pro/source-code-pro-greek-ext-700-normal.woff2",
+      "/library/fonts/families/source-code-pro/source-code-pro-greek-ext-700-normal.woff",
+      "/library/fonts/families/source-code-pro/source-code-pro-greek-700-normal.woff2",
+      "/library/fonts/families/source-code-pro/source-code-pro-greek-700-normal.woff",
+      "/library/fonts/families/source-code-pro/source-code-pro-vietnamese-700-normal.woff2",
+      "/library/fonts/families/source-code-pro/source-code-pro-vietnamese-700-normal.woff",
+      "/library/fonts/families/source-code-pro/source-code-pro-latin-ext-700-normal.woff2",
+      "/library/fonts/families/source-code-pro/source-code-pro-latin-ext-700-normal.woff",
+      "/library/fonts/families/source-code-pro/source-code-pro-latin-700-normal.woff2",
+      "/library/fonts/families/source-code-pro/source-code-pro-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-source-code-pro.txt",
+    "package": "@fontsource/source-code-pro",
+    "version": "5.3.2",
+    "integrity": "sha512-pQX3lBJMQ+GXkMUy3zuRX5y4TUdeugcSqK6zsAJ3uEP2n54MArqx/S9f1y5JEzmfrm7kZWUQpQrfVWAoxr6ksA==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 28
+  }
+}

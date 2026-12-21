@@ -1,0 +1,200 @@
+{
+  "id": "n-e0408f85c885bcec-1",
+  "name": "雷射干涉儀光路對準與環境補償流程",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "56px 28px",
+    "margin": "0",
+    "background": "#ffffff",
+    "color": "#0f172a",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-e0408f85c885bcec-2",
+      "name": "雷射干涉儀光路校準與補償步驟",
+      "type": "heading",
+      "props": {
+        "text": "雷射干涉儀光路校準與補償步驟",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#0369a1",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-e0408f85c885bcec-3",
+      "name": "先鎖定分光鏡與反射鏡同軸光路，再輸入環境氣壓與溫度參數（虛構示範：20.0°C / 1013 hPa）。",
+      "type": "text",
+      "props": {
+        "text": "先鎖定分光鏡與反射鏡同軸光路，再輸入環境氣壓與溫度參數（虛構示範：20.0°C / 1013 hPa）。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#334155",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-e0408f85c885bcec-4",
+      "name": "精密光學實驗桌面與量測設備",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-04.png",
+        "alt": "精密光學實驗桌面與量測設備"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "#f1f5f9",
+        "border": "1px solid #cbd5e1",
+        "borderRadius": "8px",
+        "display": "block",
+        "width": "100%",
+        "height": "230px",
+        "objectFit": "cover"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-e0408f85c885bcec-5",
+      "name": "雷射干涉儀光路對準與環境補償流程",
+      "type": "grid",
+      "props": {
+        "backgroundImage": ""
+      },
+      "style": {
+        "padding": "14px",
+        "margin": "0 0 20px 0",
+        "background": "#f8fafc",
+        "color": "#0f172a",
+        "border": "1px solid #e2e8f0",
+        "borderRadius": "6px",
+        "display": "grid",
+        "gap": "10px",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))"
+      },
+      "children": [
+        {
+          "id": "n-e0408f85c885bcec-6",
+          "name": "步驟一：光斑中心重疊確認",
+          "type": "text",
+          "props": {
+            "text": "步驟一：光斑中心重疊確認"
+          },
+          "style": {
+            "padding": "8px",
+            "margin": "0",
+            "background": "#ffffff",
+            "color": "#0f172a",
+            "border": "1px solid #cbd5e1",
+            "borderRadius": "4px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "center"
+          },
+          "children": []
+        },
+        {
+          "id": "n-e0408f85c885bcec-7",
+          "name": "步驟二：折射率補償計算（示範）",
+          "type": "text",
+          "props": {
+            "text": "步驟二：折射率補償計算（示範）"
+          },
+          "style": {
+            "padding": "8px",
+            "margin": "0",
+            "background": "#ffffff",
+            "color": "#0f172a",
+            "border": "1px solid #cbd5e1",
+            "borderRadius": "4px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-e0408f85c885bcec-8",
+      "name": "查看光學量測設備",
+      "type": "button",
+      "props": {
+        "text": "查看光學量測設備",
+        "href": "/equipment"
+      },
+      "style": {
+        "padding": "11px 20px",
+        "margin": "0",
+        "background": "#0284c7",
+        "color": "#ffffff",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "600",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

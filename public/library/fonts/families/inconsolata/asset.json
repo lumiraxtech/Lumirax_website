@@ -1,0 +1,52 @@
+{
+  "id": "font-inconsolata",
+  "name": "Inconsolata",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Inconsolata inconsolata 等寬 設定檔範例、協作 Webhook  Payload 與清晰等寬內文 英文 字體",
+  "path": "/library/fonts/families/inconsolata/family.css",
+  "sha256": "ce2d00dd8f3e240520b55d447c2713630b213904754c6ff2570a5da5b53c36db",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/inconsolata",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Inconsolata",
+    "css": "/library/fonts/families/inconsolata/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/inconsolata/family.css",
+      "/library/fonts/families/inconsolata/inconsolata-vietnamese-400-normal.woff2",
+      "/library/fonts/families/inconsolata/inconsolata-vietnamese-400-normal.woff",
+      "/library/fonts/families/inconsolata/inconsolata-latin-ext-400-normal.woff2",
+      "/library/fonts/families/inconsolata/inconsolata-latin-ext-400-normal.woff",
+      "/library/fonts/families/inconsolata/inconsolata-latin-400-normal.woff2",
+      "/library/fonts/families/inconsolata/inconsolata-latin-400-normal.woff",
+      "/library/fonts/families/inconsolata/inconsolata-vietnamese-700-normal.woff2",
+      "/library/fonts/families/inconsolata/inconsolata-vietnamese-700-normal.woff",
+      "/library/fonts/families/inconsolata/inconsolata-latin-ext-700-normal.woff2",
+      "/library/fonts/families/inconsolata/inconsolata-latin-ext-700-normal.woff",
+      "/library/fonts/families/inconsolata/inconsolata-latin-700-normal.woff2",
+      "/library/fonts/families/inconsolata/inconsolata-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-inconsolata.txt",
+    "package": "@fontsource/inconsolata",
+    "version": "5.3.1",
+    "integrity": "sha512-ofXjWY8M8gH/Q4FqekVEECfo3I+ArSNoav/shIynW0G/1UoyxY7qCdC8uCfQeYNoHZrclHLm8vOkwRG6ThDIMg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 12,
+    "countsAs": 1,
+    "description": "等寬 · 設定檔範例、協作 Webhook  Payload 與清晰等寬內文",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

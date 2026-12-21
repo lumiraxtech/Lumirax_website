@@ -1,0 +1,68 @@
+{
+  "id": "font-source-sans-pro",
+  "name": "Source Sans Pro",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Source Sans Pro source-sans-pro 無襯線 企業軟體說明文件、技術部落格與長期閱讀內文 英文 字體",
+  "path": "/library/fonts/families/source-sans-pro/family.css",
+  "sha256": "fbd982fbcbacbe2fb4c67396eb0fe785885a14fe7ccf0c57008eafaa3b0a7b79",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/source-sans-pro",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Source Sans Pro",
+    "css": "/library/fonts/families/source-sans-pro/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/source-sans-pro/family.css",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-cyrillic-ext-400-normal.woff2",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-cyrillic-ext-400-normal.woff",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-cyrillic-400-normal.woff2",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-cyrillic-400-normal.woff",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-greek-ext-400-normal.woff2",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-greek-ext-400-normal.woff",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-greek-400-normal.woff2",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-greek-400-normal.woff",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-vietnamese-400-normal.woff2",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-vietnamese-400-normal.woff",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-latin-ext-400-normal.woff2",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-latin-ext-400-normal.woff",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-latin-400-normal.woff2",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-latin-400-normal.woff",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-cyrillic-ext-700-normal.woff2",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-cyrillic-ext-700-normal.woff",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-cyrillic-700-normal.woff2",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-cyrillic-700-normal.woff",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-greek-ext-700-normal.woff2",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-greek-ext-700-normal.woff",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-greek-700-normal.woff2",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-greek-700-normal.woff",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-vietnamese-700-normal.woff2",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-vietnamese-700-normal.woff",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-latin-ext-700-normal.woff2",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-latin-ext-700-normal.woff",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-latin-700-normal.woff2",
+      "/library/fonts/families/source-sans-pro/source-sans-pro-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-source-sans-pro.txt",
+    "package": "@fontsource/source-sans-pro",
+    "version": "5.3.1",
+    "integrity": "sha512-9MhzXLh4F7fvldvvZtswkujFgMFLkIo0W9bYSps4KO2mpWLzSmSwQbFNt03ePyOO3kTCw+kwSk6hmv9yXWV+Jg==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 28,
+    "countsAs": 1,
+    "description": "無襯線 · 企業軟體說明文件、技術部落格與長期閱讀內文",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "font-kode-mono",
+  "name": "Kode Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Kode Mono kode-mono 等寬 前端協作平台程式碼、開發者工具與現代等寬字體 英文 字體",
+  "path": "/library/fonts/families/kode-mono/family.css",
+  "sha256": "09e973988fa1699d5266a5b6297d04d754aad1b709131204ee721cb72a8a5aa5",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/kode-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Kode Mono",
+    "css": "/library/fonts/families/kode-mono/family.css",
+    "folder": "英文",
+    "weights": [
+      400,
+      700
+    ],
+    "files": [
+      "/library/fonts/families/kode-mono/family.css",
+      "/library/fonts/families/kode-mono/kode-mono-latin-ext-400-normal.woff2",
+      "/library/fonts/families/kode-mono/kode-mono-latin-ext-400-normal.woff",
+      "/library/fonts/families/kode-mono/kode-mono-latin-400-normal.woff2",
+      "/library/fonts/families/kode-mono/kode-mono-latin-400-normal.woff",
+      "/library/fonts/families/kode-mono/kode-mono-latin-ext-700-normal.woff2",
+      "/library/fonts/families/kode-mono/kode-mono-latin-ext-700-normal.woff",
+      "/library/fonts/families/kode-mono/kode-mono-latin-700-normal.woff2",
+      "/library/fonts/families/kode-mono/kode-mono-latin-700-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-kode-mono.txt",
+    "package": "@fontsource/kode-mono",
+    "version": "5.3.2",
+    "integrity": "sha512-DLpYOwaZIKwPdSvxv1ial+jVXy0p1eM2BuJVMXjD45Qj0jzoQ14HXptEciDoZvnNX4Q9z94q6FSWN2W2VclNtQ==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 8,
+    "countsAs": 1,
+    "description": "等寬 · 前端協作平台程式碼、開發者工具與現代等寬字體",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "n-8d95fe9ffff37242-1",
+  "name": "藝文展演策展空間申請頁尾",
+  "type": "section",
+  "props": {},
+  "style": {
+    "background": "#f8f8f7",
+    "color": "#18181b",
+    "padding": "68px 32px",
+    "display": "block"
+  },
+  "children": [
+    {
+      "id": "n-8d95fe9ffff37242-2",
+      "name": "藝文展演策展空間申請頁尾",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.2fr 0.8fr",
+        "gap": "36px",
+        "maxWidth": "1120px",
+        "margin": "0 auto",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-8d95fe9ffff37242-3",
+          "name": "藝文展演策展空間申請頁尾",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gap": "14px"
+          },
+          "children": [
+            {
+              "id": "n-8d95fe9ffff37242-4",
+              "name": "策展空間申請與檔期洽詢",
+              "type": "heading",
+              "props": {
+                "text": "策展空間申請與檔期洽詢",
+                "level": 2
+              },
+              "style": {
+                "fontSize": "26px",
+                "fontWeight": "500",
+                "color": "#111111"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-8d95fe9ffff37242-5",
+              "name": "歡迎視覺藝術、空間裝置與跨領域展演提案，提供展場平面圖與燈光配置諮詢。",
+              "type": "text",
+              "props": {
+                "text": "歡迎視覺藝術、空間裝置與跨領域展演提案，提供展場平面圖與燈光配置諮詢。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.7",
+                "color": "#52525b"
+              },
+              "children": []
+            },
+            {
+              "id": "n-8d95fe9ffff37242-6",
+              "name": "空間申請信箱：space-apply@example-gallery.org｜(02) 7700-3510",
+              "type": "text",
+              "props": {
+                "text": "空間申請信箱：space-apply@example-gallery.org｜(02) 7700-3510"
+              },
+              "style": {
+                "fontSize": "14px",
+                "color": "#27272a"
+              },
+              "children": []
+            },
+            {
+              "id": "n-8d95fe9ffff37242-7",
+              "name": "申請策展空間",
+              "type": "button",
+              "props": {
+                "text": "申請策展空間",
+                "href": "/contact"
+              },
+              "style": {
+                "display": "inline-flex",
+                "alignItems": "center",
+                "justifyContent": "center",
+                "padding": "11px 22px",
+                "background": "#18181b",
+                "color": "#ffffff",
+                "borderRadius": "999px",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "width": "fit-content"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-8d95fe9ffff37242-8",
+          "name": "明亮畫廊展廳空間與壁面作品",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-creative-02.png",
+            "alt": "明亮畫廊展廳空間與壁面作品"
+          },
+          "style": {
+            "width": "100%",
+            "height": "225px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

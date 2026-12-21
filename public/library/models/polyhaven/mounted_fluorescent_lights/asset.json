@@ -1,0 +1,51 @@
+{
+  "id": "polyhaven-model-mounted_fluorescent_lights",
+  "name": "吸頂式日光燈具 · 完整三維模型",
+  "type": "model",
+  "category": "產品與設備",
+  "tags": "吸頂式日光燈具 辦公室與無塵室照明展示、均勻空間照明配置 workshop fluorescent_tube utility_lighting garage_light workshop_light shed garage 三維 產品 實物",
+  "path": "/library/models/polyhaven/mounted_fluorescent_lights/967bf6055c6f2dee.glb",
+  "sha256": "967bf6055c6f2dee4e420a167f3dc227b4c6ede70ddda8ec4b9b9ce0e46d236d",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/mounted_fluorescent_lights",
+  "author": "Ulan Cabanilla",
+  "meta": {
+    "folder": "產品與設備",
+    "modelSrc": "/library/models/polyhaven/mounted_fluorescent_lights/967bf6055c6f2dee.glb",
+    "cover": "/library/models/polyhaven/mounted_fluorescent_lights/preview.png",
+    "countsAs": 1,
+    "description": "辦公室與無塵室照明展示、均勻空間照明配置",
+    "sourceModelId": "mounted_fluorescent_lights",
+    "polycount": 17820,
+    "meshCount": 7,
+    "partNames": [
+      "mounted_fluorescent_lights_a",
+      "mounted_fluorescent_lights_f",
+      "mounted_fluorescent_lights_d",
+      "mounted_fluorescent_lights_b",
+      "mounted_fluorescent_lights_g",
+      "mounted_fluorescent_lights_e",
+      "mounted_fluorescent_lights_c"
+    ],
+    "sourceHashes": {
+      "gltf": "7a56f167fe7074f4e4d4f314f72c5aa8b01c191394ee5ecb0b3461a240441b4a",
+      "mounted_fluorescent_lights.bin": "587851c1b4e09e4cf3438f3d8bb084d4591f6be3a7bb1b4324b84af97b3c5f03",
+      "textures/mounted_fluorescent_lights_nor_gl_1k.jpg": "3a4504ed0f70061994b37c9ef512e7a2a7e0b7680a977add1643226ae56ea60d",
+      "textures/mounted_fluorescent_lights_diff_1k.jpg": "8e56f625c04198792d8e9e5551137cbbd399072c26fe27827b37734afd584ea1",
+      "textures/mounted_fluorescent_lights_arm_1k.jpg": "6bb051b47c5e684f7d981595e7a88c3f41989621dc4b8c9460dba989e6421438",
+      "textures/mounted_fluorescent_lights_emission_1k.jpg": "185aaca71b4c9d908be69440b807769ce9b2a6472d3a8396755394029196ea59"
+    },
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/bea15bf2bd0090e3",
+      "method": "Gemini 審選；Poly Haven CC0 原幾何與1k貼圖完整打包GLB，逐檔MD5與SHA256核對；縮圖自行渲染；自行渲染480×400縮圖與非空影像核對",
+      "date": "2026-12-17"
+    },
+    "previewSha256": "1a872873b0328dd6807bd7b5d95934443334be96ec3f43a590b761558cbf137d",
+    "previewDimensions": {
+      "width": 480,
+      "height": 400
+    },
+    "licensePath": "/library/licenses/polyhaven-models-CC0.txt"
+  }
+}

@@ -1,0 +1,17 @@
+import {cp,copyFile,readFile,writeFile,mkdir} from 'node:fs/promises';
+import {DatabaseSync} from 'node:sqlite';
+import {resolve} from 'node:path';
+import {createHash} from 'node:crypto';
+const dir=resolve('maintenance/records/20261216_直覺工作台');
+await mkdir(dir,{recursive:true});
+const db=new DatabaseSync(resolve('.studio-data/studio.sqlite'),{readOnly:true});
+const active=db.prepare("SELECT document FROM production_jobs").all().map(r=>JSON.parse(r.document)).filter(j=>['queued','running'].includes(j.status));
+if(active.length)throw new Error('仍有製作中的工作，不提升候選版');
+const backup=resolve(dir,'pre-promote-'+Date.now()+'.sqlite');
+db.prepare('VACUUM INTO ?').run(backup);db.close();
+await cp('dist/candidate/editor/assets','dist/editor/assets',{recursive:true});
+for(const file of ['site.js','site.css'])await copyFile('dist/candidate/site/'+file,'dist/site/'+file);
+await copyFile('dist/candidate/editor/index.html','dist/editor/index.html');
+const hash=async file=>createHash('sha256').update(await readFile(file)).digest('hex');
+const result={version:'0.4.0',promoted:new Date().toISOString(),backup,editorIndex:await hash('dist/editor/index.html'),siteJs:await hash('dist/site/site.js'),siteCss:await hash('dist/site/site.css'),note:'僅提升本專案候選程式；沒有替換主要資料庫、正式發布或改動母系統。'};
+await writeFile(resolve(dir,'verified-build.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result));

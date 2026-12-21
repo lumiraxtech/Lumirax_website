@@ -1,0 +1,173 @@
+{
+  "id": "n-2bbf93c81be358c8-1",
+  "name": "對戰回放片段剪輯與戰術複盤順序",
+  "type": "section",
+  "props": {
+    "backgroundImage": ""
+  },
+  "style": {
+    "padding": "54px 28px",
+    "margin": "0",
+    "background": "#10141d",
+    "color": "#e2e8f0",
+    "border": "none",
+    "borderRadius": "0px",
+    "display": "block",
+    "gap": "16px",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "1.6",
+    "textAlign": "left"
+  },
+  "children": [
+    {
+      "id": "n-2bbf93c81be358c8-2",
+      "name": "對戰回放標記與戰術複盤順序",
+      "type": "heading",
+      "props": {
+        "text": "對戰回放標記與戰術複盤順序",
+        "level": 2
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 10px 0",
+        "background": "transparent",
+        "color": "#2dd4bf",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "26px",
+        "fontWeight": "700",
+        "textAlign": "left"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-2bbf93c81be358c8-3",
+      "name": "標記關鍵交戰時間點 → 對照經濟與資源變化（示範數據皆為虛構）→ 整理下一局調整重點。",
+      "type": "text",
+      "props": {
+        "text": "標記關鍵交戰時間點 → 對照經濟與資源變化（示範數據皆為虛構）→ 整理下一局調整重點。"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0 0 20px 0",
+        "background": "transparent",
+        "color": "#94a3b8",
+        "border": "none",
+        "borderRadius": "0px",
+        "display": "block",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-2bbf93c81be358c8-4",
+      "name": "對戰回放片段剪輯與戰術複盤順序",
+      "type": "grid",
+      "props": {
+        "backgroundImage": ""
+      },
+      "style": {
+        "padding": "14px",
+        "margin": "0 0 20px 0",
+        "background": "#182030",
+        "color": "#e2e8f0",
+        "border": "1px solid #283548",
+        "borderRadius": "8px",
+        "display": "grid",
+        "gap": "12px",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))"
+      },
+      "children": [
+        {
+          "id": "n-2bbf93c81be358c8-5",
+          "name": "階段 1：時間軸事件標記",
+          "type": "text",
+          "props": {
+            "text": "階段 1：時間軸事件標記"
+          },
+          "style": {
+            "padding": "10px",
+            "margin": "0",
+            "background": "#10141d",
+            "color": "#5eead4",
+            "border": "1px solid #115e59",
+            "borderRadius": "4px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-2bbf93c81be358c8-6",
+          "name": "階段 2：分路與團戰決策回顧",
+          "type": "text",
+          "props": {
+            "text": "階段 2：分路與團戰決策回顧"
+          },
+          "style": {
+            "padding": "10px",
+            "margin": "0",
+            "background": "#10141d",
+            "color": "#5eead4",
+            "border": "1px solid #115e59",
+            "borderRadius": "4px",
+            "display": "block",
+            "fontSize": "14px",
+            "fontWeight": "600",
+            "textAlign": "left"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-2bbf93c81be358c8-7",
+      "name": "探索戰術分析軟體",
+      "type": "button",
+      "props": {
+        "text": "探索戰術分析軟體",
+        "href": "/software"
+      },
+      "style": {
+        "padding": "11px 22px",
+        "margin": "0",
+        "background": "#14b8a6",
+        "color": "#042f2e",
+        "border": "none",
+        "borderRadius": "6px",
+        "display": "inline-block",
+        "fontSize": "15px",
+        "fontWeight": "700",
+        "textAlign": "center"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

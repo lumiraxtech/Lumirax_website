@@ -1,0 +1,408 @@
+[
+  {
+    "id": "flaticon-cpu-780477",
+    "name": "CPU 晶片 · Magnific",
+    "type": "icon",
+    "category": "上傳",
+    "tags": "CPU 晶片 · Magnific",
+    "path": "/library/uploads/ed9b98cc-3b4f-44cb-b2c6-f77bba644aac.webp",
+    "license": "Flaticon（依下載授權）",
+    "source": "https://www.flaticon.com/free-icon/cpu_780477",
+    "author": "Magnific",
+    "sha256": "5aeec4314332dcc2b73ab8047e77c9e7eea0bea929b45c3437233f7eccffeda9",
+    "favorite": 0,
+    "meta": {
+      "countsAs": 1,
+      "animated": false,
+      "attributionRequired": true,
+      "attribution": {
+        "author": "Magnific",
+        "url": "https://www.flaticon.com/free-icon/cpu_780477",
+        "provider": "Flaticon"
+      },
+      "licenseNote": "Free for personal and commercial purpose with attribution. Chip icons created by Magnific - Flaticon. https://www.flaticon.com/free-icons/chip"
+    },
+    "deleted_at": null
+  },
+  {
+    "id": "demo-product-explosion",
+    "name": "模組化設備 · 分解與回組",
+    "type": "video",
+    "category": "我的生成與編輯",
+    "tags": "生成 編輯 product 產品分解後回組，3 秒，緩慢穩定展示實際零件。",
+    "path": "/library/generated/db59477c-93e4-4464-822e-bc29617f6325.mp4",
+    "license": "CC0",
+    "source": "本機渲染／非破壞編輯",
+    "author": "工作區使用者",
+    "sha256": "0409bafb75fc9c0b802a5b83e22b64ff177466ae19426cb45351551de1c50ad7",
+    "favorite": 0,
+    "meta": {
+      "recipe": {
+        "operation": "explode-assemble",
+        "duration": 3,
+        "distance": 0.8,
+        "turns": 1,
+        "fps": 12,
+        "width": 640,
+        "height": 360,
+        "axis": "radial",
+        "motionAxis": "z",
+        "angle": 360,
+        "translation": 0,
+        "background": "#edf1f3"
+      },
+      "prompt": "產品分解後回組，3 秒，緩慢穩定展示實際零件。",
+      "parentIds": [
+        "original-glb-station"
+      ],
+      "productionJob": "a2be03e0-b665-4505-88de-3292c86d0931",
+      "countsAs": 1,
+      "attributions": [],
+      "duration": 3,
+      "analysis": {
+        "parts": [
+          {
+            "id": "Mesh_0",
+            "name": "Mesh_0",
+            "center": [
+              -1.0628570318222046,
+              0.023571405559778214,
+              0.06428573280572891
+            ],
+            "size": [
+              0.42857142857142855,
+              0.942857163293021,
+              1.114285673413958
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_1",
+            "name": "Mesh_1",
+            "center": [
+              -1.0628571510314941,
+              -0.47357144951820374,
+              0.19285716116428375
+            ],
+            "size": [
+              0.34285722460065565,
+              0.04285710198538644,
+              0.4714285816465105
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_2",
+            "name": "Mesh_2",
+            "center": [
+              -1.0628571510314941,
+              -0.47357144951820374,
+              0.5357142686843872
+            ],
+            "size": [
+              0.2571428162711007,
+              0.03428568158830915,
+              0.07714288575308663
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_3",
+            "name": "Mesh_3",
+            "center": [
+              -0.5314285159111023,
+              0.023571405559778214,
+              0.06428573280572891
+            ],
+            "size": [
+              0.42857142857142855,
+              0.942857163293021,
+              1.114285673413958
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_4",
+            "name": "Mesh_4",
+            "center": [
+              -0.5314285755157471,
+              -0.47357144951820374,
+              0.19285716116428375
+            ],
+            "size": [
+              0.34285712242126465,
+              0.04285710198538644,
+              0.4714285816465105
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_5",
+            "name": "Mesh_5",
+            "center": [
+              -0.5314285159111023,
+              -0.47357144951820374,
+              0.5357142686843872
+            ],
+            "size": [
+              0.2571428418159485,
+              0.03428568158830915,
+              0.07714288575308663
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_6",
+            "name": "Mesh_6",
+            "center": [
+              0,
+              0.023571405559778214,
+              0.06428573280572891
+            ],
+            "size": [
+              0.42857142857142855,
+              0.942857163293021,
+              1.114285673413958
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_7",
+            "name": "Mesh_7",
+            "center": [
+              -3.19310600183087e-9,
+              -0.47357144951820374,
+              0.19285716116428375
+            ],
+            "size": [
+              0.3428571479661124,
+              0.04285710198538644,
+              0.4714285816465105
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_8",
+            "name": "Mesh_8",
+            "center": [
+              0,
+              -0.47357144951820374,
+              0.5357142686843872
+            ],
+            "size": [
+              0.2571428673607962,
+              0.03428568158830915,
+              0.07714288575308663
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_9",
+            "name": "Mesh_9",
+            "center": [
+              0.5314285159111023,
+              0.023571405559778214,
+              0.06428573280572891
+            ],
+            "size": [
+              0.42857142857142855,
+              0.942857163293021,
+              1.114285673413958
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_10",
+            "name": "Mesh_10",
+            "center": [
+              0.5314285755157471,
+              -0.47357144951820374,
+              0.19285716116428375
+            ],
+            "size": [
+              0.34285712242126465,
+              0.04285710198538644,
+              0.4714285816465105
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_11",
+            "name": "Mesh_11",
+            "center": [
+              0.5314285755157471,
+              -0.47357144951820374,
+              0.5357142686843872
+            ],
+            "size": [
+              0.2571428418159485,
+              0.03428568158830915,
+              0.07714288575308663
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_12",
+            "name": "Mesh_12",
+            "center": [
+              1.0628570318222046,
+              0.023571405559778214,
+              0.06428573280572891
+            ],
+            "size": [
+              0.42857142857142855,
+              0.942857163293021,
+              1.114285673413958
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_13",
+            "name": "Mesh_13",
+            "center": [
+              1.0628571510314941,
+              -0.47357144951820374,
+              0.19285716116428375
+            ],
+            "size": [
+              0.34285722460065565,
+              0.04285710198538644,
+              0.4714285816465105
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_14",
+            "name": "Mesh_14",
+            "center": [
+              1.0628571510314941,
+              -0.47357144951820374,
+              0.5357142686843872
+            ],
+            "size": [
+              0.2571428162711007,
+              0.03428568158830915,
+              0.07714288575308663
+            ],
+            "vertices": 24
+          },
+          {
+            "id": "Mesh_15",
+            "name": "Mesh_15",
+            "center": [
+              0,
+              0.023571405559778214,
+              -0.5785713791847229
+            ],
+            "size": [
+              3,
+              0.7714285509926931,
+              0.08571430615016391
+            ],
+            "vertices": 24
+          }
+        ],
+        "meshCount": 16,
+        "triangleCount": 192,
+        "canExplode": true,
+        "sourceType": "glb",
+        "bounds": [
+          3,
+          0.9900000095367432,
+          1.2428572177886963
+        ]
+      },
+      "width": 640,
+      "height": 360
+    },
+    "deleted_at": null,
+    "usage": [],
+    "versions": []
+  },
+  {
+    "id": "demo-architecture-pan",
+    "name": "晨光住宅 · 平移鏡頭影片",
+    "type": "video",
+    "category": "我的生成與編輯",
+    "tags": "生成 編輯 video 向右平移，3 秒",
+    "path": "/library/generated/78e66500-6c9e-4935-b17a-f26f872c1e32.mp4",
+    "license": "自有素材",
+    "source": "本機渲染／非破壞編輯",
+    "author": "工作區使用者",
+    "sha256": "0c04453afd5ba36999444b3a7f0ff0517798ebe1013c11ea943b7cacd4e71bc1",
+    "favorite": 0,
+    "meta": {
+      "recipe": {
+        "duration": 3,
+        "width": 960,
+        "height": 540,
+        "fps": 24,
+        "motion": "pan-right",
+        "start": 0,
+        "speed": 1,
+        "brightness": 0,
+        "contrast": 1,
+        "saturation": 1,
+        "reverse": false,
+        "mute": true,
+        "caption": "光線・空間・生活"
+      },
+      "prompt": "向右平移，3 秒",
+      "parentIds": [
+        "gemini-architecture"
+      ],
+      "productionJob": "f933280c-ffca-47c9-a175-d957e94854ed",
+      "countsAs": 1,
+      "attributions": [],
+      "duration": 3,
+      "width": 960,
+      "height": 540
+    },
+    "deleted_at": null,
+    "usage": [],
+    "versions": []
+  },
+  {
+    "id": "demo-architecture-webp",
+    "name": "晨光住宅 · 動態 WebP",
+    "type": "animated-image",
+    "category": "我的生成與編輯",
+    "tags": "生成 編輯 animated-image 緩慢推近，2 秒",
+    "path": "/library/generated/8b77dd5a-ea78-4ea7-8c95-66a4ca9754ca.webp",
+    "license": "自有素材",
+    "source": "本機渲染／非破壞編輯",
+    "author": "工作區使用者",
+    "sha256": "318b8160233941023ec4678d9571b8ea259469ccd333fa82791b6c66bf34aa46",
+    "favorite": 0,
+    "meta": {
+      "recipe": {
+        "duration": 2,
+        "width": 640,
+        "height": 360,
+        "fps": 12,
+        "motion": "zoom-in",
+        "start": 0,
+        "speed": 1,
+        "brightness": 0,
+        "contrast": 1,
+        "saturation": 1,
+        "reverse": false,
+        "mute": true,
+        "caption": ""
+      },
+      "prompt": "緩慢推近，2 秒",
+      "parentIds": [
+        "gemini-architecture"
+      ],
+      "productionJob": "46091df9-5add-4efa-ba8a-b9378985fd43",
+      "countsAs": 1,
+      "attributions": [],
+      "duration": 2,
+      "width": 640,
+      "height": 360
+    },
+    "deleted_at": null,
+    "usage": [],
+    "versions": []
+  }
+]

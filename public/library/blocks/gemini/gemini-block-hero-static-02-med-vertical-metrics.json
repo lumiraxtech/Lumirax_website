@@ -1,0 +1,194 @@
+{
+  "id": "n-b1ff19a784da7799-1",
+  "name": "醫療監測垂直指標橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "0.34fr 0.66fr",
+    "gap": "36px",
+    "padding": "56px 52px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#f4f8f9",
+    "color": "#0f293a"
+  },
+  "children": [
+    {
+      "id": "n-b1ff19a784da7799-2",
+      "name": "醫療監測垂直指標橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "16px",
+        "padding": "24px",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "background": "#e6f0f4"
+      },
+      "children": [
+        {
+          "id": "n-b1ff19a784da7799-3",
+          "name": "連續監測與警示整合",
+          "type": "heading",
+          "props": {
+            "text": "連續監測與警示整合",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 20,
+            "fontWeight": 600,
+            "lineHeight": 1.3,
+            "color": "#0369a1",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-b1ff19a784da7799-4",
+          "name": "即時彙整多項生理與環境訊號，協助醫護人員快速掌握關鍵變化。",
+          "type": "text",
+          "props": {
+            "text": "即時彙整多項生理與環境訊號，協助醫護人員快速掌握關鍵變化。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 15,
+            "fontWeight": 400,
+            "lineHeight": 1.55,
+            "color": "#1e3a4c",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-b1ff19a784da7799-5",
+          "name": "查看醫療設備",
+          "type": "button",
+          "props": {
+            "text": "查看醫療設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "11px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0284c7",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-b1ff19a784da7799-6",
+      "name": "醫療監測垂直指標橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "16px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-b1ff19a784da7799-7",
+          "name": "穩健可靠的智慧醫療感測與分析",
+          "type": "heading",
+          "props": {
+            "text": "穩健可靠的智慧醫療感測與分析",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 37,
+            "fontWeight": 600,
+            "lineHeight": 1.22,
+            "color": "#0f293a",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-b1ff19a784da7799-8",
+          "name": "智慧醫療設備與臨床環境畫面",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-medical-05.png",
+            "alt": "智慧醫療設備與臨床環境畫面"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "width": "100%",
+            "borderRadius": "10px",
+            "aspectRatio": "16 / 9"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

@@ -1,0 +1,1343 @@
+{
+  "id": "orbita",
+  "schemaVersion": 1,
+  "name": "VECTOR 競技工程 · 靜態精選",
+  "brand": "VECTOR 競技工程",
+  "tagline": "以精密儀器驗證輸入延遲、鍵軸聲學與熱流表現。",
+  "theme": {
+    "dark": "#111111",
+    "accent": "#DC2626",
+    "background": "#FFFFFF",
+    "font": "Consolas,\"Microsoft JhengHei\",monospace",
+    "radius": 8
+  },
+  "pages": [
+    {
+      "id": "vector-page-0",
+      "name": "首頁",
+      "slug": "",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "首頁｜VECTOR 競技工程",
+        "description": "VECTOR 競技工程測試工坊首頁，呈現輸入、聲學與散熱三大測試基準。"
+      },
+      "nodes": [
+        {
+          "id": "vector-0-1",
+          "name": "首頁",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "vector-0-2",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "64px 24px",
+                "background": "#FFFFFF",
+                "color": "#111111",
+                "display": "grid",
+                "gap": "32px",
+                "gridTemplateColumns": "1.1fr 0.9fr",
+                "alignItems": "center"
+              },
+              "children": [
+                {
+                  "id": "vector-0-3",
+                  "name": "首頁",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "16px",
+                    "maxWidth": "560px"
+                  },
+                  "children": [
+                    {
+                      "id": "vector-0-4",
+                      "name": "輸入、聲學與散熱基準實驗室",
+                      "type": "heading",
+                      "props": {
+                        "text": "輸入、聲學與散熱基準實驗室",
+                        "level": 1
+                      },
+                      "style": {
+                        "fontSize": "38px",
+                        "fontWeight": "700",
+                        "lineHeight": "1.18",
+                        "color": "#111111"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 38
+                        }
+                      }
+                    },
+                    {
+                      "id": "vector-0-5",
+                      "name": "索引 [IDX-INPUT / IDX-ACOUSTIC / IDX-THERMAL]｜白底留白版面記錄競技周邊實測數據。",
+                      "type": "text",
+                      "props": {
+                        "text": "索引 [IDX-INPUT / IDX-ACOUSTIC / IDX-THERMAL]｜白底留白版面記錄競技周邊實測數據。"
+                      },
+                      "style": {
+                        "fontSize": "14px",
+                        "lineHeight": "1.65",
+                        "color": "#404040"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "vector-0-6",
+                      "name": "檢視測試設備與周邊紀錄",
+                      "type": "button",
+                      "props": {
+                        "text": "檢視測試設備與周邊紀錄",
+                        "href": "/discover"
+                      },
+                      "style": {
+                        "padding": "12px 20px",
+                        "background": "#DC2626",
+                        "color": "#FFFFFF",
+                        "borderRadius": "2px",
+                        "fontSize": "14px",
+                        "fontWeight": "600",
+                        "display": "inline-block"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "vector-0-7",
+                  "name": "精密滑鼠測試平台與光學感測校準治具",
+                  "type": "image",
+                  "props": {
+                    "src": "/library/generated/gemini-gaming-09.png",
+                    "alt": "精密滑鼠測試平台與光學感測校準治具"
+                  },
+                  "style": {
+                    "width": "100%",
+                    "height": "320px",
+                    "objectFit": "cover",
+                    "border": "1px solid #E5E5E5"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "height": "auto",
+                      "maxHeight": 430
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "vector-0-8",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "48px 24px",
+                "background": "#FAFAFA",
+                "color": "#111111",
+                "display": "grid",
+                "gap": "20px"
+              },
+              "children": [
+                {
+                  "id": "vector-0-9",
+                  "name": "三項工程測試索引紀錄",
+                  "type": "heading",
+                  "props": {
+                    "text": "三項工程測試索引紀錄",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "vector-0-10",
+                  "name": "首頁",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "16px",
+                    "gridTemplateColumns": "repeat(3, 1fr)"
+                  },
+                  "children": [
+                    {
+                      "id": "vector-0-11",
+                      "name": "01 輸入延遲：高速攝影與微動觸發時序比對，端到端反應差異控制在 0.4 ms 內。",
+                      "type": "text",
+                      "props": {
+                        "text": "01 輸入延遲：高速攝影與微動觸發時序比對，端到端反應差異控制在 0.4 ms 內。"
+                      },
+                      "style": {
+                        "padding": "20px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #111111",
+                        "fontSize": "13px",
+                        "lineHeight": "1.65"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "vector-0-12",
+                      "name": "02 聲學頻譜：於消音箱量測鍵軸回彈與耳機單體諧振，抑制尖銳高頻峰值。",
+                      "type": "text",
+                      "props": {
+                        "text": "02 聲學頻譜：於消音箱量測鍵軸回彈與耳機單體諧振，抑制尖銳高頻峰值。"
+                      },
+                      "style": {
+                        "padding": "20px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #111111",
+                        "fontSize": "13px",
+                        "lineHeight": "1.65"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "vector-0-13",
+                      "name": "03 散熱風道：紅外熱像與風速探針追蹤連續負載下核心與外殼溫升曲線。",
+                      "type": "text",
+                      "props": {
+                        "text": "03 散熱風道：紅外熱像與風速探針追蹤連續負載下核心與外殼溫升曲線。"
+                      },
+                      "style": {
+                        "padding": "20px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #111111",
+                        "fontSize": "13px",
+                        "lineHeight": "1.65"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "vector-0-14",
+              "name": "首頁",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#111111",
+                "color": "#FFFFFF",
+                "display": "grid",
+                "gap": "14px"
+              },
+              "children": [
+                {
+                  "id": "vector-0-15",
+                  "name": "預約原型機台測試與數據報告",
+                  "type": "heading",
+                  "props": {
+                    "text": "預約原型機台測試與數據報告",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700",
+                    "color": "#FFFFFF"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "vector-0-16",
+                  "name": "前往聯絡與測試申請",
+                  "type": "button",
+                  "props": {
+                    "text": "前往聯絡與測試申請",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "padding": "11px 18px",
+                    "background": "#DC2626",
+                    "color": "#FFFFFF",
+                    "borderRadius": "2px",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "vector-page-1",
+      "name": "測試紀錄",
+      "slug": "discover",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "測試紀錄｜VECTOR 競技工程",
+        "description": "收錄四項輸入、聲學、散熱與座艙硬體測試項目。"
+      },
+      "nodes": [
+        {
+          "id": "vector-1-1",
+          "name": "測試紀錄",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "vector-1-2",
+              "name": "測試紀錄",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "52px 24px",
+                "background": "#FFFFFF",
+                "color": "#111111",
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "vector-1-3",
+                  "name": "競技周邊測試項目檔案",
+                  "type": "heading",
+                  "props": {
+                    "text": "競技周邊測試項目檔案",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "vector-1-4",
+                  "name": "四組工坊實測紀錄，聚焦聲學量測、散熱風道、座艙遙測與輸入穩定度。",
+                  "type": "text",
+                  "props": {
+                    "text": "四組工坊實測紀錄，聚焦聲學量測、散熱風道、座艙遙測與輸入穩定度。"
+                  },
+                  "style": {
+                    "fontSize": "14px",
+                    "color": "#404040"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "vector-1-5",
+              "name": "測試紀錄",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "44px 24px",
+                "background": "#FAFAFA",
+                "color": "#111111",
+                "display": "grid",
+                "gap": "24px",
+                "gridTemplateColumns": "repeat(2, 1fr)"
+              },
+              "children": [
+                {
+                  "id": "vector-1-6",
+                  "name": "測試紀錄",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "20px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #D4D4D4",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "vector-1-7",
+                      "name": "機械鍵盤聲學量測麥克風與鍵帽陣列",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-gaming-36.jpeg",
+                        "alt": "機械鍵盤聲學量測麥克風與鍵帽陣列"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "vector-1-8",
+                      "name": "VEC-A01 鍵軸聲學頻譜測試",
+                      "type": "heading",
+                      "props": {
+                        "text": "VEC-A01 鍵軸聲學頻譜測試",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "vector-1-9",
+                      "name": "測試記錄：於距離 15 cm 處擷取觸底與回彈聲壓，評估消音泡棉阻尼效果。",
+                      "type": "text",
+                      "props": {
+                        "text": "測試記錄：於距離 15 cm 處擷取觸底與回彈聲壓，評估消音泡棉阻尼效果。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#404040"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "vector-1-10",
+                  "name": "測試紀錄",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "20px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #D4D4D4",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "vector-1-11",
+                      "name": "掌機散熱風道實驗氣流與熱分布測試",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-gaming-35.jpeg",
+                        "alt": "掌機散熱風道實驗氣流與熱分布測試"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "vector-1-12",
+                      "name": "VEC-T04 掌機散熱風道紀錄",
+                      "type": "heading",
+                      "props": {
+                        "text": "VEC-T04 掌機散熱風道紀錄",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "vector-1-13",
+                      "name": "測試記錄：量測進氣格柵與鰭片溫差，驗證 30 分鐘高負載下握持區溫度。",
+                      "type": "text",
+                      "props": {
+                        "text": "測試記錄：量測進氣格柵與鰭片溫差，驗證 30 分鐘高負載下握持區溫度。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#404040"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "vector-1-14",
+                  "name": "測試紀錄",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "20px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #D4D4D4",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "vector-1-15",
+                      "name": "電競耳機聲學測試耳罩與量測儀器",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-gaming-06.png",
+                        "alt": "電競耳機聲學測試耳罩與量測儀器"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "vector-1-16",
+                      "name": "VEC-A09 耳機頻響與空間定位",
+                      "type": "heading",
+                      "props": {
+                        "text": "VEC-A09 耳機頻響與空間定位",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "vector-1-17",
+                      "name": "測試記錄：比對左右耳腔氣密一致性與 1 kHz–8 kHz 聲壓偏差。",
+                      "type": "text",
+                      "props": {
+                        "text": "測試記錄：比對左右耳腔氣密一致性與 1 kHz–8 kHz 聲壓偏差。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#404040"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                },
+                {
+                  "id": "vector-1-18",
+                  "name": "測試紀錄",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "padding": "20px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #D4D4D4",
+                    "display": "grid",
+                    "gap": "10px"
+                  },
+                  "children": [
+                    {
+                      "id": "vector-1-19",
+                      "name": "賽車模擬遙測設備台與訊號監測螢幕",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/generated/gemini-gaming-16.jpeg",
+                        "alt": "賽車模擬遙測設備台與訊號監測螢幕"
+                      },
+                      "style": {
+                        "width": "100%",
+                        "height": "210px",
+                        "objectFit": "cover"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "height": "auto",
+                          "maxHeight": 430
+                        }
+                      }
+                    },
+                    {
+                      "id": "vector-1-20",
+                      "name": "VEC-I12 踏板與力回饋取樣",
+                      "type": "heading",
+                      "props": {
+                        "text": "VEC-I12 踏板與力回饋取樣",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": "18px",
+                        "fontWeight": "700"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 28
+                        }
+                      }
+                    },
+                    {
+                      "id": "vector-1-21",
+                      "name": "測試記錄：以 1,000 Hz 取樣追蹤煞車行程與力感測器線性度。",
+                      "type": "text",
+                      "props": {
+                        "text": "測試記錄：以 1,000 Hz 取樣追蹤煞車行程與力感測器線性度。"
+                      },
+                      "style": {
+                        "fontSize": "13px",
+                        "lineHeight": "1.6",
+                        "color": "#404040"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "vector-1-22",
+              "name": "測試紀錄",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "40px 24px",
+                "background": "#FFFFFF",
+                "color": "#111111",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "vector-1-23",
+                  "name": "了解 VECTOR 工坊的測試方法",
+                  "type": "heading",
+                  "props": {
+                    "text": "了解 VECTOR 工坊的測試方法",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "vector-1-24",
+                  "name": "閱讀競技工程故事",
+                  "type": "button",
+                  "props": {
+                    "text": "閱讀競技工程故事",
+                    "href": "/story"
+                  },
+                  "style": {
+                    "padding": "10px 18px",
+                    "background": "#DC2626",
+                    "color": "#FFFFFF",
+                    "borderRadius": "2px",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "vector-page-2",
+      "name": "工坊故事",
+      "slug": "story",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "工坊故事｜VECTOR 競技工程",
+        "description": "說明 VECTOR 競技工程如何以可重現測試取代主觀感受。"
+      },
+      "nodes": [
+        {
+          "id": "vector-2-1",
+          "name": "工坊故事",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "vector-2-2",
+              "name": "工坊故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "52px 24px",
+                "background": "#FFFFFF",
+                "color": "#111111",
+                "display": "grid",
+                "gap": "14px"
+              },
+              "children": [
+                {
+                  "id": "vector-2-3",
+                  "name": "把每一次點擊與溫升寫進可核對曲線",
+                  "type": "heading",
+                  "props": {
+                    "text": "把每一次點擊與溫升寫進可核對曲線",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "vector-2-4",
+                  "name": "VECTOR 競技工程建立於 2021 年，專注於競技周邊的硬體量測治具與熱流驗證。",
+                  "type": "text",
+                  "props": {
+                    "text": "VECTOR 競技工程建立於 2021 年，專注於競技周邊的硬體量測治具與熱流驗證。"
+                  },
+                  "style": {
+                    "fontSize": "15px",
+                    "lineHeight": "1.65",
+                    "color": "#404040"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "vector-2-5",
+              "name": "工坊故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "44px 24px",
+                "background": "#FAFAFA",
+                "color": "#111111",
+                "display": "grid",
+                "gap": "16px"
+              },
+              "children": [
+                {
+                  "id": "vector-2-6",
+                  "name": "三項工坊量測準則",
+                  "type": "heading",
+                  "props": {
+                    "text": "三項工坊量測準則",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "vector-2-7",
+                  "name": "工坊故事",
+                  "type": "grid",
+                  "props": {},
+                  "style": {
+                    "display": "grid",
+                    "gap": "14px",
+                    "gridTemplateColumns": "repeat(3, 1fr)"
+                  },
+                  "children": [
+                    {
+                      "id": "vector-2-8",
+                      "name": "固定行程：氣動按壓機構以相同速度與角度撞擊，消除手指力道差異。",
+                      "type": "text",
+                      "props": {
+                        "text": "固定行程：氣動按壓機構以相同速度與角度撞擊，消除手指力道差異。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #111111",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "vector-2-9",
+                      "name": "恆溫室況：散熱測試於固定環境溫度下進行，確保跨批次曲線可比對。",
+                      "type": "text",
+                      "props": {
+                        "text": "恆溫室況：散熱測試於固定環境溫度下進行，確保跨批次曲線可比對。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #111111",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "vector-2-10",
+                      "name": "原始留存：保留完整取樣波形與熱像檔，便於工程團隊交叉排查。",
+                      "type": "text",
+                      "props": {
+                        "text": "原始留存：保留完整取樣波形與熱像檔，便於工程團隊交叉排查。"
+                      },
+                      "style": {
+                        "padding": "16px",
+                        "background": "#FFFFFF",
+                        "border": "1px solid #111111",
+                        "fontSize": "13px",
+                        "lineHeight": "1.6"
+                      },
+                      "children": []
+                    }
+                  ],
+                  "responsive": {
+                    "tablet": {
+                      "gridTemplateColumns": "1fr"
+                    },
+                    "mobile": {
+                      "gridTemplateColumns": "1fr",
+                      "gap": 20
+                    }
+                  }
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "vector-2-11",
+              "name": "工坊故事",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "36px 24px",
+                "background": "#FFFFFF",
+                "color": "#111111",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "vector-2-12",
+                  "name": "需要周邊硬體量測或治具評估？",
+                  "type": "heading",
+                  "props": {
+                    "text": "需要周邊硬體量測或治具評估？",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "22px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "vector-2-13",
+                  "name": "前往聯絡頁面",
+                  "type": "button",
+                  "props": {
+                    "text": "前往聯絡頁面",
+                    "href": "/contact"
+                  },
+                  "style": {
+                    "padding": "10px 18px",
+                    "background": "#DC2626",
+                    "color": "#FFFFFF",
+                    "borderRadius": "2px",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "vector-page-3",
+      "name": "聯絡我們",
+      "slug": "contact",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "聯絡我們｜VECTOR 競技工程",
+        "description": "提供 VECTOR 競技工程示範工坊地址、電子信箱與測試表單。"
+      },
+      "nodes": [
+        {
+          "id": "vector-3-1",
+          "name": "聯絡我們",
+          "type": "section",
+          "props": {},
+          "style": {
+            "padding": "0"
+          },
+          "children": [
+            {
+              "id": "vector-3-2",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "52px 24px",
+                "background": "#FFFFFF",
+                "color": "#111111",
+                "display": "grid",
+                "gap": "12px"
+              },
+              "children": [
+                {
+                  "id": "vector-3-3",
+                  "name": "聯絡 VECTOR 競技工程",
+                  "type": "heading",
+                  "props": {
+                    "text": "聯絡 VECTOR 競技工程",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "34px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "vector-3-4",
+                  "name": "示範地址：台中市西屯區工業索引示範路 42 號 1 樓｜電子郵件：lab@vector-gear.example",
+                  "type": "text",
+                  "props": {
+                    "text": "示範地址：台中市西屯區工業索引示範路 42 號 1 樓｜電子郵件：lab@vector-gear.example"
+                  },
+                  "style": {
+                    "fontSize": "14px",
+                    "lineHeight": "1.6",
+                    "color": "#404040"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "vector-3-5",
+                  "name": "寄信至 VECTOR 工坊",
+                  "type": "button",
+                  "props": {
+                    "text": "寄信至 VECTOR 工坊",
+                    "href": "mailto:lab@vector-gear.example"
+                  },
+                  "style": {
+                    "padding": "10px 16px",
+                    "background": "#FFFFFF",
+                    "color": "#DC2626",
+                    "border": "1px solid #DC2626",
+                    "borderRadius": "2px",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "vector-3-6",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "44px 24px",
+                "background": "#FAFAFA",
+                "color": "#111111",
+                "display": "grid",
+                "gap": "16px",
+                "maxWidth": "680px"
+              },
+              "children": [
+                {
+                  "id": "vector-3-7",
+                  "name": "聯絡我們",
+                  "type": "form",
+                  "props": {
+                    "title": "周邊測試與量測排程表單",
+                    "button": "送出測試需求",
+                    "success": "需求已儲存於本機示範工作區。"
+                  },
+                  "style": {
+                    "padding": "24px",
+                    "background": "#FFFFFF",
+                    "border": "1px solid #111111"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            },
+            {
+              "id": "vector-3-8",
+              "name": "聯絡我們",
+              "type": "section",
+              "props": {},
+              "style": {
+                "padding": "32px 24px",
+                "background": "#FFFFFF",
+                "color": "#111111",
+                "display": "grid",
+                "gap": "10px"
+              },
+              "children": [
+                {
+                  "id": "vector-3-9",
+                  "name": "返回首頁或查閱測試紀錄",
+                  "type": "heading",
+                  "props": {
+                    "text": "返回首頁或查閱測試紀錄",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "20px",
+                    "fontWeight": "700"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 28
+                    }
+                  }
+                },
+                {
+                  "id": "vector-3-10",
+                  "name": "回到 VECTOR 首頁",
+                  "type": "button",
+                  "props": {
+                    "text": "回到 VECTOR 首頁",
+                    "href": "/"
+                  },
+                  "style": {
+                    "padding": "10px 16px",
+                    "background": "#DC2626",
+                    "color": "#FFFFFF",
+                    "borderRadius": "2px",
+                    "fontSize": "13px",
+                    "fontWeight": "600",
+                    "display": "inline-block"
+                  },
+                  "children": []
+                }
+              ],
+              "responsive": {
+                "tablet": {
+                  "gridTemplateColumns": "1fr"
+                },
+                "mobile": {
+                  "gridTemplateColumns": "1fr",
+                  "gap": 20,
+                  "padding": "42px 6%"
+                }
+              }
+            }
+          ],
+          "responsive": {
+            "mobile": {
+              "padding": "0",
+              "height": "auto",
+              "minHeight": 0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "collections": {},
+  "components": [],
+  "settings": {
+    "siteUrl": "https://vector.example",
+    "locale": "zh-Hant",
+    "contactEmail": "hello@orbita.example",
+    "navigation": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "測試紀錄",
+        "href": "/discover"
+      },
+      {
+        "label": "工坊故事",
+        "href": "/story"
+      },
+      {
+        "label": "聯絡我們",
+        "href": "/contact"
+      }
+    ],
+    "fontCss": [],
+    "footerText": "VECTOR 競技工程 · 虛構品牌原創範本",
+    "materialAttributions": []
+  }
+}

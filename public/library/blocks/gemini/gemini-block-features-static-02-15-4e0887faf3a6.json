@@ -1,0 +1,150 @@
+{
+  "id": "n-76e73b2cbdcf6407-1",
+  "name": "沉浸式光影與互動展演空間",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "76px 24px",
+    "background": "#18181b",
+    "color": "#fafafa"
+  },
+  "children": [
+    {
+      "id": "n-76e73b2cbdcf6407-2",
+      "name": "隨腳步與光線變化的沉浸展演",
+      "type": "heading",
+      "props": {
+        "text": "隨腳步與光線變化的沉浸展演",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-76e73b2cbdcf6407-3",
+      "name": "結合多通道投影、空間音場與互動感應，讓觀者成為展演畫面的一部分。",
+      "type": "text",
+      "props": {
+        "text": "結合多通道投影、空間音場與互動感應，讓觀者成為展演畫面的一部分。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "color": "#d4d4d8",
+        "margin": "0 0 28px 0",
+        "maxWidth": "660px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-76e73b2cbdcf6407-4",
+      "name": "沉浸式光影展演空間與投影畫面",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-creative-05.png",
+        "alt": "沉浸式光影展演空間與投影畫面"
+      },
+      "style": {
+        "width": "100%",
+        "height": "300px",
+        "objectFit": "cover",
+        "borderRadius": "8px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    },
+    {
+      "id": "n-76e73b2cbdcf6407-5",
+      "name": "沉浸式光影與互動展演空間",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px",
+        "margin": "0 0 24px 0"
+      },
+      "children": [
+        {
+          "id": "n-76e73b2cbdcf6407-6",
+          "name": "無縫拼接畫面覆蓋牆面與地面，營造連貫的空間景深。",
+          "type": "text",
+          "props": {
+            "text": "無縫拼接畫面覆蓋牆面與地面，營造連貫的空間景深。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#e4e4e7",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-76e73b2cbdcf6407-7",
+          "name": "即時回應參觀者移動與停留，創造每次走入都不同的視覺韻律。",
+          "type": "text",
+          "props": {
+            "text": "即時回應參觀者移動與停留，創造每次走入都不同的視覺韻律。"
+          },
+          "style": {
+            "fontSize": "14px",
+            "lineHeight": "1.6",
+            "color": "#e4e4e7",
+            "margin": "0"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-76e73b2cbdcf6407-8",
+      "name": "查看展演設備方案",
+      "type": "button",
+      "props": {
+        "text": "查看展演設備方案",
+        "href": "/equipment"
+      },
+      "style": {
+        "background": "#f59e0b",
+        "color": "#18181b",
+        "padding": "11px 22px",
+        "borderRadius": "8px",
+        "fontSize": "14px",
+        "fontWeight": "700"
+      },
+      "children": []
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

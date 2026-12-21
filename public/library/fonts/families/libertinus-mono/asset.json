@@ -1,0 +1,43 @@
+{
+  "id": "font-libertinus-mono",
+  "name": "Libertinus Mono",
+  "type": "font",
+  "category": "英文字型",
+  "tags": "Libertinus Mono libertinus-mono 等寬 學術排版程式碼、人文數位典藏與等寬編號索引 英文 字體",
+  "path": "/library/fonts/families/libertinus-mono/family.css",
+  "sha256": "c77a753fe5a2a86196aecd038ee4a3de743e44a7e66fc13aa91c5ddcd46b98c6",
+  "license": "OFL-1.1",
+  "source": "https://fontsource.org/fonts/libertinus-mono",
+  "author": "Fontsource / Google Fonts contributors",
+  "meta": {
+    "family": "Libertinus Mono",
+    "css": "/library/fonts/families/libertinus-mono/family.css",
+    "folder": "英文",
+    "weights": [
+      400
+    ],
+    "files": [
+      "/library/fonts/families/libertinus-mono/family.css",
+      "/library/fonts/families/libertinus-mono/libertinus-mono-latin-ext-400-normal.woff2",
+      "/library/fonts/families/libertinus-mono/libertinus-mono-latin-ext-400-normal.woff",
+      "/library/fonts/families/libertinus-mono/libertinus-mono-latin-400-normal.woff2",
+      "/library/fonts/families/libertinus-mono/libertinus-mono-latin-400-normal.woff"
+    ],
+    "licensePath": "/library/licenses/fontsource-libertinus-mono.txt",
+    "package": "@fontsource/libertinus-mono",
+    "version": "5.3.1",
+    "integrity": "sha512-zELkm9bdnXZaUTiPOc7R7wh7dPex4H7FmcF0D2B2ei5HAXixTrAo0X2LS25zUimyr4Dl/amKCyo/5QI3WZv0Mw==",
+    "languages": [
+      "en"
+    ],
+    "fileCount": 4,
+    "countsAs": 1,
+    "description": "等寬 · 學術排版程式碼、人文數位典藏與等寬編號索引",
+    "productionEvidence": {
+      "reviewed": true,
+      "collaboration": "https://gemini.google.com/app/41f5042df3c47db0",
+      "method": "Gemini 用途審選；npm 官方套件授權、sha512、字型簽頭與全部CSS引用核對，字重／子集不另計",
+      "date": "2026-12-17"
+    }
+  }
+}

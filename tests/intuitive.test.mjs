@@ -1,0 +1,83 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {openDatabase,seedDatabase,getProject} from '../server/db.mjs';
+import {createApp} from '../server/app.mjs';
+import {createSeed} from '../src/shared/seed.mjs';
+import {validateProject,findNode} from '../src/shared/core.mjs';
+import {materialCompatibility,applyMaterialAt,applyFrames,alignFree,snapFrame,convertFree} from '../src/shared/canvas-design.mjs';
+const image={id:'image-test',name:'原圖',type:'image',path:'/library/original/orbit-grid.svg',meta:{}};
+const fixture=()=>{const p=createSeed();p.pages[0].nodes=[{id:'region',name:'自由區',type:'section',props:{layout:'free',designWidth:1200,freeHeight:640},style:{},children:[{id:'title',name:'標題',type:'heading',props:{text:'原始文字',frame:{x:32,y:40,width:300,height:100,rotation:0}},style:{},children:[]},{id:'photo',name:'圖片',type:'image',props:{src:image.path,frame:{x:400,y:160,width:200,height:150,rotation:0}},style:{},children:[]}]}];return p;};
+test('拖放依類型區分可用目標，尚未分析模型不能加入空白畫布',()=>{
+ const font={type:'font'},hdri={type:'hdri'},model={type:'model',meta:{}};
+ assert.equal(materialCompatibility(font,{type:'heading'}).allowed,true);
+ assert.equal(materialCompatibility(font,{type:'video'}).allowed,false);
+ assert.equal(materialCompatibility(hdri,{type:'product'}).allowed,true);
+ assert.equal(materialCompatibility(hdri,{type:'heading'}).allowed,false);
+ assert.equal(materialCompatibility(model,null,'canvas').allowed,false);
+ assert.equal(materialCompatibility({...model,modelReady:true},null,'canvas').allowed,true);
+ assert.equal(materialCompatibility(image,{type:'section',locked:true},'inside').allowed,false);
+});
+test('自由畫布拖入圖片保留舊內容，使用放置座標且結果通過匯出資料驗證',()=>{
+ const p=fixture(),original=structuredClone(p),page=p.pages[0];
+ const r=applyMaterialAt(p,page.id,image,{nodeId:'region',zone:'inside',x:112,y:240});
+ assert.deepEqual(p,original);assert.deepEqual(r.project.pages.slice(1),p.pages.slice(1));
+ const region=findNode(r.project,'region');assert.equal(region.children.length,3);
+ assert.equal(region.children[2].props.frame.x,112);assert.equal(region.children[2].props.frame.y,240);
+ assert.deepEqual(region.children.slice(0,2),page.nodes[0].children);assert.deepEqual(validateProject(r.project),[]);
+});
+test('不相容拖放與祖先鎖定不會產生部分寫入或署名變更',()=>{
+ const p=fixture(),original=structuredClone(p),page=p.pages[0];
+ assert.throws(()=>applyMaterialAt(p,page.id,image,{nodeId:'title'}),/圖片/);assert.deepEqual(p,original);
+ page.nodes[0].locked=true;
+ assert.throws(()=>applyMaterialAt(p,page.id,image,{nodeId:'photo'}),/鎖定/);
+ assert.throws(()=>applyFrames(p,page.id,[{id:'photo',frame:{x:0,y:0,width:100,height:100}}]),/鎖定/);
+});
+test('移動縮放批次採原位置比對，遇到舊位置或非法尺寸整批不變',()=>{
+ const p=fixture(),page=p.pages[0],before=structuredClone(p),frame=findNode(p,'photo').props.frame;
+ assert.throws(()=>applyFrames(p,page.id,[{id:'title',frame:{x:0,y:0,width:100,height:100}},{id:'photo',base:{...frame,x:1},frame:{...frame,x:8}}]),/其他操作/);
+ assert.deepEqual(p,before);
+ assert.throws(()=>applyFrames(p,page.id,[{id:'photo',frame:{...frame,width:-1}}]),/只能/);
+ const r=applyFrames(p,page.id,[{id:'photo',base:frame,frame:{...frame,x:440,rotation:12}}]);
+ assert.equal(findNode(r,'photo').props.frame.rotation,12);assert.deepEqual(p,before);
+});
+test('對齊及貼齊保留物件大小，關閉自由布局恢復原本流程樣式',()=>{
+ const p=fixture(),pg=p.pages[0];const r=alignFree(p,pg.id,['title','photo'],'left');
+ assert.equal(findNode(r,'photo').props.frame.x,32);assert.equal(findNode(r,'photo').props.frame.width,200);
+ assert.equal(snapFrame({x:397,y:157,width:80,height:40},[{x:400,y:160,width:200,height:100}]).frame.x,400);
+ const flow=convertFree(p,pg.id,'region');assert.equal(findNode(flow,'region').props.layout,undefined);
+ assert.deepEqual(findNode(flow,'photo').props.frame,findNode(p,'photo').props.frame);
+});
+test('三種生成草稿獨立保存並受工作階段與版本保護，不改網站專案',async()=>{
+ const db=openDatabase(':memory:');seedDatabase(db);const before=getProject(db);
+ const server=createApp({db,root:process.cwd()}).listen(0,'127.0.0.1');await new Promise(r=>server.once('listening',r));
+ const base='http://127.0.0.1:'+server.address().port;
+ try{
+ assert.equal((await fetch(base+'/api/creation/drafts/image')).status,401);
+ const token=(await(await fetch(base+'/api/session')).json()).token;
+ const headers={'Content-Type':'application/json','X-Studio-Token':token};
+ for(const kind of ['image','video','model']){
+ const draft={prompt:kind+'描述',referenceIds:[],trimEnd:2.4};
+ const saved=await fetch(base+'/api/creation/drafts/'+kind,{method:'PUT',headers,body:JSON.stringify({draft,expectedRevision:0})});assert.equal(saved.status,200);
+ assert.equal((await fetch(base+'/api/creation/drafts/'+kind,{method:'PUT',headers,body:JSON.stringify({draft,expectedRevision:0})})).status,409);
+ assert.deepEqual((await(await fetch(base+'/api/creation/drafts/'+kind,{headers})).json()).draft,draft);
+ }
+ assert.equal((await fetch(base+'/api/creation/drafts/image',{method:'PUT',headers,body:JSON.stringify({draft:{prompt:'x',referenceIds:Array(13).fill('a')},expectedRevision:1})})).status,400);
+ const batch={prompt:'',referenceIds:[],planId:'original-scenes',entries:[{sceneId:'technology-021',jobId:'original-job',received:false}]};
+ assert.equal((await fetch(base+'/api/creation/drafts/image-batch',{method:'PUT',headers,body:JSON.stringify({draft:batch,expectedRevision:0})})).status,200);
+ assert.equal((await fetch(base+'/api/creation/drafts/image-batch',{method:'PUT',headers,body:JSON.stringify({draft:batch,expectedRevision:0})})).status,409);
+ assert.deepEqual((await(await fetch(base+'/api/creation/drafts/image-batch',{headers})).json()).draft,batch);
+ assert.equal((await fetch(base+'/api/creation/drafts/image-batch',{method:'PUT',headers,body:JSON.stringify({draft:{...batch,entries:[...batch.entries,...batch.entries]},expectedRevision:1})})).status,400);
+ const fullBatch={...batch,entries:Array.from({length:600},(_,i)=>({sceneId:'technology-scene-'+String(i).padStart(3,'0'),jobId:'00000000-0000-4000-8000-'+String(i).padStart(12,'0'),assetId:'11111111-1111-4111-8111-'+String(i).padStart(12,'0'),received:true}))};
+ assert.ok(JSON.stringify(fullBatch).length>80000);
+ assert.equal((await fetch(base+'/api/creation/drafts/image-batch',{method:'PUT',headers,body:JSON.stringify({draft:fullBatch,expectedRevision:1})})).status,200);
+ assert.deepEqual((await(await fetch(base+'/api/creation/drafts/image-batch',{headers})).json()).draft,fullBatch);
+ const deferredBatch={...batch,entries:[{...batch.entries[0],deferred:{reason:'原對話一般能力回覆，保留原任務',at:'2026-12-17T15:00:00.000Z'}}]};
+ assert.equal((await fetch(base+'/api/creation/drafts/image-batch',{method:'PUT',headers,body:JSON.stringify({draft:deferredBatch,expectedRevision:2})})).status,200);
+ assert.deepEqual((await(await fetch(base+'/api/creation/drafts/image-batch',{headers})).json()).draft,deferredBatch);
+ assert.equal((await fetch(base+'/api/creation/drafts/image-batch',{method:'PUT',headers,body:JSON.stringify({draft:batch,expectedRevision:2})})).status,409);
+ assert.deepEqual((await(await fetch(base+'/api/creation/drafts/image-batch',{headers})).json()).draft,deferredBatch,'衝突不會清除暫緩或重建原任務');
+ assert.equal((await fetch(base+'/api/creation/drafts/image',{method:'PUT',headers,body:JSON.stringify({draft:{prompt:'x',referenceIds:[],padding:'x'.repeat(80000)},expectedRevision:1})})).status,400);
+ assert.deepEqual((await(await fetch(base+'/api/creation/drafts/image',{headers})).json()).draft,{prompt:'image描述',referenceIds:[],trimEnd:2.4});
+ assert.deepEqual(getProject(db),before);
+ }finally{await new Promise(r=>server.close(r));db.close();}
+});

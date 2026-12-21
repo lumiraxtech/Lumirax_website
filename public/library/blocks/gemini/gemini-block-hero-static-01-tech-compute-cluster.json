@@ -1,0 +1,143 @@
+{
+  "id": "n-273c53b54c611aa0-1",
+  "name": "高效能運算叢集橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.1fr 0.9fr",
+    "gap": "36px",
+    "padding": "56px 48px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#101827",
+    "color": "#f8fafc"
+  },
+  "children": [
+    {
+      "id": "n-273c53b54c611aa0-2",
+      "name": "高效能運算叢集橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-273c53b54c611aa0-3",
+          "name": "為密集運算打造的模組化架構",
+          "type": "heading",
+          "props": {
+            "text": "為密集運算打造的模組化架構",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 38,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-273c53b54c611aa0-4",
+          "name": "統一管理節點資源、熱能分布與工作佇列，讓大規模訓練與推論任務平順運作。",
+          "type": "text",
+          "props": {
+            "text": "統一管理節點資源、熱能分布與工作佇列，讓大規模訓練與推論任務平順運作。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 16,
+            "fontWeight": 400,
+            "lineHeight": 1.6,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-273c53b54c611aa0-5",
+          "name": "查看軟體架構",
+          "type": "button",
+          "props": {
+            "text": "查看軟體架構",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "12px 22px",
+            "margin": "4px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#0ea5e9",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-273c53b54c611aa0-6",
+      "name": "高效能運算系統與現代科技環境",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-technology-05.png",
+        "alt": "高效能運算系統與現代科技環境"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "8px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

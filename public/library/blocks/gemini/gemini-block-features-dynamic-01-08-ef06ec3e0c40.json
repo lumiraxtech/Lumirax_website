@@ -1,0 +1,339 @@
+{
+  "id": "n-1a25a4cf9d7d2c3f-1",
+  "name": "節能：熱能回收與智慧負載移轉",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "72px 24px",
+    "background": "#042f2e",
+    "color": "#f0fdfa"
+  },
+  "children": [
+    {
+      "id": "n-1a25a4cf9d7d2c3f-2",
+      "name": "聰明調度算力時段，降低整體用電成本",
+      "type": "heading",
+      "props": {
+        "text": "聰明調度算力時段，降低整體用電成本",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "28px",
+        "fontWeight": "700",
+        "textAlign": "center",
+        "margin": "0 0 10px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-1a25a4cf9d7d2c3f-3",
+      "name": "將可延後批次排入能源充足時段，並善用餘熱管理降低環境負荷。",
+      "type": "text",
+      "props": {
+        "text": "將可延後批次排入能源充足時段，並善用餘熱管理降低環境負荷。"
+      },
+      "style": {
+        "fontSize": "15px",
+        "lineHeight": "1.6",
+        "textAlign": "center",
+        "color": "#99f6e4",
+        "margin": "0 auto 28px auto",
+        "maxWidth": "640px"
+      },
+      "children": []
+    },
+    {
+      "id": "n-1a25a4cf9d7d2c3f-4",
+      "name": "節能：熱能回收與智慧負載移轉",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+        "gap": "20px",
+        "maxWidth": "960px",
+        "margin": "0 auto 28px auto"
+      },
+      "children": [
+        {
+          "id": "n-1a25a4cf9d7d2c3f-5",
+          "name": "節能：熱能回收與智慧負載移轉",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#115e59",
+            "padding": "22px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-1a25a4cf9d7d2c3f-6",
+              "name": "離峰與綠電優先排程",
+              "type": "heading",
+              "props": {
+                "text": "離峰與綠電優先排程",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#5eead4",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-1a25a4cf9d7d2c3f-7",
+              "name": "自動將非即時訓練與批次任務錯開用電尖峰。",
+              "type": "text",
+              "props": {
+                "text": "自動將非即時訓練與批次任務錯開用電尖峰。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#ccfbf1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "n-1a25a4cf9d7d2c3f-8",
+          "name": "節能：熱能回收與智慧負載移轉",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "background": "#115e59",
+            "padding": "22px",
+            "borderRadius": "10px",
+            "display": "grid",
+            "gap": "8px"
+          },
+          "children": [
+            {
+              "id": "n-1a25a4cf9d7d2c3f-9",
+              "name": "能耗追蹤與報表",
+              "type": "heading",
+              "props": {
+                "text": "能耗追蹤與報表",
+                "level": 3
+              },
+              "style": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "color": "#5eead4",
+                "margin": "0"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 28
+                }
+              }
+            },
+            {
+              "id": "n-1a25a4cf9d7d2c3f-10",
+              "name": "依任務與專案統計用電量，協助落實永續目標。",
+              "type": "text",
+              "props": {
+                "text": "依任務與專案統計用電量，協助落實永續目標。"
+              },
+              "style": {
+                "fontSize": "14px",
+                "lineHeight": "1.6",
+                "color": "#ccfbf1",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          },
+          "motion": {
+            "preset": "none",
+            "name": "指標卡分步升起",
+            "trigger": "entrance",
+            "duration": 1600,
+            "delay": 0,
+            "start": 10,
+            "end": 85,
+            "strength": 1,
+            "easing": "linear",
+            "keyframes": [
+              {
+                "x": 0,
+                "y": 120,
+                "scale": 0.95,
+                "opacity": 0,
+                "rotate": 0,
+                "blur": 6,
+                "offset": 0
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.36
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "scale": 0.97,
+                "opacity": 0.55,
+                "rotate": 0,
+                "blur": 3,
+                "offset": 0.54
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "scale": 1,
+                "opacity": 1,
+                "rotate": 0,
+                "blur": 0,
+                "offset": 1
+              }
+            ]
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-1a25a4cf9d7d2c3f-11",
+      "name": "節能：熱能回收與智慧負載移轉",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "justifyContent": "center"
+      },
+      "children": [
+        {
+          "id": "n-1a25a4cf9d7d2c3f-12",
+          "name": "查看能源管理軟體",
+          "type": "button",
+          "props": {
+            "text": "查看能源管理軟體",
+            "href": "/software"
+          },
+          "style": {
+            "background": "#2dd4bf",
+            "color": "#042f2e",
+            "padding": "12px 24px",
+            "borderRadius": "8px",
+            "fontSize": "14px",
+            "fontWeight": "700"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

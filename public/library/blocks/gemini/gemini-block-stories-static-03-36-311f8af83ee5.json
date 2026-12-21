@@ -1,0 +1,160 @@
+{
+  "id": "n-30c7e562c00c91c2-1",
+  "name": "職人咖啡產地引言與風味誌",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr",
+    "gap": "20px",
+    "padding": "52px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "background": "#f6f2ea",
+    "color": "#2b2118"
+  },
+  "children": [
+    {
+      "id": "n-30c7e562c00c91c2-2",
+      "name": "職人咖啡產地引言與風味誌",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "auto 1fr auto",
+        "gap": "14px",
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-30c7e562c00c91c2-3",
+          "name": "職人咖啡產地引言與風味誌",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/utensils.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-30c7e562c00c91c2-4",
+          "name": "產地風土與手沖節奏故事",
+          "type": "heading",
+          "props": {
+            "text": "產地風土與手沖節奏故事",
+            "level": 2
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 28,
+            "fontWeight": 600,
+            "lineHeight": 1.25,
+            "color": "#2b2118",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 28
+            }
+          }
+        },
+        {
+          "id": "n-30c7e562c00c91c2-5",
+          "name": "了解營運系統",
+          "type": "button",
+          "props": {
+            "text": "了解營運系統",
+            "href": "/software"
+          },
+          "style": {
+            "padding": "10px 20px",
+            "margin": "0",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#4a6b53",
+            "color": "#ffffff",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-30c7e562c00c91c2-6",
+      "name": "「從產地海拔到水溫比例，每一步都只為讓純粹風味在杯中自然展開。」",
+      "type": "text",
+      "props": {
+        "text": "「從產地海拔到水溫比例，每一步都只為讓純粹風味在杯中自然展開。」"
+      },
+      "style": {
+        "padding": "14px 20px",
+        "margin": "0",
+        "width": "100%",
+        "fontSize": 16,
+        "fontWeight": 500,
+        "lineHeight": 1.6,
+        "borderRadius": "8px",
+        "background": "#fffdf9",
+        "color": "#4a6b53",
+        "textAlign": "left"
+      },
+      "children": []
+    },
+    {
+      "id": "n-30c7e562c00c91c2-7",
+      "name": "手工陶杯黑咖啡、咖啡豆與亞麻布木桌場景",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-dining-01.png",
+        "alt": "手工陶杯黑咖啡、咖啡豆與亞麻布木桌場景"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

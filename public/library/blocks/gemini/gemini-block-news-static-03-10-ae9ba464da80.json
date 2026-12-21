@@ -1,0 +1,151 @@
+{
+  "id": "n-3ecb5e7b751b8be5-1",
+  "name": "冬季產地食材與風味季報",
+  "type": "section",
+  "props": {},
+  "style": {
+    "padding": "68px 32px",
+    "background": "#fdf8f2",
+    "color": "#292524"
+  },
+  "children": [
+    {
+      "id": "n-3ecb5e7b751b8be5-2",
+      "name": "產地季報｜冬季風味觀察",
+      "type": "text",
+      "props": {
+        "text": "產地季報｜冬季風味觀察"
+      },
+      "style": {
+        "fontSize": "13px",
+        "fontWeight": "700",
+        "color": "#9a3412",
+        "margin": "0 0 8px 0"
+      },
+      "children": []
+    },
+    {
+      "id": "n-3ecb5e7b751b8be5-3",
+      "name": "低溫熟成根莖與酸香柑橘的餐桌搭配",
+      "type": "heading",
+      "props": {
+        "text": "低溫熟成根莖與酸香柑橘的餐桌搭配",
+        "level": 2
+      },
+      "style": {
+        "fontSize": "30px",
+        "fontWeight": "700",
+        "margin": "0 0 22px 0"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "fontSize": 28
+        }
+      }
+    },
+    {
+      "id": "n-3ecb5e7b751b8be5-4",
+      "name": "冬季產地食材與風味季報",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1.1fr 0.9fr",
+        "gap": "24px",
+        "alignItems": "center"
+      },
+      "children": [
+        {
+          "id": "n-3ecb5e7b751b8be5-5",
+          "name": "冬季產地食材與風味季報",
+          "type": "grid",
+          "props": {},
+          "style": {
+            "display": "grid",
+            "gridTemplateColumns": "1fr",
+            "gap": "12px"
+          },
+          "children": [
+            {
+              "id": "n-3ecb5e7b751b8be5-6",
+              "name": "冬季日照轉弱使根莖類澱粉轉化更為細緻，搭配帶皮柑橘酸香可平衡慢燉油脂與炭烤香氣。",
+              "type": "text",
+              "props": {
+                "text": "冬季日照轉弱使根莖類澱粉轉化更為細緻，搭配帶皮柑橘酸香可平衡慢燉油脂與炭烤香氣。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "margin": "0"
+              },
+              "children": []
+            },
+            {
+              "id": "n-3ecb5e7b751b8be5-7",
+              "name": "本季菜單減少過度繁複醬汁，改以高湯收汁與果皮油香提亮層次。",
+              "type": "text",
+              "props": {
+                "text": "本季菜單減少過度繁複醬汁，改以高湯收汁與果皮油香提亮層次。"
+              },
+              "style": {
+                "fontSize": "15px",
+                "lineHeight": "1.65",
+                "color": "#57534e",
+                "margin": "0"
+              },
+              "children": []
+            }
+          ],
+          "responsive": {
+            "tablet": {
+              "gridTemplateColumns": "1fr"
+            },
+            "mobile": {
+              "gridTemplateColumns": "1fr",
+              "gap": 20
+            }
+          }
+        },
+        {
+          "id": "n-3ecb5e7b751b8be5-8",
+          "name": "冬季根莖與柑橘入菜餐點擺盤",
+          "type": "image",
+          "props": {
+            "src": "/library/generated/gemini-dining-06.png",
+            "alt": "冬季根莖與柑橘入菜餐點擺盤"
+          },
+          "style": {
+            "width": "100%",
+            "height": "260px",
+            "objectFit": "cover",
+            "borderRadius": "8px"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "height": "auto",
+              "maxHeight": 430
+            }
+          }
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "mobile": {
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}

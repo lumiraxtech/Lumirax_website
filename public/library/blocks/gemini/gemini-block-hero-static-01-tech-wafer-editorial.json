@@ -1,0 +1,158 @@
+{
+  "id": "n-91fecffd1ebcd074-1",
+  "name": "晶圓光學檢測編輯式橫幅",
+  "type": "section",
+  "props": {},
+  "style": {
+    "display": "grid",
+    "gridTemplateColumns": "1.1fr 0.9fr",
+    "gap": "40px",
+    "padding": "64px 56px",
+    "margin": "0 auto",
+    "width": "100%",
+    "maxWidth": 1440,
+    "alignItems": "center",
+    "background": "#0b192c",
+    "color": "#f4f7fb"
+  },
+  "children": [
+    {
+      "id": "n-91fecffd1ebcd074-2",
+      "name": "晶圓光學檢測編輯式橫幅",
+      "type": "grid",
+      "props": {},
+      "style": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr",
+        "gap": "18px",
+        "padding": "16px 0",
+        "margin": "0",
+        "width": "100%"
+      },
+      "children": [
+        {
+          "id": "n-91fecffd1ebcd074-3",
+          "name": "晶圓光學檢測編輯式橫幅",
+          "type": "icon",
+          "props": {
+            "src": "/library/icons/lucide/cpu.svg",
+            "size": 32
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0"
+          },
+          "children": []
+        },
+        {
+          "id": "n-91fecffd1ebcd074-4",
+          "name": "次微米光學量測與晶圓檢測架構",
+          "type": "heading",
+          "props": {
+            "text": "次微米光學量測與晶圓檢測架構",
+            "level": 1
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 42,
+            "fontWeight": 600,
+            "lineHeight": 1.2,
+            "letterSpacing": "-0.02em",
+            "color": "#ffffff",
+            "textAlign": "left"
+          },
+          "children": [],
+          "responsive": {
+            "mobile": {
+              "fontSize": 38
+            }
+          }
+        },
+        {
+          "id": "n-91fecffd1ebcd074-5",
+          "name": "結合高精度載台定位與光學成像分析，為先進半導體製程提供可追溯的量測基準與穩定產線洞察。",
+          "type": "text",
+          "props": {
+            "text": "結合高精度載台定位與光學成像分析，為先進半導體製程提供可追溯的量測基準與穩定產線洞察。"
+          },
+          "style": {
+            "padding": "0",
+            "margin": "0",
+            "fontSize": 17,
+            "fontWeight": 400,
+            "lineHeight": 1.65,
+            "color": "#cbd5e1",
+            "textAlign": "left"
+          },
+          "children": []
+        },
+        {
+          "id": "n-91fecffd1ebcd074-6",
+          "name": "查看檢測設備",
+          "type": "button",
+          "props": {
+            "text": "查看檢測設備",
+            "href": "/equipment"
+          },
+          "style": {
+            "padding": "12px 24px",
+            "margin": "8px 0 0 0",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.2,
+            "borderRadius": "6px",
+            "background": "#38bdf8",
+            "color": "#061220",
+            "textAlign": "center"
+          },
+          "children": []
+        }
+      ],
+      "responsive": {
+        "tablet": {
+          "gridTemplateColumns": "1fr"
+        },
+        "mobile": {
+          "gridTemplateColumns": "1fr",
+          "gap": 20
+        }
+      }
+    },
+    {
+      "id": "n-91fecffd1ebcd074-7",
+      "name": "精密光學晶圓檢測平台與矽晶圓特寫",
+      "type": "image",
+      "props": {
+        "src": "/library/generated/gemini-wafer-inspection.png",
+        "alt": "精密光學晶圓檢測平台與矽晶圓特寫"
+      },
+      "style": {
+        "padding": "0",
+        "margin": "0",
+        "width": "100%",
+        "borderRadius": "10px",
+        "aspectRatio": "16 / 9"
+      },
+      "children": [],
+      "responsive": {
+        "mobile": {
+          "height": "auto",
+          "maxHeight": 430
+        }
+      }
+    }
+  ],
+  "responsive": {
+    "tablet": {
+      "gridTemplateColumns": "1fr"
+    },
+    "mobile": {
+      "gridTemplateColumns": "1fr",
+      "gap": 20,
+      "padding": "40px 6%",
+      "height": "auto",
+      "minHeight": 0
+    }
+  }
+}
