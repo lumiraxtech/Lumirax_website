@@ -173348,5 +173348,15 @@
     "path": "public/platform/company-logo-light.svg",
     "bytes": 97237,
     "sha256": "f521383b24822ca9c6ea9b8b8057c8e1de306b1f34e60ec3d8ea63f1758be6e6"
+  },
+  {
+    "path": "public/library/uploads/b620e77c-8be7-44b4-88e1-10132f62f619.webp",
+    "bytes": 141190,
+    "sha256": "44575b21b775297a8a7c8af46d07334e362f01c87584307685a6b40facb5a40d"
+  },
+  {
+    "path": "public/library/previews/upload-b620e77c-8be7-44b4-88e1-10132f62f619.webp",
+    "bytes": 11788,
+    "sha256": "c33d4ac6261cce646acbeee035c8ceda522e4c73bdcba466ef5eca6b9af0d3e2"
   }
 ]

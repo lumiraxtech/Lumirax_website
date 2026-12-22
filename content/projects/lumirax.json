@@ -2899,10 +2899,11 @@
               "name": "深入材料，\n看見更完整的結構",
               "type": "image",
               "props": {
-                "src": "/library/lumirax/inspection-hero.png",
-                "alt": "亞太赫茲手持探傷儀應用情境示意",
+                "src": "/library/uploads/b620e77c-8be7-44b4-88e1-10132f62f619.webp",
+                "alt": "戴藍色手套的手在白色飛機機身旁握著亞太赫茲探傷儀的近照",
                 "layoutRole": "intro-image",
-                "imageTone": "light"
+                "imageTone": "light",
+                "sourceAssetId": "b620e77c-8be7-44b4-88e1-10132f62f619"
               },
               "style": {},
               "children": [],
