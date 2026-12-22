@@ -146740,6 +146740,11 @@
     "sha256": "800b591bbefc894f591e7926f2e79f3e7cfb592860e92d4f0818c5c46d57985c"
   },
   {
+    "path": "public/library/lumirax/device-menu.webp",
+    "bytes": 39160,
+    "sha256": "60fde2d62e2d645027a07eeaa4671308dc4a756c78036005a2edb974e1d3f0a6"
+  },
+  {
     "path": "public/library/lumirax/inspection-hero.jpeg",
     "bytes": 1884582,
     "sha256": "98a04ae691449c45a961a8a4b29d12f8fbeed8bc8501f6a257bf6b0a4b4c4e55"
@@ -146773,6 +146778,11 @@
     "path": "public/library/lumirax/platform-hero.png",
     "bytes": 5930260,
     "sha256": "5d42ab3340bd09f00ee0b2883aa9bcf772b08a9e327a3c9bfd5b851fdcf103e6"
+  },
+  {
+    "path": "public/library/lumirax/platform-menu.webp",
+    "bytes": 76414,
+    "sha256": "5441a2910a5336cc6ddba66219a12d41ceb1868dcab9382102f99742edc4188e"
   },
   {
     "path": "public/library/material-catalog.json",

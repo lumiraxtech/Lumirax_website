@@ -12,8 +12,10 @@ type Props={project:Project;page:Page;link:(path:string)=>string};
 export function LumiraxHeader({project,page,link}:Props){
  const [open,setOpen]=useState<number|null>(null),[mobile,setMobile]=useState(false),[search,setSearch]=useState(false),[query,setQuery]=useState('');
  const header=useRef<HTMLElement>(null),buttons=useRef<Array<HTMLButtonElement|null>>([]),searchButton=useRef<HTMLButtonElement>(null),mobileButton=useRef<HTMLButtonElement>(null);
+ const hoverClose=useRef<number>(undefined);
  const navigation=project.settings.navigation||[];
  const phone=project.settings.companyContact?.phone??LUMIRAX_COMPANY_CONTACT.phone;
+ useEffect(()=>()=>window.clearTimeout(hoverClose.current),[]);
  useEffect(()=>{setOpen(null);setMobile(false);},[page.id]);
  useEffect(()=>{
   if(!location.hash)return;
@@ -32,7 +34,26 @@ export function LumiraxHeader({project,page,link}:Props){
   <div className="lx-utility"><span lang="en">See beyond the surface</span><div><a href={link('/documents')}>產品文件</a>{phone&&<a href={lumiraxPhoneHref(phone)}>{phone}</a>}<span>繁體中文</span></div></div>
   <div className="lx-nav-row"><a className="lx-brand" href={link('/')} aria-label="洸研科技 首頁"><img src={assetPath(project.settings.logo)} alt="LUMIRAX 洸研科技股份有限公司"/></a>
    <nav className={'lx-nav'+(mobile?' is-open':'')} aria-label="主選單" onClick={e=>{if((e.target as Element).closest('a')){setOpen(null);setMobile(false);setSearch(false);}}}>
-    {navigation.map((item:any,i:number)=><div className="lx-nav-item" key={item.href}>
+    {navigation.map((item:any,i:number)=><div className="lx-nav-item" key={item.href}
+     onPointerEnter={event=>{
+      if(event.pointerType!=='mouse'||matchMedia('(max-width: 980px)').matches)return;
+      window.clearTimeout(hoverClose.current);
+      setOpen(item.groups?.length?i:null);
+      if(item.groups?.length)setSearch(false);
+     }}
+     onPointerLeave={event=>{
+      if(event.pointerType!=='mouse'||matchMedia('(max-width: 980px)').matches)return;
+      const itemElement=event.currentTarget;
+      window.clearTimeout(hoverClose.current);
+      hoverClose.current=window.setTimeout(()=>{
+       if(!itemElement.querySelector(':focus-visible'))setOpen(current=>current===i?null:current);
+      },160);
+     }}
+     onBlur={event=>{
+      if(!event.currentTarget.contains(event.relatedTarget)&&!event.currentTarget.matches(':hover')){
+       setOpen(current=>current===i?null:current);
+      }
+     }}>
      <div className="lx-nav-control"><a href={link(item.href)} aria-current={'/'+page.slug===item.href?'page':undefined}>{item.label}</a>{item.groups?.length>0&&<button ref={el=>{buttons.current[i]=el;}} aria-label={'展開'+item.label} aria-expanded={open===i} aria-controls={'lx-menu-'+i} onClick={()=>{setSearch(false);setOpen(open===i?null:i);}}><ChevronDown size={14}/></button>}</div>
      {item.groups?.length>0&&<div className="lx-mega" id={'lx-menu-'+i} hidden={open!==i}>
       <div className="lx-mega-heading"><div><span lang="en">Explore Lumirax</span><h2>{item.label}</h2></div><a href={link(item.href)}>探索全部{item.label}<ArrowUpRight size={18}/></a></div>
@@ -66,7 +87,7 @@ export function LumiraxFooter({project,link}:Props){
   <div className="lx-footer-lead">
    <div>
     <h2>不拆、不接觸、無輻射，看見非金屬材料裡的智慧缺陷檢測方案</h2>
-    <p lang="en">Intelligent defect detection inside non-metallic materials using non-ionizing waves, without disassembly or contact</p>
+    <p lang="en">Intelligent defect detection inside non-metallic materials using non-ionizing waves, without disassembly or contact.</p>
    </div>
    <a href={link('/inquiry')}>與洸研開始對話<ArrowUpRight size={24}/></a>
   </div>

@@ -24510,17 +24510,6 @@
                   }
                 }
               ]
-            },
-            {
-              "id": "lx-1633",
-              "name": "本頁未宣稱取得任何 ISO、適航或產品認證。",
-              "type": "text",
-              "props": {
-                "text": "本頁未宣稱取得任何 ISO、適航或產品認證。",
-                "layoutRole": "demo-note"
-              },
-              "style": {},
-              "children": []
             }
           ]
         },
@@ -37800,7 +37789,7 @@
         "groups": [
           {
             "label": "硬體檢測",
-            "image": "/library/lumirax/device-catalog.png",
+            "image": "/library/lumirax/device-menu.webp",
             "items": [
               {
                 "label": "亞太赫茲手持探傷儀",
@@ -37811,7 +37800,7 @@
           },
           {
             "label": "軟體分析",
-            "image": "/library/lumirax/platform-catalog.png",
+            "image": "/library/lumirax/platform-menu.webp",
             "items": [
               {
                 "label": "NDT智慧分析平台",

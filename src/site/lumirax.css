@@ -268,3 +268,18 @@
     pointer-events: none;
   }
 }
+@media (min-width: 981px) {
+  .lx-nav { align-self: stretch; align-items: stretch; }
+  .lx-nav-item { display: flex; }
+}
+
+.site-lumirax .inspection-scene .scene-annotation {
+  font-size: clamp(15px, 1.6vw, 20px);
+  font-weight: 500;
+  color: #e9eff3;
+}
+.site-lumirax .inspection-scene .scene-annotation span {
+  font-size: 1em;
+  font-weight: 700;
+  margin-right: .6em;
+}

@@ -3,9 +3,9 @@
   "projects": [
     {
       "id": "lumirax",
-      "sourceRevision": 10,
+      "sourceRevision": 11,
       "path": "projects/lumirax.json",
-      "sha256": "19d10159ddeefdac6f150e991468a863bd227091cb22e3abff93fbec33ee61df",
+      "sha256": "0e209ddd36eefd1b41c747b2ebb1f9595f0a591882f9b2851f78610a115c01a4",
       "pages": 63
     },
     {
@@ -28,8 +28,8 @@
   },
   "files": {
     "path": "files.json",
-    "count": 34659,
-    "sha256": "32ed4c6d168cd08e000ef1bee8d628e687ea3e46d2655e51057e5bfd855a9b3c"
+    "count": 34661,
+    "sha256": "77d7973a4f6c018ecf7aa280037492bff1decdbc04c26ad3814db205a3b86ab1"
   },
   "excluded": "登入狀態、帳號、收件、訂單、瀏覽統計、生成佇列、本機歷史備份"
 }
