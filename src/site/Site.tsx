@@ -298,20 +298,24 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
   }
   const SlideHeading=p.headingLevel===3?'h3':p.headingLevel===2?'h2':'h1';
   if (!s) return <div className="empty-media">請新增輪播內容</div>;
-  const splitImage = p.layoutRole === "home-hero" && s.imageLayout === "split" && !!assetPath(s.image);
+  const image = assetPath(s.image);
+  const imageLayout = p.layoutRole === "home-hero" && image && (s.imageLayout === "split" || s.imageLayout === "side-cover")
+    ? s.imageLayout
+    : undefined;
+  const imageFit = imageLayout === "split" || (!imageLayout && s.imageFit === "contain") ? "contain" : "cover";
   return (
     <section
       className={`hero hero-${s.tone || "light"} transition-${p.transition || "fade"}`}
       data-material-item-index={index % Math.max(1,slides.length)}
-      data-slide-image-fit={s.imageFit === "contain" ? "contain" : undefined}
-      data-photo-overlay={!splitImage && s.photoOverlay || undefined}
-      data-slide-image-layout={splitImage ? "split" : undefined}
+      data-slide-image-fit={imageLayout !== "side-cover" && s.imageFit === "contain" ? "contain" : undefined}
+      data-photo-overlay={!imageLayout && s.photoOverlay || undefined}
+      data-slide-image-layout={imageLayout}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
       aria-roledescription="輪播"
       aria-label={p.label||'產品焦點'}
     >
-      {assetPath(s.image)?<div className="hero-visual hero-image-visual" key={'image'+index+s.image}><picture>{assetPath(s.imageStaticPoster)&&<source media="(prefers-reduced-motion: reduce)" srcSet={assetPath(s.imageStaticPoster)}/>}<img className="hero-image" src={assetPath(s.image)} alt={s.imageAlt||s.title||'輪播圖片'} style={{objectFit:splitImage||s.imageFit==='contain'?'contain':'cover'}}/></picture></div>:<div className="hero-visual" key={"model" + index}>
+      {image?<div className="hero-visual hero-image-visual" key={'image'+index+image}><picture>{assetPath(s.imageStaticPoster)&&<source media="(prefers-reduced-motion: reduce)" srcSet={assetPath(s.imageStaticPoster)}/>}<img className="hero-image" src={image} alt={s.imageAlt||s.title||'輪播圖片'} style={{objectFit:imageFit}}/></picture></div>:<div className="hero-visual" key={"model" + index}>
         <div className="hero-orbit" />
         <ThreeScene
           model={s.model}

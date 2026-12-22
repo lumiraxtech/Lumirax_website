@@ -542,10 +542,10 @@ export function Inspector({
                                 <Select
                                   label="照片版面"
                                   value={s.imageLayout || "background"}
-                                  options={[["background", "全幅背景"], ["split", "完整照片與文字分開"]]}
+                                  options={[["background", "全幅背景"], ["split", "完整照片與文字分開"], ["side-cover", "右側滿版漸層"]]}
                                   onChange={(v) => updateSlide(i, "imageLayout", v)}
                                 />
-                                {s.imageLayout !== "split" && (
+                                {s.imageLayout !== "split" && s.imageLayout !== "side-cover" && (
                                   <Toggle label="照片背景文字遮罩" value={s.photoOverlay ?? false} onChange={(v) => updateSlide(i, "photoOverlay", v)} />
                                 )}
                               </>
@@ -575,7 +575,7 @@ export function Inspector({
                         <Input label="輪播圖片" value={s.image||''} onChange={v=>update(node=>{const slide=node.props.slides[i];slide.image=v;delete slide.imageStaticPoster;})} placeholder="從左側拖入圖片即可替換"/>
                         {s.image&&<>
                           <Input label="圖片替代文字" value={s.imageAlt||''} onChange={v=>updateSlide(i,'imageAlt',v)}/>
-                          {s.imageLayout !== "split" && <Select label="圖片填滿方式" value={s.imageFit||(n.props.photoOnly?'contain':'cover')} options={[["cover","填滿圖片區域"],["contain","顯示完整圖片"]]} onChange={v=>updateSlide(i,'imageFit',v)}/>}
+                          {s.imageLayout !== "split" && s.imageLayout !== "side-cover" && <Select label="圖片填滿方式" value={s.imageFit||(n.props.photoOnly?'contain':'cover')} options={[["cover","填滿圖片區域"],["contain","顯示完整圖片"]]} onChange={v=>updateSlide(i,'imageFit',v)}/>}
                         </>}
                         {!n.props.photoOnly && <Select
                           label="色調"

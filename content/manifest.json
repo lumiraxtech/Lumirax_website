@@ -3,9 +3,9 @@
   "projects": [
     {
       "id": "lumirax",
-      "sourceRevision": 99,
+      "sourceRevision": 100,
       "path": "projects/lumirax.json",
-      "sha256": "f0247cc0fadf7119e3896aace2e03c89c93327a0343f7d53cc8cfd5fc76d8643",
+      "sha256": "fe6d540fab6156eb513a57e7222ffa1bd053551ee2bf732860e760c0cb25332a",
       "pages": 63
     },
     {
