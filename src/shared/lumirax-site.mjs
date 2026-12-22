@@ -1,9 +1,44 @@
 // Editable LUMIRAX website. Source facts: company-supplied 2026-12-17 catalog.
 // Representative imagery, proposed applications and unpublished information are labelled.
 import {installLumiraxContact} from './lumirax-contact.mjs';
-export function createLumiraxSite(){return installLumiraxContact(buildLumiraxSite());}
+import {safeLink,walk} from './core.mjs';
+
+export function linkLumiraxNavigationCards(project) {
+  if (project.settings.siteIdentity !== 'lumirax') throw new Error('此操作只適用洸研官網');
+  const linked = [];
+  for (const page of project.pages) {
+    walk(page.nodes, card => {
+      if (card.type !== 'section' || card.props.layoutRole !== 'card' || card.props.href) return;
+      const copy = card.children.find(child => child.props.layoutRole === 'card-copy');
+      const buttons = [];
+      walk(card.children, child => {
+        if (child.type === 'button') buttons.push(child);
+      });
+      const [button] = buttons;
+      if (buttons.length !== 1 || !copy?.children.includes(button) || button.props.text !== '深入了解') return;
+      const href = safeLink(button.props.href);
+      if (href === '#') return;
+      card.props.href = href;
+      if (button.props.newTab) card.props.newTab = true;
+      else delete card.props.newTab;
+      copy.children = copy.children.filter(child => child !== button);
+      linked.push({pageId:page.id, cardId:card.id, buttonId:button.id, href});
+    });
+  }
+  return linked;
+}
+
+export function createLumiraxSite() {
+  const project = installLumiraxContact(buildLumiraxSite());
+  linkLumiraxNavigationCards(project);
+  return project;
+}
 const ROOT='/library/lumirax';
 export const lumiraxMedia={hero:ROOT+'/inspection-hero.png',software:ROOT+'/platform-hero.png',logo:ROOT+'/logo-horizontal.png',device:ROOT+'/device-catalog.png',platform:ROOT+'/platform-catalog.png',aerospace:'/library/generated/gemini-technology-32.jpeg',factory:'/library/generated/gemini-technology-10.png',wafer:'/library/generated/gemini-wafer-inspection.png',architecture:'/library/generated/gemini-architecture.jpeg',digital:'/library/generated/gemini-technology-42.jpeg',chemical:'/library/generated/gemini-dining-47.jpeg',catalog:ROOT+'/lumirax-catalog-20261217.pdf'};
+export const lumiraxProductsHero={
+ src:'/library/uploads/63a9cd20-8bbd-44fb-88a0-8016ab2b70ce.webp',
+ alt:'工業檢測與分析流程示意圖，呈現掃描設備、分析工作站及航空維修場域',
+};
 export const industries=[
  ['aerospace','航太','AEROSPACE','讓複材的每一層，都有跡可循。','雷達罩、整流罩與機翼複材的積水、層間剝離及維修資料追溯。',lumiraxMedia.aerospace,['雷達罩內部積水','蜂巢夾層分層','機身結構數位履歷']],
  ['chemical','化工','CHEMICAL','從保溫層之外，洞察潛在風險。','以保溫層含水與 FRP 儲槽內襯為切入，規劃非接觸快篩流程。',lumiraxMedia.chemical,['保溫層含水普查','FRP 槽體內襯檢查','風險基準巡檢']],
@@ -39,7 +74,14 @@ function buildLumiraxSite(){
  const card=(label,title,body,href,src)=>motion(box(title,[...(src?[image(src,title)]:[]),box(title+'內容',[txt(label,'eyebrow'),h(title,3),txt(body),btn('深入了解',href,'text-link')],'card-copy')],'card'));
  const page=(slug,name,nodes,group)=>({id:'lx-page-'+(slug||'home'),slug,name,nodes,seo:{title:`${name}｜洸研科技 LUMIRAX`,description:slug?`洸研科技${name}。亞太赫茲檢測、多模態資料與智慧分析的完整檢測服務。`:'看見不可見。洸研科技結合亞太赫茲檢測與智慧分析，連結材料內部資訊與可追溯的檢測決策。',noindex:true},locale:'zh-Hant',group});
  const cta=()=>section('START A CONVERSATION','下一個檢測挑戰，從對話開始。','告訴我們材料、場域與檢測目標，一起規劃適合的驗證路徑。',[btn('與洸研討論需求','/inquiry'),btn('探索合作可能','/partnership','secondary')],'cta');
- const banner=(label,title,body,src)=>box(title,[box('頁首文字',[txt(label,'eyebrow'),h(title,1),txt(body,'lead'),txt('向下探索 ↓','scroll-cue')],'intro-copy'),motion(image(src,title,'intro-image'),'parallax','scroll')],'intro');
+ const banner=(label,title,body,src,{light=!src,alt=title,fit}={})=>{
+  const copy=box('頁首文字',[txt(label,'eyebrow'),h(title,1),txt(body,'lead'),txt('向下探索 ↓','scroll-cue')],'intro-copy');
+  const visual=motion(image(src,alt,'intro-image'),'parallax','scroll');
+  if(light)visual.props.imageTone='light';
+  if(fit)visual.style.objectFit=fit;
+  // Keep the original node numbering for scripts and saved layouts.
+  return box(title,src?[copy,visual]:[copy],'intro',light?{background:'#f7f9fc'}:{});
+ };
  const demoNote=(text='本區為示範內容，正式資料待公司確認後替換。')=>txt(text,'demo-note');
  const steps=(items)=>grid('流程',items.map(([title,body],i)=>motion(box(title,[txt(String(i+1).padStart(2,'0'),'step-index'),h(title,3),txt(body)],'step'))),items.length,'steps');
  const productCards=()=>grid('兩大檢測核心',[
@@ -69,7 +111,7 @@ function buildLumiraxSite(){
  card('VIDEO / DEMO','看懂一次檢測的流程','以動畫介紹掃描、分析與輸出的概念流程。','/videos',lumiraxMedia.wafer)
  ])]),cta()
  ],'首頁'));
- pages.push(page('products','產品服務',[banner('PRODUCTS & SERVICES','檢測與分析，\n在同一條路徑上。','以亞太赫茲硬體與智慧分析軟體，連結材料訊號到維修資訊。',lumiraxMedia.hero),section('OUR SOLUTIONS','兩大核心，完整串接。','產品形象圖為示意，可直接於工作台替換。',[productCards()]),cta()],'產品服務'));
+ pages.push(page('products','產品服務',[banner('PRODUCTS & SERVICES','檢測與分析，\n在同一條路徑上。','以亞太赫茲硬體與智慧分析軟體，連結材料訊號到維修資訊。',lumiraxProductsHero.src,{light:true,alt:lumiraxProductsHero.alt,fit:'contain'}),section('OUR SOLUTIONS','兩大核心，完整串接。','產品形象圖為示意，可直接於工作台替換。',[productCards()]),cta()],'產品服務'));
  for(const software of [false,true]){
  const name=software?'NDT智慧分析平台':'亞太赫茲手持探傷儀',slug=software?'ndt-platform':'sub-thz';
  pages.push(page(slug,name,[
@@ -113,7 +155,7 @@ function buildLumiraxSite(){
  for(const [s,l]of policies)pages.push(page('policy-'+s,l,[banner('SERVICE POLICY / DRAFT',l,'政策草案展示頁｜正式條款與生效日期待公司確認。',lumiraxMedia.digital),section('POLICY FRAMEWORK',l+'內容架構','本頁為可編輯的政策布局，並非已生效的交易條款。',[
  n('accordion',l+'段落',{items:[{title:'適用範圍｜待確認',body:'請填入適用的產品、服務、地區與交易類型。'},{title:s==='privacy'?'蒐集目的與資料項目｜待確認':'申請流程與條件｜待確認',body:s==='privacy'?'請依實際表單、收件系統與分析服務，填入資料項目、處理目的、保存期間與權利行使窗口。':'請填入申請方式、必要文件、處理程序與聯絡方式。'},{title:s==='privacy'?'保存期間與權利行使｜待確認':'費用、期間與例外｜待確認',body:'請由公司及適任專業人員依實際營運與所在地要求覆核後填入。'},{title:'聯絡窗口與修訂紀錄｜待確認',body:'請填入正式聯絡窗口、生效日期及版本。'}]}),demoNote('正式上線前須完成政策及法務確認；此頁未提供虛構承諾。'),btn('聯絡我們','/contact','secondary')]),cta()],'支援'));
  const contactIntro=()=>grid('聯絡資訊',[box('公司窗口',[h('洸研科技股份有限公司',3),txt('LUMIRAX TECHNOLOGIES','eyebrow'),btn('official.team@lumiraxtech.com','mailto:official.team@lumiraxtech.com','text-link'),btn('+886 2 2226 0186','tel:+886222260186','text-link'),txt('公司地址與接待時間待補。','demo-note')]),box('需求準備',[h('讓我們先了解您的挑戰。',3),txt('材料與厚度、缺陷類型、樣品照片、檢測尺寸、產線節拍與現場環境。'),txt('公開網站寄信服務尚未設定，目前送出僅保存於本機測試收件。','demo-note')])],2,'split');
- pages.push(page('contact','聯絡我們',[banner('CONTACT','把您的檢測挑戰，\n交給一次深入的對話。','從產品詢價到跨領域合作，洸研期待與您交流。',lumiraxMedia.hero),section('LET’S CONNECT','選擇適合的聯絡方式。','產品與方案洽詢，或一起探索新的應用。',[grid('聯絡分類',[card('BUSINESS','業務詢價','產品配置、樣品評估、專案需求與報價。','/inquiry',lumiraxMedia.device),card('PARTNERSHIP','合作洽談','技術整合、研究合作與產業應用。','/partnership',lumiraxMedia.factory)],2),contactIntro()]),cta()],'聯絡我們'));
+ pages.push(page('contact','聯絡我們',[banner('CONTACT','把您的檢測挑戰，\n交給一次深入的對話。','從產品詢價到跨領域合作，洸研期待與您交流。'),section('LET’S CONNECT','選擇適合的聯絡方式。','產品與方案洽詢，或一起探索新的應用。',[grid('聯絡分類',[card('BUSINESS','業務詢價','產品配置、樣品評估、專案需求與報價。','/inquiry',lumiraxMedia.device),card('PARTNERSHIP','合作洽談','技術整合、研究合作與產業應用。','/partnership',lumiraxMedia.factory)],2),contactIntro()]),cta()],'聯絡我們'));
  for(const partner of [false,true])pages.push(page(partner?'partnership':'inquiry',partner?'合作洽談':'業務詢價',[banner(partner?'PARTNERSHIP':'BUSINESS INQUIRY',partner?'讓不同專業，\n一起看見新的可能。':'讓需求更清楚，\n讓方案更合適。',partner?'技術整合、共同驗證與產業合作。':'告訴我們您的材料、工況與檢測目標。',partner?lumiraxMedia.factory:lumiraxMedia.hero),section('CONTACT OUR TEAM',partner?'開始合作的第一步。':'討論您的產品需求。','此為本機測試表單，資料只儲存在此工作區。',[grid('需求表單',[n('form',partner?'合作洽談表單':'業務詢價表單',{title:partner?'合作洽談':'業務詢價',button:'儲存本機測試需求',success:'需求已儲存於此本機工作區，尚未對外寄送。',fields:[{name:'field_topic',label:partner?'合作方向':'感興趣的產品',type:'select',required:true,options:partner?['技術整合','共同驗證','研究合作','其他合作']:['亞太赫茲手持探傷儀','NDT智慧分析平台','整合方案']},{name:'field_industry',label:'應用產業',type:'select',options:industries.map(i=>i[1])}]}),box('聯絡窗口',[h('洸研科技股份有限公司',3),txt('由需求開始，共同確認合適的下一步。'),btn('official.team@lumiraxtech.com','mailto:official.team@lumiraxtech.com','text-link'),btn('+886 2 2226 0186','tel:+886222260186','text-link'),demoNote('正式寄信與客服服務稍後設定。')])],2,'contact-grid')])],'聯絡我們'));
  for(const [s,l,src]of [['aerospace','航太複材快篩',lumiraxMedia.aerospace],['production','製程檢測資料整合',lumiraxMedia.factory]])pages.push(page('case-'+s,l+'案例示範',[banner('APPLICATION STORY / DEMO',l,'應用案例展示布局；非正式客戶實績。',src),section('THE CHALLENGE','把現場問題，轉成可以驗證的流程。','依材料與檢測目標建立取樣、掃描與分析步驟。',[steps([['現場挑戰','確認幾何限制、材料與異常種類。'],['規劃解方','整合掃描位置、檢測資料及覆核。'],['驗證依據','保存測試條件與結果，建立追溯線索。']]),image(src,'應用情境示意'),demoNote('客戶名稱、效能數字、現場照片與實測結果待補；本頁不構成實績宣稱。')]),cta()],'產業應用'));
  const navigation=[

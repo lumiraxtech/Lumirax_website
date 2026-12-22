@@ -17,6 +17,14 @@
 /* A reversible light treatment on the selected intro image preserves its source. */
 .site-lumirax [data-lx=intro-image][data-image-tone=light]{background:#edf4fa}
 .site-lumirax [data-lx=intro-image][data-image-tone=light]:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#edf4faf2 0%,#edf4fab8 27%,#edf4fa40 66%,#edf4fa26 100%)}
+.site-lumirax [data-lx=intro]:has(> [data-lx=intro-copy]):not(:has(> [data-lx=intro-image])) {
+  display: block;
+  min-height: 0;
+  padding: 0;
+}
+.site-lumirax [data-lx=intro]:has(> [data-lx=intro-copy]):not(:has(> [data-lx=intro-image])) > [data-lx=intro-copy] {
+  padding: clamp(52px, 8vw, 110px) max(6%, calc((100% - 1320px) / 2));
+}
 /* Keep the supplied principle film complete, including labels, on every device. */
 .site-lumirax [data-lx=principle-video] .video-node,.site-lumirax [data-lx=principle-video] .video-node>div{height:auto!important;aspect-ratio:16/9;width:100%}
 .site-lumirax [data-lx=principle-video] video{display:block;width:100%;height:100%;max-height:none;object-fit:contain}
@@ -69,6 +77,15 @@
 @media(max-width:900px){.site-lumirax [data-lx=industry-intro-copy]{padding:48px 9%}.site-lumirax [data-lx=industry-intro-copy] .node-heading{font-size:38px!important}.site-lumirax [data-lx=industry-scenes] .hero-copy{padding:35px 26px 26px}.site-lumirax [data-lx=industry-scenes] .hero-copy h3{font-size:25px}.site-lumirax [data-lx=industry-scenes] .hero p{font-size:15px}.site-lumirax [data-lx=industry-scenes] .hero-caption{max-width:35%}}
 @media(max-width:700px){.site-lumirax [data-lx=industry-intro]{display:flex;flex-direction:column;min-height:0}.site-lumirax [data-lx=industry-intro-copy]{padding:48px 6% 38px}.site-lumirax [data-lx=industry-intro-copy] .node-heading{font-size:32px!important}.site-lumirax [data-lx=industry-intro-image]{min-height:0;padding:24px}.site-lumirax [data-lx=industry-intro-image] img{height:250px;max-height:none}.site-lumirax [data-lx=industry-pain] details{padding:0 18px}.site-lumirax [data-lx=industry-pain] summary{font-size:17px;line-height:1.6}.site-lumirax [data-lx=industry-pain] p{font-size:14px;padding-right:0}.site-lumirax [data-lx=industry-solution]{grid-template-columns:1fr!important;gap:28px!important}.site-lumirax [data-lx=industry-workflow]{padding:20px}.site-lumirax [data-lx=industry-workflow] img{max-height:420px}.site-lumirax [data-lx=industry-scenes] .hero{display:grid;grid-template-columns:1fr;min-height:0;padding-bottom:124px}.site-lumirax [data-lx=industry-scenes] .hero-image-visual{grid-column:1;grid-row:1;min-height:0;height:230px;margin:24px 24px 0}.site-lumirax [data-lx=industry-scenes] .hero-copy{grid-column:1;grid-row:2;padding:26px 24px 12px}.site-lumirax [data-lx=industry-scenes] .hero-copy h3{font-size:25px;margin:14px 0}.site-lumirax [data-lx=industry-scenes] .hero-copy p{font-size:14px}.site-lumirax [data-lx=industry-scenes] .hero-bottom{left:24px;right:24px;bottom:20px;flex-wrap:wrap;gap:12px}.site-lumirax [data-lx=industry-scenes] .hero-caption{max-width:none;width:100%}.site-lumirax [data-lx=industry-scenes] .slide-controls{gap:6px;width:100%;justify-content:space-between}.site-lumirax [data-lx=industry-scenes] .slide-current{min-width:52px}.site-lumirax [data-lx=industry-scenes] .slide-dots{gap:4px}}
 .site-lumirax [data-lx=intro-image]{position:relative}.site-lumirax [data-lx=intro-image] .site-image{position:absolute;top:-60px;left:0;height:calc(100% + 120px);min-height:0;transform:translate3d(0,var(--hero-parallax-y,0px),0);will-change:transform}
+.site-lumirax [data-lx=intro-image][data-image-fit=contain] .site-image {
+  top: 0;
+  height: 100%;
+  transform: none;
+  will-change: auto;
+}
+.site-lumirax [data-lx=intro-image][data-image-fit=contain][data-image-tone=light]::after {
+  background: linear-gradient(90deg, #edf4fa38, #edf4fa0d 70%);
+}
 @media(prefers-reduced-motion:reduce){.site-lumirax [data-lx=intro-image] .site-image{will-change:auto}}
 
 /* Fit the complete model stage and progress bar inside short viewports. */

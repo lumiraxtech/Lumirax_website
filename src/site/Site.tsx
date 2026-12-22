@@ -805,11 +805,15 @@ function NodeView({ n, ctx }: { n: StudioNode; ctx: Context }) {
   if (n.hidden) return null;
   const baseStyle = safeStyle(n.style);
   const defaults: Record<string, string | number> = {};
+  const isTextOnlyIntro =
+    ctx.project.settings.siteIdentity === "lumirax" &&
+    n.props.layoutRole === "intro" &&
+    !n.children.some(child => child.props.layoutRole === "intro-image" && !child.hidden);
   if (width < 1000 && n.type === "grid")
     defaults.gridTemplateColumns = "1fr 1fr";
   if (width < 600) {
     if (n.type === "grid") defaults.gridTemplateColumns = "1fr";
-    if (n.type === "section") defaults.padding = "65px 7%";
+    if (n.type === "section" && !isTextOnlyIntro) defaults.padding = "65px 7%";
     if (n.type === "heading")
       defaults.fontSize = Math.min(
         Number(baseStyle.fontSize) || 36,
@@ -1121,6 +1125,7 @@ function NodeView({ n, ctx }: { n: StudioNode; ctx: Context }) {
       id={typeof n.props.anchor==='string'&&/^[a-z][a-z0-9-]*$/.test(n.props.anchor)?n.props.anchor:undefined}
       data-node-type={n.type}
       data-image-tone={n.type==='image'&&n.props.imageTone==='light'?'light':undefined}
+      data-image-fit={n.type === "image" && style.objectFit === "contain" ? "contain" : undefined}
       data-scroll-scrub={n.type==='video'&&n.props.scrollScrub?'true':undefined}
       data-editor-type={isInstance ? "component" : n.type}
       data-free-child={free ? "true" : undefined}

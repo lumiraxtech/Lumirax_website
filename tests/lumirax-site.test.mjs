@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {existsSync,readFileSync} from 'node:fs';
-import {createLumiraxSite,industries,technologyGroups,companyGroups,supportItems,policies} from '../src/shared/lumirax-site.mjs';
+import {createLumiraxSite,linkLumiraxNavigationCards,industries,technologyGroups,companyGroups,supportItems,policies} from '../src/shared/lumirax-site.mjs';
 import {validateProject,validateNavigation,walk} from '../src/shared/core.mjs';
 import {openDatabase,seedDatabase,saveProject,getProject} from '../server/db.mjs';
 import {createApp} from '../server/app.mjs';
@@ -20,6 +20,37 @@ test('洸研官網：需求路由、示範資訊與所有連結可達',()=>{
  assert.throws(()=>validateNavigation([{label:'錯誤連結',href:'javascript:alert(1)'}]));
  const paths=[...new Set([...JSON.stringify(p).matchAll(/\/library\/[a-zA-Z0-9_./-]+/g)].map(m=>m[0]))];
  for(const path of paths)assert.ok(existsSync('public'+path),'missing local media '+path);
+});
+test('洸研官網導覽卡使用整區連結，聯絡頁首為純文字',()=>{
+ const project=createLumiraxSite();
+ const cards=[];
+ for(const page of project.pages) walk(page.nodes,node=>{
+  if(node.props.layoutRole==='card') cards.push(node);
+ });
+ assert.ok(cards.length>0);
+ for(const card of cards){
+  assert.ok(card.props.href.startsWith('/'));
+  walk(card.children,node=>assert.notEqual(node.type,'button'));
+ }
+ assert.deepEqual(linkLumiraxNavigationCards(project),[]);
+ const contactIntro=project.pages.find(page=>page.slug==='contact').nodes[0];
+ assert.deepEqual(contactIntro.children.map(node=>node.props.layoutRole),['intro-copy']);
+});
+test('整區連結轉換只移除單一的「深入了解」按鈕，保留原有目標及其他操作',()=>{
+ const button=(id,text,href)=>({id,type:'button',props:{text,href,newTab:true},children:[]});
+ const makeCard=(id,buttons)=>({
+  id,type:'section',props:{layoutRole:'card'},
+  children:[{type:'section',props:{layoutRole:'card-copy'},children:buttons}],
+ });
+ const single=makeCard('single',[button('details','深入了解','/details#section')]);
+ const multiple=makeCard('multiple',[button('read','深入了解','/details'),button('ask','聯絡我們','/contact')]);
+ const unsafe=makeCard('unsafe',[button('bad','深入了解','javascript:alert(1)')]);
+ const project={settings:{siteIdentity:'lumirax'},pages:[{id:'page',nodes:[single,multiple,unsafe]}]};
+ assert.deepEqual(linkLumiraxNavigationCards(project),[{pageId:'page',cardId:'single',buttonId:'details',href:'/details#section'}]);
+ assert.equal(single.props.newTab,true);
+ assert.deepEqual(single.children[0].children,[]);
+ assert.equal(multiple.children[0].children.length,2);
+ assert.equal(unsafe.children[0].children.length,1);
 });
 test('洸研官網：獨立專案儲存／歷史／分支／素材範本不觸及原站',async()=>{
  const db=openDatabase(':memory:');seedDatabase(db);const baseline=JSON.stringify(getProject(db));const app=createApp({db,root:process.cwd()});const p=createLumiraxSite();saveProject(db,p,0,'洸研新站');

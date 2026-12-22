@@ -456,7 +456,8 @@
                   "name": "航太",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-aerospace"
                   },
                   "style": {},
                   "children": [
@@ -524,18 +525,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-30",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-aerospace",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -556,7 +545,8 @@
                   "name": "化工",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-chemical"
                   },
                   "style": {},
                   "children": [
@@ -624,18 +614,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-37",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-chemical",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -656,7 +634,8 @@
                   "name": "複合材料",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-composites"
                   },
                   "style": {},
                   "children": [
@@ -724,18 +703,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-ind-composites-home-7",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-composites",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -756,7 +723,8 @@
                   "name": "汽車",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-automotive"
                   },
                   "style": {},
                   "children": [
@@ -824,18 +792,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-44",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-automotive",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -856,7 +812,8 @@
                   "name": "建築",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-construction"
                   },
                   "style": {},
                   "children": [
@@ -924,18 +881,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-51",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-construction",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -956,7 +901,8 @@
                   "name": "木材",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-wood"
                   },
                   "style": {},
                   "children": [
@@ -1024,18 +970,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-58",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-wood",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -1056,7 +990,8 @@
                   "name": "電子與半導體",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-electronics"
                   },
                   "style": {},
                   "children": [
@@ -1124,18 +1059,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-65",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-electronics",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -1156,7 +1079,8 @@
                   "name": "餐飲",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-food"
                   },
                   "style": {},
                   "children": [
@@ -1221,18 +1145,6 @@
                           "props": {
                             "text": "從乾燥食品與非金屬包材的量測評估，到製程、包裝與批次資料整合，協助餐飲供應鏈建立更完整的品質記錄與覆核流程。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-72",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-food",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -1628,7 +1540,8 @@
                   "name": "機翼複材的內部資訊",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/case-aerospace"
                   },
                   "style": {},
                   "children": [
@@ -1695,18 +1608,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-102",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/case-aerospace",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -1727,7 +1628,8 @@
                   "name": "製程資料的共同語言",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/case-production"
                   },
                   "style": {},
                   "children": [
@@ -1791,18 +1693,6 @@
                           "props": {
                             "text": "從量測工站到資料整合，讓多種檢測結果進入同一分析流程。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-109",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/case-production",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -2014,7 +1904,8 @@
                   "name": "從研究到產業，持續向前",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/news-company"
                   },
                   "style": {},
                   "children": [
@@ -2081,18 +1972,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-129",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/news-company",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -2113,7 +1992,8 @@
                   "name": "走進智慧檢測的下一站",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/news-event"
                   },
                   "style": {},
                   "children": [
@@ -2180,18 +2060,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-136",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/news-event",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -2212,7 +2080,8 @@
                   "name": "看懂一次檢測的流程",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/videos"
                   },
                   "style": {},
                   "children": [
@@ -2276,18 +2145,6 @@
                           "props": {
                             "text": "以動畫介紹掃描、分析與輸出的概念流程。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-143",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/videos",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -2419,7 +2276,9 @@
           "props": {
             "layoutRole": "intro"
           },
-          "style": {},
+          "style": {
+            "background": "#f7f9fc"
+          },
           "children": [
             {
               "id": "lx-161",
@@ -2491,11 +2350,14 @@
               "name": "檢測與分析，\n在同一條路徑上。",
               "type": "image",
               "props": {
-                "src": "/library/lumirax/inspection-hero.png",
-                "alt": "檢測與分析，\n在同一條路徑上。",
-                "layoutRole": "intro-image"
+                "src": "/library/uploads/63a9cd20-8bbd-44fb-88a0-8016ab2b70ce.webp",
+                "alt": "工業檢測與分析流程示意圖，呈現掃描設備、分析工作站及航空維修場域",
+                "layoutRole": "intro-image",
+                "imageTone": "light"
               },
-              "style": {},
+              "style": {
+                "objectFit": "contain"
+              },
               "children": [],
               "motion": {
                 "preset": "parallax",
@@ -2590,7 +2452,8 @@
                   "name": "亞太赫茲手持探傷儀",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/sub-thz"
                   },
                   "style": {},
                   "children": [
@@ -2657,18 +2520,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-168",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/sub-thz",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -2689,7 +2540,8 @@
                   "name": "NDT智慧分析平台",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/ndt-platform"
                   },
                   "style": {},
                   "children": [
@@ -2753,18 +2605,6 @@
                           "props": {
                             "text": "整合檢測數據、損傷判讀、維修索引與報告，讓資料成為可追溯的決策。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-175",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/ndt-platform",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -3298,7 +3138,8 @@
                   "name": "航太",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-aerospace"
                   },
                   "style": {},
                   "children": [
@@ -3365,18 +3206,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-217",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-aerospace",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -3397,7 +3226,8 @@
                   "name": "化工",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-chemical"
                   },
                   "style": {},
                   "children": [
@@ -3464,18 +3294,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-224",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-chemical",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -3496,7 +3314,8 @@
                   "name": "汽車",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-automotive"
                   },
                   "style": {},
                   "children": [
@@ -3560,18 +3379,6 @@
                           "props": {
                             "text": "車用複合材料與黏著結構的檢測方案示範，依實際試片評估可行性。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-231",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-automotive",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -4841,7 +4648,8 @@
                   "name": "航太",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-aerospace"
                   },
                   "style": {},
                   "children": [
@@ -4908,18 +4716,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-326",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-aerospace",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -4940,7 +4736,8 @@
                   "name": "化工",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-chemical"
                   },
                   "style": {},
                   "children": [
@@ -5007,18 +4804,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-333",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-chemical",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -5039,7 +4824,8 @@
                   "name": "汽車",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-automotive"
                   },
                   "style": {},
                   "children": [
@@ -5106,18 +4892,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-340",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-automotive",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -5138,7 +4912,8 @@
                   "name": "建築",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-construction"
                   },
                   "style": {},
                   "children": [
@@ -5202,18 +4977,6 @@
                           "props": {
                             "text": "外牆空鼓、滲水路徑與建築立面健康履歷的檢測規劃。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-347",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-construction",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -6238,7 +6001,8 @@
                   "name": "航太",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-aerospace"
                   },
                   "style": {},
                   "children": [
@@ -6306,18 +6070,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-423",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-aerospace",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -6338,7 +6090,8 @@
                   "name": "化工",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-chemical"
                   },
                   "style": {},
                   "children": [
@@ -6406,18 +6159,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-430",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-chemical",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -6438,7 +6179,8 @@
                   "name": "複合材料",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-composites"
                   },
                   "style": {},
                   "children": [
@@ -6506,18 +6248,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-ind-composites-hub-7",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-composites",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -6538,7 +6268,8 @@
                   "name": "汽車",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-automotive"
                   },
                   "style": {},
                   "children": [
@@ -6606,18 +6337,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-437",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-automotive",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -6638,7 +6357,8 @@
                   "name": "建築",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-construction"
                   },
                   "style": {},
                   "children": [
@@ -6706,18 +6426,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-444",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-construction",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -6738,7 +6446,8 @@
                   "name": "木材",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-wood"
                   },
                   "style": {},
                   "children": [
@@ -6806,18 +6515,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-451",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-wood",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -6838,7 +6535,8 @@
                   "name": "電子與半導體",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-electronics"
                   },
                   "style": {},
                   "children": [
@@ -6906,18 +6604,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-458",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-electronics",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -6938,7 +6624,8 @@
                   "name": "餐飲",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/industry-food"
                   },
                   "style": {},
                   "children": [
@@ -7003,18 +6690,6 @@
                           "props": {
                             "text": "從乾燥食品與非金屬包材的量測評估，到製程、包裝與批次資料整合，協助餐飲供應鏈建立更完整的品質記錄與覆核流程。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-465",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/industry-food",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -13171,7 +12846,8 @@
                   "name": "產線品質",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/technology-production-quality"
                   },
                   "style": {},
                   "children": [
@@ -13238,18 +12914,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-903",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/technology-production-quality",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -13270,7 +12934,8 @@
                   "name": "航太維修",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/technology-aerospace-maintenance"
                   },
                   "style": {},
                   "children": [
@@ -13334,18 +12999,6 @@
                           "props": {
                             "text": "從機上快篩到維修資料索引，串接機身座標與歷次結構檢測紀錄。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-910",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/technology-aerospace-maintenance",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -13448,7 +13101,8 @@
                   "name": "無人機",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/technology-drone"
                   },
                   "style": {},
                   "children": [
@@ -13515,18 +13169,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-922",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/technology-drone",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -13547,7 +13189,8 @@
                   "name": "無人軌道",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/technology-rail"
                   },
                   "style": {},
                   "children": [
@@ -13614,18 +13257,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-929",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/technology-rail",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -13646,7 +13277,8 @@
                   "name": "機器手臂",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/technology-robotic-arm"
                   },
                   "style": {},
                   "children": [
@@ -13710,18 +13342,6 @@
                           "props": {
                             "text": "六軸姿態規劃配合曲面工件，維持感測器與材料表面的適當距離。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-936",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/technology-robotic-arm",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -13824,7 +13444,8 @@
                   "name": "智慧分析",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/technology-intelligent-analysis"
                   },
                   "style": {},
                   "children": [
@@ -13891,18 +13512,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-948",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/technology-intelligent-analysis",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -13923,7 +13532,8 @@
                   "name": "穿透檢查",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/technology-penetration"
                   },
                   "style": {},
                   "children": [
@@ -13987,18 +13597,6 @@
                           "props": {
                             "text": "觀察不同材料介面對亞太赫茲訊號的反應，建立內部異常的影像資訊。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-955",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/technology-penetration",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -14301,7 +13899,8 @@
                   "name": "產線品質",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/technology-production-quality"
                   },
                   "style": {},
                   "children": [
@@ -14368,18 +13967,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-980",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/technology-production-quality",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -14400,7 +13987,8 @@
                   "name": "航太維修",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/technology-aerospace-maintenance"
                   },
                   "style": {},
                   "children": [
@@ -14464,18 +14052,6 @@
                           "props": {
                             "text": "從機上快篩到維修資料索引，串接機身座標與歷次結構檢測紀錄。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-987",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/technology-aerospace-maintenance",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -15060,7 +14636,8 @@
                   "name": "亞太赫茲手持探傷儀",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/sub-thz"
                   },
                   "style": {},
                   "children": [
@@ -15127,18 +14704,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1030",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/sub-thz",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -15159,7 +14724,8 @@
                   "name": "NDT智慧分析平台",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/ndt-platform"
                   },
                   "style": {},
                   "children": [
@@ -15223,18 +14789,6 @@
                           "props": {
                             "text": "整合檢測數據、損傷判讀、維修索引與報告，讓資料成為可追溯的決策。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1037",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/ndt-platform",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -15819,7 +15373,8 @@
                   "name": "亞太赫茲手持探傷儀",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/sub-thz"
                   },
                   "style": {},
                   "children": [
@@ -15886,18 +15441,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1080",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/sub-thz",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -15918,7 +15461,8 @@
                   "name": "NDT智慧分析平台",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/ndt-platform"
                   },
                   "style": {},
                   "children": [
@@ -15982,18 +15526,6 @@
                           "props": {
                             "text": "整合檢測數據、損傷判讀、維修索引與報告，讓資料成為可追溯的決策。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1087",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/ndt-platform",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -16296,7 +15828,8 @@
                   "name": "無人機",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/technology-drone"
                   },
                   "style": {},
                   "children": [
@@ -16363,18 +15896,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1112",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/technology-drone",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -16395,7 +15916,8 @@
                   "name": "無人軌道",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/technology-rail"
                   },
                   "style": {},
                   "children": [
@@ -16462,18 +15984,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1119",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/technology-rail",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -16494,7 +16004,8 @@
                   "name": "機器手臂",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/technology-robotic-arm"
                   },
                   "style": {},
                   "children": [
@@ -16558,18 +16069,6 @@
                           "props": {
                             "text": "六軸姿態規劃配合曲面工件，維持感測器與材料表面的適當距離。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1126",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/technology-robotic-arm",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -17154,7 +16653,8 @@
                   "name": "亞太赫茲手持探傷儀",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/sub-thz"
                   },
                   "style": {},
                   "children": [
@@ -17221,18 +16721,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1169",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/sub-thz",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -17253,7 +16741,8 @@
                   "name": "NDT智慧分析平台",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/ndt-platform"
                   },
                   "style": {},
                   "children": [
@@ -17317,18 +16806,6 @@
                           "props": {
                             "text": "整合檢測數據、損傷判讀、維修索引與報告，讓資料成為可追溯的決策。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1176",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/ndt-platform",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -17913,7 +17390,8 @@
                   "name": "亞太赫茲手持探傷儀",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/sub-thz"
                   },
                   "style": {},
                   "children": [
@@ -17980,18 +17458,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1219",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/sub-thz",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -18012,7 +17478,8 @@
                   "name": "NDT智慧分析平台",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/ndt-platform"
                   },
                   "style": {},
                   "children": [
@@ -18076,18 +17543,6 @@
                           "props": {
                             "text": "整合檢測數據、損傷判讀、維修索引與報告，讓資料成為可追溯的決策。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1226",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/ndt-platform",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -18672,7 +18127,8 @@
                   "name": "亞太赫茲手持探傷儀",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/sub-thz"
                   },
                   "style": {},
                   "children": [
@@ -18739,18 +18195,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1269",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/sub-thz",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -18771,7 +18215,8 @@
                   "name": "NDT智慧分析平台",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/ndt-platform"
                   },
                   "style": {},
                   "children": [
@@ -18835,18 +18280,6 @@
                           "props": {
                             "text": "整合檢測數據、損傷判讀、維修索引與報告，讓資料成為可追溯的決策。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1276",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/ndt-platform",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -19149,7 +18582,8 @@
                   "name": "智慧分析",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/technology-intelligent-analysis"
                   },
                   "style": {},
                   "children": [
@@ -19216,18 +18650,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1301",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/technology-intelligent-analysis",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -19248,7 +18670,8 @@
                   "name": "穿透檢查",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/technology-penetration"
                   },
                   "style": {},
                   "children": [
@@ -19312,18 +18735,6 @@
                           "props": {
                             "text": "觀察不同材料介面對亞太赫茲訊號的反應，建立內部異常的影像資訊。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1308",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/technology-penetration",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -19908,7 +19319,8 @@
                   "name": "亞太赫茲手持探傷儀",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/sub-thz"
                   },
                   "style": {},
                   "children": [
@@ -19975,18 +19387,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1351",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/sub-thz",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -20007,7 +19407,8 @@
                   "name": "NDT智慧分析平台",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/ndt-platform"
                   },
                   "style": {},
                   "children": [
@@ -20071,18 +19472,6 @@
                           "props": {
                             "text": "整合檢測數據、損傷判讀、維修索引與報告，讓資料成為可追溯的決策。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1358",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/ndt-platform",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -20667,7 +20056,8 @@
                   "name": "亞太赫茲手持探傷儀",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/sub-thz"
                   },
                   "style": {},
                   "children": [
@@ -20734,18 +20124,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1401",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/sub-thz",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -20766,7 +20144,8 @@
                   "name": "NDT智慧分析平台",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/ndt-platform"
                   },
                   "style": {},
                   "children": [
@@ -20830,18 +20209,6 @@
                           "props": {
                             "text": "整合檢測數據、損傷判讀、維修索引與報告，讓資料成為可追溯的決策。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1408",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/ndt-platform",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -21144,7 +20511,8 @@
                   "name": "公司簡介",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/company-profile"
                   },
                   "style": {},
                   "children": [
@@ -21199,18 +20567,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1432",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/company-profile",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -21231,7 +20587,8 @@
                   "name": "歷史沿革",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/history"
                   },
                   "style": {},
                   "children": [
@@ -21286,18 +20643,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1438",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/history",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -21318,7 +20663,8 @@
                   "name": "經營團隊",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/team"
                   },
                   "style": {},
                   "children": [
@@ -21373,18 +20719,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1444",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/team",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -21405,7 +20739,8 @@
                   "name": "品管政策",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/quality"
                   },
                   "style": {},
                   "children": [
@@ -21457,18 +20792,6 @@
                           "props": {
                             "text": "查看品管政策與相關資訊。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1450",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/quality",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -21571,7 +20894,8 @@
                   "name": "營運報告",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/operations"
                   },
                   "style": {},
                   "children": [
@@ -21626,18 +20950,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1461",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/operations",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -21658,7 +20970,8 @@
                   "name": "公司年報",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/annual-reports"
                   },
                   "style": {},
                   "children": [
@@ -21713,18 +21026,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1467",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/annual-reports",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -21745,7 +21046,8 @@
                   "name": "財務報表",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/financial-statements"
                   },
                   "style": {},
                   "children": [
@@ -21797,18 +21099,6 @@
                           "props": {
                             "text": "查看財務報表與相關資訊。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1473",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/financial-statements",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -21911,7 +21201,8 @@
                   "name": "股東會",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/shareholder-meetings"
                   },
                   "style": {},
                   "children": [
@@ -21966,18 +21257,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1484",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/shareholder-meetings",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -21998,7 +21277,8 @@
                   "name": "法說會",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/investor-conferences"
                   },
                   "style": {},
                   "children": [
@@ -22053,18 +21333,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1490",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/investor-conferences",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -22085,7 +21353,8 @@
                   "name": "相關資訊",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/investor-information"
                   },
                   "style": {},
                   "children": [
@@ -22137,18 +21406,6 @@
                           "props": {
                             "text": "查看相關資訊與相關資訊。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1496",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/investor-information",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -27058,7 +26315,8 @@
                   "name": "從研究到產業，持續向前。",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/news-company"
                   },
                   "style": {},
                   "children": [
@@ -27125,18 +26383,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1829",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/news-company",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -27157,7 +26403,8 @@
                   "name": "在交流之中，讓技術走得更遠。",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/news-event"
                   },
                   "style": {},
                   "children": [
@@ -27224,18 +26471,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1836",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/news-event",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -27256,7 +26491,8 @@
                   "name": "讓影像說明技術",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/videos"
                   },
                   "style": {},
                   "children": [
@@ -27320,18 +26556,6 @@
                           "props": {
                             "text": "透過動態示意認識智慧檢測的概念與流程。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1843",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/videos",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -27435,7 +26659,8 @@
                   "name": "新創圓夢網｜手持檢測與智慧分析的創業實踐",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/news-startup-sme-44"
                   },
                   "style": {},
                   "children": [
@@ -27505,19 +26730,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-media-startup44-card-7",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/news-startup-sme-44",
-                            "layoutRole": "text-link",
-                            "newTab": false
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -27538,7 +26750,8 @@
                   "name": "ESG Times 專訪｜亞太赫茲技術，讓航空檢測更有效率",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/news-esg-times-20261104"
                   },
                   "style": {},
                   "children": [
@@ -27608,19 +26821,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-media-esg24791-card-7",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/news-esg-times-20261104",
-                            "layoutRole": "text-link",
-                            "newTab": false
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -27641,7 +26841,8 @@
                   "name": "2026 未來科技獎｜快速透視複材內部缺陷",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/news-futex-video-qwnyb2p"
                   },
                   "style": {},
                   "children": [
@@ -27711,19 +26912,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-media-futexvideo-card-7",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/news-futex-video-qwnyb2p",
-                            "layoutRole": "text-link",
-                            "newTab": false
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -27744,7 +26932,8 @@
                   "name": "科技新報｜未來科技館聚焦科研技術產業化",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/news-technews-20260910"
                   },
                   "style": {},
                   "children": [
@@ -27814,19 +27003,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-media-technews20260910-card-7",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/news-technews-20260910",
-                            "layoutRole": "text-link",
-                            "newTab": false
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -27847,7 +27023,8 @@
                   "name": "中央社訊息平台｜未來科技館啟動產業媒合",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/news-cna-441484"
                   },
                   "style": {},
                   "children": [
@@ -27917,19 +27094,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-media-cna441484-card-7",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/news-cna-441484",
-                            "layoutRole": "text-link",
-                            "newTab": false
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -27950,7 +27114,8 @@
                   "name": "洸研科技獲選 2026 Hi-Po Star 潛力新創",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/news-hipostar-2026"
                   },
                   "style": {},
                   "children": [
@@ -28020,19 +27185,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-media-hipostar2026-card-7",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/news-hipostar-2026",
-                            "layoutRole": "text-link",
-                            "newTab": false
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -28053,7 +27205,8 @@
                   "name": "未來科技館｜亞太赫茲結構安全檢測技術",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/news-futex-sub-thz"
                   },
                   "style": {},
                   "children": [
@@ -28120,19 +27273,6 @@
                           "props": {
                             "text": "未來科技館收錄北科大亞太赫茲雷達研究，介紹動態掃描、成像分析及航太、軌道與建築檢測的應用方向。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-media-futexpavilion-card-7",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/news-futex-sub-thz",
-                            "layoutRole": "text-link",
-                            "newTab": false
                           },
                           "style": {},
                           "children": []
@@ -30326,7 +29466,8 @@
                   "name": "產品文件",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/documents"
                   },
                   "style": {},
                   "children": [
@@ -30381,18 +29522,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1931",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/documents",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -30413,7 +29542,8 @@
                   "name": "知識中心",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/knowledge"
                   },
                   "style": {},
                   "children": [
@@ -30468,18 +29598,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1937",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/knowledge",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -30500,7 +29618,8 @@
                   "name": "常見問題",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/faq"
                   },
                   "style": {},
                   "children": [
@@ -30555,18 +29674,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1943",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/faq",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -30587,7 +29694,8 @@
                   "name": "客服中心",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/customer-service"
                   },
                   "style": {},
                   "children": [
@@ -30639,18 +29747,6 @@
                           "props": {
                             "text": "查找客服中心與相關協助。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1949",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/customer-service",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -30753,7 +29849,8 @@
                   "name": "退款政策",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/policy-refund"
                   },
                   "style": {},
                   "children": [
@@ -30808,18 +29905,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1960",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/policy-refund",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -30840,7 +29925,8 @@
                   "name": "保固政策",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/policy-warranty"
                   },
                   "style": {},
                   "children": [
@@ -30895,18 +29981,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1966",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/policy-warranty",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -30927,7 +30001,8 @@
                   "name": "隱私權條款",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/policy-privacy"
                   },
                   "style": {},
                   "children": [
@@ -30982,18 +30057,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-1972",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/policy-privacy",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -31014,7 +30077,8 @@
                   "name": "維修政策",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/policy-repair"
                   },
                   "style": {},
                   "children": [
@@ -31066,18 +30130,6 @@
                           "props": {
                             "text": "查看政策草案與服務窗口。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-1978",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/policy-repair",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
@@ -34159,7 +33211,9 @@
           "props": {
             "layoutRole": "intro"
           },
-          "style": {},
+          "style": {
+            "background": "#f7f9fc"
+          },
           "children": [
             {
               "id": "lx-2186",
@@ -34225,28 +33279,6 @@
                   "children": []
                 }
               ]
-            },
-            {
-              "id": "lx-2187",
-              "name": "把您的檢測挑戰，\n交給一次深入的對話。",
-              "type": "image",
-              "props": {
-                "src": "/library/lumirax/inspection-hero.png",
-                "alt": "把您的檢測挑戰，\n交給一次深入的對話。",
-                "layoutRole": "intro-image"
-              },
-              "style": {},
-              "children": [],
-              "motion": {
-                "preset": "parallax",
-                "trigger": "scroll",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
-              }
             }
           ]
         },
@@ -34330,7 +33362,8 @@
                   "name": "業務詢價",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/inquiry"
                   },
                   "style": {},
                   "children": [
@@ -34397,18 +33430,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-2193",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/inquiry",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -34429,7 +33450,8 @@
                   "name": "合作洽談",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/partnership"
                   },
                   "style": {},
                   "children": [
@@ -34493,18 +33515,6 @@
                           "props": {
                             "text": "技術整合、研究合作與產業應用。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-2200",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/partnership",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []
