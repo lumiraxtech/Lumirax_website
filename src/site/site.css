@@ -368,6 +368,56 @@ body {
 .photo-carousel .slide-controls > button:is(:hover, :focus-visible) {
   background: #dfebf6;
 }
+.photo-marquee {
+  --photo-gap: clamp(14px, 2vw, 26px);
+  overflow: hidden;
+}
+.photo-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: photo-scroll linear infinite paused;
+}
+.photo-marquee-track[data-running=true] {
+  animation-play-state: running;
+}
+.photo-marquee-group {
+  display: flex;
+  gap: var(--photo-gap);
+  padding: var(--photo-gap);
+  padding-inline-end: 0;
+}
+.photo-marquee-group figure {
+  flex: none;
+  width: clamp(230px, 36vw, 390px);
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #d6e0e9;
+  border-radius: 8px;
+  background: #fff;
+}
+.photo-marquee-group img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #eef3f7;
+}
+.photo-marquee-group figcaption {
+  padding: 10px 12px;
+  font-size: 14px;
+}
+.photo-marquee[data-static=true] .photo-marquee-track {
+  width: auto;
+  animation: none;
+}
+.photo-marquee[data-static=true] .photo-marquee-group {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  padding: var(--photo-gap);
+}
+.photo-marquee[data-static=true] figure { width: auto; }
+@keyframes photo-scroll {
+  to { transform: translateX(-50%); }
+}
 .slide-current {
   font-size: 14px;
   min-width: 64px;

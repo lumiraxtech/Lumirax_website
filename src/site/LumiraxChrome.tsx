@@ -2,6 +2,7 @@ import {useEffect,useRef,useState} from 'react';
 import {ArrowRight,ArrowUpRight,ChevronDown,Menu,X,Search,ArrowUp} from 'lucide-react';
 import type {Project,Page} from '../shared/types';
 import {assetPath} from '../shared/core.mjs';
+import {LUMIRAX_COMPANY_CONTACT, lumiraxPhoneHref} from '../shared/lumirax-contact.mjs';
 import whiteLogoSvg from './assets/lumirax-logo-white.svg?raw';
 
 // Bundle the existing transparent white company mark with the site runtime so
@@ -12,6 +13,7 @@ export function LumiraxHeader({project,page,link}:Props){
  const [open,setOpen]=useState<number|null>(null),[mobile,setMobile]=useState(false),[search,setSearch]=useState(false),[query,setQuery]=useState('');
  const header=useRef<HTMLElement>(null),buttons=useRef<Array<HTMLButtonElement|null>>([]),searchButton=useRef<HTMLButtonElement>(null),mobileButton=useRef<HTMLButtonElement>(null);
  const navigation=project.settings.navigation||[];
+ const phone=project.settings.companyContact?.phone??LUMIRAX_COMPANY_CONTACT.phone;
  useEffect(()=>{setOpen(null);setMobile(false);},[page.id]);
  useEffect(()=>{
   if(!location.hash)return;
@@ -27,7 +29,7 @@ export function LumiraxHeader({project,page,link}:Props){
  useEffect(()=>{const close=(e:PointerEvent)=>{if(!header.current?.contains(e.target as Node)){setOpen(null);setSearch(false);}};document.addEventListener('pointerdown',close);return()=>document.removeEventListener('pointerdown',close);},[]);
  const results=query.trim()?project.pages.filter(p=>(p.name+' '+p.seo.description).toLowerCase().includes(query.trim().toLowerCase())).slice(0,8):[];
  return <header className="lx-header" ref={header} onKeyDown={e=>{if(e.key==='Escape'&&(open!==null||search||mobile)){e.preventDefault();if(open!==null){buttons.current[open]?.focus();setOpen(null);}else if(search){searchButton.current?.focus();setSearch(false);}else{mobileButton.current?.focus();setMobile(false);}}}}>
-  <div className="lx-utility"><span lang="en">See beyond the surface</span><div><a href={link('/documents')}>產品文件</a><a href="tel:+886222260186">+886 2 2226 0186</a><span>繁體中文</span></div></div>
+  <div className="lx-utility"><span lang="en">See beyond the surface</span><div><a href={link('/documents')}>產品文件</a>{phone&&<a href={lumiraxPhoneHref(phone)}>{phone}</a>}<span>繁體中文</span></div></div>
   <div className="lx-nav-row"><a className="lx-brand" href={link('/')} aria-label="洸研科技 首頁"><img src={assetPath(project.settings.logo)} alt="LUMIRAX 洸研科技股份有限公司"/></a>
    <nav className={'lx-nav'+(mobile?' is-open':'')} aria-label="主選單" onClick={e=>{if((e.target as Element).closest('a')){setOpen(null);setMobile(false);setSearch(false);}}}>
     {navigation.map((item:any,i:number)=><div className="lx-nav-item" key={item.href}>
@@ -50,9 +52,16 @@ export function LumiraxHeader({project,page,link}:Props){
  </header>;
 }
 export function LumiraxFooter({project,link}:Props){
- const contact=project.settings.companyContact||{};
+ const contact={...LUMIRAX_COMPANY_CONTACT, ...project.settings.companyContact};
  const logo=assetPath(project.settings.logo);
  const footerLogo=logo==='/library/lumirax/logo-horizontal.png'?whiteLogo:logo;
+ const contactRows=[
+  ['公司地址', contact.address],
+  ['連絡電話', contact.phone, lumiraxPhoneHref(contact.phone)],
+  ['聯絡信箱', contact.email, 'mailto:' + contact.email],
+  ['營業時間', contact.businessHours],
+  ['統一編號', contact.taxId],
+ ];
  return <footer className="lx-footer">
   <div className="lx-footer-lead">
    <div>
@@ -61,7 +70,14 @@ export function LumiraxFooter({project,link}:Props){
    </div>
    <a href={link('/inquiry')}>與洸研開始對話<ArrowUpRight size={24}/></a>
   </div>
-  <div className="lx-footer-grid"><div><a className="lx-brand" href={link('/')}><img src={footerLogo} alt="LUMIRAX 洸研科技股份有限公司"/></a><p>從材料訊號到智慧決策。<br/>檢測／分析全端服務專家。</p><a href="mailto:official.team@lumiraxtech.com">official.team@lumiraxtech.com</a><a href="tel:+886222260186">+886 2 2226 0186</a>{contact.address&&<address className="lx-company-address">{contact.address}</address>}{contact.businessHours&&<p className="lx-company-hours">營業時間：{contact.businessHours}</p>}</div>
+  <div className="lx-footer-grid"><div>
+   <a className="lx-brand" href={link('/')}><img src={footerLogo} alt="LUMIRAX 洸研科技股份有限公司"/></a>
+   <dl className="lx-footer-contact">
+    {contactRows.map(([label,value,url])=>value&&<div key={label}>
+     <dt>{label}</dt><dd>{url?<a href={url}>{value}</a>:value}</dd>
+    </div>)}
+   </dl>
+  </div>
   {(project.settings.navigation||[]).filter((i:any)=>i.href!=='/').map((item:any)=><div key={item.href}><h3><a href={link(item.href)}>{item.label}</a></h3>{(item.groups||[]).flatMap((g:any)=>g.items).map((child:any)=><a key={child.href} href={link(child.href)}>{child.label}</a>)}</div>)}</div>
   <div className="lx-footer-bottom"><span>© {new Date().getFullYear()} 洸研科技股份有限公司</span><span>本機設計預覽 · 示範內容待確認</span><a href={link('/policy-privacy')}>隱私權條款</a><button onClick={()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})} aria-label="回到頂端"><ArrowUp size={18}/></button></div>
  </footer>;

@@ -759,8 +759,11 @@ export function SettingsDialog({
             {project.settings.siteIdentity==='lumirax'&&<>
               <Input label="網站標誌圖片路徑" value={project.settings.logo||''} onChange={v=>change(p=>{p.settings.logo=v;})}/>
               <Input label="公司地址" value={project.settings.companyContact?.address||''} onChange={v=>change(p=>{updateLumiraxContact(p,{address:v});})}/>
+              <Input label="連絡電話" value={project.settings.companyContact?.phone||''} onChange={v=>change(p=>{updateLumiraxContact(p,{phone:v});})}/>
+              <Input label="聯絡信箱" value={project.settings.companyContact?.email||''} onChange={v=>change(p=>{updateLumiraxContact(p,{email:v});})}/>
               <Input label="營業時間" value={project.settings.companyContact?.businessHours||''} onChange={v=>change(p=>{updateLumiraxContact(p,{businessHours:v});})}/>
-              <p className="muted">公司地址與營業時間會同步更新頁尾、公司簡介及聯絡頁面。</p>
+              <Input label="統一編號" value={project.settings.companyContact?.taxId||''} onChange={v=>change(p=>{updateLumiraxContact(p,{taxId:v});})}/>
+              <p className="muted">這五項會顯示在全站頁尾，公司地址與營業時間也會更新聯絡相關頁面。</p>
               <NavigationEditor project={project} change={change}/>
             </>}
             <details><summary>進階導覽資料</summary>

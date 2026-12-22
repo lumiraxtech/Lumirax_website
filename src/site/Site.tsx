@@ -106,6 +106,45 @@ function Editable({
     </Tag>
   );
 }
+function PhotoMarquee({ slides, duration, running, staticLayout }: {
+  slides: Array<{ image: string; imageAlt?: string; imageStaticPoster?: string; title?: string }>;
+  duration: number;
+  running: boolean;
+  staticLayout: boolean;
+}) {
+  function group(duplicate = false) {
+    return (
+      <div className="photo-marquee-group" aria-hidden={duplicate || undefined}>
+        {slides.map((slide, i) => (
+          <figure key={i}>
+            <picture>
+              {assetPath(slide.imageStaticPoster) && <source media="(prefers-reduced-motion: reduce)" srcSet={assetPath(slide.imageStaticPoster)} />}
+              <img
+                src={assetPath(slide.image)}
+                alt={duplicate ? "" : slide.imageAlt || slide.title || `第 ${i + 1} 張照片`}
+                loading={!duplicate && i < 4 ? "eager" : "lazy"}
+                decoding="async"
+              />
+            </picture>
+            {slide.title && <figcaption>{slide.title}</figcaption>}
+          </figure>
+        ))}
+      </div>
+    );
+  }
+  return (
+    <div className="photo-marquee" data-static={staticLayout || undefined}>
+      <div
+        className="photo-marquee-track"
+        data-running={running || undefined}
+        style={{ animationDuration: `${duration}ms` }}
+      >
+        {group()}
+        {!staticLayout && group(true)}
+      </div>
+    </div>
+  );
+}
 function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
   const p = n.props,
     photoOnly = p.photoOnly === true,
@@ -118,6 +157,7 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
     [hovered, setHovered] = useState(false),
     [photoInView, setPhotoInView] = useState(false);
   const photoSection = useRef<HTMLElement>(null);
+  const marquee = photoOnly && p.photoMarquee && !ctx.design && slides.length > 1;
   const viewKey=[ctx.project.id,ctx.page.id,n.id].join('/');
   const index=Math.min(Math.max(0,ctx.editorViewState?.get(viewKey)??localIndex),Math.max(0,slides.length-1));
   const indexRef=useRef(index);
@@ -144,6 +184,7 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
       reduced ||
       paused ||
       hovered ||
+      marquee ||
       (photoOnly && !photoInView) ||
       !p.autoplay ||
       slides.length < 2
@@ -159,6 +200,7 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
     reduced,
     paused,
     hovered,
+    marquee,
     photoOnly,
     photoInView,
     p.autoplay,
@@ -166,6 +208,26 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
     slides.length,
   ]);
   const s = slides[index % Math.max(1, slides.length)];
+  if (marquee) {
+    const staticLayout = reduced || !p.autoplay;
+    return (
+      <section ref={photoSection} className="photo-carousel" aria-label={p.label || "照片跑馬燈"}>
+        <PhotoMarquee
+          slides={slides}
+          duration={slides.length * Math.max(2000, p.interval || 6000)}
+          running={photoInView && !paused && !staticLayout}
+          staticLayout={staticLayout}
+        />
+        {!staticLayout && (
+          <div className="slide-controls">
+            <button type="button" aria-label={paused ? "播放照片跑馬燈" : "暫停照片跑馬燈"} onClick={() => setPause(!paused)}>
+              {paused ? <Play size={16} /> : <Pause size={16} />}
+            </button>
+          </div>
+        )}
+      </section>
+    );
+  }
   if (photoOnly) {
     const photo = assetPath(s?.image);
     const caption = s?.title;
@@ -223,6 +285,7 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
       className={`hero hero-${s.tone || "light"} transition-${p.transition || "fade"}`}
       data-material-item-index={index % Math.max(1,slides.length)}
       data-slide-image-fit={s.imageFit === "contain" ? "contain" : undefined}
+      data-photo-overlay={s.photoOverlay || undefined}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
       aria-roledescription="輪播"

@@ -431,6 +431,7 @@ export function Inspector({
                     <>
                       <Input label="輪播名稱" value={n.props.label || ""} onChange={(v) => prop("label", v)} />
                       <Input label="尚未上傳照片時的文字" value={n.props.emptyText || ""} onChange={(v) => prop("emptyText", v)} />
+                      <Toggle label="連續橫向播放" value={n.props.photoMarquee ?? false} onChange={(v) => prop("photoMarquee", v)} />
                     </>
                   )}
                   <Toggle
@@ -439,7 +440,7 @@ export function Inspector({
                     onChange={(v) => prop("autoplay", v)}
                   />
                   <NumberField
-                    label="切換間隔 ms"
+                    label={n.props.photoOnly && n.props.photoMarquee ? "每張通過時間 ms" : "切換間隔 ms"}
                     value={n.props.interval || 6000}
                     min={2000}
                     max={30000}
@@ -490,6 +491,9 @@ export function Inspector({
                               value={!s.hideButton}
                               onChange={(v) => updateSlide(i, "hideButton", !v)}
                             />
+                            {n.props.layoutRole === "home-hero" && s.image && (
+                              <Toggle label="照片背景文字遮罩" value={s.photoOverlay ?? false} onChange={(v) => updateSlide(i, "photoOverlay", v)} />
+                            )}
                             {!s.hideButton && (
                               <>
                                 <Input label="按鈕文字" value={s.button} onChange={(v) => updateSlide(i, "button", v)} />

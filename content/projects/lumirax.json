@@ -53,10 +53,11 @@
                 "title": "獲選 2026 Hi-Po Star\n潛力新創",
                 "description": "洸研科技獲選經濟部 2026 Hi-Po Star 潛力新創，持續推動亞太赫茲技術走向產業應用。",
                 "hideButton": true,
-                "image": "/library/uploads/b4631a88-073d-46d7-93a4-5425d229d583.webp",
-                "imageFit": "contain",
+                "image": "/library/uploads/ca8c1ad9-4c28-4e41-b7dc-53b0ab48f3b3.webp",
+                "imageFit": "cover",
                 "tone": "dark",
-                "imageAlt": "深藍背景上的金銀立體星形，象徵 2026 Hi-Po Star 潛力新創肯定"
+                "imageAlt": "兩名洸研代表手持獎狀與公司標誌，在 2026 Hi-Po Star 頒獎典禮合影",
+                "photoOverlay": true
               }
             ],
             "label": "首頁焦點"
@@ -1173,6 +1174,85 @@
                     "strength": 0.5,
                     "easing": "smooth"
                   }
+                },
+                {
+                  "id": "lx-ind-defense-50",
+                  "type": "section",
+                  "name": "軍工產業",
+                  "props": {
+                    "layoutRole": "card",
+                    "href": "/industry-defense"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-ind-defense-45",
+                      "type": "image",
+                      "name": "複合材料檢測情境示意",
+                      "props": {
+                        "src": "/library/uploads/e7fd2fd7-7774-4646-9eb3-0c9882441d95.webp",
+                        "sourceAssetId": "e7fd2fd7-7774-4646-9eb3-0c9882441d95",
+                        "alt": "工業環境中的非金屬複合材料構件檢測示意",
+                        "layoutRole": "visual"
+                      },
+                      "style": {},
+                      "children": []
+                    },
+                    {
+                      "id": "lx-ind-defense-49",
+                      "type": "section",
+                      "name": "軍工產業內容",
+                      "props": {
+                        "layoutRole": "card-copy"
+                      },
+                      "style": {},
+                      "children": [
+                        {
+                          "id": "lx-ind-defense-46",
+                          "type": "text",
+                          "name": "Defense industry",
+                          "props": {
+                            "text": "Defense industry",
+                            "layoutRole": "eyebrow"
+                          },
+                          "style": {},
+                          "children": []
+                        },
+                        {
+                          "id": "lx-ind-defense-47",
+                          "type": "heading",
+                          "name": "軍工產業",
+                          "props": {
+                            "text": "軍工產業",
+                            "level": 3
+                          },
+                          "style": {
+                            "fontSize": 23,
+                            "lineHeight": 1.4,
+                            "fontWeight": 600,
+                            "letterSpacing": "-.035em"
+                          },
+                          "children": [],
+                          "responsive": {
+                            "mobile": {
+                              "fontSize": 21
+                            }
+                          }
+                        },
+                        {
+                          "id": "lx-ind-defense-48",
+                          "type": "text",
+                          "name": "從材料抽樣到例行維護，協助團隊檢查非金屬構件的內部變化，保存可回查的檢測與複驗紀錄。",
+                          "props": {
+                            "text": "從材料抽樣到例行維護，協助團隊檢查非金屬構件的內部變化，保存可回查的檢測與複驗紀錄。",
+                            "layoutRole": "body"
+                          },
+                          "style": {},
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -6718,6 +6798,85 @@
                     "strength": 0.5,
                     "easing": "smooth"
                   }
+                },
+                {
+                  "id": "lx-ind-defense-56",
+                  "type": "section",
+                  "name": "軍工產業",
+                  "props": {
+                    "layoutRole": "card",
+                    "href": "/industry-defense"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-ind-defense-51",
+                      "type": "image",
+                      "name": "複合材料檢測情境示意",
+                      "props": {
+                        "src": "/library/uploads/e7fd2fd7-7774-4646-9eb3-0c9882441d95.webp",
+                        "sourceAssetId": "e7fd2fd7-7774-4646-9eb3-0c9882441d95",
+                        "alt": "工業環境中的非金屬複合材料構件檢測示意",
+                        "layoutRole": "visual"
+                      },
+                      "style": {},
+                      "children": []
+                    },
+                    {
+                      "id": "lx-ind-defense-55",
+                      "type": "section",
+                      "name": "軍工產業內容",
+                      "props": {
+                        "layoutRole": "card-copy"
+                      },
+                      "style": {},
+                      "children": [
+                        {
+                          "id": "lx-ind-defense-52",
+                          "type": "text",
+                          "name": "Defense industry",
+                          "props": {
+                            "text": "Defense industry",
+                            "layoutRole": "eyebrow"
+                          },
+                          "style": {},
+                          "children": []
+                        },
+                        {
+                          "id": "lx-ind-defense-53",
+                          "type": "heading",
+                          "name": "軍工產業",
+                          "props": {
+                            "text": "軍工產業",
+                            "level": 3
+                          },
+                          "style": {
+                            "fontSize": 23,
+                            "lineHeight": 1.4,
+                            "fontWeight": 600,
+                            "letterSpacing": "-.035em"
+                          },
+                          "children": [],
+                          "responsive": {
+                            "mobile": {
+                              "fontSize": 21
+                            }
+                          }
+                        },
+                        {
+                          "id": "lx-ind-defense-54",
+                          "type": "text",
+                          "name": "從材料抽樣到例行維護，協助團隊檢查非金屬構件的內部變化，保存可回查的檢測與複驗紀錄。",
+                          "props": {
+                            "text": "從材料抽樣到例行維護，協助團隊檢查非金屬構件的內部變化，保存可回查的檢測與複驗紀錄。",
+                            "layoutRole": "body"
+                          },
+                          "style": {},
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -12673,6 +12832,618 @@
       },
       "locale": "zh-Hant",
       "group": "產業應用"
+    },
+    {
+      "id": "lx-page-industry-defense",
+      "slug": "industry-defense",
+      "name": "軍工產業",
+      "group": "產業應用",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "軍工產業｜洸研科技 Lumirax",
+        "description": "從材料抽樣到例行維護，協助團隊檢查非金屬構件的內部變化，保存可回查的檢測與複驗紀錄。",
+        "noindex": true
+      },
+      "nodes": [
+        {
+          "id": "lx-ind-defense-6",
+          "type": "section",
+          "name": "軍工產業",
+          "props": {
+            "layoutRole": "industry-intro"
+          },
+          "style": {},
+          "children": [
+            {
+              "id": "lx-ind-defense-4",
+              "type": "section",
+              "name": "頁首文字",
+              "props": {
+                "layoutRole": "industry-intro-copy"
+              },
+              "style": {},
+              "children": [
+                {
+                  "id": "lx-ind-defense-1",
+                  "type": "text",
+                  "name": "Defense industry / Quality assurance",
+                  "props": {
+                    "text": "Defense industry / Quality assurance",
+                    "layoutRole": "eyebrow"
+                  },
+                  "style": {},
+                  "children": []
+                },
+                {
+                  "id": "lx-ind-defense-2",
+                  "type": "heading",
+                  "name": "軍工產業的材料品管與設備維護",
+                  "props": {
+                    "text": "軍工產業的材料品管與設備維護",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": 54,
+                    "lineHeight": 1.4,
+                    "fontWeight": 600,
+                    "letterSpacing": "-.035em"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 32
+                    }
+                  }
+                },
+                {
+                  "id": "lx-ind-defense-3",
+                  "type": "text",
+                  "name": "從材料抽樣到例行維護，協助團隊檢查非金屬構件的內部變化，保存可回查的檢測與複驗紀錄。",
+                  "props": {
+                    "text": "從材料抽樣到例行維護，協助團隊檢查非金屬構件的內部變化，保存可回查的檢測與複驗紀錄。",
+                    "layoutRole": "lead"
+                  },
+                  "style": {},
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "lx-ind-defense-5",
+              "type": "image",
+              "name": "複合材料檢測情境示意",
+              "props": {
+                "src": "/library/uploads/e7fd2fd7-7774-4646-9eb3-0c9882441d95.webp",
+                "sourceAssetId": "e7fd2fd7-7774-4646-9eb3-0c9882441d95",
+                "alt": "工業環境中的非金屬複合材料構件檢測示意",
+                "layoutRole": "industry-intro-image"
+              },
+              "style": {
+                "objectFit": "contain"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "lx-ind-defense-22",
+          "type": "section",
+          "name": "應用場景",
+          "props": {
+            "layoutRole": "section"
+          },
+          "style": {},
+          "children": [
+            {
+              "id": "lx-ind-defense-7",
+              "type": "text",
+              "name": "Applications",
+              "props": {
+                "text": "Applications",
+                "layoutRole": "eyebrow"
+              },
+              "style": {},
+              "children": []
+            },
+            {
+              "id": "lx-ind-defense-8",
+              "type": "heading",
+              "name": "非金屬材料的品質檢查與資料管理",
+              "props": {
+                "text": "非金屬材料的品質檢查與資料管理",
+                "level": 2
+              },
+              "style": {
+                "fontSize": 42,
+                "lineHeight": 1.4,
+                "fontWeight": 600,
+                "letterSpacing": "-.035em"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 29
+                }
+              }
+            },
+            {
+              "id": "lx-ind-defense-21",
+              "type": "grid",
+              "name": "軍工產業應用",
+              "props": {
+                "layoutRole": "cards"
+              },
+              "style": {
+                "display": "grid",
+                "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+                "gap": 26
+              },
+              "children": [
+                {
+                  "id": "lx-ind-defense-12",
+                  "type": "section",
+                  "name": "複材外罩品管",
+                  "props": {
+                    "layoutRole": "card"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-ind-defense-11",
+                      "type": "section",
+                      "name": "複材外罩品管內容",
+                      "props": {
+                        "layoutRole": "card-copy"
+                      },
+                      "style": {},
+                      "children": [
+                        {
+                          "id": "lx-ind-defense-9",
+                          "type": "heading",
+                          "name": "複材外罩品管",
+                          "props": {
+                            "text": "複材外罩品管",
+                            "level": 3
+                          },
+                          "style": {
+                            "fontSize": 23,
+                            "lineHeight": 1.4,
+                            "fontWeight": 600,
+                            "letterSpacing": "-.035em"
+                          },
+                          "children": [],
+                          "responsive": {
+                            "mobile": {
+                              "fontSize": 21
+                            }
+                          }
+                        },
+                        {
+                          "id": "lx-ind-defense-10",
+                          "type": "text",
+                          "name": "針對設施或設備使用的玻璃纖維與樹脂外罩，以非接觸量測評估材料內部是否有分層、孔隙或其",
+                          "props": {
+                            "text": "針對設施或設備使用的玻璃纖維與樹脂外罩，以非接觸量測評估材料內部是否有分層、孔隙或其他可辨識的異常。",
+                            "layoutRole": "body"
+                          },
+                          "style": {},
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "lx-ind-defense-16",
+                  "type": "section",
+                  "name": "密封與絕緣構件檢查",
+                  "props": {
+                    "layoutRole": "card"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-ind-defense-15",
+                      "type": "section",
+                      "name": "密封與絕緣構件檢查內容",
+                      "props": {
+                        "layoutRole": "card-copy"
+                      },
+                      "style": {},
+                      "children": [
+                        {
+                          "id": "lx-ind-defense-13",
+                          "type": "heading",
+                          "name": "密封與絕緣構件檢查",
+                          "props": {
+                            "text": "密封與絕緣構件檢查",
+                            "level": 3
+                          },
+                          "style": {
+                            "fontSize": 23,
+                            "lineHeight": 1.4,
+                            "fontWeight": 600,
+                            "letterSpacing": "-.035em"
+                          },
+                          "children": [],
+                          "responsive": {
+                            "mobile": {
+                              "fontSize": 21
+                            }
+                          }
+                        },
+                        {
+                          "id": "lx-ind-defense-14",
+                          "type": "text",
+                          "name": "以墊片、絕緣板與聚合物外殼等樣品評估含水、材質差異及表面下的異常，供品質人員安排複驗",
+                          "props": {
+                            "text": "以墊片、絕緣板與聚合物外殼等樣品評估含水、材質差異及表面下的異常，供品質人員安排複驗。",
+                            "layoutRole": "body"
+                          },
+                          "style": {},
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "lx-ind-defense-20",
+                  "type": "section",
+                  "name": "維護紀錄與複驗",
+                  "props": {
+                    "layoutRole": "card"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-ind-defense-19",
+                      "type": "section",
+                      "name": "維護紀錄與複驗內容",
+                      "props": {
+                        "layoutRole": "card-copy"
+                      },
+                      "style": {},
+                      "children": [
+                        {
+                          "id": "lx-ind-defense-17",
+                          "type": "heading",
+                          "name": "維護紀錄與複驗",
+                          "props": {
+                            "text": "維護紀錄與複驗",
+                            "level": 3
+                          },
+                          "style": {
+                            "fontSize": 23,
+                            "lineHeight": 1.4,
+                            "fontWeight": 600,
+                            "letterSpacing": "-.035em"
+                          },
+                          "children": [],
+                          "responsive": {
+                            "mobile": {
+                              "fontSize": 21
+                            }
+                          }
+                        },
+                        {
+                          "id": "lx-ind-defense-18",
+                          "type": "text",
+                          "name": "把檢測影像、位置、批次和覆核結果整理到同一份紀錄，方便比較歷次維護結果與追蹤異常。",
+                          "props": {
+                            "text": "把檢測影像、位置、批次和覆核結果整理到同一份紀錄，方便比較歷次維護結果與追蹤異常。",
+                            "layoutRole": "body"
+                          },
+                          "style": {},
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lx-ind-defense-38",
+          "type": "section",
+          "name": "驗證流程",
+          "props": {
+            "layoutRole": "section"
+          },
+          "style": {},
+          "children": [
+            {
+              "id": "lx-ind-defense-23",
+              "type": "text",
+              "name": "Validation process",
+              "props": {
+                "text": "Validation process",
+                "layoutRole": "eyebrow"
+              },
+              "style": {},
+              "children": []
+            },
+            {
+              "id": "lx-ind-defense-24",
+              "type": "heading",
+              "name": "先做樣品驗證，再規劃現場流程",
+              "props": {
+                "text": "先做樣品驗證，再規劃現場流程",
+                "level": 2
+              },
+              "style": {
+                "fontSize": 42,
+                "lineHeight": 1.4,
+                "fontWeight": 600,
+                "letterSpacing": "-.035em"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 29
+                }
+              }
+            },
+            {
+              "id": "lx-ind-defense-37",
+              "type": "grid",
+              "name": "驗證步驟",
+              "props": {
+                "layoutRole": "steps"
+              },
+              "style": {
+                "display": "grid",
+                "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
+                "gap": 26
+              },
+              "children": [
+                {
+                  "id": "lx-ind-defense-28",
+                  "type": "section",
+                  "name": "確認需求與材料",
+                  "props": {
+                    "layoutRole": "step"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-ind-defense-25",
+                      "type": "text",
+                      "name": "01",
+                      "props": {
+                        "text": "01",
+                        "layoutRole": "step-index"
+                      },
+                      "style": {},
+                      "children": []
+                    },
+                    {
+                      "id": "lx-ind-defense-26",
+                      "type": "heading",
+                      "name": "確認需求與材料",
+                      "props": {
+                        "text": "確認需求與材料",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": 23,
+                        "lineHeight": 1.4,
+                        "fontWeight": 600,
+                        "letterSpacing": "-.035em"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 21
+                        }
+                      }
+                    },
+                    {
+                      "id": "lx-ind-defense-27",
+                      "type": "text",
+                      "name": "先釐清材料、厚度、可接近位置與檢查目的，準備有代表性的樣品。",
+                      "props": {
+                        "text": "先釐清材料、厚度、可接近位置與檢查目的，準備有代表性的樣品。",
+                        "layoutRole": "body"
+                      },
+                      "style": {},
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "lx-ind-defense-32",
+                  "type": "section",
+                  "name": "比對量測結果",
+                  "props": {
+                    "layoutRole": "step"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-ind-defense-29",
+                      "type": "text",
+                      "name": "02",
+                      "props": {
+                        "text": "02",
+                        "layoutRole": "step-index"
+                      },
+                      "style": {},
+                      "children": []
+                    },
+                    {
+                      "id": "lx-ind-defense-30",
+                      "type": "heading",
+                      "name": "比對量測結果",
+                      "props": {
+                        "text": "比對量測結果",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": 23,
+                        "lineHeight": 1.4,
+                        "fontWeight": 600,
+                        "letterSpacing": "-.035em"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 21
+                        }
+                      }
+                    },
+                    {
+                      "id": "lx-ind-defense-31",
+                      "type": "text",
+                      "name": "比較參考樣品和待檢件的影像與訊號，和既有檢查結果交叉覆核。",
+                      "props": {
+                        "text": "比較參考樣品和待檢件的影像與訊號，和既有檢查結果交叉覆核。",
+                        "layoutRole": "body"
+                      },
+                      "style": {},
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "lx-ind-defense-36",
+                  "type": "section",
+                  "name": "整理檢測紀錄",
+                  "props": {
+                    "layoutRole": "step"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-ind-defense-33",
+                      "type": "text",
+                      "name": "03",
+                      "props": {
+                        "text": "03",
+                        "layoutRole": "step-index"
+                      },
+                      "style": {},
+                      "children": []
+                    },
+                    {
+                      "id": "lx-ind-defense-34",
+                      "type": "heading",
+                      "name": "整理檢測紀錄",
+                      "props": {
+                        "text": "整理檢測紀錄",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": 23,
+                        "lineHeight": 1.4,
+                        "fontWeight": 600,
+                        "letterSpacing": "-.035em"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 21
+                        }
+                      }
+                    },
+                    {
+                      "id": "lx-ind-defense-35",
+                      "type": "text",
+                      "name": "將可辨識的變化、現場條件及複驗建議寫入報告，供維護與品質團隊留存。",
+                      "props": {
+                        "text": "將可辨識的變化、現場條件及複驗建議寫入報告，供維護與品質團隊留存。",
+                        "layoutRole": "body"
+                      },
+                      "style": {},
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lx-ind-defense-44",
+          "type": "section",
+          "name": "討論材料檢測需求",
+          "props": {
+            "layoutRole": "cta"
+          },
+          "style": {},
+          "children": [
+            {
+              "id": "lx-ind-defense-39",
+              "type": "text",
+              "name": "Contact our team",
+              "props": {
+                "text": "Contact our team",
+                "layoutRole": "eyebrow"
+              },
+              "style": {},
+              "children": []
+            },
+            {
+              "id": "lx-ind-defense-40",
+              "type": "heading",
+              "name": "一起規劃檢測驗證",
+              "props": {
+                "text": "一起規劃檢測驗證",
+                "level": 2
+              },
+              "style": {
+                "fontSize": 42,
+                "lineHeight": 1.4,
+                "fontWeight": 600,
+                "letterSpacing": "-.035em"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 29
+                }
+              }
+            },
+            {
+              "id": "lx-ind-defense-41",
+              "type": "text",
+              "name": "提供樣品資訊、品質需求和既有作業條件，洸研可協助評估檢測方式。",
+              "props": {
+                "text": "提供樣品資訊、品質需求和既有作業條件，洸研可協助評估檢測方式。",
+                "layoutRole": "lead"
+              },
+              "style": {},
+              "children": []
+            },
+            {
+              "id": "lx-ind-defense-42",
+              "type": "button",
+              "name": "與洸研討論需求",
+              "props": {
+                "text": "與洸研討論需求",
+                "href": "/inquiry",
+                "layoutRole": "primary"
+              },
+              "style": {},
+              "children": []
+            },
+            {
+              "id": "lx-ind-defense-43",
+              "type": "button",
+              "name": "返回產業應用",
+              "props": {
+                "text": "返回產業應用",
+                "href": "/industries",
+                "layoutRole": "secondary"
+              },
+              "style": {},
+              "children": []
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "lx-page-technologies",
@@ -21739,30 +22510,6 @@
                   "children": []
                 }
               ]
-            },
-            {
-              "id": "lx-company-contact-company-profile-address",
-              "name": "公司地址",
-              "type": "text",
-              "props": {
-                "companyContactField": "address",
-                "layoutRole": "company-contact-value",
-                "text": "公司地址：新北市中和區板南路671號三樓"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-company-contact-company-profile-businessHours",
-              "name": "營業時間",
-              "type": "text",
-              "props": {
-                "companyContactField": "businessHours",
-                "layoutRole": "company-contact-value",
-                "text": "營業時間：週一至週五 09:00–18:30"
-              },
-              "style": {},
-              "children": []
             }
           ]
         },
@@ -22701,7 +23448,7 @@
                 "label": "得獎與領獎照片",
                 "emptyText": "得獎與領獎照片將陸續更新。",
                 "autoplay": true,
-                "interval": 5500,
+                "interval": 5600,
                 "slides": [
                   {
                     "title": "2026 台灣創新技術博覽會｜獎牌展示",
@@ -22787,7 +23534,8 @@
                     "image": "/library/uploads/df07b4c6-95be-430e-a255-81f1487ec815.webp",
                     "imageFit": "contain"
                   }
-                ]
+                ],
+                "photoMarquee": true
               },
               "style": {
                 "maxWidth": 1040
@@ -34049,7 +34797,7 @@
                       "name": "公司地址",
                       "type": "text",
                       "props": {
-                        "text": "公司地址：新北市中和區板南路671號三樓",
+                        "text": "公司地址：新北市中和區板南路671號3樓",
                         "layoutRole": "company-contact-value",
                         "companyContactField": "address"
                       },
@@ -34063,7 +34811,7 @@
                       "props": {
                         "companyContactField": "businessHours",
                         "layoutRole": "company-contact-value",
-                        "text": "營業時間：週一至週五 09:00–18:30"
+                        "text": "營業時間：周一到周五 09:00~18:30"
                       },
                       "style": {},
                       "children": []
@@ -34435,7 +35183,8 @@
                           "建築",
                           "木材",
                           "電子與半導體",
-                          "餐飲"
+                          "餐飲",
+                          "軍工產業"
                         ]
                       }
                     ]
@@ -34526,7 +35275,7 @@
                       "props": {
                         "companyContactField": "address",
                         "layoutRole": "company-contact-value",
-                        "text": "公司地址：新北市中和區板南路671號三樓"
+                        "text": "公司地址：新北市中和區板南路671號3樓"
                       },
                       "style": {},
                       "children": []
@@ -34538,7 +35287,7 @@
                       "props": {
                         "companyContactField": "businessHours",
                         "layoutRole": "company-contact-value",
-                        "text": "營業時間：週一至週五 09:00–18:30"
+                        "text": "營業時間：周一到周五 09:00~18:30"
                       },
                       "style": {},
                       "children": []
@@ -34860,7 +35609,7 @@
                       "props": {
                         "companyContactField": "address",
                         "layoutRole": "company-contact-value",
-                        "text": "公司地址：新北市中和區板南路671號三樓"
+                        "text": "公司地址：新北市中和區板南路671號3樓"
                       },
                       "style": {},
                       "children": []
@@ -34872,7 +35621,7 @@
                       "props": {
                         "companyContactField": "businessHours",
                         "layoutRole": "company-contact-value",
-                        "text": "營業時間：週一至週五 09:00–18:30"
+                        "text": "營業時間：周一到周五 09:00~18:30"
                       },
                       "style": {},
                       "children": []
@@ -37082,6 +37831,10 @@
               {
                 "label": "建築",
                 "href": "/industry-construction"
+              },
+              {
+                "label": "軍工產業",
+                "href": "/industry-defense"
               }
             ]
           },
@@ -37336,8 +38089,11 @@
     ],
     "editorNotes": "首頁與產品主視覺為代表性生成圖。保留待替換照片、影片、3D模型、示範規格、公司及政策資料。所有頁面先 noindex。尚未公開發布，表單只收本機測試資料。",
     "companyContact": {
-      "address": "新北市中和區板南路671號三樓",
-      "businessHours": "週一至週五 09:00–18:30"
+      "address": "新北市中和區板南路671號3樓",
+      "businessHours": "周一到周五 09:00~18:30",
+      "phone": "+886 02 2226 0186",
+      "email": "official.team@lumiraxtech.com",
+      "taxId": "62254730"
     }
   }
 }

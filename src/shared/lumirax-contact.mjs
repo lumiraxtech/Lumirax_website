@@ -1,17 +1,26 @@
 import {walk} from './core.mjs';
 
 export const LUMIRAX_COMPANY_CONTACT = {
-  address: '新北市中和區板南路671號三樓',
-  businessHours: '週一至週五 09:00–18:30',
+  address: '新北市中和區板南路671號3樓',
+  phone: '+886 02 2226 0186',
+  email: 'official.team@lumiraxtech.com',
+  businessHours: '周一到周五 09:00~18:30',
+  taxId: '62254730',
 };
 const labels = {address: '公司地址', businessHours: '營業時間'};
+
+export function lumiraxPhoneHref(phone) {
+  const prefix = phone.trim().startsWith('+') ? '+' : '';
+  const digits = phone.replace(/\D/g, '');
+  return digits ? 'tel:' + (prefix + digits).replace(/^\+8860/, '+886') : undefined;
+}
 
 // Update only contact fields explicitly owned by this site. Ordinary page copy
 // and all existing node IDs, layout, animation and media remain intact.
 export function updateLumiraxContact(project, changes) {
   if (project.settings.siteIdentity !== 'lumirax') throw new Error('僅適用洸研官網');
   const contact = {...project.settings.companyContact};
-  for (const field of Object.keys(labels)) {
+  for (const field of Object.keys(LUMIRAX_COMPANY_CONTACT)) {
     if (changes[field] !== undefined) {
       if (typeof changes[field] !== 'string' || changes[field].length > 300) throw new Error('公司聯絡欄位格式不正確');
       contact[field] = changes[field];
@@ -33,7 +42,7 @@ export function installLumiraxContact(project, contact = LUMIRAX_COMPANY_CONTACT
   if (project.settings.siteIdentity !== 'lumirax') throw new Error('僅適用洸研官網');
   const targets = [
     ['contact', '公司窗口'], ['inquiry', '聯絡窗口'],
-    ['partnership', '聯絡窗口'], ['company-profile', '檢測／分析全端服務專家。'],
+    ['partnership', '聯絡窗口'],
   ];
   const ids = new Set();
   for (const page of project.pages) walk(page.nodes, n => ids.add(n.id));
