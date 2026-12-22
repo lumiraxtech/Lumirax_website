@@ -280,6 +280,9 @@ export function Inspector({
                   {n.type==='image'&&project.settings.siteIdentity==='lumirax'&&n.props.layoutRole==='intro-image'&&(
                     <Select label="圖片色調" value={n.props.imageTone==='light'?'light':'original'} options={[["original","保留原色"],["light","淺霧藍"]]} onChange={v=>prop('imageTone',v)}/>
                   )}
+                  {n.type === "image" && n.props.staticPoster && (
+                    <Toggle label="顯示動畫播放與靜態切換" value={n.props.animationControls ?? false} onChange={v=>prop("animationControls",v)} />
+                  )}
                   {n.type === "icon" && (
                     <NumberField
                       label="圖示大小"

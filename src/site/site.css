@@ -1593,3 +1593,18 @@ body {
 .scene-model-error{position:absolute;inset:auto 15px 15px;padding:12px;background:#fff9;color:#412d18;z-index:1;font-size:13px}.site-language{font-size:12px;white-space:nowrap;margin-left:auto}.site-header>.site-search-button{flex:none}.site-header>.site-language+.site-search-button{margin-left:0}@media(min-width:601px) and (max-width:1150px){.site-header nav{display:none;position:absolute;top:88px;left:0;right:0;flex-direction:column;background:#fafbfa;padding:28px;align-items:stretch;gap:22px}.site-header nav.open{display:flex}.site .menu-toggle{display:grid;place-items:center}.site-header>.site-search-button{margin-left:auto}}
 .content-tabs [role=tabpanel]{display:block;min-height:0}.content-tabs .tab-description{max-width:none;padding:24px}.content-tabs .tab-description p{white-space:pre-line}
 .hero-image-visual{inset:6% 3% 11% 52%;overflow:hidden;border-radius:var(--radius,12px)}.hero-image-visual picture,.hero-image{display:block;width:100%;height:100%}.hero-image{object-fit:cover}@media(max-width:700px){.hero-image-visual{inset:345px 6% 82px 6%}}
+.controlled-image { border-radius: inherit; }
+.controlled-image button {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  margin-top: .625rem;
+  min-height: 44px;
+  padding: .5rem .875rem;
+  color: #234862;
+  background: #fff;
+  border: 1px solid #a0b7c6;
+  border-radius: 5px;
+  font-size: .875rem;
+}
+.controlled-image button:hover { background: #ecf5f7; }

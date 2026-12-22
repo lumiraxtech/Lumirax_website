@@ -362,6 +362,7 @@ test("素材 HTTP 管理可回復，實際 GIF 匯入維持整段，Gemini 任�
       })
     ).data;
     assert.equal(gif.type, "animated-image");
+    assert.match(gif.path, /\.gif$/);
     assert.equal((await req('/production/jobs/'+web.id+'/result',{assetId:gif.id,source:'https://gemini.google.com/app/different'})).status,400);
     const completed = await req("/production/jobs/" + web.id + "/result", {
       assetId: gif.id,

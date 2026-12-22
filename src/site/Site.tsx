@@ -69,6 +69,23 @@ function href(ctx: Context, path: string) {
   }
   return safe;
 }
+function ControlledImage({src, poster, alt, style}: {
+  src: string;
+  poster: string;
+  alt: string;
+  style: CSSProperties;
+}) {
+  const reducedMotion = useReducedMotion();
+  const [playing, setPlaying] = useState<boolean | null>(null);
+  const animated = playing ?? !reducedMotion;
+  return <div className="controlled-image">
+    <img className="site-image" src={animated ? src : poster} alt={alt} style={style} loading="lazy" />
+    <button type="button" onClick={() => setPlaying(!animated)}>
+      {animated ? <Pause size={16} aria-hidden="true" /> : <Play size={16} aria-hidden="true" />}
+      {animated ? '顯示靜態圖' : '播放動畫'}
+    </button>
+  </div>;
+}
 function Editable({
   n,
   ctx,
@@ -1143,24 +1160,30 @@ function NodeView({ n, ctx }: { n: StudioNode; ctx: Context }) {
           children()
         );
       break;
-    case "image":
-      content = (
+    case "image": {
+      const src = assetPath(n.props.src);
+      const poster = assetPath(n.props.staticPoster);
+      const imageStyle: CSSProperties = {
+        height: style.height ? "100%" : undefined,
+        objectFit: style.objectFit || "cover",
+        borderRadius: "inherit",
+      };
+      content = n.props.animationControls && poster && src && !ctx.design ? (
+        <ControlledImage key={src} src={src} poster={poster} alt={n.props.alt || ""} style={imageStyle} />
+      ) : (
         <picture style={{display:'contents'}}>
-        {assetPath(n.props.staticPoster)&&<source media="(prefers-reduced-motion: reduce)" srcSet={assetPath(n.props.staticPoster)}/>}
+        {poster&&<source media="(prefers-reduced-motion: reduce)" srcSet={poster}/>}
         <img
           className="site-image"
-          style={{
-            height: style.height ? "100%" : undefined,
-            objectFit: style.objectFit || "cover",
-            borderRadius: "inherit",
-          }}
-          src={assetPath(n.props.src)}
+          style={imageStyle}
+          src={src}
           alt={n.props.alt || ""}
           loading="lazy"
         />
         </picture>
       );
       break;
+    }
     case "icon":
       content = (
         <picture style={{display:'contents'}}>

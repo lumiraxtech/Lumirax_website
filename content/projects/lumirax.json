@@ -37436,9 +37436,9 @@
                 {
                   "id": "lx-news-subthz-imaging-1-copy",
                   "type": "text",
-                  "name": "亞太赫茲（Sub-THz）是接近太赫茲的高頻電磁波，位在毫米波與太赫茲頻段的交界附近。它的波長較短，可用來觀察",
+                  "name": "亞太赫茲（Sub-THz）是接近太赫茲的高頻電磁波，位在毫米波與太赫茲頻段的交界附近。它的波長較短，",
                   "props": {
-                    "text": "亞太赫茲（Sub-THz）是接近太赫茲的高頻電磁波，位在毫米波與太赫茲頻段的交界附近。它的波長較短，可用來觀察較細小的結構變化，並能穿入部分適合的材料。型錄的頻譜圖可幫助讀者從微波、毫米波一路對照到紅外線與可見光。",
+                    "text": "亞太赫茲（Sub-THz）是接近太赫茲的高頻電磁波，位在毫米波與太赫茲頻段的交界附近。它的波長較短，可用來觀察較細小的結構變化，並能穿入部分適合的材料。下方的頻譜圖可幫助讀者從微波、毫米波一路對照到紅外線與可見光。",
                     "layoutRole": "body"
                   },
                   "style": {
@@ -37450,11 +37450,11 @@
                 {
                   "id": "lx-news-subthz-imaging-1-figure",
                   "type": "image",
-                  "name": "亞太赫茲入門｜電磁波頻譜（型錄第 9 頁）",
+                  "name": "亞太赫茲入門｜電磁波頻譜",
                   "props": {
-                    "src": "/library/uploads/34efd4ec-35ef-4e82-b856-f3d4d04a3dc9.webp",
-                    "sourceAssetId": "34efd4ec-35ef-4e82-b856-f3d4d04a3dc9",
-                    "alt": "型錄電磁波頻譜示意圖，從長波、微波、毫米波連接太赫茲、紅外線與可見光。"
+                    "src": "/library/uploads/0210c9b7-ea1e-4f9c-952d-5f8392e7aa0d.webp",
+                    "sourceAssetId": "0210c9b7-ea1e-4f9c-952d-5f8392e7aa0d",
+                    "alt": "電磁波頻譜。頻率增加時波長縮短。圖中以 100 至 300 GHz 標示亞太赫茲的位置，真空波長約 3 至 1 公釐。"
                   },
                   "style": {
                     "maxWidth": 860
@@ -37464,9 +37464,9 @@
                 {
                   "id": "lx-news-subthz-imaging-1-caption",
                   "type": "text",
-                  "name": "型錄頻譜為位置示意圖，頻率與波長刻度供示意。",
+                  "name": "頻譜為位置示意圖，頻率與波長刻度供示意。",
                   "props": {
-                    "text": "型錄頻譜為位置示意圖，頻率與波長刻度供示意。",
+                    "text": "頻譜為位置示意圖，頻率與波長刻度供示意。",
                     "layoutRole": "demo-note"
                   },
                   "style": {},
@@ -37504,11 +37504,13 @@
                 {
                   "id": "lx-news-subthz-imaging-2-figure",
                   "type": "image",
-                  "name": "亞太赫茲入門｜非接觸成像原理（型錄第 9 頁）",
+                  "name": "亞太赫茲入門｜非接觸成像原理 GIF",
                   "props": {
-                    "src": "/library/uploads/df539126-6853-4f8d-8668-7ba1375ffb97.webp",
-                    "sourceAssetId": "df539126-6853-4f8d-8668-7ba1375ffb97",
-                    "alt": "雷達從樣品外部發射訊號，訊號在材料缺陷處反射、折射或被吸收，接收端比對訊號差異。"
+                    "src": "/library/uploads/d66bb506-4ce8-476c-be8c-19c3dc4473e0.gif",
+                    "sourceAssetId": "d66bb506-4ce8-476c-be8c-19c3dc4473e0",
+                    "alt": "亞太赫茲反射式成像示意。探頭發射掃描波，材料介面及分層可能產生反射。探頭接收回波，將各掃描點的訊號差異組成影像。",
+                    "staticPoster": "/library/previews/upload-d66bb506-4ce8-476c-be8c-19c3dc4473e0-static.webp",
+                    "animationControls": true
                   },
                   "style": {
                     "maxWidth": 860
@@ -37518,9 +37520,9 @@
                 {
                   "id": "lx-news-subthz-imaging-credit",
                   "type": "text",
-                  "name": "圖文來源為《洸研科技產品型錄》中文版（261215）第 9 頁，圖片擷取自原型錄。",
+                  "name": "圖解依《洸研科技產品型錄》中文版（261215）第 9 頁重繪。成像動畫為原理示意。",
                   "props": {
-                    "text": "圖文來源為《洸研科技產品型錄》中文版（261215）第 9 頁，圖片擷取自原型錄。",
+                    "text": "圖解依《洸研科技產品型錄》中文版（261215）第 9 頁重繪。成像動畫為原理示意。",
                     "layoutRole": "demo-note"
                   },
                   "style": {},

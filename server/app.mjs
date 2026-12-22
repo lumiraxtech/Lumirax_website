@@ -156,7 +156,7 @@ export function createApp({ db, root, port = 5198, dataDirectory }) {
         /^data:(image\/(?:png|jpeg|webp|gif|svg\+xml)|video\/(?:mp4|webm)|model\/(?:gltf-binary|stl|obj)|text\/plain|application\/octet-stream);base64,([A-Za-z0-9+/=]+)$/,
       );
       if (!match)
-        throw new Error("支援 PNG、JPEG、WebP、安全 SVG、MP4、WebM 與內嵌 GLB");
+        throw new Error("支援 PNG、JPEG、WebP、GIF、安全 SVG、MP4、WebM 與內嵌 GLB");
       let bytes = Buffer.from(match[2], "base64");
       const isVideo = match[1].startsWith("video/");
       const isModel =
@@ -212,7 +212,7 @@ export function createApp({ db, root, port = 5198, dataDirectory }) {
           limitInputPixels: 64_000_000,
         }).metadata();
         animated = (info.pages || 1) > 1;
-        bytes = await sharp(bytes, {
+        const resized = sharp(bytes, {
           animated: true,
           limitInputPixels: 64_000_000,
         })
@@ -221,9 +221,13 @@ export function createApp({ db, root, port = 5198, dataDirectory }) {
             height: 2560,
             fit: "inside",
             withoutEnlargement: true,
-          })
-          .webp({ quality: 88 })
-          .toBuffer();
+          });
+        if (animated && info.format === "gif") {
+          extension = "gif";
+          bytes = await resized.gif().toBuffer();
+        } else {
+          bytes = await resized.webp({ quality: 88 }).toBuffer();
+        }
       }
       const id = randomUUID(),
         path = "/library/uploads/" + id + "." + extension;
