@@ -72,6 +72,34 @@
 @media (max-width: 650px) {
   .horizontal-carousel-track { grid-auto-columns: 86%; }
 }
+
+/* Let the industry cards span the page while aligning copy and controls with the rest of the site. */
+.site-lumirax [data-lx=industries]:has(> [data-lx=industry-cards] > .horizontal-carousel) {
+  --lx-industry-inset: max(6%, calc((100% - 1320px) / 2));
+  padding-inline: 0 !important;
+}
+.site-lumirax [data-lx=industries]:has(> [data-lx=industry-cards] > .horizontal-carousel) > :not([data-lx=industry-cards]),
+.site-lumirax [data-lx=industries] > [data-lx=industry-cards] .horizontal-carousel-controls {
+  margin-inline: var(--lx-industry-inset);
+}
+.site-lumirax [data-lx=industries] > [data-lx=industry-cards] .horizontal-carousel-track {
+  padding-inline: 0;
+}
+@media (max-width: 1199px) {
+  .site-lumirax [data-lx=industries]:has(> [data-lx=industry-cards] > .horizontal-carousel) {
+    --lx-industry-inset: 5%;
+  }
+}
+@media (max-width: 650px) {
+  .site-lumirax [data-lx=industries]:has(> [data-lx=industry-cards] > .horizontal-carousel) {
+    --lx-industry-inset: 6%;
+  }
+}
+@media (max-width: 599px) {
+  .site-lumirax [data-lx=industries]:has(> [data-lx=industry-cards] > .horizontal-carousel) {
+    --lx-industry-inset: 7%;
+  }
+}
 .principle-scrub{position:relative;height:calc(100svh + var(--principle-scroll-distance,1600px))}
 .principle-scrub-stage{position:sticky;top:0;height:100svh;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:28px 0;background:#fff}
 .principle-scrub-heading{width:min(100%,calc((100svh - 190px)*16/9));display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:13px;color:#647383}
