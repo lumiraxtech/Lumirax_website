@@ -102,12 +102,9 @@
     --lx-intro-fade-stops: transparent 0%, #0003 9%, #000a 23%, #000 41%;
   }
 }
-/* Keep the portrait product close-up in frame while preserving the intro fade. */
+/* Keep the equipment and the marked fuselage damage visible alongside the fade. */
 .site-lumirax [data-lx=intro] > [data-node-id=lx-194][data-image-tone=light]:not([data-image-fit=contain]) {
-  --lx-intro-fade-stops: transparent 0%, #0004 8%, #000c 18%, #000 29%;
-  justify-self: end;
-  aspect-ratio: 8 / 9;
-  max-width: 100%;
+  --lx-intro-fade-stops: transparent 0%, #0004 7%, #000c 15%, #000 26%;
 }
 .site-lumirax [data-lx=intro] > [data-node-id=lx-194] .site-image {
   top: 0;
@@ -115,12 +112,19 @@
   transform: none;
   will-change: auto;
 }
-@media (max-width: 650px) {
+@media (max-width: 1100px) {
+  .site-lumirax [data-lx=intro]:has(> [data-node-id=lx-194][data-image-tone=light]:not([data-image-fit=contain])) {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
   .site-lumirax [data-lx=intro] > [data-node-id=lx-194][data-image-tone=light]:not([data-image-fit=contain]) {
-    --lx-intro-fade-stops: transparent 0%, #0005 4%, #000d 9%, #000 15%;
-    align-self: center;
-    max-width: 420px;
+    --lx-intro-fade-direction: to bottom;
+    --lx-intro-fade-stops: transparent 0%, #0005 3%, #000d 7%, #000 10%;
+    aspect-ratio: 16 / 9;
+    width: 100%;
     height: auto;
+    min-height: 0;
   }
 }
 @media(prefers-reduced-motion:reduce){.site-lumirax [data-lx=intro-image] .site-image{will-change:auto}}
