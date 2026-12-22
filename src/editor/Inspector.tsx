@@ -439,6 +439,7 @@ export function Inspector({
                       <Input label="輪播名稱" value={n.props.label || ""} onChange={(v) => prop("label", v)} />
                       <Input label="尚未上傳照片時的文字" value={n.props.emptyText || ""} onChange={(v) => prop("emptyText", v)} />
                       <Toggle label="連續橫向播放" value={n.props.photoMarquee ?? false} onChange={(v) => prop("photoMarquee", v)} />
+                      {n.props.photoMarquee && <Toggle label="顯示暫停按鈕" value={n.props.showPause !== false} onChange={v=>prop("showPause",v)}/>}
                     </>
                   )}
                   <Toggle
@@ -701,7 +702,11 @@ export function Inspector({
                     label="自動播放（靜音）"
                     value={n.props.autoplay}
                     onChange={(v) => prop("autoplay", v)}
-                  /></>}
+                  />
+                  {!n.props.scrollScrub && <Toggle label="循環播放" value={n.props.loop ?? true} onChange={v=>prop("loop",v)}/>}
+                  <Select label="影片填滿方式" value={n.props.fit || (n.props.scrollScrub ? "contain" : "cover")}
+                    options={[["cover","填滿播放器"],["contain","顯示完整畫面"]]} onChange={v=>prop("fit",v)}/>
+                  </>}
                   <Toggle
                     label="滾動同步影片進度"
                     value={n.props.scrollScrub}

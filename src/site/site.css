@@ -700,6 +700,16 @@ body {
 .inspection-scene .annotation-three span { color: #ffc97b; }
 .inspection-scene .scene-progress i { background: #65e7d8; }
 .inspection-scene .scene-fallback { object-fit: contain; }
+.scan-playback {
+  display: grid;
+  place-items: center;
+  min-width: 36px;
+  min-height: 36px;
+  border: 1px solid #52707d;
+  border-radius: 50%;
+  background: transparent;
+  color: #e9eff3;
+}
 .scene-steps {
   display: flex;
   gap: 15px;

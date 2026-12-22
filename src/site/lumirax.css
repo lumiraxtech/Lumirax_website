@@ -178,12 +178,9 @@
 }
 .site-lumirax [data-lx=home-hero] .hero[data-slide-image-layout=split] {
   display: grid;
-  grid-template: "copy visual" 1fr "controls controls" auto / minmax(0, 0.8fr) minmax(0, 1.2fr);
+  grid-template: "copy visual" minmax(0, 1fr) "controls controls" auto / minmax(0, 0.8fr) minmax(0, 1.2fr);
   align-items: center;
   gap: clamp(16px, 3vw, 44px);
-  min-height: 0;
-  height: auto;
-  max-height: none;
   padding: clamp(26px, 4vw, 62px) 6% 24px;
 }
 .site-lumirax [data-lx=home-hero] .hero[data-slide-image-layout=split] .hero-copy {
@@ -201,14 +198,13 @@
   grid-area: visual;
   position: relative;
   inset: auto;
-  height: auto;
+  height: 100%;
 }
 .site-lumirax [data-lx=home-hero] .hero[data-slide-image-layout=split] .hero-image-visual::after {
   content: none;
 }
 .site-lumirax [data-lx=home-hero] .hero[data-slide-image-layout=split] .hero-image {
-  height: auto;
-  max-height: 68svh;
+  height: 100%;
   object-position: center;
 }
 .site-lumirax [data-lx=home-hero] .hero[data-slide-image-layout=split] .hero-bottom {
@@ -222,7 +218,7 @@
 }
 @media (max-width: 760px) {
   .site-lumirax [data-lx=home-hero] .hero[data-slide-image-layout=split] {
-    grid-template: "copy" "visual" "controls" / minmax(0, 1fr);
+    grid-template: "copy" auto "visual" minmax(0, 1fr) "controls" auto / minmax(0, 1fr);
   }
   .site-lumirax [data-lx=home-hero] .hero[data-slide-image-layout=split] .hero-copy h1 {
     margin-bottom: 12px;

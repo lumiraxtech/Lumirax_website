@@ -11,6 +11,7 @@ type Props = {
   model?: string;
   modelSrc?: string;
   modelPoster?: string;
+  modelFallbackVideo?: string;
   color?: string;
   progress?: number;
   explode?: number;
@@ -27,12 +28,19 @@ type Props = {
 export function ThreeScene(props: Props) {
   const inspection = props.model === "material-inspection" && !assetPath(props.modelSrc).endsWith(".glb");
   const host = useRef<HTMLDivElement>(null),
+    fallbackVideo = useRef<HTMLVideoElement>(null),
     current = useRef(props),
     mediaReduced = useReducedMotion();
   current.current = { ...props, reduced: props.reduced || mediaReduced };
   const [failed, setFailed] = useState(false),
     [modelError, setModelError] = useState(""),[near,setNear]=useState(false);
   const orbit=useRef({x:0,y:0,pointer:-1,lastX:0,lastY:0});
+  useEffect(() => {
+    const video = fallbackVideo.current;
+    if (!video) return;
+    if (props.paused) video.pause();
+    else void video.play().catch(() => {});
+  }, [failed, props.paused, props.reduced, mediaReduced, props.modelFallbackVideo]);
   useEffect(()=>{const el=host.current;if(!el)return;const observer=new IntersectionObserver(([entry])=>setNear(entry.isIntersecting),{rootMargin:'300px'});observer.observe(el);return()=>observer.disconnect();},[]);
   useEffect(() => {
     const el = host.current;
@@ -339,9 +347,13 @@ export function ThreeScene(props: Props) {
     };
     el.addEventListener("pointermove", pointer);
     const started = performance.now();
-    function animate() {
+    let lastTick = started;
+    let scanPhase = 0.16;
+    function animate(now: number) {
       if (!alive) return;
       frame = requestAnimationFrame(animate);
+      const delta = Math.min((now - lastTick) / 1000, 0.1);
+      lastTick = now;
       if (!visible || document.hidden) return;
       const c = current.current,
         t = (performance.now() - started) / 1000,
@@ -361,7 +373,8 @@ export function ThreeScene(props: Props) {
         particleGeo.attributes.position.needsUpdate = true;
         group.rotation.z = reduced ? 0 : Math.sin(t * 0.06) * 0.06;
       } else if (inspectionFrame) {
-        inspectionFrame(progress);
+        if (!reduced) scanPhase = (scanPhase + delta / 4.2) % 1;
+        inspectionFrame(c.reduced ? progress : scanPhase);
         group.rotation.x = orbit.current.y;
         group.rotation.y = -0.36 + progress * 0.22 + orbit.current.x;
       } else {
@@ -387,7 +400,7 @@ export function ThreeScene(props: Props) {
       }
       renderer.render(scene, camera);
     }
-    animate();
+    animate(started);
     return () => {
       alive = false;
       cancelAnimationFrame(frame);
@@ -442,7 +455,19 @@ export function ThreeScene(props: Props) {
         </p>
       )}
       {(failed||(!near&&!props.particles)) && (
-        <img
+        failed && inspection && !current.current.reduced && assetPath(props.modelFallbackVideo) ? (
+          <video
+            className="scene-fallback"
+            src={assetPath(props.modelFallbackVideo)}
+            poster={assetPath(props.modelPoster)}
+            muted
+            playsInline
+            autoPlay={!props.paused}
+            loop
+            ref={fallbackVideo}
+            aria-label="材料掃描波與回波動畫"
+          />
+        ) : <img
           className="scene-fallback"
           src={(inspection && assetPath(props.modelPoster))||surfaceData(props.pbr)?.colorMap||`/library/original/frames/product-${String(Math.round((props.progress ?? 0.3) * 35)).padStart(2, "0")}.svg`}
           alt={inspection ? "材料剖面、掃描訊號與缺陷回波的靜態示意" :props.pbr?'材質貼圖預覽（完整光澤需三維加速）':failed?"原創產品幾何展示（此裝置未啟用三維加速）":"原創產品靜態預覽"}

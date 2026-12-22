@@ -218,7 +218,7 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
           running={photoInView && !paused && !staticLayout}
           staticLayout={staticLayout}
         />
-        {!staticLayout && (
+        {!staticLayout && p.showPause !== false && (
           <div className="slide-controls">
             <button type="button" aria-label={paused ? "播放照片跑馬燈" : "暫停照片跑馬燈"} onClick={() => setPause(!paused)}>
               {paused ? <Play size={16} /> : <Pause size={16} />}
@@ -367,6 +367,7 @@ function ScrollProduct({ n, ctx }: { n: StudioNode; ctx: Context }) {
     p = useScrollProgress(ref, ctx.design, ctx.scrub),
     manual = useRef(false);
   const [step, setStep] = useState<number | null>(null);
+  const [scanPaused, setScanPaused] = useState(false);
   useEffect(() => {
     if (!manual.current) setStep(null);
   }, [p]);
@@ -391,13 +392,14 @@ function ScrollProduct({ n, ctx }: { n: StudioNode; ctx: Context }) {
             model={n.props.model}
             modelSrc={n.props.modelSrc}
             modelPoster={n.props.modelPoster}
+            modelFallbackVideo={n.props.modelFallbackVideo}
             progress={progress}
             explode={n.props.explode ?? 0.45}
             color={n.props.color}
             environment={n.props.environment}
             reduced={reduced}
             pbr={surfaceData(n.props.pbr)}
-            paused={ctx.design}
+            paused={ctx.design || (inspection && scanPaused)}
             interactive={!ctx.design&&ctx.project.settings.siteIdentity==='lumirax'}
           />
           <div
@@ -420,13 +422,23 @@ function ScrollProduct({ n, ctx }: { n: StudioNode; ctx: Context }) {
           </div>
         </div>
         <div className="scene-progress">
-          <span>{inspection ? "向下查看掃描與回波" : "向下探索產品結構"}</span>
+          <span>{inspection ? "捲動或拖曳切換視角" : "向下探索產品結構"}</span>
           <div>
             <i style={{ width: progress * 100 + "%" }} />
           </div>
           <span>
             {String(Math.round(progress * 100)).padStart(2, "0")} / 100
           </span>
+          {inspection && !reduced && !ctx.design && (
+            <button
+              className="scan-playback"
+              type="button"
+              aria-label={scanPaused ? "播放掃描波" : "暫停掃描波"}
+              onClick={() => setScanPaused(paused => !paused)}
+            >
+              {scanPaused ? <Play size={15} /> : <Pause size={15} />}
+            </button>
+          )}
         </div>
         {reduced && (
           <div className="scene-steps">
@@ -542,6 +554,9 @@ function Video({ n, ctx }: { n: StudioNode; ctx: Context }) {
             src={src}
             poster={assetPath(n.props.poster)}
             controls={n.props.controls}
+            style={n.props.fit === "contain"
+              ? { objectFit: "contain", background: "#0b192d" }
+              : n.props.fit === "cover" ? { objectFit: "cover" } : undefined}
             autoPlay={n.props.autoplay && !ctx.design && !reduced}
             muted
             playsInline
@@ -549,7 +564,7 @@ function Video({ n, ctx }: { n: StudioNode; ctx: Context }) {
               if (n.props.scrollScrub && video.current && !reduced)
                 video.current.currentTime = p * video.current.duration;
             }}
-            loop={!n.props.scrollScrub}
+            loop={!n.props.scrollScrub && (n.props.loop ?? true)}
           />
         ) : (
           <div className="empty-media">

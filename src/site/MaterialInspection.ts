@@ -9,7 +9,7 @@ export function buildMaterialInspection(group: THREE.Group, materials: THREE.Mat
   }
   const aluminum = material({ color: "#a3b3bd", metalness: 0.69, roughness: 0.32 });
   const graphite = material({ color: "#192c35", metalness: 0.28, roughness: 0.51 });
-  const layer = material({ color: "#315361", metalness: 0.16, roughness: 0.63 });
+  const layer = material({ color: "#23414e", metalness: 0.12, roughness: 0.66 });
   const cutaway = material({
     color: "#416575", roughness: 0.52, transparent: true, opacity: 0.19,
     depthWrite: false, side: THREE.FrontSide,
@@ -46,7 +46,7 @@ export function buildMaterialInspection(group: THREE.Group, materials: THREE.Mat
     { x: -1.08, y: 0.14, width: 0.50, depth: 0.18, height: 0.028 },
     { x: 1.08, y: -0.46, width: 0.24, depth: 0.21, height: 0.074 },
   ];
-  const torus = new THREE.TorusGeometry(1, 0.025, 6, 48);
+  const torus = new THREE.TorusGeometry(1, 0.045, 8, 56);
   const highlights = sites.map(({ x, y, width, depth, height }) => {
     const flaw = mesh(new THREE.SphereGeometry(1, 24, 12), defect, x, y, 0.22);
     flaw.scale.set(width, height, depth);
@@ -56,32 +56,35 @@ export function buildMaterialInspection(group: THREE.Group, materials: THREE.Mat
     return contour;
   });
   const pulsers = sites.flatMap((site, channel) => [false, true].flatMap(echo =>
-    Array.from({ length: echo ? 2 : 3 }, (_, band) => {
+    Array.from({ length: 4 }, (_, band) => {
       const light = new THREE.MeshBasicMaterial({
-        color: echo ? "#ffc56d" : "#55ebdd",
-        transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+        color: echo ? "#ffc56d" : "#4fffe4",
+        transparent: true, depthWrite: false, toneMapped: false,
       });
       materials.push(light);
       const wave = mesh(torus, light, site.x, 0, 0.25);
       wave.rotation.x = Math.PI / 2;
       return {
         wave, light, site, echo,
-        start: (echo ? 0.36 : 0.08) + channel * 0.085 + band * 0.067,
-        duration: echo ? 0.29 : 0.34,
+        start: band * 0.25 + channel * 0.12 + (echo ? 0.51 : 0),
+        duration: echo ? 0.40 : 0.51,
       };
     }),
   ));
 
-  return (progress: number) => {
+  return (phase: number) => {
     for (const { wave, light, site, echo, start, duration } of pulsers) {
-      const travel = (progress - start) / duration;
-      wave.visible = travel > 0 && travel < 1;
+      const travel = THREE.MathUtils.euclideanModulo(phase - start, 1) / duration;
+      wave.visible = travel < 1;
       if (!wave.visible) continue;
-      const radius = 0.17 + travel * 0.37;
-      wave.scale.set(radius, radius * 0.60, radius);
-      wave.position.y = THREE.MathUtils.lerp(echo ? site.y : 0.61, echo ? 0.63 : -0.74, travel);
-      light.opacity = Math.sin(travel * Math.PI) * 0.88;
+      const radius = 0.22 + travel * (echo ? 0.38 : 0.44);
+      wave.scale.set(radius, radius * 0.67, radius);
+      wave.position.y = THREE.MathUtils.lerp(echo ? site.y : 0.61, echo ? 0.61 : site.y, travel);
+      light.opacity = Math.min(travel * 8, (1 - travel) * 8, 1);
     }
-    highlights.forEach((ring, channel) => { ring.visible = progress > 0.36 + channel * 0.085; });
+    highlights.forEach((ring, channel) => {
+      const hit = THREE.MathUtils.euclideanModulo(phase - 0.51 - channel * 0.12, 0.25);
+      ring.scale.setZ(0.88 + 0.12 * Math.cos(hit * Math.PI * 8));
+    });
   };
 }

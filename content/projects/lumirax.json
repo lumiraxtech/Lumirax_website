@@ -1326,17 +1326,18 @@
               "type": "scroll-product",
               "props": {
                 "title": "看見材料內部",
-                "description": "藍綠色顯示入射訊號，橘黃色顯示回波與異常位置。拖曳模型可切換視角。畫面為原理示意。",
+                "description": "藍綠色入射波持續進入材料，橘黃色回波從異常處返回。捲動或拖曳可改變觀看角度。畫面為原理示意。",
                 "model": "material-inspection",
                 "dark": true,
                 "height": 1620,
                 "eyebrow": "Material intelligence",
                 "annotations": [
-                  "入射訊號",
-                  "回波與內部孔隙",
+                  "入射掃描波",
+                  "異常回波",
                   "層間分離"
                 ],
-                "modelPoster": "/library/uploads/53edc513-093f-4d4f-91dd-4804e12a1c0b.webp"
+                "modelPoster": "/library/uploads/53edc513-093f-4d4f-91dd-4804e12a1c0b.webp",
+                "modelFallbackVideo": "/library/uploads/63524236-06ea-46f1-90ef-9fb3fc5b057d.mp4"
               },
               "style": {},
               "children": []
@@ -5189,11 +5190,13 @@
                 "controls": true,
                 "src": "/library/uploads/2266f53e-e7b5-41c0-8c9c-800426a04dc5.mp4",
                 "poster": "/library/uploads/fb174c2c-af73-4e04-b1f1-48d4bf69aefe.webp",
-                "autoplay": false,
-                "loop": false,
+                "autoplay": true,
+                "loop": true,
                 "muted": true,
                 "title": "NDT 智慧分析平台流程影片",
-                "sourceAssetId": "2266f53e-e7b5-41c0-8c9c-800426a04dc5"
+                "sourceAssetId": "2266f53e-e7b5-41c0-8c9c-800426a04dc5",
+                "height": 460,
+                "fit": "contain"
               },
               "style": {},
               "children": []
@@ -23536,7 +23539,8 @@
                     "imageFit": "contain"
                   }
                 ],
-                "photoMarquee": true
+                "photoMarquee": true,
+                "showPause": false
               },
               "style": {},
               "children": []
