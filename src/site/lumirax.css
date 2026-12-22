@@ -121,11 +121,12 @@
   line-height: 1.38;
 }
 .lx-footer-lead p {
-  max-width: 64ch;
   margin: 14px 0 0;
   color: #a9c9d8;
-  font-size: clamp(13px, 1.2vw, 17px);
+  font-size: clamp(12px, 1.75cqi, 17px);
   line-height: 1.65;
+  overflow-x: auto;
+  white-space: nowrap;
 }
 .lx-footer-lead > a {
   flex: 0 0 auto;
@@ -140,10 +141,20 @@
 }
 .lx-footer-contact div {
   display: grid;
-  grid-template-columns: 4.5em minmax(0, 1fr);
+  grid-template-columns: 5.8em minmax(0, 1fr);
   gap: 8px;
 }
-.lx-footer-contact dt { color: #edf3f7; }
+.lx-footer-contact dt {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  color: #edf3f7;
+}
+.lx-footer-contact dt svg {
+  flex: none;
+  margin-top: 3px;
+  color: #9bc2d5;
+}
 .lx-footer-contact dd {
   margin: 0;
   overflow-wrap: anywhere;

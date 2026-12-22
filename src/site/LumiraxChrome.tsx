@@ -1,5 +1,5 @@
 import {useEffect,useRef,useState} from 'react';
-import {ArrowRight,ArrowUpRight,ChevronDown,Menu,X,Search,ArrowUp} from 'lucide-react';
+import {ArrowRight,ArrowUpRight,ChevronDown,Menu,X,Search,ArrowUp,MapPin,Phone,Mail,Clock,Hash} from 'lucide-react';
 import type {Project,Page} from '../shared/types';
 import {assetPath} from '../shared/core.mjs';
 import {LUMIRAX_COMPANY_CONTACT, lumiraxPhoneHref} from '../shared/lumirax-contact.mjs';
@@ -56,11 +56,11 @@ export function LumiraxFooter({project,link}:Props){
  const logo=assetPath(project.settings.logo);
  const footerLogo=logo==='/library/lumirax/logo-horizontal.png'?whiteLogo:logo;
  const contactRows=[
-  ['公司地址', contact.address],
-  ['連絡電話', contact.phone, lumiraxPhoneHref(contact.phone)],
-  ['聯絡信箱', contact.email, 'mailto:' + contact.email],
-  ['營業時間', contact.businessHours],
-  ['統一編號', contact.taxId],
+  {label:'公司地址', value:contact.address, Icon:MapPin},
+  {label:'連絡電話', value:contact.phone, url:lumiraxPhoneHref(contact.phone), Icon:Phone},
+  {label:'聯絡信箱', value:contact.email, url:'mailto:' + contact.email, Icon:Mail},
+  {label:'營業時間', value:contact.businessHours, Icon:Clock},
+  {label:'統一編號', value:contact.taxId, Icon:Hash},
  ];
  return <footer className="lx-footer">
   <div className="lx-footer-lead">
@@ -73,8 +73,8 @@ export function LumiraxFooter({project,link}:Props){
   <div className="lx-footer-grid"><div>
    <a className="lx-brand" href={link('/')}><img src={footerLogo} alt="LUMIRAX 洸研科技股份有限公司"/></a>
    <dl className="lx-footer-contact">
-    {contactRows.map(([label,value,url])=>value&&<div key={label}>
-     <dt>{label}</dt><dd>{url?<a href={url}>{value}</a>:value}</dd>
+    {contactRows.map(({label,value,url,Icon})=>value&&<div key={label}>
+     <dt><Icon size={14} aria-hidden="true"/>{label}</dt><dd>{url?<a href={url}>{value}</a>:value}</dd>
     </div>)}
    </dl>
   </div>

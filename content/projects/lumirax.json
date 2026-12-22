@@ -22941,17 +22941,6 @@
                   }
                 },
                 {
-                  "id": "lx-1551",
-                  "name": "依公司產品型錄所載歷程整理。",
-                  "type": "text",
-                  "props": {
-                    "text": "依公司產品型錄所載歷程整理。",
-                    "layoutRole": "lead"
-                  },
-                  "style": {},
-                  "children": []
-                },
-                {
                   "id": "lx-1552",
                   "name": "向下探索 ↓",
                   "type": "text",
@@ -22966,12 +22955,13 @@
             },
             {
               "id": "lx-1554",
-              "name": "每一次探索，\n都是下一步的起點",
+              "name": "研發團隊工作討論情境",
               "type": "image",
               "props": {
-                "src": "/library/generated/gemini-technology-32.jpeg",
-                "alt": "每一次探索，\n都是下一步的起點",
-                "layoutRole": "intro-image"
+                "src": "/library/uploads/adf763d9-f4fe-4e7f-a2b8-1ad0b8e13f77.webp",
+                "alt": "研發團隊在實驗室共同檢視材料試片與檢測資料的示意圖",
+                "layoutRole": "intro-image",
+                "sourceAssetId": "adf763d9-f4fe-4e7f-a2b8-1ad0b8e13f77"
               },
               "style": {},
               "children": [],
@@ -23104,14 +23094,24 @@
                     },
                     {
                       "id": "lx-history-202609-event",
-                      "type": "text",
-                      "name": "台灣創新技術博覽會發明競賽榮獲 1 金與 1 企業特別獎。",
+                      "type": "heading",
+                      "name": "台灣創新技術博覽會發明競賽榮獲 1 金與 1 企業特別獎",
                       "props": {
-                        "text": "台灣創新技術博覽會發明競賽榮獲 1 金與 1 企業特別獎。",
-                        "layoutRole": "body"
+                        "text": "台灣創新技術博覽會發明競賽榮獲 1 金與 1 企業特別獎",
+                        "level": 3
                       },
-                      "style": {},
-                      "children": []
+                      "style": {
+                        "fontSize": 23,
+                        "lineHeight": 1.4,
+                        "fontWeight": 600,
+                        "letterSpacing": "-.035em"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 21
+                        }
+                      }
                     }
                   ]
                 },
@@ -23163,7 +23163,7 @@
                       "type": "text",
                       "name": "7 月 29 日公布獲選名單，8 月 27 日舉行頒獎典禮。",
                       "props": {
-                        "text": "7 月 29 日公布獲選名單，8 月 27 日舉行頒獎典禮。",
+                        "text": "7 月 29 日公布獲選名單，8 月 27 日舉行頒獎典禮。 本屆共有 261 家新創報名參賽，最後選出 23 家潛力新創，洸研科技為其中之一。",
                         "layoutRole": "body"
                       },
                       "style": {},
@@ -23261,14 +23261,24 @@
                     },
                     {
                       "id": "lx-history-202510-event",
-                      "type": "text",
-                      "name": "台灣創新技術博覽會發明競賽榮獲 2 金與 1 銀。",
+                      "type": "heading",
+                      "name": "台灣創新技術博覽會發明競賽榮獲 2 金與 1 銀",
                       "props": {
-                        "text": "台灣創新技術博覽會發明競賽榮獲 2 金與 1 銀。",
-                        "layoutRole": "body"
+                        "text": "台灣創新技術博覽會發明競賽榮獲 2 金與 1 銀",
+                        "level": 3
                       },
-                      "style": {},
-                      "children": []
+                      "style": {
+                        "fontSize": 23,
+                        "lineHeight": 1.4,
+                        "fontWeight": 600,
+                        "letterSpacing": "-.035em"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 21
+                        }
+                      }
                     }
                   ]
                 },
