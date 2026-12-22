@@ -57,7 +57,7 @@
                 "hideButton": true,
                 "image": "/library/uploads/ca8c1ad9-4c28-4e41-b7dc-53b0ab48f3b3.webp",
                 "imageFit": "contain",
-                "tone": "dark",
+                "tone": "light",
                 "imageAlt": "兩名洸研代表手持獎狀與公司標誌，在 2026 Hi-Po Star 頒獎典禮合影",
                 "imageLayout": "split"
               }
@@ -13641,8 +13641,7 @@
                 "sourceAssetId": "670e9d15-83c6-43e3-96c2-a493dd6eaf78"
               },
               "style": {
-                "objectFit": "contain",
-                "background": "#e7edf2"
+                "objectFit": "contain"
               },
               "children": []
             }
