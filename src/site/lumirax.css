@@ -14,9 +14,6 @@
 
 /* Keep the hero frame fixed while its overscanned image moves inside it. */
 @media(max-width:360px){.site-lumirax:has([data-lx=industry-intro]) [data-lx=industry-intro-copy] .node-heading{font-size:27px!important}.site-lumirax:has([data-lx=industry-intro]) main .node-heading:has(h2){font-size:24px!important}.site-lumirax [data-lx=industry-scenes] .slide-current{display:none}.site-lumirax [data-lx=industry-scenes] .slide-controls>button{flex-shrink:0}}
-/* A reversible light treatment on the selected intro image preserves its source. */
-.site-lumirax [data-lx=intro-image][data-image-tone=light]{background:#edf4fa}
-.site-lumirax [data-lx=intro-image][data-image-tone=light]:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#edf4faf2 0%,#edf4fab8 27%,#edf4fa40 66%,#edf4fa26 100%)}
 .site-lumirax [data-lx=intro]:has(> [data-lx=intro-copy]):not(:has(> [data-lx=intro-image])) {
   display: block;
   min-height: 0;
@@ -45,7 +42,7 @@
 .site-lumirax [data-lx=industry-intro]{display:grid;grid-template-columns:.95fr 1.05fr;min-height:480px;background:#f1f6fa}
 .site-lumirax [data-lx=industry-intro-copy]{align-self:center;padding:64px 9% 60px max(12%,calc((100vw - 1320px)/2))}
 .site-lumirax [data-lx=industry-intro-copy] [data-lx=lead]{font-size:17px;margin-top:26px}
-.site-lumirax [data-lx=industry-intro-image]{align-self:stretch;min-height:420px;display:flex;align-items:center;background:#eaf2f8;padding:36px}
+.site-lumirax [data-lx=industry-intro-image]{align-self:stretch;min-height:420px;display:flex;align-items:center;padding:36px}
 .site-lumirax [data-lx=industry-intro-image] picture{width:100%}
 .site-lumirax [data-lx=industry-intro-image] img{width:100%;height:auto;max-height:490px;object-fit:contain;border-radius:8px}
 .site-lumirax [data-lx=industry-pain] details{border:1px solid #dce6ef;border-radius:8px;margin-top:14px;padding:0 25px;background:#f6f9fc}
@@ -83,8 +80,26 @@
   transform: none;
   will-change: auto;
 }
-.site-lumirax [data-lx=intro-image][data-image-fit=contain][data-image-tone=light]::after {
-  background: linear-gradient(90deg, #edf4fa38, #edf4fa0d 70%);
+/* Reveal the intro surface through the photo edge. The wrapper keeps the fade in place as the photo moves. */
+.site-lumirax [data-lx=intro] > [data-lx=intro-image]:not([data-image-fit=contain]) {
+  --lx-intro-fade-direction: to right;
+  --lx-intro-fade-stops: transparent 0%, #0003 8%, #000b 19%, #000 33%;
+  mask-image: linear-gradient(var(--lx-intro-fade-direction), var(--lx-intro-fade-stops));
+}
+.site-lumirax [data-lx=intro] > [data-lx=intro-image][data-image-tone=light]:not([data-image-fit=contain]) {
+  --lx-intro-fade-stops: transparent 0%, #0002 10%, #0008 28%, #000e 48%, #000 62%;
+}
+.site-lumirax [data-lx=intro-image][data-image-tone=light] .site-image {
+  opacity: .91;
+}
+@media (max-width: 650px) {
+  .site-lumirax [data-lx=intro] > [data-lx=intro-image]:not([data-image-fit=contain]) {
+    --lx-intro-fade-direction: to bottom;
+    --lx-intro-fade-stops: transparent 0%, #0004 7%, #000c 17%, #000 28%;
+  }
+  .site-lumirax [data-lx=intro] > [data-lx=intro-image][data-image-tone=light]:not([data-image-fit=contain]) {
+    --lx-intro-fade-stops: transparent 0%, #0003 9%, #000a 23%, #000 41%;
+  }
 }
 @media(prefers-reduced-motion:reduce){.site-lumirax [data-lx=intro-image] .site-image{will-change:auto}}
 
