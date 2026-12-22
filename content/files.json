@@ -153100,6 +153100,11 @@
     "sha256": "a75f564d6d9b8c1b2dd9e70d3dc9eaeaf2f645df4ee097685375260c45971c40"
   },
   {
+    "path": "public/library/previews/upload-573b1cc3-7dab-4536-90ec-f6867c0291a2.webp",
+    "bytes": 12408,
+    "sha256": "b48c71a0d007b0a3311099d2f45f28feb4f085c9328c141d3d0e3693d1dd5fab"
+  },
+  {
     "path": "public/library/previews/upload-57463acd-cb58-4e21-910f-36fc5536e3f8-static.webp",
     "bytes": 18898,
     "sha256": "c855c6843e99b33994c65cdebd27131caf2795465ad0a1592bdfecf4e4969a0f"
@@ -171738,6 +171743,11 @@
     "path": "public/library/uploads/55d69605-3b0f-4df0-9dcf-0d37ddcf33aa.webp",
     "bytes": 1270250,
     "sha256": "3d8a8377fe60929f315b3f1526a3019b2a8623a3ed23d7b2cc46a9ccd30826e4"
+  },
+  {
+    "path": "public/library/uploads/573b1cc3-7dab-4536-90ec-f6867c0291a2.webp",
+    "bytes": 113422,
+    "sha256": "625f99d326bda1cb811e720b576184edd2b8f2fe6a13013cb30285b69bd2a919"
   },
   {
     "path": "public/library/uploads/57463acd-cb58-4e21-910f-36fc5536e3f8.webp",

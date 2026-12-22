@@ -1109,10 +1109,14 @@ function NodeView({ n, ctx }: { n: StudioNode; ctx: Context }) {
     default:
       content = null;
   }
+  const areaLink = !ctx.design && (n.type === "section" || n.type === "grid")
+    ? safeLink(n.props.href)
+    : "#";
   return (
     <div
       ref={ref}
       data-node-id={n.id}
+      data-area-link={areaLink !== "#" ? "true" : undefined}
       data-lx={ctx.project.settings.siteIdentity==='lumirax'?n.props.layoutRole:undefined}
       id={typeof n.props.anchor==='string'&&/^[a-z][a-z0-9-]*$/.test(n.props.anchor)?n.props.anchor:undefined}
       data-node-type={n.type}
@@ -1169,6 +1173,15 @@ function NodeView({ n, ctx }: { n: StudioNode; ctx: Context }) {
         }
       }}
     >
+      {areaLink !== "#" && (
+        <a
+          className="site-area-link"
+          href={href(ctx, areaLink)}
+          aria-label={n.name.trim() || "開啟連結"}
+          target={n.props.newTab ? "_blank" : undefined}
+          rel={n.props.newTab ? "noopener noreferrer" : undefined}
+        />
+      )}
       {content}
       {ctx.design && ctx.selected === n.id && (
         <span className="selection-label">{n.name}</span>

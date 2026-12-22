@@ -199,7 +199,8 @@
                   "name": "亞太赫茲手持探傷儀",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/sub-thz"
                   },
                   "style": {},
                   "children": [
@@ -266,18 +267,6 @@
                           },
                           "style": {},
                           "children": []
-                        },
-                        {
-                          "id": "lx-11",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/sub-thz",
-                            "layoutRole": "text-link"
-                          },
-                          "style": {},
-                          "children": []
                         }
                       ]
                     }
@@ -298,7 +287,8 @@
                   "name": "NDT智慧分析平台",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "href": "/ndt-platform"
                   },
                   "style": {},
                   "children": [
@@ -307,11 +297,13 @@
                       "name": "NDT智慧分析平台",
                       "type": "image",
                       "props": {
-                        "src": "/library/lumirax/platform-catalog.png",
-                        "alt": "NDT智慧分析平台",
+                        "src": "/library/uploads/573b1cc3-7dab-4536-90ec-f6867c0291a2.webp",
+                        "alt": "NDT 智慧分析平台示意圖，螢幕顯示檢測熱圖與材料影像",
                         "layoutRole": "visual"
                       },
-                      "style": {},
+                      "style": {
+                        "objectFit": "contain"
+                      },
                       "children": []
                     },
                     {
@@ -362,18 +354,6 @@
                           "props": {
                             "text": "整合檢測數據、損傷判讀、維修索引與報告，讓資料成為可追溯的決策。",
                             "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-18",
-                          "name": "深入了解",
-                          "type": "button",
-                          "props": {
-                            "text": "深入了解",
-                            "href": "/ndt-platform",
-                            "layoutRole": "text-link"
                           },
                           "style": {},
                           "children": []

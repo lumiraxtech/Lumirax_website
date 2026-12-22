@@ -521,8 +521,9 @@ export function auditProject(p) {
           level: "warning",
           text: `「${n.name}」缺少替代文字`,
         });
+      const linkedArea = (n.type === "section" || n.type === "grid") && n.props.href;
       for (const link of [
-        ...(n.type === "button" ? [n.props.href] : []),
+        ...(n.type === "button" || linkedArea ? [n.props.href] : []),
         ...(n.type === "carousel"
           ? (n.props.slides || []).map((s) => s.href)
           : []),
@@ -541,11 +542,11 @@ export function auditProject(p) {
             });
         }
       }
-      if (n.type === "button" && safeLink(n.props.href) === "#")
+      if ((n.type === "button" || linkedArea) && safeLink(n.props.href) === "#")
         issues.push({
           page: page.name,
           level: "warning",
-          text: `「${n.name}」尚未設定連結`,
+          text: linkedArea ? `「${n.name}」的整區連結無效` : `「${n.name}」尚未設定連結`,
         });
       if (n.type === "sequence" && !n.props.frames?.length)
         issues.push({

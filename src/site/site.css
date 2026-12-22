@@ -115,6 +115,29 @@ body {
 .site-node {
   position: relative;
 }
+.site-node[data-area-link] {
+  isolation: isolate;
+}
+.site-area-link {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+}
+.site-node[data-area-link]:has(> .site-area-link:focus-visible) {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+/* The link is below the displayed content. Independent controls still receive input. */
+.site-node[data-area-link] > :not(.site-area-link) {
+  pointer-events: none;
+}
+.site-node[data-area-link] :where(
+  a, button, input, select, textarea, label, summary, iframe,
+  audio[controls], video[controls], [tabindex], [contenteditable="true"]
+) {
+  pointer-events: auto;
+}
 .node-copy {
   font: inherit;
   color: inherit;

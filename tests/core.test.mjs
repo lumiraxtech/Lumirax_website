@@ -194,3 +194,22 @@ test("品質檢查找出缺少圖片替代文字及未設定連結", () => {
   });
   assert.ok(auditProject(p).some((i) => i.text.includes("替代文字")));
 });
+test("品質檢查能辨識整區連結的無效網址和不存在的頁面", () => {
+  const p = createSeed();
+  p.pages[0].nodes.push({
+    id: "linked-card",
+    name: "產品卡",
+    type: "section",
+    props: {},
+    style: {},
+    children: [],
+  });
+  const card = p.pages[0].nodes.at(-1);
+  assert.equal(auditProject(p).some((i) => i.text.includes("整區連結")), false);
+
+  card.props.href = "/missing-product";
+  assert.ok(auditProject(p).some((i) => i.text.includes("不存在的頁面：/missing-product")));
+
+  card.props.href = "javascript:alert(1)";
+  assert.ok(auditProject(p).some((i) => i.text === "「產品卡」的整區連結無效"));
+});

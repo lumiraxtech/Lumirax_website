@@ -225,10 +225,10 @@ export function Inspector({
                   onChange={(v) => prop("level", +v)}
                 />
               )}{" "}
-              {n.type === "button" && (
+              {(n.type === "button" || n.type === "section" || n.type === "grid") && (
                 <>
                   <Input
-                    label="連結網址"
+                    label={n.type === "button" ? "連結網址" : "整區連結"}
                     value={n.props.href}
                     onChange={(v) => prop("href", v)}
                     placeholder="/contact 或 https://…"
@@ -263,6 +263,20 @@ export function Inspector({
                     value={n.props.alt}
                     onChange={(v) => prop("alt", v)}
                   />
+                  {n.type === "image" && (
+                    <Select
+                      label="圖片填滿方式"
+                      value={style.objectFit || "cover"}
+                      options={[
+                        ["cover", "填滿圖片區域"],
+                        ["contain", "顯示完整圖片"],
+                        ["fill", "拉伸填滿"],
+                        ["none", "維持原始尺寸"],
+                        ["scale-down", "縮小以完整顯示"],
+                      ]}
+                      onChange={(v) => setStyle("objectFit", v)}
+                    />
+                  )}
                   {n.type==='image'&&project.settings.siteIdentity==='lumirax'&&n.props.layoutRole==='intro-image'&&(
                     <Select label="圖片色調" value={n.props.imageTone==='light'?'light':'original'} options={[["original","保留原色"],["light","淺霧藍"]]} onChange={v=>prop('imageTone',v)}/>
                   )}
