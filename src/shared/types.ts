@@ -23,6 +23,11 @@ export type StudioNode = {
   locked?: boolean;
   children: StudioNode[];
 };
+export type ComparisonTableData = {
+  label: string;
+  columns: string[];
+  rows: string[][];
+};
 export type Page = {
   group?:string;
   id: string;

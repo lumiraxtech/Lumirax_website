@@ -11,7 +11,7 @@ import {
   ImagePlus,
   Plus,
 } from "lucide-react";
-import type { StudioNode, Project } from "../shared/types";
+import type { StudioNode, Project, ComparisonTableData } from "../shared/types";
 import { MOTION_PRESETS, sampleMotion } from "../shared/core.mjs";
 import { formFields } from "../shared/forms.mjs";
 import {youtubeVideoId} from '../shared/external-video.mjs';
@@ -35,6 +35,33 @@ type Props = {
   pickAsset: (field?: string, itemIndex?: number) => void;
   makeComponent: () => void;
 };
+
+function ComparisonFields({table,onChange}: {table:ComparisonTableData; onChange:(table:ComparisonTableData)=>void}) {
+  return <>
+    <Input label="表格名稱" value={table.label} onChange={label=>onChange({...table,label})} />
+    {table.columns.map((column,index)=>(
+      <Input key={index} label={`第 ${index + 1} 欄標題`} value={column} onChange={value=>{
+        const columns=[...table.columns];
+        columns[index]=value;
+        onChange({...table,columns});
+      }} />
+    ))}
+    {table.rows.map((row,index)=>(
+      <details key={index} className="inspector-group">
+        <summary>{row[0] || `第 ${index + 1} 列`}</summary>
+        {table.columns.map((column,cell)=>(
+          <TextArea key={cell} label={column || `第 ${cell + 1} 欄`} value={row[cell]} onChange={value=>{
+            const rows=[...table.rows];
+            rows[index]=[...row];
+            rows[index][cell]=value;
+            onChange({...table,rows});
+          }} />
+        ))}
+      </details>
+    ))}
+  </>;
+}
+
 export function Inspector({
   node: n,
   project,
@@ -217,6 +244,9 @@ export function Inspector({
                   onChange={(v) => prop("text", v)}
                 />
               )}{" "}
+              {n.props.layoutRole === "comparison-table" && n.props.table && (
+                <ComparisonFields table={n.props.table} onChange={table=>prop("table",table)} />
+              )}
               {n.type === "heading" && (
                 <Select
                   label="標題層級"

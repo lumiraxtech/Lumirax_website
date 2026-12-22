@@ -33,6 +33,7 @@ import './lumirax.css';
 import {LumiraxHeader,LumiraxFooter} from './LumiraxChrome';
 import {YouTubeVideo} from './YouTubeVideo';
 import {ScrollPrincipleVideo} from './ScrollPrincipleVideo';
+import { ComparisonTable } from "./ComparisonTable";
 import { resolveNode, responsiveStyle } from "../shared/design.mjs";
 import {
   Store,
@@ -1144,8 +1145,9 @@ function NodeView({ n, ctx }: { n: StudioNode; ctx: Context }) {
       break;
     case "section":
     case "grid":
-      content =
-        n.props.layout === "free" ? (
+      content = n.props.layoutRole === "comparison-table" && n.props.table ? (
+          <ComparisonTable {...n.props.table} />
+        ) : n.props.layout === "free" ? (
           <FreeLayout
             n={n}
             render={(scale) =>

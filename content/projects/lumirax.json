@@ -3798,6 +3798,102 @@
           ]
         },
         {
+          "id": "lx-sub-thz-ndt-comparison",
+          "type": "section",
+          "name": "NDT 現有技術分析與應用",
+          "style": {},
+          "props": {
+            "layoutRole": "section",
+            "anchor": "ndt-comparison"
+          },
+          "children": [
+            {
+              "id": "lx-sub-thz-ndt-comparison-heading",
+              "type": "heading",
+              "name": "NDT 現有技術分析與應用",
+              "props": {
+                "text": "NDT 現有技術分析與應用",
+                "level": 2
+              },
+              "style": {},
+              "children": []
+            },
+            {
+              "id": "lx-sub-thz-ndt-comparison-lead",
+              "type": "text",
+              "name": "比較說明",
+              "props": {
+                "layoutRole": "lead",
+                "text": "依待測材料、缺陷位置與現場條件，比較各種非破壞檢測方式的用途與限制。"
+              },
+              "style": {},
+              "children": []
+            },
+            {
+              "id": "lx-sub-thz-ndt-comparison-table",
+              "type": "section",
+              "name": "五種 NDT 比較表",
+              "style": {},
+              "children": [],
+              "props": {
+                "layoutRole": "comparison-table",
+                "table": {
+                  "label": "非破壞檢測方法比較",
+                  "columns": [
+                    "檢測方法",
+                    "量測原理",
+                    "典型應用",
+                    "選型注意事項"
+                  ],
+                  "rows": [
+                    [
+                      "亞太赫茲（Sub-THz）",
+                      "分析亞太赫茲電磁波的反射回波，對照掃描位置形成影像。",
+                      "部分非導電複材與層合結構，可評估分層、孔隙與含水異常。",
+                      "可非接觸掃描。導電材料通常限制穿透，厚度與含水也會影響訊號，需以試片驗證。"
+                    ],
+                    [
+                      "超音波檢測（UT）",
+                      "以高頻聲波的回波或透射訊號判讀材料內部。",
+                      "焊道檢查、金屬測厚、複材分層檢測。",
+                      "常規接觸式探頭多需耦合。曲面、表面狀況與材料衰減會影響量測。"
+                    ],
+                    [
+                      "工業 X 光電腦斷層（CT）",
+                      "從多角度取得 X 光透射影像，再重建三維體積。",
+                      "鑄件與塑膠件的孔隙、內部結構或尺寸檢查。",
+                      "工件尺寸與密度會影響成像條件，並需依適用規範安排輻射防護。"
+                    ],
+                    [
+                      "光學 3D 掃描（3D Scan）",
+                      "以投影圖樣與相機重建可見表面的三維輪廓。",
+                      "外形尺寸、幾何偏差、變形與磨耗量測。",
+                      "需看得到待測表面，遮蔽、反光與透明材質會影響成像。"
+                    ],
+                    [
+                      "渦電流檢測（ECT）",
+                      "以交變磁場感應渦電流，由訊號變化判讀不連續處。",
+                      "導電材料的表面及近表面裂紋，例如導電管材與零件巡檢。",
+                      "適用導電材料。有效檢測深度受頻率、導電率與探頭距離等條件影響。"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "lx-sub-thz-ndt-comparison-note",
+              "type": "text",
+              "name": "NDT 選型說明",
+              "props": {
+                "layoutRole": "demo-note",
+                "text": "實際可檢深度、解析度與掃描時間依試件材質、尺寸、缺陷方向及量測配置而異。"
+              },
+              "style": {},
+              "children": []
+            }
+          ]
+        },
+        {
           "id": "lx-291",
           "name": "對的配置，從確認需求開始",
           "type": "section",
