@@ -115,7 +115,9 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
       : allSlides,
     [localIndex, setLocalIndex] = useState(0),
     [paused, setPause] = useState(false),
-    [hovered, setHovered] = useState(false);
+    [hovered, setHovered] = useState(false),
+    [photoInView, setPhotoInView] = useState(false);
+  const photoSection = useRef<HTMLElement>(null);
   const viewKey=[ctx.project.id,ctx.page.id,n.id].join('/');
   const index=Math.min(Math.max(0,ctx.editorViewState?.get(viewKey)??localIndex),Math.max(0,slides.length-1));
   const indexRef=useRef(index);
@@ -127,11 +129,22 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
   }
   const reduced = useReducedMotion();
   useEffect(() => {
+    if (!photoOnly || ctx.design || !p.autoplay || !photoSection.current) return;
+    if (typeof IntersectionObserver === "undefined") {
+      setPhotoInView(true);
+      return;
+    }
+    const observer = new IntersectionObserver(([entry]) => setPhotoInView(entry.isIntersecting));
+    observer.observe(photoSection.current);
+    return () => observer.disconnect();
+  }, [photoOnly, ctx.design, p.autoplay]);
+  useEffect(() => {
     if (
       ctx.design ||
       reduced ||
       paused ||
       hovered ||
+      (photoOnly && !photoInView) ||
       !p.autoplay ||
       slides.length < 2
     )
@@ -146,6 +159,8 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
     reduced,
     paused,
     hovered,
+    photoOnly,
+    photoInView,
     p.autoplay,
     p.interval,
     slides.length,
@@ -156,6 +171,7 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
     const caption = s?.title;
     return (
       <section
+        ref={photoSection}
         className="photo-carousel"
         data-material-item-index={ctx.design ? index : undefined}
         aria-roledescription="輪播"
@@ -171,7 +187,7 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
             <figure>
               <picture>
                 {assetPath(s.imageStaticPoster) && <source media="(prefers-reduced-motion: reduce)" srcSet={assetPath(s.imageStaticPoster)} />}
-                <img src={photo} alt={s.imageAlt || caption || `第 ${index + 1} 張照片`} style={{ objectFit: s.imageFit === "cover" ? "cover" : "contain" }} />
+                <img src={photo} alt={s.imageAlt || caption || `第 ${index + 1} 張照片`} loading="lazy" decoding="async" style={{ objectFit: s.imageFit === "cover" ? "cover" : "contain" }} />
               </picture>
               {caption && <figcaption>{caption}</figcaption>}
             </figure>
@@ -206,6 +222,7 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
     <section
       className={`hero hero-${s.tone || "light"} transition-${p.transition || "fade"}`}
       data-material-item-index={index % Math.max(1,slides.length)}
+      data-slide-image-fit={s.imageFit === "contain" ? "contain" : undefined}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
       aria-roledescription="輪播"
@@ -231,10 +248,10 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
         <span className="eyebrow">{s.eyebrow}</span>
         <SlideHeading>{s.title}</SlideHeading>
         <p>{s.description}</p>
-        <a className="site-button" href={href(ctx, s.href || "/equipment")}>
+        {!s.hideButton && <a className="site-button" href={href(ctx, s.href || "/equipment")}>
           {s.button || "了解更多"}
           <ArrowUpRight size={17} />
-        </a>
+        </a>}
       </div>
       <div className="hero-bottom">
         <span className="hero-caption">{p.caption||'PRECISION. IN EVERY DIMENSION.'}</span>

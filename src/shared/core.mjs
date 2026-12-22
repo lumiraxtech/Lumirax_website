@@ -525,7 +525,7 @@ export function auditProject(p) {
       for (const link of [
         ...(n.type === "button" || linkedArea ? [n.props.href] : []),
         ...(n.type === "carousel" && !n.props.photoOnly
-          ? (n.props.slides || []).map((s) => s.href)
+          ? (n.props.slides || []).filter((s) => !s.hideButton).map((s) => s.href)
           : []),
       ]) {
         if (

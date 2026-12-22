@@ -485,16 +485,17 @@ export function Inspector({
                               onChange={(v) => updateSlide(i, "description", v)}
                               rows={2}
                             />
-                            <Input
-                              label="按鈕文字"
-                              value={s.button}
-                              onChange={(v) => updateSlide(i, "button", v)}
+                            <Toggle
+                              label="顯示連結按鈕"
+                              value={!s.hideButton}
+                              onChange={(v) => updateSlide(i, "hideButton", !v)}
                             />
-                            <Input
-                              label="按鈕連結"
-                              value={s.href}
-                              onChange={(v) => updateSlide(i, "href", v)}
-                            />
+                            {!s.hideButton && (
+                              <>
+                                <Input label="按鈕文字" value={s.button} onChange={(v) => updateSlide(i, "button", v)} />
+                                <Input label="按鈕連結" value={s.href} onChange={(v) => updateSlide(i, "href", v)} />
+                              </>
+                            )}
                             <Select
                               label="產品模型"
                               value={s.image ? "" : s.model}
