@@ -31,9 +31,10 @@
 }
 .horizontal-carousel-track {
   --carousel-gap: clamp(14px, 2vw, 26px);
+  --carousel-card-width: calc((100% - 2 * var(--carousel-gap)) / 3);
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: calc((100% - 2 * var(--carousel-gap)) / 3);
+  grid-auto-columns: min(var(--carousel-card-width), var(--carousel-card-max, 100%));
   gap: var(--carousel-gap);
   overflow-x: auto;
   overscroll-behavior-inline: contain;
@@ -67,10 +68,10 @@
   cursor: default;
 }
 @media (max-width: 980px) {
-  .horizontal-carousel-track { grid-auto-columns: calc((100% - var(--carousel-gap)) / 2); }
+  .horizontal-carousel-track { --carousel-card-width: calc((100% - var(--carousel-gap)) / 2); }
 }
 @media (max-width: 650px) {
-  .horizontal-carousel-track { grid-auto-columns: 86%; }
+  .horizontal-carousel-track { --carousel-card-width: 86%; }
 }
 
 /* Let the industry cards span the page while aligning copy and controls with the rest of the site. */
@@ -83,7 +84,12 @@
   margin-inline: var(--lx-industry-inset);
 }
 .site-lumirax [data-lx=industries] > [data-lx=industry-cards] .horizontal-carousel-track {
+  --carousel-card-max: 450px;
   padding-inline: 0;
+  scrollbar-width: none;
+}
+.site-lumirax [data-lx=industries] > [data-lx=industry-cards] .horizontal-carousel-track::-webkit-scrollbar {
+  display: none;
 }
 @media (max-width: 1199px) {
   .site-lumirax [data-lx=industries]:has(> [data-lx=industry-cards] > .horizontal-carousel) {
