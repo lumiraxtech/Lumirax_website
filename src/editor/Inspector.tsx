@@ -311,23 +311,30 @@ export function Inspector({
                       ["edge", "EDGE 邊緣運算"],
                       ["sensor", "VISION 光學感測"],
                       ["controller", "CONTROL 模組控制"],
+                      ...(n.type === "scroll-product" ? [["material-inspection", "亞太赫茲材料檢測"]] : []),
                     ]}
                     onChange={(v) => prop("model", v)}
                   />
-                  <Input
-                    label="金屬色彩"
-                    value={n.props.color || "#b8c0cc"}
-                    onChange={(v) => prop("color", v)}
-                    type="color"
-                  />
-                  <NumberField
-                    label="分解距離"
-                    value={n.props.explode ?? 0.45}
-                    step={0.05}
-                    min={0}
-                    max={2}
-                    onChange={(v) => prop("explode", v)}
-                  />
+                  {n.props.model === "material-inspection" && !n.props.modelSrc ? (
+                    <Input label="靜態預覽圖片路徑" value={n.props.modelPoster || ""} onChange={(v) => prop("modelPoster", v)} />
+                  ) : (
+                    <>
+                      <Input
+                        label="金屬色彩"
+                        value={n.props.color || "#b8c0cc"}
+                        onChange={(v) => prop("color", v)}
+                        type="color"
+                      />
+                      <NumberField
+                        label="分解距離"
+                        value={n.props.explode ?? 0.45}
+                        step={0.05}
+                        min={0}
+                        max={2}
+                        onChange={(v) => prop("explode", v)}
+                      />
+                    </>
+                  )}
                   <button
                     className="small-button"
                     onClick={() => pickAsset("environment")}
@@ -492,7 +499,17 @@ export function Inspector({
                               onChange={(v) => updateSlide(i, "hideButton", !v)}
                             />
                             {n.props.layoutRole === "home-hero" && s.image && (
-                              <Toggle label="照片背景文字遮罩" value={s.photoOverlay ?? false} onChange={(v) => updateSlide(i, "photoOverlay", v)} />
+                              <>
+                                <Select
+                                  label="照片版面"
+                                  value={s.imageLayout || "background"}
+                                  options={[["background", "全幅背景"], ["split", "完整照片與文字分開"]]}
+                                  onChange={(v) => updateSlide(i, "imageLayout", v)}
+                                />
+                                {s.imageLayout !== "split" && (
+                                  <Toggle label="照片背景文字遮罩" value={s.photoOverlay ?? false} onChange={(v) => updateSlide(i, "photoOverlay", v)} />
+                                )}
+                              </>
                             )}
                             {!s.hideButton && (
                               <>
@@ -517,7 +534,10 @@ export function Inspector({
                           </>
                         )}
                         <Input label="輪播圖片" value={s.image||''} onChange={v=>update(node=>{const slide=node.props.slides[i];slide.image=v;delete slide.imageStaticPoster;})} placeholder="從左側拖入圖片即可替換"/>
-                        {s.image&&<><Input label="圖片替代文字" value={s.imageAlt||''} onChange={v=>updateSlide(i,'imageAlt',v)}/><Select label="圖片填滿方式" value={s.imageFit||(n.props.photoOnly?'contain':'cover')} options={[["cover","填滿圖片區域"],["contain","顯示完整圖片"]]} onChange={v=>updateSlide(i,'imageFit',v)}/></>}
+                        {s.image&&<>
+                          <Input label="圖片替代文字" value={s.imageAlt||''} onChange={v=>updateSlide(i,'imageAlt',v)}/>
+                          {s.imageLayout !== "split" && <Select label="圖片填滿方式" value={s.imageFit||(n.props.photoOnly?'contain':'cover')} options={[["cover","填滿圖片區域"],["contain","顯示完整圖片"]]} onChange={v=>updateSlide(i,'imageFit',v)}/>}
+                        </>}
                         {!n.props.photoOnly && <Select
                           label="色調"
                           value={s.tone}

@@ -280,18 +280,20 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
   }
   const SlideHeading=p.headingLevel===3?'h3':p.headingLevel===2?'h2':'h1';
   if (!s) return <div className="empty-media">請新增輪播內容</div>;
+  const splitImage = p.layoutRole === "home-hero" && s.imageLayout === "split" && !!assetPath(s.image);
   return (
     <section
       className={`hero hero-${s.tone || "light"} transition-${p.transition || "fade"}`}
       data-material-item-index={index % Math.max(1,slides.length)}
       data-slide-image-fit={s.imageFit === "contain" ? "contain" : undefined}
-      data-photo-overlay={s.photoOverlay || undefined}
+      data-photo-overlay={!splitImage && s.photoOverlay || undefined}
+      data-slide-image-layout={splitImage ? "split" : undefined}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
       aria-roledescription="輪播"
       aria-label={p.label||'產品焦點'}
     >
-      {assetPath(s.image)?<div className="hero-visual hero-image-visual" key={'image'+index+s.image}><picture>{assetPath(s.imageStaticPoster)&&<source media="(prefers-reduced-motion: reduce)" srcSet={assetPath(s.imageStaticPoster)}/>}<img className="hero-image" src={assetPath(s.image)} alt={s.imageAlt||s.title||'輪播圖片'} style={{objectFit:s.imageFit==='contain'?'contain':'cover'}}/></picture></div>:<div className="hero-visual" key={"model" + index}>
+      {assetPath(s.image)?<div className="hero-visual hero-image-visual" key={'image'+index+s.image}><picture>{assetPath(s.imageStaticPoster)&&<source media="(prefers-reduced-motion: reduce)" srcSet={assetPath(s.imageStaticPoster)}/>}<img className="hero-image" src={assetPath(s.image)} alt={s.imageAlt||s.title||'輪播圖片'} style={{objectFit:splitImage||s.imageFit==='contain'?'contain':'cover'}}/></picture></div>:<div className="hero-visual" key={"model" + index}>
         <div className="hero-orbit" />
         <ThreeScene
           model={s.model}
@@ -369,10 +371,11 @@ function ScrollProduct({ n, ctx }: { n: StudioNode; ctx: Context }) {
     if (!manual.current) setStep(null);
   }, [p]);
   const progress = reduced ? (step ?? 0.6) : (step ?? p);
+  const inspection = n.props.model === "material-inspection" && !assetPath(n.props.modelSrc).endsWith(".glb");
   return (
     <section
       ref={ref}
-      className={"scroll-product " + (n.props.dark ? "scene-dark" : "")}
+      className={"scroll-product " + (n.props.dark ? "scene-dark" : "") + (inspection ? " inspection-scene" : "")}
       style={{
         height: reduced || ctx.design ? "auto" : n.props.height || 2200,
       }}
@@ -387,6 +390,7 @@ function ScrollProduct({ n, ctx }: { n: StudioNode; ctx: Context }) {
           <ThreeScene
             model={n.props.model}
             modelSrc={n.props.modelSrc}
+            modelPoster={n.props.modelPoster}
             progress={progress}
             explode={n.props.explode ?? 0.45}
             color={n.props.color}
@@ -416,7 +420,7 @@ function ScrollProduct({ n, ctx }: { n: StudioNode; ctx: Context }) {
           </div>
         </div>
         <div className="scene-progress">
-          <span>向下探索產品結構</span>
+          <span>{inspection ? "向下查看掃描與回波" : "向下探索產品結構"}</span>
           <div>
             <i style={{ width: progress * 100 + "%" }} />
           </div>
@@ -426,7 +430,7 @@ function ScrollProduct({ n, ctx }: { n: StudioNode; ctx: Context }) {
         </div>
         {reduced && (
           <div className="scene-steps">
-            {["完整組裝", "核心結構", "分解展示"].map((s, i) => (
+            {(inspection ? ["檢測準備", "入射與回波", "異常位置"] : ["完整組裝", "核心結構", "分解展示"]).map((s, i) => (
               <button
                 key={s}
                 onClick={() => {

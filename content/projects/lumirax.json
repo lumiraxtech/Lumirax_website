@@ -54,10 +54,10 @@
                 "description": "洸研科技獲選經濟部 2026 Hi-Po Star 潛力新創，持續推動亞太赫茲技術走向產業應用。",
                 "hideButton": true,
                 "image": "/library/uploads/ca8c1ad9-4c28-4e41-b7dc-53b0ab48f3b3.webp",
-                "imageFit": "cover",
+                "imageFit": "contain",
                 "tone": "dark",
                 "imageAlt": "兩名洸研代表手持獎狀與公司標誌，在 2026 Hi-Po Star 頒獎典禮合影",
-                "photoOverlay": true
+                "imageLayout": "split"
               }
             ],
             "label": "首頁焦點"
@@ -1311,10 +1311,10 @@
             },
             {
               "id": "lx-96",
-              "name": "滾動探索掃描、分析與報告的連續視野。以下為可替換的互動模型示意，非實際產品結構。",
+              "name": "向下捲動，觀察掃描訊號進入材料，以及分層與內部孔隙可能產生的回波。",
               "type": "text",
               "props": {
-                "text": "滾動探索掃描、分析與報告的連續視野。以下為可替換的互動模型示意，非實際產品結構。",
+                "text": "向下捲動，觀察掃描訊號進入材料，以及分層與內部孔隙可能產生的回波。",
                 "layoutRole": "lead"
               },
               "style": {},
@@ -1322,22 +1322,21 @@
             },
             {
               "id": "lx-80",
-              "name": "亞太赫茲產品互動示意",
+              "name": "亞太赫茲材料檢測三維示意",
               "type": "scroll-product",
               "props": {
-                "title": "從外部輪廓，到核心訊號",
-                "description": "使用滾輪查看分層結構；拖曳模型改變觀看角度。實際產品模型可於編輯器替換。",
-                "model": "sensor",
-                "color": "#25489c",
+                "title": "看見材料內部",
+                "description": "藍綠色顯示入射訊號，橘黃色顯示回波與異常位置。拖曳模型可切換視角。畫面為原理示意。",
+                "model": "material-inspection",
                 "dark": true,
-                "height": 1500,
-                "explode": 0.55,
-                "eyebrow": "Scroll to explore",
+                "height": 1620,
+                "eyebrow": "Material intelligence",
                 "annotations": [
-                  "示意外殼結構",
-                  "示意感測核心",
-                  "示意連接模組"
-                ]
+                  "入射訊號",
+                  "回波與內部孔隙",
+                  "層間分離"
+                ],
+                "modelPoster": "/library/uploads/53edc513-093f-4d4f-91dd-4804e12a1c0b.webp"
               },
               "style": {},
               "children": []
@@ -5144,10 +5143,10 @@
             },
             {
               "id": "lx-373",
-              "name": "互動示意可以替換成正式產品的動畫、影片與三維模型。",
+              "name": "透過流程影片了解資料整合、AI 輔助分析、維修手冊索引與客製報告。",
               "type": "text",
               "props": {
-                "text": "互動示意可以替換成正式產品的動畫、影片與三維模型。",
+                "text": "透過流程影片了解資料整合、AI 輔助分析、維修手冊索引與客製報告。",
                 "layoutRole": "lead"
               },
               "style": {},
@@ -5184,25 +5183,27 @@
             },
             {
               "id": "lx-356",
-              "name": "平台動畫展示位置",
+              "name": "NDT 智慧分析平台流程影片",
               "type": "video",
               "props": {
                 "controls": true,
-                "src": "/library/generated/gemini-overhead-transport.mp4",
-                "poster": "/library/generated/gemini-wafer-inspection.png",
+                "src": "/library/uploads/2266f53e-e7b5-41c0-8c9c-800426a04dc5.mp4",
+                "poster": "/library/uploads/fb174c2c-af73-4e04-b1f1-48d4bf69aefe.webp",
                 "autoplay": false,
-                "loop": true,
-                "muted": true
+                "loop": false,
+                "muted": true,
+                "title": "NDT 智慧分析平台流程影片",
+                "sourceAssetId": "2266f53e-e7b5-41c0-8c9c-800426a04dc5"
               },
               "style": {},
               "children": []
             },
             {
               "id": "lx-357",
-              "name": "影片為資料流／場域動態的替代示意，請換成正式軟體操作錄影。",
+              "name": "影片展示以同一組檢測資料完成判讀與報告的流程。",
               "type": "text",
               "props": {
-                "text": "影片為資料流／場域動態的替代示意，請換成正式軟體操作錄影。",
+                "text": "影片展示以同一組檢測資料完成判讀與報告的流程。",
                 "layoutRole": "demo-note"
               },
               "style": {},
@@ -23421,9 +23422,9 @@
         {
           "id": "lx-history-photos",
           "type": "section",
-          "name": "得獎與領獎照片",
+          "name": "獲獎花絮",
           "props": {
-            "layoutRole": "section",
+            "layoutRole": "award-filmstrip",
             "anchor": "award-photos"
           },
           "style": {},
@@ -23431,9 +23432,9 @@
             {
               "id": "lx-history-photos-title",
               "type": "heading",
-              "name": "得獎與領獎照片",
+              "name": "獲獎花絮",
               "props": {
-                "text": "得獎與領獎照片",
+                "text": "獲獎花絮",
                 "level": 2
               },
               "style": {},
@@ -23442,13 +23443,13 @@
             {
               "id": "lx-history-photos-carousel",
               "type": "carousel",
-              "name": "得獎與領獎照片輪播",
+              "name": "獲獎花絮跑馬燈",
               "props": {
                 "photoOnly": true,
-                "label": "得獎與領獎照片",
+                "label": "獲獎花絮",
                 "emptyText": "得獎與領獎照片將陸續更新。",
                 "autoplay": true,
-                "interval": 5600,
+                "interval": 8500,
                 "slides": [
                   {
                     "title": "2026 台灣創新技術博覽會｜獎牌展示",
@@ -23537,9 +23538,7 @@
                 ],
                 "photoMarquee": true
               },
-              "style": {
-                "maxWidth": 1040
-              },
+              "style": {},
               "children": []
             }
           ]

@@ -6,9 +6,11 @@ import { assetPath } from "../shared/core.mjs";
 import { useReducedMotion } from "./motion";
 import {surfaceData} from '../shared/surface.mjs';
 import {withBoxUv} from '../shared/uv-projection.mjs';
+import { buildMaterialInspection } from "./MaterialInspection";
 type Props = {
   model?: string;
   modelSrc?: string;
+  modelPoster?: string;
   color?: string;
   progress?: number;
   explode?: number;
@@ -23,6 +25,7 @@ type Props = {
   pbr?: any;
 };
 export function ThreeScene(props: Props) {
+  const inspection = props.model === "material-inspection" && !assetPath(props.modelSrc).endsWith(".glb");
   const host = useRef<HTMLDivElement>(null),
     current = useRef(props),
     mediaReduced = useReducedMotion();
@@ -86,6 +89,7 @@ export function ThreeScene(props: Props) {
     let particleGeo: THREE.BufferGeometry | undefined;
     let positions: Float32Array | undefined;
     let original: Float32Array | undefined;
+    let inspectionFrame: ((progress: number) => void) | undefined;
     const metal = (color: string, roughness = 0.3, metalness = 0.75) => {
       const m = new THREE.MeshStandardMaterial({ color, roughness, metalness });
       materials.push(m);
@@ -142,6 +146,10 @@ export function ThreeScene(props: Props) {
       group.add(new THREE.Points(particleGeo, m));
       camera.position.set(0, 0, 8);
       camera.lookAt(0, 0, 0);
+    } else if (inspection) {
+      inspectionFrame = buildMaterialInspection(group, materials);
+      camera.position.set(0, 2.88, 8.9);
+      camera.lookAt(0, 0.05, 0);
     } else if(props.model==='material-preview'){
       const sphere=new THREE.Mesh(new THREE.SphereGeometry(1.6,64,48),silver);group.add(sphere);
       camera.position.set(0,0.6,7.5);camera.lookAt(0,0,0);
@@ -236,6 +244,7 @@ export function ThreeScene(props: Props) {
       const { width, height } = el.getBoundingClientRect();
       renderer.setSize(Math.max(width, 1), Math.max(height, 1));
       camera.aspect = width / Math.max(1, height);
+      if (inspection) camera.zoom = Math.min(1.28, camera.aspect * 1.08);
       camera.updateProjectionMatrix();
     };
     const ro = new ResizeObserver(resize);
@@ -351,6 +360,10 @@ export function ThreeScene(props: Props) {
         }
         particleGeo.attributes.position.needsUpdate = true;
         group.rotation.z = reduced ? 0 : Math.sin(t * 0.06) * 0.06;
+      } else if (inspectionFrame) {
+        inspectionFrame(progress);
+        group.rotation.x = orbit.current.y;
+        group.rotation.y = -0.36 + progress * 0.22 + orbit.current.x;
       } else {
         group.rotation.x = -0.12 + orbit.current.y + (reduced ? 0 : pointerY * 0.2);
         const yaw = c.progress !== undefined ? progress * Math.PI * 0.81 : 0.48;
@@ -381,10 +394,12 @@ export function ThreeScene(props: Props) {
       ro.disconnect();
       io.disconnect();
       el.removeEventListener("pointermove", pointer);
+      const geometries = new Set<THREE.BufferGeometry>();
       scene.traverse((obj) => {
-        if ((obj as THREE.Mesh).geometry)
-          (obj as THREE.Mesh).geometry.dispose();
+        const geometry = (obj as THREE.Mesh).geometry;
+        if (geometry) geometries.add(geometry);
       });
+      for (const geometry of geometries) geometry.dispose();
       for (const m of materials) {
         for (const value of Object.values(m))
           if (value instanceof THREE.Texture) value.dispose();
@@ -418,7 +433,7 @@ export function ThreeScene(props: Props) {
       onPointerCancel={()=>{orbit.current.pointer=-1;}}
       onKeyDown={e=>{if(!props.interactive)return;if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home'].includes(e.key)){e.preventDefault();if(e.key==='Home'){orbit.current.x=0;orbit.current.y=0;}else if(e.key==='ArrowLeft')orbit.current.x-=.15;else if(e.key==='ArrowRight')orbit.current.x+=.15;else orbit.current.y=Math.max(-.8,Math.min(.8,orbit.current.y+(e.key==='ArrowUp'?-.1:.1)));}}}
       className={"three-scene" + (props.particles ? " particle-scene" : "")}
-      aria-label={props.particles ? "原創粒子流場" :props.model==='material-preview'?'材質球三維預覽': "原創工業產品三維模型"}
+      aria-label={inspection ? "亞太赫茲材料檢測三維示意" :props.particles ? "原創粒子流場" :props.model==='material-preview'?'材質球三維預覽': "原創工業產品三維模型"}
       role={props.interactive?'region':'img'}
     >
       {modelError && (
@@ -429,8 +444,8 @@ export function ThreeScene(props: Props) {
       {(failed||(!near&&!props.particles)) && (
         <img
           className="scene-fallback"
-          src={surfaceData(props.pbr)?.colorMap||`/library/original/frames/product-${String(Math.round((props.progress ?? 0.3) * 35)).padStart(2, "0")}.svg`}
-          alt={props.pbr?'材質貼圖預覽（完整光澤需三維加速）':failed?"原創產品幾何展示（此裝置未啟用三維加速）":"原創產品靜態預覽"}
+          src={(inspection && assetPath(props.modelPoster))||surfaceData(props.pbr)?.colorMap||`/library/original/frames/product-${String(Math.round((props.progress ?? 0.3) * 35)).padStart(2, "0")}.svg`}
+          alt={inspection ? "材料剖面、掃描訊號與缺陷回波的靜態示意" :props.pbr?'材質貼圖預覽（完整光澤需三維加速）':failed?"原創產品幾何展示（此裝置未啟用三維加速）":"原創產品靜態預覽"}
         />
       )}
     </div>

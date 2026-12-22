@@ -695,6 +695,11 @@ body {
   color: #8da9bd;
   border-color: #738c9955;
 }
+.inspection-scene .annotation-one span { color: #65e7d8; }
+.inspection-scene .annotation-two span,
+.inspection-scene .annotation-three span { color: #ffc97b; }
+.inspection-scene .scene-progress i { background: #65e7d8; }
+.inspection-scene .scene-fallback { object-fit: contain; }
 .scene-steps {
   display: flex;
   gap: 15px;
