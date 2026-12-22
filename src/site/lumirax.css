@@ -246,6 +246,9 @@
 .site-lumirax [data-lx=home-hero] .hero[data-slide-image-layout=split] .hero-copy p {
   margin-bottom: 0;
 }
+.site-lumirax [data-lx=home-hero] .hero[data-slide-image-layout=split] .hero-copy p:has(+ .site-button) {
+  margin-bottom: 20px;
+}
 .site-lumirax [data-lx=home-hero] .hero[data-slide-image-layout=split] .hero-image-visual {
   grid-area: visual;
   position: relative;
