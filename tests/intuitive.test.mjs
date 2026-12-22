@@ -4,7 +4,7 @@ import {openDatabase,seedDatabase,getProject} from '../server/db.mjs';
 import {createApp} from '../server/app.mjs';
 import {createSeed} from '../src/shared/seed.mjs';
 import {validateProject,findNode} from '../src/shared/core.mjs';
-import {materialCompatibility,applyMaterialAt,applyFrames,alignFree,snapFrame,convertFree} from '../src/shared/canvas-design.mjs';
+import {materialCompatibility,applyMaterialAt,applyFrames,applyFlowTextSize,alignFree,snapFrame,convertFree} from '../src/shared/canvas-design.mjs';
 import {enclosingBounds,nearestSpacing,spacingBetween} from '../src/editor/canvas-distance.mjs';
 const image={id:'image-test',name:'原圖',type:'image',path:'/library/original/orbit-grid.svg',meta:{}};
 const fixture=()=>{const p=createSeed();p.pages[0].nodes=[{id:'region',name:'自由區',type:'section',props:{layout:'free',designWidth:1200,freeHeight:640},style:{},children:[{id:'title',name:'標題',type:'heading',props:{text:'原始文字',frame:{x:32,y:40,width:300,height:100,rotation:0}},style:{},children:[]},{id:'photo',name:'圖片',type:'image',props:{src:image.path,frame:{x:400,y:160,width:200,height:150,rotation:0}},style:{},children:[]}]}];return p;};
@@ -47,6 +47,23 @@ test('對齊及貼齊保留物件大小，關閉自由布局恢復原本流程�
  assert.equal(snapFrame({x:397,y:157,width:80,height:40},[{x:400,y:160,width:200,height:100}]).frame.x,400);
  const flow=convertFree(p,pg.id,'region');assert.equal(findNode(flow,'region').props.layout,undefined);
  assert.deepEqual(findNode(flow,'photo').props.frame,findNode(p,'photo').props.frame);
+});
+test('流動文字尺寸使用所選斷點，維持其他版型與字級並拒絕過期或鎖定的操作',()=>{
+ const p=fixture(),page=p.pages[0],region=page.nodes[0];
+ const size={id:'title',breakpoint:'mobile',base:{width:null,minHeight:null},size:{width:160,minHeight:100}};
+ assert.throws(()=>applyFlowTextSize(p,page.id,size),/自由排版/);
+ delete region.props.layout;
+ const original=findNode(p,'title');
+ original.style={width:300,fontSize:40};
+ const updated=applyFlowTextSize(p,page.id,size);
+ const text=findNode(updated,'title');
+ assert.deepEqual(text.responsive.mobile,{width:160,minHeight:100});
+ assert.deepEqual(text.style,original.style);
+ assert.equal(original.responsive,undefined);
+ assert.throws(()=>applyFlowTextSize(updated,page.id,size),/其他操作/);
+ assert.throws(()=>applyFlowTextSize(p,page.id,{...size,size:{width:0}}),/尺寸不正確/);
+ region.locked=true;
+ assert.throws(()=>applyFlowTextSize(p,page.id,size),/未鎖定/);
 });
 test('畫布間距以物件邊緣量測並換算成自由排版像素',()=>{
  const a={left:20,right:120,top:20,bottom:90};

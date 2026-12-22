@@ -454,6 +454,35 @@ export function applyFrames(project, pageId, changes) {
   }
   return p;
 }
+export function applyFlowTextSize(project, pageId, { id, breakpoint, base, size }) {
+  const p = clone(project);
+  const page = p.pages.find(pg => pg.id === pageId);
+  const node = page && findNode({ pages: [page] }, id);
+  if (!node || !["heading", "text"].includes(node.type) || node.locked || lockedAncestor(page, id)) {
+    throw new Error("請選取未鎖定的文字方塊");
+  }
+  if (parentOf(page, id)?.props.layout === "free" && frameValue(node.props.frame)) {
+    throw new Error("自由排版的文字方塊請使用自由區尺寸");
+  }
+  if (!["desktop", "tablet", "mobile"].includes(breakpoint) && !p.settings.breakpoints?.some(b => b.id === breakpoint)) {
+    throw new Error("無法套用文字方塊尺寸，請確認目前的裝置尺寸");
+  }
+  const fields = Object.keys(size || {});
+  if (!fields.length || fields.some(key => !["width", "minHeight"].includes(key) ||
+    !Number.isFinite(size[key]) || size[key] < 12 || size[key] > 20000)) {
+    throw new Error("文字方塊尺寸不正確");
+  }
+  const previous = breakpoint === "desktop" ? node.style : node.responsive?.[breakpoint];
+  if (base && fields.some(key => (previous?.[key] ?? null) !== (base[key] ?? null))) {
+    throw new Error("文字方塊已在其他操作中變更，請重試");
+  }
+  if (breakpoint === "desktop") Object.assign(node.style, size);
+  else {
+    node.responsive ??= {};
+    node.responsive[breakpoint] = { ...previous, ...size };
+  }
+  return p;
+}
 export function snapFrame(frame, siblings = [], enabled = true) {
   const f = { ...frame },
     guides = [];

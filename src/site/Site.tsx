@@ -1020,6 +1020,9 @@ function NodeView({ n, ctx }: { n: StudioNode; ctx: Context }) {
       rotate: free.rotation + "deg",
     });
     if (typeof style.fontSize === "number") style.fontSize *= ctx.freeScale!;
+  } else if (n.type === "heading" || n.type === "text") {
+    const width = typeof style.width === "number" ? `${style.width}px` : style.width;
+    if (width && /^\d+(\.\d+)?px$/.test(width)) style.width = `min(100%, ${width})`;
   }
   if (n.props.layout === "free")
     Object.assign(style, { padding: 0, height: "auto", display: "block" });

@@ -69,6 +69,7 @@ export function CanvasInteraction({ state }: { state: any }) {
             width: r.width,
             height: r.height,
             name: n?.name,
+            text: n?.type === "heading" || n?.type === "text",
             free:
               !!frameValue(n?.props.frame) &&
               parentOf(pg, id)?.props.layout === "free",
@@ -443,7 +444,36 @@ export function CanvasInteraction({ state }: { state: any }) {
   function start(e: React.PointerEvent, box: any, handle = "move") {
     e.preventDefault();
     e.stopPropagation();
-    if (box.locked || !box.free) return;
+    if (box.locked || session.current || e.button !== 0) return;
+    if (!box.free) {
+      if (!box.text || !["e", "s", "se"].includes(handle)) return;
+      const el = element(box.id);
+      if (!el) return;
+      const current = latest.current;
+      const breakpoint = current.breakpoint || "desktop";
+      const node = nodes.get(box.id);
+      if (!node || node.locked) return;
+      const dimensions = breakpoint === "desktop" ? node.style : node.responsive?.[breakpoint];
+      const editing = document.activeElement as HTMLElement | null;
+      if (editing?.isContentEditable) editing.blur();
+      session.current = {
+        flowText: true,
+        rows: [{ id: box.id, el, style: el.style.cssText }],
+        box,
+        handle,
+        breakpoint,
+        pageId: current.pageId,
+        base: { width: dimensions?.width ?? null, minHeight: dimensions?.minHeight ?? null },
+        startX: e.clientX,
+        startY: e.clientY,
+        width: el.offsetWidth,
+        height: el.offsetHeight,
+      };
+      setDistance(null);
+      setGesture(true);
+      e.currentTarget.setPointerCapture(e.pointerId);
+      return;
+    }
     if (handle === "move" && e.detail === 2) { editText(box.id); return; }
     const current = latest.current,
       pg = current.project.pages.find((p: any) => p.id === current.pageId),
@@ -515,6 +545,26 @@ export function CanvasInteraction({ state }: { state: any }) {
   function move(e: React.PointerEvent) {
     const s = session.current;
     if (!s) return;
+    if (s.flowText) {
+      const dx = e.clientX - s.startX, dy = e.clientY - s.startY;
+      if (!s.size && Math.abs(dx) + Math.abs(dy) < 2) return;
+      const el: HTMLElement = s.rows[0].el;
+      const size: { width?: number; minHeight?: number } = {};
+      const pixels = (value: number) => Math.min(20000, Math.max(12, Math.round(value)));
+      if (s.handle.includes("e")) {
+        size.width = pixels(s.width + dx);
+        el.style.width = `min(100%, ${size.width}px)`;
+        size.width = pixels(el.getBoundingClientRect().width);
+      }
+      if (s.handle.includes("s")) {
+        size.minHeight = pixels(s.height + dy);
+        el.style.minHeight = `${size.minHeight}px`;
+      }
+      s.size = size;
+      const r = el.getBoundingClientRect();
+      setBoxes([{ ...s.box, x: r.x, y: r.y, width: r.width, height: r.height }]);
+      return;
+    }
     const dx = (e.clientX - s.startX) / s.scale,
       dy = (e.clientY - s.startY) / s.scale;
     if (Math.abs(dx) + Math.abs(dy) < 2 && !s.rows.some((r: any) => r.next))
@@ -641,6 +691,12 @@ export function CanvasInteraction({ state }: { state: any }) {
     setGesture(false);
     setGuides([]);
     setDistance(null);
+    for (const row of s.rows) row.el.style.cssText = row.style;
+    if (s.flowText) {
+      if (s.size) post({ type: "flow-text-size", pageId: s.pageId, id: s.rows[0].id, breakpoint: s.breakpoint, base: s.base, size: s.size });
+      measure();
+      return;
+    }
     const changes = s.rows
       .filter((r: any) => r.next)
       .map((row: any) => ({
@@ -648,7 +704,6 @@ export function CanvasInteraction({ state }: { state: any }) {
         base: row.n.props.frame,
         frame: row.next,
       }));
-    for (const row of s.rows) row.el.style.cssText = row.style;
     if (changes.length) post({ type: "frames", pageId: s.pageId, changes });
     else if (s.additive)
       post({ type: "select", id: s.rows[0].id, additive: true });
@@ -679,34 +734,35 @@ export function CanvasInteraction({ state }: { state: any }) {
               {box.locked ? " · 已鎖定" : box.free ? " · 拖曳移動" : ""}
             </span>
             {box.free && !box.locked && textEditing !== box.id && (
+              <div
+                role="button"
+                tabIndex={0}
+                aria-label={"移動 " + box.name}
+                className="canvas-move-zone"
+                onDoubleClick={() => editText(box.id)}
+                onPointerDown={(e) => start(e, box)}
+                onPointerMove={move}
+                onPointerUp={finish}
+                onPointerCancel={cancel}
+                onLostPointerCapture={cancel}
+              />
+            )}
+            {(box.free || box.text) && boxes.length === 1 && !box.locked && textEditing !== box.id && (
               <>
-                <div
-                  role="button"
-                  tabIndex={0}
-                  aria-label={"移動 " + box.name}
-                  className="canvas-move-zone"
-                  onDoubleClick={() => editText(box.id)}
-                  onPointerDown={(e) => start(e, box)}
-                  onPointerMove={move}
-                  onPointerUp={finish}
-                  onPointerCancel={cancel}
-                  onLostPointerCapture={cancel}
-                />
-                {boxes.length === 1 && (
+                {(box.free ? ["nw", "n", "ne", "e", "se", "s", "sw", "w"] : ["e", "se", "s"]).map(handle => (
+                  <button
+                    key={handle}
+                    className={"canvas-resize " + handle + (box.free ? "" : " flow-text-resize")}
+                    aria-label={box.free ? "縮放 " + handle : ({e:"調整文字方塊寬度",s:"調整文字方塊高度",se:"調整文字方塊寬度與高度"} as Record<string,string>)[handle]}
+                    onPointerDown={(e) => start(e, box, handle)}
+                    onPointerMove={move}
+                    onPointerUp={finish}
+                    onPointerCancel={cancel}
+                    onLostPointerCapture={cancel}
+                  />
+                ))}
+                {box.free && (
                   <>
-                    {["nw", "n", "ne", "e", "se", "s", "sw", "w"].map(
-                      (handle) => (
-                        <button
-                          key={handle}
-                          className={"canvas-resize " + handle}
-                          aria-label={"縮放 " + handle}
-                          onPointerDown={(e) => start(e, box, handle)}
-                          onPointerMove={move}
-                          onPointerUp={finish}
-                          onPointerCancel={cancel}
-                        />
-                      ),
-                    )}
                     <button
                       className="canvas-rotate"
                       aria-label="旋轉物件"
@@ -714,6 +770,7 @@ export function CanvasInteraction({ state }: { state: any }) {
                       onPointerMove={move}
                       onPointerUp={finish}
                       onPointerCancel={cancel}
+                      onLostPointerCapture={cancel}
                     >
                       ↻
                     </button>
@@ -790,7 +847,7 @@ export function CanvasInteraction({ state }: { state: any }) {
       )}
       {gesture && (
         <div className="canvas-gesture-hint">
-          {session.current?.handle === "move" ? "即時量測 · Shift 鎖定方向 · Alt 暫停吸附 · Esc 取消" : "拖曳調整 · Shift 鎖定比例／角度 · Esc 取消"}
+          {session.current?.flowText ? "調整文字方塊 · Esc 取消" : session.current?.handle === "move" ? "即時量測 · Shift 鎖定方向 · Alt 暫停吸附 · Esc 取消" : "拖曳調整 · Shift 鎖定比例／角度 · Esc 取消"}
         </div>
       )}
     </div>

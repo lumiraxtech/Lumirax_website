@@ -29,6 +29,8 @@ type Props = {
   project: Project;
   breakpoint: string;
   update: (fn: (n: StudioNode) => void) => void;
+  freeTextFrame: { width: number; height: number } | null;
+  resizeFreeText: (axis: "width" | "height", value: number) => void;
   remove: () => void;
   duplicate: () => void;
   move: (delta: number) => void;
@@ -67,6 +69,8 @@ export function Inspector({
   project,
   breakpoint,
   update,
+  freeTextFrame,
+  resizeFreeText,
   remove,
   duplicate,
   move,
@@ -102,6 +106,7 @@ export function Inspector({
     breakpoint === "desktop"
       ? n.style
       : { ...n.style, ...n.responsive?.[breakpoint] };
+  const sizeValue = (value: string) => /^\d+(\.\d+)?$/.test(value.trim()) ? Number(value) : value;
   const setMotion = (key: string, value: any) =>
     update((node) => {
       node.motion ??= {
@@ -813,21 +818,26 @@ export function Inspector({
             <div className="property-section">
               <span className="property-title">尺寸與排列</span>
               <div className="field-grid">
+                {freeTextFrame ? <>
+                  <NumberField label="文字方塊寬度（px）" value={freeTextFrame.width} min={12} max={20000} onChange={value=>resizeFreeText("width",value)} />
+                  <NumberField label="文字方塊高度（px）" value={freeTextFrame.height} min={12} max={20000} onChange={value=>resizeFreeText("height",value)} />
+                </> : <>
                 <Input
                   label="寬度"
                   value={style.width || "auto"}
-                  onChange={(v) => setStyle("width", v)}
+                  onChange={(v) => setStyle("width", sizeValue(v))}
                 />
                 <Input
                   label="最大寬度"
                   value={style.maxWidth || "none"}
-                  onChange={(v) => setStyle("maxWidth", v)}
+                  onChange={(v) => setStyle("maxWidth", sizeValue(v))}
                 />
                 <Input
                   label="最小高度"
                   value={style.minHeight || "auto"}
-                  onChange={(v) => setStyle("minHeight", v)}
+                  onChange={(v) => setStyle("minHeight", sizeValue(v))}
                 />
+                </>}
                 <Input
                   label="間距"
                   value={style.gap || 0}

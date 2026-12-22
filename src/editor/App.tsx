@@ -102,6 +102,7 @@ import {
   setMaterialMedia,
   applyMaterialAt,
   applyFrames,
+  applyFlowTextSize,
   alignFree,
   parentOf,
   convertFree,
@@ -244,6 +245,7 @@ export function App() {
         pageId: page.id,
         selected,
         selectedIds: selectedIds.includes(selected) ? selectedIds : [selected],
+        breakpoint,
         dragAsset: dragAsset ? materialDescriptor(dragAsset) : null,
         dragId: activeDrag.current?.id,
         placeMode,
@@ -259,6 +261,7 @@ export function App() {
     page?.id,
     selected,
     selectedIds,
+    breakpoint,
     playing,
     scrub,
     workspace,
@@ -360,6 +363,13 @@ export function App() {
           setToast((error as Error).message);
         }
       }
+      if (e.data.type === "flow-text-size" && e.data.pageId === page?.id) {
+        try {
+          change(p => Object.assign(p, applyFlowTextSize(p, e.data.pageId, e.data)));
+        } catch (error) {
+          setToast((error as Error).message);
+        }
+      }
       if (e.data.type === "free-measurement" && e.data.pageId === page?.id) {
         try {
           change((p) =>
@@ -395,6 +405,7 @@ export function App() {
     page?.id,
     selected,
     selectedIds,
+    breakpoint,
     playing,
     scrub,
     canvasPreview,
@@ -600,6 +611,20 @@ export function App() {
       if (n) fn(n);
     });
   };
+  const freeTextFrame = page && selectedNode && ["heading", "text"].includes(selectedNode.type) &&
+    parentOf(page, selectedNode.id)?.props.layout === "free" ? frameValue(selectedNode.props.frame) : null;
+  function resizeFreeText(axis: "width" | "height", value: number) {
+    if (!page || !selectedNode || !freeTextFrame) return;
+    try {
+      change(p => Object.assign(p, applyFrames(p, page.id, [{
+        id: selectedNode.id,
+        base: selectedNode.props.frame,
+        frame: { ...freeTextFrame, [axis]: value },
+      }])));
+    } catch (error) {
+      setToast((error as Error).message);
+    }
+  }
   function remove() {
     if (!page || !selectedNode) return;
     if (selectedNode.locked || lockedAncestor(page, selected)) {
@@ -1872,6 +1897,8 @@ export function App() {
         project={project}
         breakpoint={breakpoint}
         update={update}
+        freeTextFrame={freeTextFrame}
+        resizeFreeText={resizeFreeText}
         remove={remove}
         duplicate={duplicate}
         move={move}
