@@ -331,6 +331,43 @@ body {
 .slide-controls button:hover {
   background: #819e9b20;
 }
+.photo-carousel {
+  border: 1px solid #d6e0e9;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f2f5f8;
+  color: #172b43;
+}
+.photo-carousel figure {
+  margin: 0;
+}
+.photo-carousel img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 560px;
+}
+.photo-carousel figcaption {
+  padding: 12px 20px;
+  text-align: center;
+}
+.photo-carousel .empty-media {
+  min-height: 116px;
+}
+.photo-carousel .slide-controls {
+  justify-content: center;
+  gap: 12px;
+  padding: 10px;
+}
+.photo-carousel .slide-controls > button {
+  width: 44px;
+  height: 44px;
+  color: #234781;
+  background: #fff;
+}
+.photo-carousel .slide-controls > button:is(:hover, :focus-visible) {
+  background: #dfebf6;
+}
 .slide-current {
   font-size: 14px;
   min-width: 64px;

@@ -365,8 +365,10 @@ export function applyMaterialAt(
       ];
     else {
       const slides=n.props.slides || [],index=zone==='append'?slides.length:itemIndex??0;
-      if(!Number.isInteger(index)||index<0||(slides.length&&zone!=='append'&&index>=slides.length))throw Error('輪播頁已變更，請重新拖曳');
-      const slide=slides[index] || {title:asset.name,description:'',model:'edge',tone:'light',button:'了解更多',href:'#'};
+      if(!Number.isInteger(index)||index<0||(zone!=='append'&&index>=Math.max(1,slides.length)))throw Error('輪播頁已變更，請重新拖曳');
+      const slide=slides[index] || (n.props.photoOnly
+        ? { imageFit: 'contain' }
+        : {title:asset.name,description:'',model:'edge',tone:'light',button:'了解更多',href:'#'});
       setMaterialMedia(slide,'image',asset);slide.imageAlt=asset.name;
       if(index===slides.length)slides.push(slide);n.props.slides=slides;
     }

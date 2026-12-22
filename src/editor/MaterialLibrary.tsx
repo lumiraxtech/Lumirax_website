@@ -339,7 +339,7 @@ export function MaterialLibrary({
       : target === "website"
         ? "整個網站的預設字體"
         : target === "selected"
-          ? `目前選取：${node?.name || "尚未選取元素"}${targetField ? " ／ " + ({ src: "圖片", frames: "完整影格動畫", environment: "環境光源", modelSrc: "模型", video: "影片" } as any)[targetField] || targetField : ""}`
+          ? `目前選取：${node?.name || "尚未選取元素"}${targetField ? " ／ " + (({ src: "圖片", frames: "完整影格動畫", environment: "環境光源", modelSrc: "模型", video: "影片", carouselImage: "輪播照片" } as Record<string, string>)[targetField] || targetField) : ""}`
           : target === "background"
             ? `「${node?.name || "尚未選取元素"}」的背景`
             : `新增元素至「${page.name}」`;

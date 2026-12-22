@@ -512,7 +512,7 @@ export function auditProject(p) {
     walk(page.nodes, (n) => {
       if (
         (n.type === "heading" && n.props.level === 1) ||
-        (n.type === "carousel" && n.props.slides?.length)
+        (n.type === "carousel" && !n.props.photoOnly && ![2, 3].includes(n.props.headingLevel) && n.props.slides?.length)
       )
         h1++;
       if (n.type === "image" && !n.props.alt)
@@ -524,7 +524,7 @@ export function auditProject(p) {
       const linkedArea = (n.type === "section" || n.type === "grid") && n.props.href;
       for (const link of [
         ...(n.type === "button" || linkedArea ? [n.props.href] : []),
-        ...(n.type === "carousel"
+        ...(n.type === "carousel" && !n.props.photoOnly
           ? (n.props.slides || []).map((s) => s.href)
           : []),
       ]) {

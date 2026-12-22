@@ -21691,71 +21691,46 @@
               "children": []
             },
             {
-              "id": "lx-1521",
-              "name": "公司願景",
-              "type": "grid",
+              "id": "lx-1519",
+              "name": "研究根基",
+              "type": "section",
               "props": {
-                "layoutRole": "split"
+                "layoutRole": "box"
               },
-              "style": {
-                "display": "grid",
-                "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
-                "gap": 26
-              },
+              "style": {},
               "children": [
                 {
-                  "id": "lx-1519",
-                  "name": "研究根基",
-                  "type": "section",
+                  "id": "lx-1517",
+                  "name": "研究與產業經驗的交會",
+                  "type": "heading",
                   "props": {
-                    "layoutRole": "box"
+                    "text": "研究與產業經驗的交會",
+                    "level": 3
                   },
-                  "style": {},
-                  "children": [
-                    {
-                      "id": "lx-1517",
-                      "name": "研究與產業經驗的交會",
-                      "type": "heading",
-                      "props": {
-                        "text": "研究與產業經驗的交會",
-                        "level": 3
-                      },
-                      "style": {
-                        "fontSize": 23,
-                        "lineHeight": 1.4,
-                        "fontWeight": 600,
-                        "letterSpacing": "-.035em"
-                      },
-                      "children": [],
-                      "responsive": {
-                        "mobile": {
-                          "fontSize": 21
-                        }
-                      }
-                    },
-                    {
-                      "id": "lx-1518",
-                      "name": "團隊源自國立臺北科技大學實驗室，由具系統廠經驗的研發成員與研究員共同創立。以材料",
-                      "type": "text",
-                      "props": {
-                        "text": "團隊源自國立臺北科技大學實驗室，由具系統廠經驗的研發成員與研究員共同創立。以材料資訊的取得、智慧分析與維修流程為核心，推動檢測的數位化。",
-                        "layoutRole": "body"
-                      },
-                      "style": {},
-                      "children": []
+                  "style": {
+                    "fontSize": 23,
+                    "lineHeight": 1.4,
+                    "fontWeight": 600,
+                    "letterSpacing": "-.035em"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 21
                     }
-                  ]
+                  }
                 },
                 {
-                  "id": "lx-1520",
-                  "name": "工業檢測場域示意",
-                  "type": "image",
+                  "id": "lx-1518",
+                  "name": "團隊源自國立臺北科技大學實驗室，由具系統廠經驗的研發成員與研究員共同創立。以材料資訊的取得、智慧分析與維修流程",
+                  "type": "text",
                   "props": {
-                    "src": "/library/generated/gemini-technology-10.png",
-                    "alt": "工業檢測場域示意",
-                    "layoutRole": "visual"
+                    "text": "團隊源自國立臺北科技大學實驗室，由具系統廠經驗的研發成員與研究員共同創立。以材料資訊的取得、智慧分析與維修流程為核心，推動檢測的數位化。\n\n洸研服務的對象包括重視安全與可靠度的產業，例如航空維修（MRO）、基礎設施、電力與化工。團隊依材料、現場條件和檢測目的選擇量測方式，結合亞太赫茲技術與不同感測器，取得可供後續分析的資料。\n\n服務從現場掃描開始，接續自動收集資料、建立模型與輔助判讀，再將分析結果整理為維修建議和報告。工程團隊可循著量測紀錄回查異常位置及判讀依據，評估後續檢查或維修的優先順序。",
+                    "layoutRole": "body"
                   },
-                  "style": {},
+                  "style": {
+                    "maxWidth": "74ch"
+                  },
                   "children": []
                 }
               ]
@@ -22310,10 +22285,10 @@
             },
             {
               "id": "lx-1571",
-              "name": "以下年份與獎項引用使用者提供的型錄。",
+              "name": "洸研科技的研究、創業與獲獎紀錄。",
               "type": "text",
               "props": {
-                "text": "以下年份與獎項引用使用者提供的型錄。",
+                "text": "洸研科技的研究、創業與獲獎紀錄。",
                 "layoutRole": "lead"
               },
               "style": {},
@@ -22329,31 +22304,33 @@
               "style": {},
               "children": [
                 {
-                  "id": "lx-1559",
-                  "name": "2026",
+                  "id": "lx-history-202609",
                   "type": "section",
+                  "name": "2026.09",
                   "props": {
                     "layoutRole": "timeline-item"
                   },
                   "style": {},
                   "children": [
                     {
-                      "id": "lx-1556",
-                      "name": "2026",
+                      "id": "lx-history-202609-date",
                       "type": "text",
+                      "name": "2026.09",
                       "props": {
-                        "text": "2026",
+                        "text": "2026.09",
                         "layoutRole": "year"
                       },
-                      "style": {},
+                      "style": {
+                        "fontSize": "clamp(28px, 4.2vw, 48px)"
+                      },
                       "children": []
                     },
                     {
-                      "id": "lx-1557",
-                      "name": "持續獲選與技術肯定",
+                      "id": "lx-history-202609-title",
                       "type": "heading",
+                      "name": "連續榮獲未來科技獎",
                       "props": {
-                        "text": "持續獲選與技術肯定",
+                        "text": "連續榮獲未來科技獎",
                         "level": 3
                       },
                       "style": {
@@ -22370,11 +22347,11 @@
                       }
                     },
                     {
-                      "id": "lx-1558",
-                      "name": "獲選經濟部 Hi-Po star 潛力新創；連續榮獲未來科技獎；台灣創新技術博覽",
+                      "id": "lx-history-202609-event",
                       "type": "text",
+                      "name": "台灣創新技術博覽會發明競賽榮獲 1 金與 1 企業特別獎。",
                       "props": {
-                        "text": "獲選經濟部 Hi-Po star 潛力新創；連續榮獲未來科技獎；台灣創新技術博覽會發明競賽榮獲 1 金與 1 企業特別獎；國科會科研創業計畫拔尖案通過。",
+                        "text": "台灣創新技術博覽會發明競賽榮獲 1 金與 1 企業特別獎。",
                         "layoutRole": "body"
                       },
                       "style": {},
@@ -22383,31 +22360,33 @@
                   ]
                 },
                 {
-                  "id": "lx-1563",
-                  "name": "2025",
+                  "id": "lx-history-202608",
                   "type": "section",
+                  "name": "2026.08",
                   "props": {
                     "layoutRole": "timeline-item"
                   },
                   "style": {},
                   "children": [
                     {
-                      "id": "lx-1560",
-                      "name": "2025",
+                      "id": "lx-history-202608-date",
                       "type": "text",
+                      "name": "2026.08",
                       "props": {
-                        "text": "2025",
+                        "text": "2026.08",
                         "layoutRole": "year"
                       },
-                      "style": {},
+                      "style": {
+                        "fontSize": "clamp(28px, 4.2vw, 48px)"
+                      },
                       "children": []
                     },
                     {
-                      "id": "lx-1561",
-                      "name": "研究成果逐步發光",
+                      "id": "lx-history-202608-title",
                       "type": "heading",
+                      "name": "獲選經濟部 Hi-Po Star 潛力新創",
                       "props": {
-                        "text": "研究成果逐步發光",
+                        "text": "獲選經濟部 Hi-Po Star 潛力新創",
                         "level": 3
                       },
                       "style": {
@@ -22424,11 +22403,11 @@
                       }
                     },
                     {
-                      "id": "lx-1562",
-                      "name": "首次榮獲未來科技獎；台灣創新技術博覽會發明競賽榮獲 2 金與 1 銀；國科會科研",
+                      "id": "lx-history-202608-event",
                       "type": "text",
+                      "name": "7 月 29 日公布獲選名單，8 月 27 日舉行頒獎典禮。",
                       "props": {
-                        "text": "首次榮獲未來科技獎；台灣創新技術博覽會發明競賽榮獲 2 金與 1 銀；國科會科研創業計畫萌芽案通過。",
+                        "text": "7 月 29 日公布獲選名單，8 月 27 日舉行頒獎典禮。",
                         "layoutRole": "body"
                       },
                       "style": {},
@@ -22437,31 +22416,224 @@
                   ]
                 },
                 {
-                  "id": "lx-1567",
+                  "id": "lx-history-202601",
+                  "type": "section",
+                  "name": "2026.01",
+                  "props": {
+                    "layoutRole": "timeline-item"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-history-202601-date",
+                      "type": "text",
+                      "name": "2026.01",
+                      "props": {
+                        "text": "2026.01",
+                        "layoutRole": "year"
+                      },
+                      "style": {
+                        "fontSize": "clamp(28px, 4.2vw, 48px)"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "lx-history-202601-title",
+                      "type": "heading",
+                      "name": "國科會科研創業計畫拔尖案通過",
+                      "props": {
+                        "text": "國科會科研創業計畫拔尖案通過",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": 23,
+                        "lineHeight": 1.4,
+                        "fontWeight": 600,
+                        "letterSpacing": "-.035em"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 21
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lx-history-202510",
+                  "type": "section",
+                  "name": "2025.10",
+                  "props": {
+                    "layoutRole": "timeline-item"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-history-202510-date",
+                      "type": "text",
+                      "name": "2025.10",
+                      "props": {
+                        "text": "2025.10",
+                        "layoutRole": "year"
+                      },
+                      "style": {
+                        "fontSize": "clamp(28px, 4.2vw, 48px)"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "lx-history-202510-title",
+                      "type": "heading",
+                      "name": "首次榮獲未來科技獎",
+                      "props": {
+                        "text": "首次榮獲未來科技獎",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": 23,
+                        "lineHeight": 1.4,
+                        "fontWeight": 600,
+                        "letterSpacing": "-.035em"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 21
+                        }
+                      }
+                    },
+                    {
+                      "id": "lx-history-202510-event",
+                      "type": "text",
+                      "name": "台灣創新技術博覽會發明競賽榮獲 2 金與 1 銀。",
+                      "props": {
+                        "text": "台灣創新技術博覽會發明競賽榮獲 2 金與 1 銀。",
+                        "layoutRole": "body"
+                      },
+                      "style": {},
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "lx-history-202506",
+                  "type": "section",
+                  "name": "2025.06",
+                  "props": {
+                    "layoutRole": "timeline-item"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-history-202506-date",
+                      "type": "text",
+                      "name": "2025.06",
+                      "props": {
+                        "text": "2025.06",
+                        "layoutRole": "year"
+                      },
+                      "style": {
+                        "fontSize": "clamp(28px, 4.2vw, 48px)"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "lx-history-202506-title",
+                      "type": "heading",
+                      "name": "2025 永續高青年創業挑戰賽榮獲新銳創業獎",
+                      "props": {
+                        "text": "2025 永續高青年創業挑戰賽榮獲新銳創業獎",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": 23,
+                        "lineHeight": 1.4,
+                        "fontWeight": 600,
+                        "letterSpacing": "-.035em"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 21
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lx-history-202501",
+                  "type": "section",
+                  "name": "2025.01",
+                  "props": {
+                    "layoutRole": "timeline-item"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-history-202501-date",
+                      "type": "text",
+                      "name": "2025.01",
+                      "props": {
+                        "text": "2025.01",
+                        "layoutRole": "year"
+                      },
+                      "style": {
+                        "fontSize": "clamp(28px, 4.2vw, 48px)"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "lx-history-202501-title",
+                      "type": "heading",
+                      "name": "國科會科研創業計畫萌芽案通過",
+                      "props": {
+                        "text": "國科會科研創業計畫萌芽案通過",
+                        "level": 3
+                      },
+                      "style": {
+                        "fontSize": 23,
+                        "lineHeight": 1.4,
+                        "fontWeight": 600,
+                        "letterSpacing": "-.035em"
+                      },
+                      "children": [],
+                      "responsive": {
+                        "mobile": {
+                          "fontSize": 21
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "lx-history-2024",
+                  "type": "section",
                   "name": "2024",
-                  "type": "section",
                   "props": {
                     "layoutRole": "timeline-item"
                   },
                   "style": {},
                   "children": [
                     {
-                      "id": "lx-1564",
-                      "name": "2024",
+                      "id": "lx-history-2024-date",
                       "type": "text",
+                      "name": "2024",
                       "props": {
                         "text": "2024",
                         "layoutRole": "year"
                       },
-                      "style": {},
+                      "style": {
+                        "fontSize": "clamp(28px, 4.2vw, 48px)"
+                      },
                       "children": []
                     },
                     {
-                      "id": "lx-1565",
-                      "name": "創業與原創技術的起點",
+                      "id": "lx-history-2024-title",
                       "type": "heading",
+                      "name": "國科會 FITI 創新創業激勵計畫榮獲創業傑出獎",
                       "props": {
-                        "text": "創業與原創技術的起點",
+                        "text": "國科會 FITI 創新創業激勵計畫榮獲創業傑出獎",
                         "level": 3
                       },
                       "style": {
@@ -22478,11 +22650,11 @@
                       }
                     },
                     {
-                      "id": "lx-1566",
-                      "name": "國科會 FITI 創新創業激勵計畫榮獲創業傑出獎；投入原創太赫茲技術發表與實作。",
+                      "id": "lx-history-2024-event",
                       "type": "text",
+                      "name": "投入原創太赫茲技術發表與實作。",
                       "props": {
-                        "text": "國科會 FITI 創新創業激勵計畫榮獲創業傑出獎；投入原創太赫茲技術發表與實作。",
+                        "text": "投入原創太赫茲技術發表與實作。",
                         "layoutRole": "body"
                       },
                       "style": {},
@@ -22491,6 +22663,46 @@
                   ]
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "lx-history-photos",
+          "type": "section",
+          "name": "得獎與領獎照片",
+          "props": {
+            "layoutRole": "section",
+            "anchor": "award-photos"
+          },
+          "style": {},
+          "children": [
+            {
+              "id": "lx-history-photos-title",
+              "type": "heading",
+              "name": "得獎與領獎照片",
+              "props": {
+                "text": "得獎與領獎照片",
+                "level": 2
+              },
+              "style": {},
+              "children": []
+            },
+            {
+              "id": "lx-history-photos-carousel",
+              "type": "carousel",
+              "name": "得獎與領獎照片輪播",
+              "props": {
+                "photoOnly": true,
+                "label": "得獎與領獎照片",
+                "emptyText": "得獎與領獎照片將陸續更新。",
+                "autoplay": true,
+                "interval": 5500,
+                "slides": []
+              },
+              "style": {
+                "maxWidth": 1040
+              },
+              "children": []
             }
           ]
         },
@@ -26312,7 +26524,7 @@
               "children": [
                 {
                   "id": "lx-1831",
-                  "name": "從研究到產業，持續向前。",
+                  "name": "最新消息｜亞太赫茲入門",
                   "type": "section",
                   "props": {
                     "layoutRole": "card",
@@ -26326,7 +26538,7 @@
                       "type": "image",
                       "props": {
                         "src": "/library/generated/gemini-technology-42.jpeg",
-                        "alt": "從研究到產業，持續向前。",
+                        "alt": "洸研科技新聞中心示意圖",
                         "layoutRole": "visual"
                       },
                       "style": {},
@@ -26354,10 +26566,10 @@
                         },
                         {
                           "id": "lx-1827",
-                          "name": "從研究到產業，持續向前。",
+                          "name": "亞太赫茲入門",
                           "type": "heading",
                           "props": {
-                            "text": "從研究到產業，持續向前。",
+                            "text": "亞太赫茲入門",
                             "level": 3
                           },
                           "style": {
@@ -26375,10 +26587,10 @@
                         },
                         {
                           "id": "lx-1828",
-                          "name": "依公司型錄所載，洸研團隊結合研究背景與系統開發經驗，持續投入亞太赫茲檢測與智慧分",
+                          "name": "從頻段與成像原理，到材料檢測的圖例與常見應用。",
                           "type": "text",
                           "props": {
-                            "text": "依公司型錄所載，洸研團隊結合研究背景與系統開發經驗，持續投入亞太赫茲檢測與智慧分析技術。",
+                            "text": "從頻段與成像原理，到材料檢測的圖例與常見應用。",
                             "layoutRole": "body"
                           },
                           "style": {},
@@ -27570,12 +27782,16 @@
             {
               "id": "lx-esg24791-article-summary",
               "type": "text",
-              "name": "報導介紹洸研科技的亞太赫茲成像技術、航空複材檢測應用，以及手持設備與產線整合方向。",
+              "name": "ESG Times 以飛機進廠維修的現場為起點，說明機身、機翼與複合材料零件為何需要定期檢查。當一架飛機有許多",
               "props": {
-                "text": "報導介紹洸研科技的亞太赫茲成像技術、航空複材檢測應用，以及手持設備與產線整合方向。",
-                "layoutRole": "lead"
+                "text": "ESG Times 以飛機進廠維修的現場為起點，說明機身、機翼與複合材料零件為何需要定期檢查。當一架飛機有許多疑似受損位置待確認，逐點量測與判讀所需的時間會累積成可觀的停機成本。\n\n專訪回顧洸研如何把北科大的研究成果與業界工程經驗結合，將原本在實驗室開發的亞太赫茲成像技術做成手持設備。技師可在現場掃描材料，從成像資料查找表面下的異常，報導也以複材內部含水為例，說明目視檢查容易遺漏的問題。\n\n文中提到，團隊優先在航空維修與複材檢測驗證，並規劃將掃描設備與機械手臂、輸送帶整合，讓檢測進到工廠產線。專訪也記錄團隊參與 Hi-Po Star 的經驗，涵蓋商業模式培訓、產業媒合與市場拓展。",
+                "layoutRole": "body"
               },
-              "style": {},
+              "style": {
+                "fontSize": 17,
+                "lineHeight": 1.9,
+                "maxWidth": "74ch"
+              },
               "children": []
             },
             {
@@ -27797,12 +28013,16 @@
             {
               "id": "lx-media-futexpavilion-article-summary",
               "type": "text",
-              "name": "未來科技館收錄北科大亞太赫茲雷達研究，介紹動態掃描、成像分析及航太、軌道與建築檢測的應用方向。",
+              "name": "未來科技館的 2025 年技術資料介紹國立臺北科技大學鍾明桉團隊開發的亞太赫茲雷達。研發背景是飛機、軌道與建築",
               "props": {
-                "text": "未來科技館收錄北科大亞太赫茲雷達研究，介紹動態掃描、成像分析及航太、軌道與建築檢測的應用方向。",
-                "layoutRole": "lead"
+                "text": "未來科技館的 2025 年技術資料介紹國立臺北科技大學鍾明桉團隊開發的亞太赫茲雷達。研發背景是飛機、軌道與建築等結構持續老化，檢測人員需要快速掌握肉眼看不到的內部狀況。\n\n這套系統結合團隊自行開發的 CMOS 多輸入多輸出（MIMO）雷達與 AI 成像。多個發射與接收通道提供不同的量測資訊，供系統重建材料影像。技術資料亦介紹結合雲端分析，協助分類缺陷並評估損傷。\n\n技術資料將航空、軌道運輸與基礎設施列為應用方向，也提出搭配車載或無人機平台的構想，使檢測走出固定量測環境。",
+                "layoutRole": "body"
               },
-              "style": {},
+              "style": {
+                "fontSize": 17,
+                "lineHeight": 1.9,
+                "maxWidth": "74ch"
+              },
               "children": []
             },
             {
@@ -28024,12 +28244,16 @@
             {
               "id": "lx-media-futexvideo-article-summary",
               "type": "text",
-              "name": "未來科技館以專題影片介紹亞太赫茲高速透視檢測技術，以及在複合材料內部缺陷檢查的應用。",
+              "name": "這段未來科技館專題影片以複合材料為例，介紹如何透過亞太赫茲訊號查找藏在表面下的異常。影片說明研究團隊如何將雷達",
               "props": {
-                "text": "未來科技館以專題影片介紹亞太赫茲高速透視檢測技術，以及在複合材料內部缺陷檢查的應用。",
-                "layoutRole": "lead"
+                "text": "這段未來科技館專題影片以複合材料為例，介紹如何透過亞太赫茲訊號查找藏在表面下的異常。影片說明研究團隊如何將雷達縮小為約 1.5 公斤的手持探頭，讓人員能把設備帶到待檢位置進行非接觸掃描。\n\n搭配未來科技館的技術資料，可以看到這項技術在檢測流程中的定位。先透過快速成像找出需要優先檢查的區域，再由工程人員依場域規範選用超音波、X 光或其他方法做後續確認。從現場掃描到缺陷標註的結果，也能供團隊回查與比對。",
+                "layoutRole": "body"
               },
-              "style": {},
+              "style": {
+                "fontSize": 17,
+                "lineHeight": 1.9,
+                "maxWidth": "74ch"
+              },
               "children": []
             },
             {
@@ -28070,6 +28294,19 @@
               "style": {
                 "width": "100%"
               },
+              "children": []
+            },
+            {
+              "id": "lx-news-futex-video-qwnyb2p-source-0",
+              "type": "button",
+              "name": "未來科技館技術資料",
+              "props": {
+                "text": "未來科技館技術資料",
+                "href": "https://www.futuretech.org.tw/futuretech/index.php?action=product_detail&prod_no=P0008700008309&web_lang=zh-tw",
+                "newTab": true,
+                "layoutRole": "secondary"
+              },
+              "style": {},
               "children": []
             },
             {
@@ -28256,12 +28493,16 @@
             {
               "id": "lx-media-startup44-article-summary",
               "type": "text",
-              "name": "新創圓夢網介紹洸研科技的創業歷程、手持探傷設備與跨設備損傷分析平台，呈現從航空維修需求出發的技術發展。",
+              "name": "新創圓夢網從航空維修（MRO）切入，整理技師逐點檢測、跨設備讀取資料，以及查找結構維修手冊（SRM）所花費的時",
               "props": {
-                "text": "新創圓夢網介紹洸研科技的創業歷程、手持探傷設備與跨設備損傷分析平台，呈現從航空維修需求出發的技術發展。",
-                "layoutRole": "lead"
+                "text": "新創圓夢網從航空維修（MRO）切入，整理技師逐點檢測、跨設備讀取資料，以及查找結構維修手冊（SRM）所花費的時間。案例將現場工作拆成量測、判讀與紀錄，說明每一步如何影響維修周轉。\n\n案例介紹洸研將實驗室雷達縮小為手持式探傷儀，並開發損傷分析平台，彙整亞太赫茲、超音波與 X 光等量測結果，協助工程人員比對缺陷特徵、查找適用的維修手冊資訊與整理報告。\n\n新創圓夢網也記錄團隊在研發與商業驗證過程中獲得的支持，包括國科會 FITI 創業傑出獎、科研創業計畫，以及經濟部中小及新創企業署的企業共創資源。案例並提到團隊由航太修護延伸至半導體、車用與基礎設施的方向。",
+                "layoutRole": "body"
               },
-              "style": {},
+              "style": {
+                "fontSize": 17,
+                "lineHeight": 1.9,
+                "maxWidth": "74ch"
+              },
               "children": []
             },
             {
@@ -28421,30 +28662,20 @@
         },
         {
           "id": "lx-1872",
-          "name": "最新消息文章示範",
+          "name": "亞太赫茲入門",
           "type": "section",
           "props": {
-            "layoutRole": "section"
+            "layoutRole": "section",
+            "anchor": "subthz-basics"
           },
           "style": {},
           "children": [
             {
-              "id": "lx-1869",
-              "name": "FEATURE",
-              "type": "text",
-              "props": {
-                "text": "FEATURE",
-                "layoutRole": "eyebrow"
-              },
-              "style": {},
-              "children": []
-            },
-            {
               "id": "lx-1870",
-              "name": "最新消息文章示範",
+              "name": "亞太赫茲入門",
               "type": "heading",
               "props": {
-                "text": "最新消息文章示範",
+                "text": "亞太赫茲入門",
                 "level": 2
               },
               "style": {
@@ -28471,70 +28702,180 @@
               }
             },
             {
-              "id": "lx-1871",
-              "name": "依公司型錄所載，洸研團隊結合研究背景與系統開發經驗，持續投入亞太赫茲檢測與智慧分",
+              "id": "lx-news-subthz-series-lead",
               "type": "text",
+              "name": "從基本原理讀到實際成像與常見應用。",
               "props": {
-                "text": "依公司型錄所載，洸研團隊結合研究背景與系統開發經驗，持續投入亞太赫茲檢測與智慧分析技術。",
+                "text": "從基本原理讀到實際成像與常見應用。",
                 "layoutRole": "lead"
               },
               "style": {},
               "children": []
             },
             {
-              "id": "lx-1864",
-              "name": "新聞情境示意",
-              "type": "image",
+              "id": "lx-news-subthz-articles",
+              "type": "grid",
+              "name": "亞太赫茲入門文章",
               "props": {
-                "src": "/library/generated/gemini-technology-42.jpeg",
-                "alt": "新聞情境示意",
-                "layoutRole": "visual"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1865",
-              "name": "從現場需求出發",
-              "type": "heading",
-              "props": {
-                "text": "從現場需求出發",
-                "level": 3
+                "layoutRole": "cards"
               },
               "style": {
-                "fontSize": 23,
-                "lineHeight": 1.4,
-                "fontWeight": 600,
-                "letterSpacing": "-.035em"
+                "display": "grid",
+                "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+                "gap": 24
               },
-              "children": [],
-              "responsive": {
-                "mobile": {
-                  "fontSize": 21
+              "children": [
+                {
+                  "id": "lx-news-subthz-imaging-card",
+                  "type": "section",
+                  "name": "什麼是亞太赫茲？從頻段到成像原理",
+                  "props": {
+                    "layoutRole": "card",
+                    "href": "/news-subthz-imaging"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-news-subthz-imaging-card-photo",
+                      "type": "image",
+                      "name": "亞太赫茲入門｜非接觸成像原理（型錄第 9 頁）",
+                      "props": {
+                        "src": "/library/uploads/df539126-6853-4f8d-8668-7ba1375ffb97.webp",
+                        "sourceAssetId": "df539126-6853-4f8d-8668-7ba1375ffb97",
+                        "alt": "雷達從樣品外部發射訊號，訊號在材料缺陷處反射、折射或被吸收，接收端比對訊號差異。"
+                      },
+                      "style": {
+                        "background": "#f1f5f9",
+                        "objectFit": "contain"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "lx-news-subthz-imaging-card-text",
+                      "type": "section",
+                      "name": "文章簡介",
+                      "props": {
+                        "layoutRole": "card-copy"
+                      },
+                      "style": {},
+                      "children": [
+                        {
+                          "id": "lx-news-subthz-imaging-card-label",
+                          "type": "text",
+                          "name": "第 1 篇",
+                          "props": {
+                            "text": "第 1 篇",
+                            "layoutRole": "eyebrow"
+                          },
+                          "style": {},
+                          "children": []
+                        },
+                        {
+                          "id": "lx-news-subthz-imaging-card-title",
+                          "type": "heading",
+                          "name": "什麼是亞太赫茲？從頻段到成像原理",
+                          "props": {
+                            "text": "什麼是亞太赫茲？從頻段到成像原理",
+                            "level": 3
+                          },
+                          "style": {
+                            "fontSize": "clamp(20px, 2.3vw, 27px)",
+                            "lineHeight": 1.4,
+                            "fontWeight": 600
+                          },
+                          "children": []
+                        },
+                        {
+                          "id": "lx-news-subthz-imaging-card-lead",
+                          "type": "text",
+                          "name": "從電磁波頻譜看亞太赫茲的位置，再跟著訊號進入材料，了解非接觸成像怎麼找出內部異常。",
+                          "props": {
+                            "text": "從電磁波頻譜看亞太赫茲的位置，再跟著訊號進入材料，了解非接觸成像怎麼找出內部異常。",
+                            "layoutRole": "body"
+                          },
+                          "style": {},
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "lx-news-subthz-applications-card",
+                  "type": "section",
+                  "name": "亞太赫茲能看見什麼？成像對照與應用",
+                  "props": {
+                    "layoutRole": "card",
+                    "href": "/news-subthz-applications"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-news-subthz-applications-card-photo",
+                      "type": "image",
+                      "name": "亞太赫茲入門｜樣品與成像結果（型錄第 10 頁）",
+                      "props": {
+                        "src": "/library/uploads/6fb89ff8-1ec3-4602-b5cf-d0cb53443dd9.webp",
+                        "sourceAssetId": "6fb89ff8-1ec3-4602-b5cf-d0cb53443dd9",
+                        "alt": "兩組樣品對照圖，上排是成像前的實物，下排是各自的偽色影像，顯示局部及規則圖樣的差異。"
+                      },
+                      "style": {
+                        "background": "#f1f5f9",
+                        "objectFit": "contain"
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "lx-news-subthz-applications-card-text",
+                      "type": "section",
+                      "name": "文章簡介",
+                      "props": {
+                        "layoutRole": "card-copy"
+                      },
+                      "style": {},
+                      "children": [
+                        {
+                          "id": "lx-news-subthz-applications-card-label",
+                          "type": "text",
+                          "name": "第 2 篇",
+                          "props": {
+                            "text": "第 2 篇",
+                            "layoutRole": "eyebrow"
+                          },
+                          "style": {},
+                          "children": []
+                        },
+                        {
+                          "id": "lx-news-subthz-applications-card-title",
+                          "type": "heading",
+                          "name": "亞太赫茲能看見什麼？成像對照與應用",
+                          "props": {
+                            "text": "亞太赫茲能看見什麼？成像對照與應用",
+                            "level": 3
+                          },
+                          "style": {
+                            "fontSize": "clamp(20px, 2.3vw, 27px)",
+                            "lineHeight": 1.4,
+                            "fontWeight": 600
+                          },
+                          "children": []
+                        },
+                        {
+                          "id": "lx-news-subthz-applications-card-lead",
+                          "type": "text",
+                          "name": "從型錄中的樣品與成像結果開始，認識材料辨識、製程分析與品質檢查的例子。",
+                          "props": {
+                            "text": "從型錄中的樣品與成像結果開始，認識材料辨識、製程分析與品質檢查的例子。",
+                            "layoutRole": "body"
+                          },
+                          "style": {},
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
                 }
-              }
-            },
-            {
-              "id": "lx-1866",
-              "name": "每一次技術交流，都從材料、工況與檢測目標展開。洸研希望讓不同來源的檢測資訊形成完",
-              "type": "text",
-              "props": {
-                "text": "每一次技術交流，都從材料、工況與檢測目標展開。洸研希望讓不同來源的檢測資訊形成完整的理解路徑，協助工程團隊作出有依據的判斷。",
-                "layoutRole": "body"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1867",
-              "name": "文章日期、活動資訊及新聞圖片為示範布局，正式發布前請替換與覆核。",
-              "type": "text",
-              "props": {
-                "text": "文章日期、活動資訊及新聞圖片為示範布局，正式發布前請替換與覆核。",
-                "layoutRole": "demo-note"
-              },
-              "style": {},
-              "children": []
+              ]
             },
             {
               "id": "lx-1868",
@@ -35616,12 +35957,16 @@
             {
               "id": "lx-media-technews20260910-article-summary",
               "type": "text",
-              "name": "科技新報整理未來科技館的科研成果與產業媒合方向，文中介紹亞太赫茲高速透視檢測及其航空檢測應用。",
+              "name": "TechNews 科技新報報導，2026 未來科技館從逾 500 件研究成果挑選 84 項技術，並由企業先提出",
               "props": {
-                "text": "科技新報整理未來科技館的科研成果與產業媒合方向，文中介紹亞太赫茲高速透視檢測及其航空檢測應用。",
-                "layoutRole": "lead"
+                "text": "TechNews 科技新報報導，2026 未來科技館從逾 500 件研究成果挑選 84 項技術，並由企業先提出規格及授權需求，再媒合對應的研發團隊。企業可透過概念驗證、實地測試或授權洽談，評估技術是否適合導入。\n\n報導以亞太赫茲高速透視檢測為其中一例，介紹雷達微縮為約 1.5 公斤的手持探頭，以及與航空業者進行實地合作的進度。文中同時介紹 AI 晶片散熱與半導體量子感測等案例，呈現同一展會中不同領域的技術如何尋找產業應用。",
+                "layoutRole": "body"
               },
-              "style": {},
+              "style": {
+                "fontSize": 17,
+                "lineHeight": 1.9,
+                "maxWidth": "74ch"
+              },
               "children": []
             },
             {
@@ -35843,12 +36188,16 @@
             {
               "id": "lx-media-cna441484-article-summary",
               "type": "text",
-              "name": "中央社訊息平台刊登未來科技館產業媒合資訊，提及亞太赫茲高速透視檢測等技術，介紹科研與產業合作的交流機制。",
+              "name": "中央社訊息平台刊登的展會消息指出，2026 未來科技館於 9 月 17 至 19 日在臺北世貿一館展出，並安排",
               "props": {
-                "text": "中央社訊息平台刊登未來科技館產業媒合資訊，提及亞太赫茲高速透視檢測等技術，介紹科研與產業合作的交流機制。",
-                "layoutRole": "lead"
+                "text": "中央社訊息平台刊登的展會消息指出，2026 未來科技館於 9 月 17 至 19 日在臺北世貿一館展出，並安排企業導覽與技術媒合。企業可先提出想解決的問題或合作方向，主辦方再依需求安排與研發團隊交流。\n\n原文將亞太赫茲高速透視檢測列為展示案例，提及把雷達微縮為手持探頭、掃描材料內部，以及航空場域的合作。對於有類似需求的企業，媒合可從討論樣品、檢測條件與導入可行性開始，後續可採共同研發、技術授權或概念驗證等方式推進。",
+                "layoutRole": "body"
               },
-              "style": {},
+              "style": {
+                "fontSize": 17,
+                "lineHeight": 1.9,
+                "maxWidth": "74ch"
+              },
               "children": []
             },
             {
@@ -36070,20 +36419,24 @@
             {
               "id": "lx-media-hipostar2026-article-summary",
               "type": "text",
-              "name": "Taiwan Startup Terrace 公布 2026 Hi-Po Star 潛力新創選拔結果，洸研科技列入 23 家獲選團隊。公告涵蓋深科技、消費科技與綠科技領域。",
+              "name": "Taiwan Startup Terrace 於 2026 年 7 月 29 日公布 Hi-Po Star 潛",
               "props": {
-                "text": "Taiwan Startup Terrace 公布 2026 Hi-Po Star 潛力新創選拔結果，洸研科技列入 23 家獲選團隊。公告涵蓋深科技、消費科技與綠科技領域。",
-                "layoutRole": "lead"
+                "text": "Taiwan Startup Terrace 於 2026 年 7 月 29 日公布 Hi-Po Star 潛力新創獲選名單，洸研科技是獲選的 23 家團隊之一。選拔涵蓋深科技、消費科技與綠科技，讓有發展潛力的團隊接觸輔導及產業資源。\n\n經濟部於 8 月 27 日舉辦頒獎典禮，讓獲選團隊與企業、投資人及創業生態系交流。官方說明亦提到，後續輔導重點包括商業模式、企業合作與市場拓展。",
+                "layoutRole": "body"
               },
-              "style": {},
+              "style": {
+                "fontSize": 17,
+                "lineHeight": 1.9,
+                "maxWidth": "74ch"
+              },
               "children": []
             },
             {
               "id": "lx-media-hipostar2026-article-attribution",
               "type": "text",
-              "name": "本頁摘要由洸研科技依 Taiwan Startup Terrace 的 Instagram 公開公告整理；獲選名單及完整說明請至原貼文查看。",
+              "name": "名單及頒獎資訊依 Taiwan Startup Terrace 與經濟部的公開公告整理。",
               "props": {
-                "text": "本頁摘要由洸研科技依 Taiwan Startup Terrace 的 Instagram 公開公告整理；獲選名單及完整說明請至原貼文查看。",
+                "text": "名單及頒獎資訊依 Taiwan Startup Terrace 與經濟部的公開公告整理。",
                 "layoutRole": "body"
               },
               "style": {},
@@ -36114,6 +36467,32 @@
               "children": []
             },
             {
+              "id": "lx-news-hipostar-2026-source-0",
+              "type": "button",
+              "name": "查看主辦單位獲選名單",
+              "props": {
+                "text": "查看主辦單位獲選名單",
+                "href": "https://startupterrace.sme.gov.tw/News_Content.aspx?n=1654&s=15577",
+                "newTab": true,
+                "layoutRole": "secondary"
+              },
+              "style": {},
+              "children": []
+            },
+            {
+              "id": "lx-news-hipostar-2026-source-1",
+              "type": "button",
+              "name": "查看經濟部頒獎紀錄",
+              "props": {
+                "text": "查看經濟部頒獎紀錄",
+                "href": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=123794",
+                "newTab": true,
+                "layoutRole": "secondary"
+              },
+              "style": {},
+              "children": []
+            },
+            {
               "id": "lx-media-hipostar2026-article-back",
               "type": "button",
               "name": "返回新聞中心",
@@ -36125,6 +36504,426 @@
               },
               "style": {},
               "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lx-page-news-subthz-imaging",
+      "slug": "news-subthz-imaging",
+      "name": "什麼是亞太赫茲？從頻段到成像原理",
+      "locale": "zh-Hant",
+      "group": "新聞中心",
+      "seo": {
+        "title": "什麼是亞太赫茲？從頻段到成像原理｜洸研科技 LUMIRAX",
+        "description": "從電磁波頻譜看亞太赫茲的位置，再跟著訊號進入材料，了解非接觸成像怎麼找出內部異常。",
+        "noindex": true
+      },
+      "nodes": [
+        {
+          "id": "lx-news-subthz-imaging-body",
+          "type": "section",
+          "name": "什麼是亞太赫茲？從頻段到成像原理",
+          "props": {
+            "layoutRole": "section"
+          },
+          "style": {},
+          "children": [
+            {
+              "id": "lx-news-subthz-imaging-text",
+              "type": "section",
+              "name": "文章內文",
+              "props": {},
+              "style": {
+                "maxWidth": 920,
+                "margin": "0 auto"
+              },
+              "children": [
+                {
+                  "id": "lx-news-subthz-imaging-label",
+                  "type": "text",
+                  "name": "亞太赫茲入門 · 第 1 篇",
+                  "props": {
+                    "text": "亞太赫茲入門 · 第 1 篇",
+                    "layoutRole": "eyebrow"
+                  },
+                  "style": {},
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-imaging-title",
+                  "type": "heading",
+                  "name": "什麼是亞太赫茲？從頻段到成像原理",
+                  "props": {
+                    "text": "什麼是亞太赫茲？從頻段到成像原理",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "clamp(30px, 5vw, 56px)",
+                    "lineHeight": 1.18,
+                    "letterSpacing": "-.035em"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-imaging-lead",
+                  "type": "text",
+                  "name": "從電磁波頻譜看亞太赫茲的位置，再跟著訊號進入材料，了解非接觸成像怎麼找出內部異常。",
+                  "props": {
+                    "text": "從電磁波頻譜看亞太赫茲的位置，再跟著訊號進入材料，了解非接觸成像怎麼找出內部異常。",
+                    "layoutRole": "lead"
+                  },
+                  "style": {},
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-imaging-1-heading",
+                  "type": "heading",
+                  "name": "亞太赫茲位在哪裡？",
+                  "props": {
+                    "text": "亞太赫茲位在哪裡？",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "clamp(20px, 2.3vw, 27px)",
+                    "lineHeight": 1.4,
+                    "fontWeight": 600
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-imaging-1-copy",
+                  "type": "text",
+                  "name": "亞太赫茲（Sub-THz）是接近太赫茲的高頻電磁波，位在毫米波與太赫茲頻段的交界附近。它的波長較短，可用來觀察",
+                  "props": {
+                    "text": "亞太赫茲（Sub-THz）是接近太赫茲的高頻電磁波，位在毫米波與太赫茲頻段的交界附近。它的波長較短，可用來觀察較細小的結構變化，並能穿入部分適合的材料。型錄的頻譜圖可幫助讀者從微波、毫米波一路對照到紅外線與可見光。",
+                    "layoutRole": "body"
+                  },
+                  "style": {
+                    "fontSize": 17,
+                    "lineHeight": 1.9
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-imaging-1-figure",
+                  "type": "image",
+                  "name": "亞太赫茲入門｜電磁波頻譜（型錄第 9 頁）",
+                  "props": {
+                    "src": "/library/uploads/34efd4ec-35ef-4e82-b856-f3d4d04a3dc9.webp",
+                    "sourceAssetId": "34efd4ec-35ef-4e82-b856-f3d4d04a3dc9",
+                    "alt": "型錄電磁波頻譜示意圖，從長波、微波、毫米波連接太赫茲、紅外線與可見光。"
+                  },
+                  "style": {
+                    "maxWidth": 860
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-imaging-1-caption",
+                  "type": "text",
+                  "name": "型錄頻譜為位置示意圖，頻率與波長刻度供示意。",
+                  "props": {
+                    "text": "型錄頻譜為位置示意圖，頻率與波長刻度供示意。",
+                    "layoutRole": "demo-note"
+                  },
+                  "style": {},
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-imaging-2-heading",
+                  "type": "heading",
+                  "name": "訊號如何形成影像？",
+                  "props": {
+                    "text": "訊號如何形成影像？",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "clamp(20px, 2.3vw, 27px)",
+                    "lineHeight": 1.4,
+                    "fontWeight": 600
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-imaging-2-copy",
+                  "type": "text",
+                  "name": "雷達向樣品發射訊號，經過裂紋、孔洞、分層或其他材料交界時，電磁波可能反射、折射、散射或被吸收。接收端量測各處訊",
+                  "props": {
+                    "text": "雷達向樣品發射訊號，經過裂紋、孔洞、分層或其他材料交界時，電磁波可能反射、折射、散射或被吸收。接收端量測各處訊號的強度及分布，再把差異呈現在影像上。工程人員由此定位值得進一步檢查的區域。",
+                    "layoutRole": "body"
+                  },
+                  "style": {
+                    "fontSize": 17,
+                    "lineHeight": 1.9
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-imaging-2-figure",
+                  "type": "image",
+                  "name": "亞太赫茲入門｜非接觸成像原理（型錄第 9 頁）",
+                  "props": {
+                    "src": "/library/uploads/df539126-6853-4f8d-8668-7ba1375ffb97.webp",
+                    "sourceAssetId": "df539126-6853-4f8d-8668-7ba1375ffb97",
+                    "alt": "雷達從樣品外部發射訊號，訊號在材料缺陷處反射、折射或被吸收，接收端比對訊號差異。"
+                  },
+                  "style": {
+                    "maxWidth": 860
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-imaging-credit",
+                  "type": "text",
+                  "name": "圖文來源為《洸研科技產品型錄》中文版（261215）第 9 頁，圖片擷取自原型錄。",
+                  "props": {
+                    "text": "圖文來源為《洸研科技產品型錄》中文版（261215）第 9 頁，圖片擷取自原型錄。",
+                    "layoutRole": "demo-note"
+                  },
+                  "style": {},
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-imaging-other",
+                  "type": "button",
+                  "name": "下一篇｜成像對照與應用",
+                  "props": {
+                    "text": "下一篇｜成像對照與應用",
+                    "href": "/news-subthz-applications",
+                    "newTab": false,
+                    "layoutRole": "secondary"
+                  },
+                  "style": {},
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-imaging-back",
+                  "type": "button",
+                  "name": "返回最新消息",
+                  "props": {
+                    "text": "返回最新消息",
+                    "href": "/news-company",
+                    "newTab": false,
+                    "layoutRole": "secondary"
+                  },
+                  "style": {},
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lx-page-news-subthz-applications",
+      "slug": "news-subthz-applications",
+      "name": "亞太赫茲能看見什麼？成像對照與應用",
+      "locale": "zh-Hant",
+      "group": "新聞中心",
+      "seo": {
+        "title": "亞太赫茲能看見什麼？成像對照與應用｜洸研科技 LUMIRAX",
+        "description": "從型錄中的樣品與成像結果開始，認識材料辨識、製程分析與品質檢查的例子。",
+        "noindex": true
+      },
+      "nodes": [
+        {
+          "id": "lx-news-subthz-applications-body",
+          "type": "section",
+          "name": "亞太赫茲能看見什麼？成像對照與應用",
+          "props": {
+            "layoutRole": "section"
+          },
+          "style": {},
+          "children": [
+            {
+              "id": "lx-news-subthz-applications-text",
+              "type": "section",
+              "name": "文章內文",
+              "props": {},
+              "style": {
+                "maxWidth": 920,
+                "margin": "0 auto"
+              },
+              "children": [
+                {
+                  "id": "lx-news-subthz-applications-label",
+                  "type": "text",
+                  "name": "亞太赫茲入門 · 第 2 篇",
+                  "props": {
+                    "text": "亞太赫茲入門 · 第 2 篇",
+                    "layoutRole": "eyebrow"
+                  },
+                  "style": {},
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-applications-title",
+                  "type": "heading",
+                  "name": "亞太赫茲能看見什麼？成像對照與應用",
+                  "props": {
+                    "text": "亞太赫茲能看見什麼？成像對照與應用",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": "clamp(30px, 5vw, 56px)",
+                    "lineHeight": 1.18,
+                    "letterSpacing": "-.035em"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-applications-lead",
+                  "type": "text",
+                  "name": "從型錄中的樣品與成像結果開始，認識材料辨識、製程分析與品質檢查的例子。",
+                  "props": {
+                    "text": "從型錄中的樣品與成像結果開始，認識材料辨識、製程分析與品質檢查的例子。",
+                    "layoutRole": "lead"
+                  },
+                  "style": {},
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-applications-1-heading",
+                  "type": "heading",
+                  "name": "如何閱讀成像前後對照？",
+                  "props": {
+                    "text": "如何閱讀成像前後對照？",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "clamp(20px, 2.3vw, 27px)",
+                    "lineHeight": 1.4,
+                    "fontWeight": 600
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-applications-1-copy",
+                  "type": "text",
+                  "name": "型錄上排是掃描前的兩組樣品，下排以色彩呈現各位置的訊號差異。左側影像可對照樣品中的局部特徵，右側可觀察規則圖樣",
+                  "props": {
+                    "text": "型錄上排是掃描前的兩組樣品，下排以色彩呈現各位置的訊號差異。左側影像可對照樣品中的局部特徵，右側可觀察規則圖樣在影像中的差異。判讀時可先比對樣品原本的形狀與位置，再查看訊號異常集中在哪裡。",
+                    "layoutRole": "body"
+                  },
+                  "style": {
+                    "fontSize": 17,
+                    "lineHeight": 1.9
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-applications-1-figure",
+                  "type": "image",
+                  "name": "亞太赫茲入門｜樣品與成像結果（型錄第 10 頁）",
+                  "props": {
+                    "src": "/library/uploads/6fb89ff8-1ec3-4602-b5cf-d0cb53443dd9.webp",
+                    "sourceAssetId": "6fb89ff8-1ec3-4602-b5cf-d0cb53443dd9",
+                    "alt": "兩組樣品對照圖，上排是成像前的實物，下排是各自的偽色影像，顯示局部及規則圖樣的差異。"
+                  },
+                  "style": {
+                    "maxWidth": 860
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-applications-2-heading",
+                  "type": "heading",
+                  "name": "快速成像與材料辨識",
+                  "props": {
+                    "text": "快速成像與材料辨識",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "clamp(20px, 2.3vw, 27px)",
+                    "lineHeight": 1.4,
+                    "fontWeight": 600
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-applications-2-copy",
+                  "type": "text",
+                  "name": "型錄列舉快速透視量測、非接觸掃描，以及對材質差異敏感等特性。不同材料對訊號的反應可作為辨識線索，有時稱作材料的",
+                  "props": {
+                    "text": "型錄列舉快速透視量測、非接觸掃描，以及對材質差異敏感等特性。不同材料對訊號的反應可作為辨識線索，有時稱作材料的「指紋」。掃描時間與可辨識的細節會隨樣品、材料及量測方式而變化。",
+                    "layoutRole": "body"
+                  },
+                  "style": {
+                    "fontSize": 17,
+                    "lineHeight": 1.9
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-applications-3-heading",
+                  "type": "heading",
+                  "name": "三類常見應用",
+                  "props": {
+                    "text": "三類常見應用",
+                    "level": 2
+                  },
+                  "style": {
+                    "fontSize": "clamp(20px, 2.3vw, 27px)",
+                    "lineHeight": 1.4,
+                    "fontWeight": 600
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-applications-3-copy",
+                  "type": "text",
+                  "name": "非破壞檢測（NDT）可評估材質辨識、含水量、剖面與厚度量測，以及內部損傷探查。研發到製程分析（PAT）涵蓋複合",
+                  "props": {
+                    "text": "非破壞檢測（NDT）可評估材質辨識、含水量、剖面與厚度量測，以及內部損傷探查。研發到製程分析（PAT）涵蓋複合材料與半導體的品質管理。型錄也列舉藥錠檢驗、食品安全及文化資產鑑定等品質與安全檢查方向。",
+                    "layoutRole": "body"
+                  },
+                  "style": {
+                    "fontSize": 17,
+                    "lineHeight": 1.9
+                  },
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-applications-credit",
+                  "type": "text",
+                  "name": "圖文來源為《洸研科技產品型錄》中文版（261215）第 10 頁，圖片擷取自原型錄。",
+                  "props": {
+                    "text": "圖文來源為《洸研科技產品型錄》中文版（261215）第 10 頁，圖片擷取自原型錄。",
+                    "layoutRole": "demo-note"
+                  },
+                  "style": {},
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-applications-other",
+                  "type": "button",
+                  "name": "上一篇｜頻段與成像原理",
+                  "props": {
+                    "text": "上一篇｜頻段與成像原理",
+                    "href": "/news-subthz-imaging",
+                    "newTab": false,
+                    "layoutRole": "secondary"
+                  },
+                  "style": {},
+                  "children": []
+                },
+                {
+                  "id": "lx-news-subthz-applications-back",
+                  "type": "button",
+                  "name": "返回最新消息",
+                  "props": {
+                    "text": "返回最新消息",
+                    "href": "/news-company",
+                    "newTab": false,
+                    "layoutRole": "secondary"
+                  },
+                  "style": {},
+                  "children": []
+                }
+              ]
             }
           ]
         }

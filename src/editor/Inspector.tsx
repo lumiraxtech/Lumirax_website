@@ -32,7 +32,7 @@ type Props = {
   remove: () => void;
   duplicate: () => void;
   move: (delta: number) => void;
-  pickAsset: (field?: string) => void;
+  pickAsset: (field?: string, itemIndex?: number) => void;
   makeComponent: () => void;
 };
 export function Inspector({
@@ -423,6 +423,17 @@ export function Inspector({
               {n.type === "carousel" && (
                 <>
                   <Toggle
+                    label="純照片輪播"
+                    value={n.props.photoOnly ?? false}
+                    onChange={(v) => prop("photoOnly", v)}
+                  />
+                  {n.props.photoOnly && (
+                    <>
+                      <Input label="輪播名稱" value={n.props.label || ""} onChange={(v) => prop("label", v)} />
+                      <Input label="尚未上傳照片時的文字" value={n.props.emptyText || ""} onChange={(v) => prop("emptyText", v)} />
+                    </>
+                  )}
+                  <Toggle
                     label="自動切換"
                     value={n.props.autoplay}
                     onChange={(v) => prop("autoplay", v)}
@@ -435,7 +446,7 @@ export function Inspector({
                     step={500}
                     onChange={(v) => prop("interval", v)}
                   />
-                  <Select
+                  {!n.props.photoOnly && <Select
                     label="過場效果"
                     value={n.props.transition || "fade"}
                     options={[
@@ -443,49 +454,66 @@ export function Inspector({
                       ["slide", "平移"],
                     ]}
                     onChange={(v) => prop("transition", v)}
-                  />
+                  />}
                   <div className="slide-editors">
                     {(n.props.slides || []).map((s: any, i: number) => (
                       <details key={i} open={i === 0}>
                         <summary>
-                          0{i + 1} · {s.eyebrow || "輪播"} <Chevron />
+                          {i + 1} · {n.props.photoOnly ? s.title || "照片" : s.eyebrow || "輪播"} <Chevron />
                         </summary>
-                        <Input
+                        {!n.props.photoOnly && <Input
                           label="標籤"
                           value={s.eyebrow}
                           onChange={(v) => updateSlide(i, "eyebrow", v)}
-                        />
+                        />}
                         <TextArea
-                          label="主標題"
+                          label={n.props.photoOnly ? "照片說明" : "主標題"}
                           value={s.title}
                           onChange={(v) => updateSlide(i, "title", v)}
                           rows={2}
                         />
-                        <TextArea
-                          label="說明"
-                          value={s.description}
-                          onChange={(v) => updateSlide(i, "description", v)}
-                          rows={2}
-                        />
-                        <Input
-                          label="按鈕文字"
-                          value={s.button}
-                          onChange={(v) => updateSlide(i, "button", v)}
-                        />
-                        <Input
-                          label="按鈕連結"
-                          value={s.href}
-                          onChange={(v) => updateSlide(i, "href", v)}
-                        />
-                        <Select
-                          label="產品模型"
-                          value={s.image?'':s.model}
-                          options={[...(s.image?[["","目前使用圖片"]]:[]),["edge","edge"],["sensor","sensor"],["controller","controller"]]}
-                          onChange={(v) => {if(v)update(node=>{const slide=node.props.slides[i];slide.model=v;delete slide.image;delete slide.imageStaticPoster;delete slide.imageAlt;});}}
-                        />
+                        {n.props.photoOnly ? (
+                          <button className="asset-pick" onClick={() => pickAsset("carouselImage", i)}>
+                            {s.image ? <img src={s.image} alt="" /> : <ImagePlus />}
+                            <span>從素材庫選擇第 {i + 1} 張照片</span>
+                          </button>
+                        ) : (
+                          <>
+                            <TextArea
+                              label="說明"
+                              value={s.description}
+                              onChange={(v) => updateSlide(i, "description", v)}
+                              rows={2}
+                            />
+                            <Input
+                              label="按鈕文字"
+                              value={s.button}
+                              onChange={(v) => updateSlide(i, "button", v)}
+                            />
+                            <Input
+                              label="按鈕連結"
+                              value={s.href}
+                              onChange={(v) => updateSlide(i, "href", v)}
+                            />
+                            <Select
+                              label="產品模型"
+                              value={s.image ? "" : s.model}
+                              options={[...(s.image ? [["", "目前使用圖片"]] : []), ["edge", "edge"], ["sensor", "sensor"], ["controller", "controller"]]}
+                              onChange={(v) => {
+                                if (v) update(node => {
+                                  const slide = node.props.slides[i];
+                                  slide.model = v;
+                                  delete slide.image;
+                                  delete slide.imageStaticPoster;
+                                  delete slide.imageAlt;
+                                });
+                              }}
+                            />
+                          </>
+                        )}
                         <Input label="輪播圖片" value={s.image||''} onChange={v=>update(node=>{const slide=node.props.slides[i];slide.image=v;delete slide.imageStaticPoster;})} placeholder="從左側拖入圖片即可替換"/>
-                        {s.image&&<><Input label="圖片替代文字" value={s.imageAlt||''} onChange={v=>updateSlide(i,'imageAlt',v)}/><Select label="圖片填滿方式" value={s.imageFit||'cover'} options={[["cover","填滿圖片區域"],["contain","顯示完整圖片"]]} onChange={v=>updateSlide(i,'imageFit',v)}/></>}
-                        <Select
+                        {s.image&&<><Input label="圖片替代文字" value={s.imageAlt||''} onChange={v=>updateSlide(i,'imageAlt',v)}/><Select label="圖片填滿方式" value={s.imageFit||(n.props.photoOnly?'contain':'cover')} options={[["cover","填滿圖片區域"],["contain","顯示完整圖片"]]} onChange={v=>updateSlide(i,'imageFit',v)}/></>}
+                        {!n.props.photoOnly && <Select
                           label="色調"
                           value={s.tone}
                           options={[
@@ -493,7 +521,7 @@ export function Inspector({
                             ["dark", "深色"],
                           ]}
                           onChange={(v) => updateSlide(i, "tone", v)}
-                        />
+                        />}
                         <div className="row-buttons">
                           <button
                             onClick={() =>
@@ -514,7 +542,7 @@ export function Inspector({
                           <button
                             onClick={() =>
                               update((node) => {
-                                if (node.props.slides.length > 1)
+                                if (node.props.photoOnly || node.props.slides.length > 1)
                                   node.props.slides.splice(i, 1);
                               })
                             }
@@ -529,15 +557,15 @@ export function Inspector({
                     className="small-button"
                     onClick={() =>
                       update((node) => {
-                        node.props.slides.push({
-                          ...node.props.slides[0],
-                          title: "新的輪播內容",
-                        });
+                        const slides = (node.props.slides ??= []);
+                        slides.push(node.props.photoOnly
+                          ? { title: "", imageFit: "contain" }
+                          : { ...slides[0], title: "新的輪播內容" });
                       })
                     }
                   >
                     <Plus size={13} />
-                    新增輪播
+                    {n.props.photoOnly ? "新增照片" : "新增輪播"}
                   </button>
                 </>
               )}

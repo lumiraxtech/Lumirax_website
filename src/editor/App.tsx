@@ -178,7 +178,7 @@ export function App() {
     [playing, setPlaying] = useState(false),
     [scrub, setScrub] = useState<number | null>(null),
     [dialog, setDialog] = useState(""),
-    [assetTarget, setAssetTarget] = useState<{ id?: string; field?: string }>(
+    [assetTarget, setAssetTarget] = useState<{ id?: string; field?: string; itemIndex?: number }>(
       {},
     ),
     [toast, setToast] = useState(""),
@@ -693,14 +693,24 @@ export function App() {
     setPanel((value) => (value === "assets" ? "assets" : "layers"));
     setToast("已加入 " + copy.name);
   }
-  function pickAsset(field?: string) {
-    setAssetTarget({ id: selected, field });
+  function pickAsset(field?: string, itemIndex?: number) {
+    setAssetTarget({ id: selected, field, itemIndex });
     setWorkspace("design");
     setPanel("assets");
     setShowLeft(true);
   }
   function chooseAsset(a: Asset, options: any = {}) {
     if(a.meta?.licenseReview){setToast('請先補上此素材的作者及下載授權');return;}
+    if (options.target === "selected" && assetTarget.field === "carouselImage") {
+      const carousel = project && findNode(project, selected);
+      if (carousel?.id !== assetTarget.id || !carousel?.props.photoOnly ||
+          assetTarget.itemIndex === undefined || !carousel.props.slides?.[assetTarget.itemIndex])
+        throw new Error("照片位置已變更，請重新選擇。");
+      if (!["image", "animated-image", "frame"].includes(a.type))
+        throw new Error("請選擇圖片素材。");
+      commitMaterial(a, { nodeId: carousel.id, itemIndex: assetTarget.itemIndex });
+      return;
+    }
     if(a.type==='surface'&&a.meta.pbr){try{commitMaterial(a,{nodeId:selected,zone:'object'});}catch(error){setToast((error as Error).message);}return;}
     if (!project) return;
     const n = findNode(project, selected) as StudioNode | undefined;
@@ -1270,7 +1280,7 @@ export function App() {
         )}
         {panel === "assets" && (
           <MaterialLibrary
-            key={assetTarget.field || "browse"}
+            key={assetTarget.field === "carouselImage" ? `carouselImage-${assetTarget.itemIndex}` : assetTarget.field || "browse"}
             embedded
             focusAsset={libraryAsset}
             onFlaticonBrowse={()=>{setFlaticonBrowser(true);setCanvasPreview(null);setPlaying(false);}}

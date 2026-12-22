@@ -3,10 +3,10 @@
   "projects": [
     {
       "id": "lumirax",
-      "sourceRevision": 3,
+      "sourceRevision": 4,
       "path": "projects/lumirax.json",
-      "sha256": "a059afffed06928e2f8edf374852d0d20c0d441e13d6881939363d55fe8e7e47",
-      "pages": 60
+      "sha256": "5b8312c477e0144af6bdbf5ffb4848c33f30bc6c1c293302e5c4e37dc1bc0cca",
+      "pages": 62
     },
     {
       "id": "orbita",
@@ -18,8 +18,8 @@
   ],
   "assets": {
     "path": "assets.json.gz",
-    "count": 12078,
-    "sha256": "df48ad3ee512618a155f73b86412cbbed078175c0b2a4fb0f4184a820f12dea1"
+    "count": 12081,
+    "sha256": "4cfccf4df16ac9f1553fcb534a08faccff6e4e72000fa39d59397538182d895a"
   },
   "state": {
     "path": "material-state.json",
@@ -28,8 +28,8 @@
   },
   "files": {
     "path": "files.json",
-    "count": 34613,
-    "sha256": "ea3511b9af1237c3d06246ee472fac4dbcf7bf00cd4472100a28e2c22a5dbab2"
+    "count": 34619,
+    "sha256": "86494287d9306a237e0541a43cb3ae8e06cfa253ecc7fe274f5e820efe8b9e46"
   },
   "excluded": "登入狀態、帳號、收件、訂單、瀏覽統計、生成佇列、本機歷史備份"
 }

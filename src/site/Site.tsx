@@ -108,7 +108,11 @@ function Editable({
 }
 function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
   const p = n.props,
-    slides = p.slides || [],
+    photoOnly = p.photoOnly === true,
+    allSlides = p.slides || [],
+    slides = photoOnly && !ctx.design
+      ? allSlides.filter((slide: any) => assetPath(slide.image))
+      : allSlides,
     [localIndex, setLocalIndex] = useState(0),
     [paused, setPause] = useState(false),
     [hovered, setHovered] = useState(false);
@@ -147,6 +151,55 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
     slides.length,
   ]);
   const s = slides[index % Math.max(1, slides.length)];
+  if (photoOnly) {
+    const photo = assetPath(s?.image);
+    const caption = s?.title;
+    return (
+      <section
+        className="photo-carousel"
+        data-material-item-index={ctx.design ? index : undefined}
+        aria-roledescription="輪播"
+        aria-label={p.label || "照片輪播"}
+        onMouseEnter={() => setHovered(true)}
+        onMouseLeave={() => setHovered(false)}
+        onFocus={(event) => {
+          if (event.target.matches(":focus-visible") && !event.currentTarget.contains(event.relatedTarget)) setPause(true);
+        }}
+      >
+        <div aria-live={p.autoplay && !paused && !reduced && !ctx.design ? "off" : "polite"}>
+          {photo ? (
+            <figure>
+              <picture>
+                {assetPath(s.imageStaticPoster) && <source media="(prefers-reduced-motion: reduce)" srcSet={assetPath(s.imageStaticPoster)} />}
+                <img src={photo} alt={s.imageAlt || caption || `第 ${index + 1} 張照片`} style={{ objectFit: s.imageFit === "cover" ? "cover" : "contain" }} />
+              </picture>
+              {caption && <figcaption>{caption}</figcaption>}
+            </figure>
+          ) : (
+            <div className="empty-media">
+              {ctx.design ? "將圖片拖到此處，或在屬性面板新增照片。" : p.emptyText || "照片將陸續更新。"}
+            </div>
+          )}
+        </div>
+        {slides.length > 1 && (
+          <div className="slide-controls">
+            {!ctx.design && p.autoplay && !reduced && (
+              <button type="button" aria-label={paused ? "播放照片輪播" : "暫停照片輪播"} onClick={() => setPause(!paused)}>
+                {paused ? <Play size={16} /> : <Pause size={16} />}
+              </button>
+            )}
+            <button type="button" aria-label="上一張照片" onClick={() => setIndex((index - 1 + slides.length) % slides.length)}>
+              <ChevronLeft size={19} />
+            </button>
+            <span aria-label={`第 ${index + 1} 張，共 ${slides.length} 張`}>{index + 1} / {slides.length}</span>
+            <button type="button" aria-label="下一張照片" onClick={() => setIndex((index + 1) % slides.length)}>
+              <ChevronRight size={19} />
+            </button>
+          </div>
+        )}
+      </section>
+    );
+  }
   const SlideHeading=p.headingLevel===3?'h3':p.headingLevel===2?'h2':'h1';
   if (!s) return <div className="empty-media">請新增輪播內容</div>;
   return (
