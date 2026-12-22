@@ -1,8 +1,9 @@
 import { templatePage } from "../shared/design.mjs";
 import { useEffect, useRef, useState } from "react";
 import {NavigationEditor} from './NavigationEditor';
-import {updateLumiraxContact} from '../shared/lumirax-contact.mjs';
-import {validateNavigation} from '../shared/core.mjs';
+import {LUMIRAX_COMPANY_CONTACT,updateLumiraxContact} from '../shared/lumirax-contact.mjs';
+import {lumiraxFooterSettings,type LumiraxFooterSettings} from '../shared/lumirax-footer';
+import {assetPath,safeLink,validateNavigation} from '../shared/core.mjs';
 import {
   X,
   Search,
@@ -616,18 +617,67 @@ export function CmsDialog({
     </Dialog>
   );
 }
+type ProjectFields = { project: Project; change: (fn: (p: Project) => void) => void };
+
+function LumiraxContactFields({project,change}:ProjectFields) {
+  const contact = {...LUMIRAX_COMPANY_CONTACT,...project.settings.companyContact};
+  const fields = [
+    ['address','公司地址'],['phone','連絡電話'],['email','聯絡信箱'],['businessHours','營業時間'],['taxId','統一編號'],
+  ] as const;
+  return <>
+    {fields.map(([key,label])=><Input key={key} label={label} value={contact[key]} maxLength={300}
+      onChange={value=>change(p=>updateLumiraxContact(p,{[key]:value}))}/>)}
+    <p className="muted">地址與營業時間會同步更新聯絡相關頁面。</p>
+  </>;
+}
+
+function LumiraxFooterFields({project,change}:ProjectFields) {
+  const footer = lumiraxFooterSettings(project);
+  const changeFooter = (key:keyof LumiraxFooterSettings,value:string) => change(p=>{
+    p.settings.lumiraxFooter = {...p.settings.lumiraxFooter,[key]:value};
+  });
+  const invalidAction = !!footer.actionHref.trim() && safeLink(footer.actionHref.trim()) === '#';
+  const invalidPrivacy = !!footer.privacyHref.trim() && safeLink(footer.privacyHref.trim()) === '#';
+  return <>
+    <p className="muted">這裡的變更會套用至全站頁尾。標語、按鈕文字或底部說明留空即可隱藏。</p>
+    <Input label="頁尾中文標語" value={footer.title} maxLength={180} onChange={v=>changeFooter('title',v)}/>
+    <Input label="頁尾英文標語" value={footer.english} maxLength={360} onChange={v=>changeFooter('english',v)}/>
+    <div className="field-grid">
+      <Input label="頁尾按鈕文字" value={footer.actionLabel} maxLength={60} onChange={v=>changeFooter('actionLabel',v)}/>
+      <Input label="頁尾按鈕連結" value={footer.actionHref} maxLength={500} placeholder="/inquiry" aria-invalid={invalidAction || undefined} onChange={v=>changeFooter('actionHref',v)}/>
+    </div>
+    <Input label="頁尾標誌圖片路徑（留空沿用網站標誌）" value={footer.logo} maxLength={500}
+      placeholder="/library/…" aria-invalid={!!footer.logo.trim() && !assetPath(footer.logo.trim()) || undefined} onChange={v=>changeFooter('logo',v)}/>
+    <h3>聯絡資訊</h3>
+    <LumiraxContactFields project={project} change={change}/>
+    <h3>底部資訊</h3>
+    <div className="field-grid">
+      <Input label="版權署名" value={footer.legalName} maxLength={120} onChange={v=>changeFooter('legalName',v)}/>
+      <Input label="頁尾底部說明" value={footer.notice} maxLength={180} onChange={v=>changeFooter('notice',v)}/>
+      <Input label="隱私連結文字" value={footer.privacyLabel} maxLength={60} onChange={v=>changeFooter('privacyLabel',v)}/>
+      <Input label="隱私連結網址" value={footer.privacyHref} maxLength={500} placeholder="/policy-privacy" aria-invalid={invalidPrivacy || undefined} onChange={v=>changeFooter('privacyHref',v)}/>
+    </div>
+    {(invalidAction || invalidPrivacy) && <p className="muted">連結請輸入站內路徑（如 /inquiry）或完整網址。</p>}
+    <details>
+      <summary>導覽連結（與主選單共用）</summary>
+      <NavigationEditor project={project} change={change}/>
+    </details>
+  </>;
+}
+
 export function SettingsDialog({
   project,
   page,
   change,
   close,
-}: {
-  project: Project;
+  initialTab = "site",
+}: ProjectFields & {
   page: Page;
-  change: (fn: (p: Project) => void) => void;
   close: () => void;
+  initialTab?: "site" | "footer";
 }) {
-  const [tab, setTab] = useState("site"),
+  const isLumirax = project.settings.siteIdentity === 'lumirax';
+  const [tab, setTab] = useState<string>(initialTab),
     issues = auditProject(project);
   const setPage = (key: string, value: any) =>
     change((p) => {
@@ -642,12 +692,14 @@ export function SettingsDialog({
       <div className="dialog-tabs">
         {[
           ["site", "全站"],
+          ...(isLumirax ? [["footer", "共用頁尾"]] : []),
           ["seo", "此頁 SEO"],
           ["audit", "品質檢查"],
           ["services", "服務狀態"],
         ].map(([id, name]) => (
           <button
             className={id === tab ? "active" : ""}
+            aria-pressed={id === tab}
             key={id}
             onClick={() => setTab(id)}
           >
@@ -745,7 +797,7 @@ export function SettingsDialog({
                 })
               }
             />
-            <Input
+            {!isLumirax && <Input
               label="頁尾標語"
               value={
                 project.settings.footerText || "Precision, in every dimension."
@@ -755,15 +807,10 @@ export function SettingsDialog({
                   p.settings.footerText = v;
                 })
               }
-            />
-            {project.settings.siteIdentity==='lumirax'&&<>
+            />}
+            {isLumirax&&<>
               <Input label="網站標誌圖片路徑" value={project.settings.logo||''} onChange={v=>change(p=>{p.settings.logo=v;})}/>
-              <Input label="公司地址" value={project.settings.companyContact?.address||''} onChange={v=>change(p=>{updateLumiraxContact(p,{address:v});})}/>
-              <Input label="連絡電話" value={project.settings.companyContact?.phone||''} onChange={v=>change(p=>{updateLumiraxContact(p,{phone:v});})}/>
-              <Input label="聯絡信箱" value={project.settings.companyContact?.email||''} onChange={v=>change(p=>{updateLumiraxContact(p,{email:v});})}/>
-              <Input label="營業時間" value={project.settings.companyContact?.businessHours||''} onChange={v=>change(p=>{updateLumiraxContact(p,{businessHours:v});})}/>
-              <Input label="統一編號" value={project.settings.companyContact?.taxId||''} onChange={v=>change(p=>{updateLumiraxContact(p,{taxId:v});})}/>
-              <p className="muted">這五項會顯示在全站頁尾，公司地址與營業時間也會更新聯絡相關頁面。</p>
+              <LumiraxContactFields project={project} change={change}/>
               <NavigationEditor project={project} change={change}/>
             </>}
             <details><summary>進階導覽資料</summary>
@@ -795,6 +842,7 @@ export function SettingsDialog({
             </p>
           </>
         )}
+        {tab === "footer" && isLumirax && <LumiraxFooterFields project={project} change={change}/>}
         {tab === "seo" && (
           <>
             <p className="muted">正在編輯：{page.name}</p>

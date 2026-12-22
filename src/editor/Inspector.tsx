@@ -466,7 +466,7 @@ export function Inspector({
                 />
               )}
               {n.type === "grid" && n.props.layout !== "free" && (
-                <Toggle label="訪客自動橫向輪播" value={n.props.horizontalCarousel === true}
+                <Toggle label="自動橫向輪播" value={n.props.horizontalCarousel === true}
                   onChange={v => prop("horizontalCarousel", v)} />
               )}
               {n.type === "carousel" && (

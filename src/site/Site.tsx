@@ -1029,7 +1029,7 @@ function NodeView({ n, ctx }: { n: StudioNode; ctx: Context }) {
     const width = typeof style.width === "number" ? `${style.width}px` : style.width;
     if (width && /^\d+(\.\d+)?px$/.test(width)) style.width = `min(100%, ${width})`;
   }
-  const horizontalCarousel = !ctx.design && n.type === "grid" && n.props.horizontalCarousel === true
+  const horizontalCarousel = n.type === "grid" && n.props.horizontalCarousel === true
     && n.props.layout !== "free" && n.children.filter(child => !child.hidden).length > 1;
   if (horizontalCarousel) style.display = "block";
   if (n.props.layout === "free")
@@ -1170,7 +1170,7 @@ function NodeView({ n, ctx }: { n: StudioNode; ctx: Context }) {
             }
           />
         ) : horizontalCarousel ? (
-          <HorizontalCarousel label={n.name}>{children()}</HorizontalCarousel>
+          <HorizontalCarousel label={n.name} editing={ctx.design}>{children()}</HorizontalCarousel>
         ) : (
           children()
         );
@@ -1399,6 +1399,7 @@ export function Site({
   base = '/preview/'+project.id,
   select,
   edit,
+  editFooter,
   editorViewState,
 }: {
   project: Project;
@@ -1411,6 +1412,7 @@ export function Site({
   base?: string;
   select?: Context["select"];
   edit?: Context["edit"];
+  editFooter?: () => void;
   editorViewState?: Context["editorViewState"];
 }) {
   const [menu, setMenu] = useState(false);
@@ -1539,7 +1541,7 @@ export function Site({
           page.nodes.map((n) => <NodeView n={n} ctx={ctx} key={n.id} />)
         )}
       </main>
-      {project.settings.siteIdentity==='lumirax'?<LumiraxFooter project={project} page={page} link={path=>href(ctx,path)}/>:<footer className="site-footer">
+      {project.settings.siteIdentity==='lumirax'?<LumiraxFooter project={project} page={page} link={path=>href(ctx,path)} onEdit={design ? editFooter : undefined}/>:<footer className="site-footer">
         {(project.settings.materialAttributions || []).map((a: any) => (
           <p key={a.url} className="material-attribution">
             圖示：

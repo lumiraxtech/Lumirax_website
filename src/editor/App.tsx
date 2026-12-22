@@ -311,6 +311,9 @@ export function App() {
       )
         return;
       if (e.data.type === "ready") sendState();
+      if (e.data.type === "edit-footer" && e.data.pageId === page?.id && !playing && !studio.locked && project?.settings.siteIdentity === 'lumirax') {
+        setDialog("footer");
+      }
       if (e.data.type === "activity") {
         dispatchEvent(new Event("studio-activity"));
         studio.presence(selected);
@@ -410,6 +413,7 @@ export function App() {
     scrub,
     canvasPreview,
     previewPageId,
+    studio.locked,
   ]);
   function commitMaterial(asset: Asset, target: any) {
     if (!project || !page) return;
@@ -2112,8 +2116,10 @@ export function App() {
           close={() => setDialog("")}
         />
       )}
-      {dialog === "settings" && (
+      {(dialog === "settings" || dialog === "footer") && (
         <SettingsDialog
+          key={dialog}
+          initialTab={dialog === "footer" ? "footer" : "site"}
           project={project}
           page={page}
           change={change}

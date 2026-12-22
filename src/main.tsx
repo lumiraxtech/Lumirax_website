@@ -57,7 +57,9 @@ function Canvas() {
         event.preventDefault();
         return;
       }
-      const anchor = (event.target as Element).closest?.("a");
+      const target = event.target as Element;
+      if (currentState.current?.design && target.closest?.("[data-editable-footer]")) return;
+      const anchor = target.closest?.("a");
       if (!anchor) return;
       const url = new URL(anchor.href, location.href);
       const prefix = '/preview/'+(currentState.current?.project?.id||'orbita');
@@ -145,6 +147,9 @@ function Canvas() {
             location.origin,
           )
         }
+        editFooter={state.design && !state.dragAsset ? () =>
+          parent.postMessage({source: "website-canvas", type: "edit-footer", pageId: page.id}, location.origin)
+        : undefined}
       />
       <CanvasInteraction state={state} />
     </>

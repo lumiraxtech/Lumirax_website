@@ -1,8 +1,9 @@
 import {useEffect,useRef,useState} from 'react';
-import {ArrowRight,ArrowUpRight,ChevronDown,Menu,X,Search,ArrowUp,MapPin,Phone,Mail,Clock,Hash} from 'lucide-react';
+import {ArrowRight,ArrowUpRight,ChevronDown,Menu,X,Search,ArrowUp,MapPin,Phone,Mail,Clock,Hash,Pencil} from 'lucide-react';
 import type {Project,Page} from '../shared/types';
-import {assetPath} from '../shared/core.mjs';
+import {assetPath, safeLink} from '../shared/core.mjs';
 import {LUMIRAX_COMPANY_CONTACT, lumiraxPhoneHref} from '../shared/lumirax-contact.mjs';
+import {lumiraxFooterSettings} from '../shared/lumirax-footer';
 import whiteLogoSvg from './assets/lumirax-logo-white.svg?raw';
 import './lumirax-menu.css';
 
@@ -120,9 +121,12 @@ export function LumiraxHeader({project,page,link}:Props){
   {open!==null&&<button className="lx-menu-backdrop" aria-label="收合分類選單" onClick={()=>setOpen(null)}/>}
  </header>;
 }
-export function LumiraxFooter({project,link}:Props){
+export function LumiraxFooter({project,link,onEdit}:Props&{onEdit?:()=>void}){
  const contact={...LUMIRAX_COMPANY_CONTACT, ...project.settings.companyContact};
- const logo=assetPath(project.settings.logo);
+ const footer=lumiraxFooterSettings(project);
+ const actionLink=safeLink(footer.actionHref.trim());
+ const privacyLink=safeLink(footer.privacyHref.trim());
+ const logo=assetPath(footer.logo.trim())||assetPath(project.settings.logo);
  const footerLogo=logo==='/library/lumirax/logo-horizontal.png'?whiteLogo:logo;
  const contactRows=[
   {label:'公司地址', value:contact.address, Icon:MapPin},
@@ -131,16 +135,18 @@ export function LumiraxFooter({project,link}:Props){
   {label:'營業時間', value:contact.businessHours, Icon:Clock},
   {label:'統一編號', value:contact.taxId, Icon:Hash},
  ];
- return <footer className="lx-footer">
-  <div className="lx-footer-lead">
+ return <footer className="lx-footer" data-editable-footer={onEdit ? 'true' : undefined}
+  onClickCapture={onEdit ? event=>{event.preventDefault();event.stopPropagation();onEdit();} : undefined}>
+  {onEdit && <button type="button" className="lx-footer-edit"><Pencil size={15}/>編輯共用頁尾</button>}
+  {(footer.title || footer.english || (footer.actionLabel && actionLink !== '#')) && <div className="lx-footer-lead">
    <div>
-    <h2>不拆、不接觸、無輻射，看見非金屬材料裡的智慧缺陷檢測方案</h2>
-    <p lang="en">Intelligent defect detection inside non-metallic materials using non-ionizing waves, without disassembly or contact.</p>
+    {footer.title && <h2>{footer.title}</h2>}
+    {footer.english && <p lang="en">{footer.english}</p>}
    </div>
-   <a href={link('/inquiry')}>與洸研開始對話<ArrowUpRight size={24}/></a>
-  </div>
+   {footer.actionLabel && actionLink !== '#' && <a href={link(actionLink)}>{footer.actionLabel}<ArrowUpRight size={24}/></a>}
+  </div>}
   <div className="lx-footer-grid"><div>
-   <a className="lx-brand" href={link('/')}><img src={footerLogo} alt="LUMIRAX 洸研科技股份有限公司"/></a>
+   <a className="lx-brand" href={link('/')}><img src={footerLogo} alt={`${project.brand} ${footer.legalName}`.trim()}/></a>
    <dl className="lx-footer-contact">
     {contactRows.map(({label,value,url,Icon})=>value&&<div key={label}>
      <dt><Icon size={14} aria-hidden="true"/>{label}</dt><dd>{url?<a href={url}>{value}</a>:value}</dd>
@@ -148,6 +154,6 @@ export function LumiraxFooter({project,link}:Props){
    </dl>
   </div>
   {(project.settings.navigation||[]).filter((i:any)=>i.href!=='/').map((item:any)=><div key={item.href}><h3><a href={link(item.href)}>{item.label}</a></h3>{(item.groups||[]).flatMap((g:any)=>g.items).map((child:any)=><a key={child.href} href={link(child.href)}>{child.label}</a>)}</div>)}</div>
-  <div className="lx-footer-bottom"><span>© {new Date().getFullYear()} 洸研科技股份有限公司</span><span>本機設計預覽 · 示範內容待確認</span><a href={link('/policy-privacy')}>隱私權條款</a><button onClick={()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})} aria-label="回到頂端"><ArrowUp size={18}/></button></div>
+  <div className="lx-footer-bottom"><span>© {new Date().getFullYear()} {footer.legalName}</span>{footer.notice && <span>{footer.notice}</span>}{footer.privacyLabel && privacyLink !== '#' && <a href={link(privacyLink)}>{footer.privacyLabel}</a>}<button onClick={()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})} aria-label="回到頂端"><ArrowUp size={18}/></button></div>
  </footer>;
 }

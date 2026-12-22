@@ -15,11 +15,12 @@ function moveCards(track: HTMLDivElement, direction: number, reduced: boolean) {
   track.scrollTo({ left: target, behavior: reduced || wrap ? "instant" : "smooth" });
 }
 
-export function HorizontalCarousel({ label, children }: { label: string; children: ReactNode }) {
+export function HorizontalCarousel({ label, children, editing }: { label: string; children: ReactNode; editing: boolean }) {
   const track = useRef<HTMLDivElement>(null);
   const resumeAt = useRef(0);
   const reduced = useReducedMotion();
-  const [paused, setPaused] = useState(false);
+  const [manualPause, setManualPause] = useState(false);
+  const paused = editing || manualPause;
   const [hovered, setHovered] = useState(false);
   const [focused, setFocused] = useState(false);
   const [visible, setVisible] = useState(false);
@@ -87,9 +88,10 @@ export function HorizontalCarousel({ label, children }: { label: string; childre
         onTouchCancel={() => setTouching(false)}>
         {children}
       </div>
-      {overflow && <div className="horizontal-carousel-controls">
+      {overflow && <div className="horizontal-carousel-controls" onClick={event => event.stopPropagation()}>
         <button type="button" aria-label={`上一張${label}`} onClick={() => move(-1)}><ChevronLeft size={18} /></button>
-        {!reduced && <button type="button" aria-label={`${paused ? "播放" : "暫停"}${label}輪播`} onClick={() => setPaused(!paused)}>
+        {!reduced && <button type="button" aria-label={editing ? `${label}輪播在編輯時暫停` : `${paused ? "播放" : "暫停"}${label}輪播`}
+          disabled={editing} onClick={() => setManualPause(!paused)}>
           {paused ? <Play size={16} /> : <Pause size={16} />}
         </button>}
         <button type="button" aria-label={`下一張${label}`} onClick={() => move(1)}><ChevronRight size={18} /></button>
