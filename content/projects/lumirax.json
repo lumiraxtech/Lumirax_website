@@ -37646,9 +37646,9 @@
                 {
                   "id": "lx-news-subthz-applications-1-copy",
                   "type": "text",
-                  "name": "型錄上排是掃描前的兩組樣品，下排以色彩呈現各位置的訊號差異。左側影像可對照樣品中的局部特徵，右側可觀察規則圖樣",
+                  "name": "兩組樣品的成像對照",
                   "props": {
-                    "text": "型錄上排是掃描前的兩組樣品，下排以色彩呈現各位置的訊號差異。左側影像可對照樣品中的局部特徵，右側可觀察規則圖樣在影像中的差異。判讀時可先比對樣品原本的形狀與位置，再查看訊號異常集中在哪裡。",
+                    "text": "A 組圈出樣品的圓形特徵，B 組框出一組規則直條。每組上方是掃描前的樣品示意，下方是型錄的偽色成像。可先用圈選或框選對照同一位置，再觀察成像中的色彩與輪廓差異。",
                     "layoutRole": "body"
                   },
                   "style": {
@@ -37658,18 +37658,51 @@
                   "children": []
                 },
                 {
-                  "id": "lx-news-subthz-applications-1-figure",
-                  "type": "image",
-                  "name": "亞太赫茲入門｜樣品與成像結果（型錄第 10 頁）",
-                  "props": {
-                    "src": "/library/uploads/6fb89ff8-1ec3-4602-b5cf-d0cb53443dd9.webp",
-                    "sourceAssetId": "6fb89ff8-1ec3-4602-b5cf-d0cb53443dd9",
-                    "alt": "兩組樣品對照圖，上排是成像前的實物，下排是各自的偽色影像，顯示局部及規則圖樣的差異。"
-                  },
+                  "id": "lx-news-subthz-applications-comparison",
+                  "type": "grid",
+                  "name": "兩組樣品的掃描前後對照",
+                  "props": {},
                   "style": {
+                    "display": "grid",
+                    "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+                    "gap": 18,
                     "maxWidth": 860
                   },
-                  "children": []
+                  "responsive": {
+                    "mobile": {
+                      "gridTemplateColumns": "1fr"
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "lx-news-subthz-applications-1-figure",
+                      "type": "image",
+                      "name": "亞太赫茲成像對照｜A 組局部特徵",
+                      "props": {
+                        "src": "/library/uploads/ce708706-51f4-412d-9b00-e51bccc86d61.webp",
+                        "sourceAssetId": "ce708706-51f4-412d-9b00-e51bccc86d61",
+                        "alt": "A 組局部特徵。上方的樣品示意與下方的原型錄偽色影像圈出同一處圓形特徵；在成像中，該處呈現藍綠色，周圍呈橘色。"
+                      },
+                      "style": {
+                        "maxWidth": 860
+                      },
+                      "children": []
+                    },
+                    {
+                      "id": "lx-news-subthz-applications-1-figure-b",
+                      "type": "image",
+                      "name": "亞太赫茲成像對照｜B 組規則圖樣",
+                      "props": {
+                        "src": "/library/uploads/bec402b1-2d32-4d1c-9988-d4cf890816e3.webp",
+                        "sourceAssetId": "bec402b1-2d32-4d1c-9988-d4cf890816e3",
+                        "alt": "B 組規則圖樣。上方的樣品示意與下方的原型錄偽色影像框出同一組三條直線，可對照排列與位置。"
+                      },
+                      "style": {
+                        "maxWidth": 860
+                      },
+                      "children": []
+                    }
+                  ]
                 },
                 {
                   "id": "lx-news-subthz-applications-2-heading",
@@ -37732,9 +37765,9 @@
                 {
                   "id": "lx-news-subthz-applications-credit",
                   "type": "text",
-                  "name": "圖文來源為《洸研科技產品型錄》中文版（261215）第 10 頁，圖片擷取自原型錄。",
+                  "name": "樣品示意與對照標註依《洸研科技產品型錄》中文版（261215）第 10 頁重繪，偽色影像取自原型錄。",
                   "props": {
-                    "text": "圖文來源為《洸研科技產品型錄》中文版（261215）第 10 頁，圖片擷取自原型錄。",
+                    "text": "樣品示意與對照標註依《洸研科技產品型錄》中文版（261215）第 10 頁重繪，偽色影像取自原型錄。",
                     "layoutRole": "demo-note"
                   },
                   "style": {},

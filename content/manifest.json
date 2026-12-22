@@ -3,9 +3,9 @@
   "projects": [
     {
       "id": "lumirax",
-      "sourceRevision": 35,
+      "sourceRevision": 65,
       "path": "projects/lumirax.json",
-      "sha256": "8267210e94814707c23188dedfe7c534d8ee9fbfdcd2683031609b66c8428f4f",
+      "sha256": "7e1d485cba768cb897d6e64a05cff72cbdc1f02e0cb9c014e3744473cceafea5",
       "pages": 63
     },
     {
@@ -18,8 +18,8 @@
   ],
   "assets": {
     "path": "assets.json.gz",
-    "count": 12104,
-    "sha256": "bcecefe9e9239ffe611eebedfd9142f6070b6a56252963818f4242496bce3d2e"
+    "count": 12106,
+    "sha256": "746a00b7b833562a868702a9deb6e7a03e67c8efbc3c5a9078f2b3bf19c5479f"
   },
   "state": {
     "path": "material-state.json",
@@ -28,8 +28,8 @@
   },
   "files": {
     "path": "files.json",
-    "count": 34666,
-    "sha256": "6ead37ccf5cb556bba53567ffc9d9ddf90a908aa663c47d78232b974ff702cab"
+    "count": 34670,
+    "sha256": "7e0829dd70f7b9020a05e0acf10e31dc720c803a0a3ae05ea59187bdc0050071"
   },
   "excluded": "登入狀態、帳號、收件、訂單、瀏覽統計、生成佇列、本機歷史備份"
 }
