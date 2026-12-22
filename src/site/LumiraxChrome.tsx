@@ -4,16 +4,70 @@ import type {Project,Page} from '../shared/types';
 import {assetPath} from '../shared/core.mjs';
 import {LUMIRAX_COMPANY_CONTACT, lumiraxPhoneHref} from '../shared/lumirax-contact.mjs';
 import whiteLogoSvg from './assets/lumirax-logo-white.svg?raw';
+import './lumirax-menu.css';
 
 // Bundle the existing transparent white company mark with the site runtime so
 // previews and exported sites share the same footer without an external file.
 const whiteLogo='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(whiteLogoSvg);
 type Props={project:Project;page:Page;link:(path:string)=>string};
+type MenuLink = { label: string; href: string; description?: string };
+type MenuGroup = { label: string; href?: string; image?: string; items: MenuLink[] };
+type MenuItem = MenuLink & { groups?: MenuGroup[] };
+
+const productSections = [
+  { label: '產品介紹', anchor: 'overview' },
+  { label: '應用場域', anchor: 'applications' },
+  { label: '成像與分析流程', anchor: 'technology' },
+  { label: '產品規格', anchor: 'specifications' },
+];
+
+function MegaMenu({item, project, link}: { item: MenuItem; project: Project; link: Props['link'] }) {
+ const groups = item.groups || [];
+ const industries = item.href === '/industries';
+ const products = item.href === '/products';
+ const overview = project.pages.find(p => `/${p.slug}` === item.href);
+ const homeIndustries = industries ? project.pages.find(p => !p.slug)?.nodes.find(n => n.props.layoutRole === 'industries') : undefined;
+ const industryCards = homeIndustries?.children.find(n => n.props.layoutRole === 'industry-cards')?.children || [];
+ const covers = new Map(industryCards.map(card => [card.props.href, assetPath(card.children.find(n => n.type === 'image')?.props.src)]));
+ return <div className={`lx-mega-inner${products ? ' lx-mega-products' : ''}`}>
+  <div className="lx-menu-intro">
+   <h2>{item.label}</h2>
+   {overview?.seo.description && <p>{overview.seo.description}</p>}
+   <a href={link(item.href)}>{industries ? '查看所有產業' : `查看${item.label}總覽`}<ArrowUpRight size={16}/></a>
+  </div>
+  {industries ? <ul className="lx-industry-menu">
+   {groups.flatMap(group => group.items).map(child => <li key={child.href}>
+    <a href={link(child.href)}>
+     {covers.get(child.href) && <img src={covers.get(child.href)} alt="" loading="lazy"/>}
+     <span>{child.label}</span><ArrowUpRight size={16} aria-hidden="true"/>
+    </a>
+   </li>)}
+  </ul> : <div className="lx-mega-grid">
+   {groups.map(group => <section className="lx-menu-group" key={group.label}>
+    {products && assetPath(group.image) && <div className="lx-menu-product-visual"><img src={assetPath(group.image)} alt="" loading="lazy"/></div>}
+    <div className="lx-menu-group-body">
+     <h3>{group.href ? <a href={link(group.href)}>{group.label}</a> : group.label}</h3>
+     {group.items.map(child => {
+      const destination = products ? project.pages.find(p => `/${p.slug}` === child.href) : undefined;
+      const sections = destination ? productSections.filter(({anchor}) => destination.nodes.some(n => n.props.anchor === anchor)) : [];
+      return <div key={child.href} className="lx-menu-entry">
+       <a className="lx-menu-link" href={link(child.href)}><span>{child.label}{child.description && <small>{child.description}</small>}</span><ArrowUpRight size={16} aria-hidden="true"/></a>
+       {sections.length > 0 && <div className="lx-product-shortcuts">
+        {sections.map(({label,anchor}) => <a key={anchor} href={link(`${child.href}#${anchor}`)}>{label}</a>)}
+       </div>}
+      </div>;
+     })}
+    </div>
+   </section>)}
+  </div>}
+ </div>;
+}
+
 export function LumiraxHeader({project,page,link}:Props){
  const [open,setOpen]=useState<number|null>(null),[mobile,setMobile]=useState(false),[search,setSearch]=useState(false),[query,setQuery]=useState('');
  const header=useRef<HTMLElement>(null),buttons=useRef<Array<HTMLButtonElement|null>>([]),searchButton=useRef<HTMLButtonElement>(null),mobileButton=useRef<HTMLButtonElement>(null);
  const hoverClose=useRef<number>(undefined);
- const navigation=project.settings.navigation||[];
+ const navigation: MenuItem[]=project.settings.navigation||[];
  const phone=project.settings.companyContact?.phone??LUMIRAX_COMPANY_CONTACT.phone;
  useEffect(()=>()=>window.clearTimeout(hoverClose.current),[]);
  useEffect(()=>{setOpen(null);setMobile(false);},[page.id]);
@@ -34,7 +88,7 @@ export function LumiraxHeader({project,page,link}:Props){
   <div className="lx-utility"><span lang="en">See beyond the surface</span><div><a href={link('/documents')}>產品文件</a>{phone&&<a href={lumiraxPhoneHref(phone)}>{phone}</a>}<span>繁體中文</span></div></div>
   <div className="lx-nav-row"><a className="lx-brand" href={link('/')} aria-label="洸研科技 首頁"><img src={assetPath(project.settings.logo)} alt="LUMIRAX 洸研科技股份有限公司"/></a>
    <nav className={'lx-nav'+(mobile?' is-open':'')} aria-label="主選單" onClick={e=>{if((e.target as Element).closest('a')){setOpen(null);setMobile(false);setSearch(false);}}}>
-    {navigation.map((item:any,i:number)=><div className="lx-nav-item" key={item.href}
+    {navigation.map((item,i)=><div className="lx-nav-item" key={item.href} data-open={open===i || undefined}
      onPointerEnter={event=>{
       if(event.pointerType!=='mouse'||matchMedia('(max-width: 980px)').matches)return;
       window.clearTimeout(hoverClose.current);
@@ -54,15 +108,9 @@ export function LumiraxHeader({project,page,link}:Props){
        setOpen(current=>current===i?null:current);
       }
      }}>
-     <div className="lx-nav-control"><a href={link(item.href)} aria-current={'/'+page.slug===item.href?'page':undefined}>{item.label}</a>{item.groups?.length>0&&<button ref={el=>{buttons.current[i]=el;}} aria-label={'展開'+item.label} aria-expanded={open===i} aria-controls={'lx-menu-'+i} onClick={()=>{setSearch(false);setOpen(open===i?null:i);}}><ChevronDown size={14}/></button>}</div>
-     {item.groups?.length>0&&<div className="lx-mega" id={'lx-menu-'+i} hidden={open!==i}>
-      <div className="lx-mega-heading"><div><span lang="en">Explore Lumirax</span><h2>{item.label}</h2></div><a href={link(item.href)}>探索全部{item.label}<ArrowUpRight size={18}/></a></div>
-      <div className={'lx-mega-grid'+(item.groups.some((g:any)=>g.image)?' lx-product-menu':'')} style={{gridTemplateColumns:`repeat(${item.groups.length},minmax(0,1fr))`}}>
-       {item.groups.map((group:any,j:number)=><section className="lx-menu-group" key={j}>
-        {assetPath(group.image)&&<img src={assetPath(group.image)} alt={group.label+'產品示意'}/>}
-        <div><h3>{group.href?<a href={link(group.href)}>{group.label}</a>:group.label}</h3>{group.items.map((child:any)=><a className="lx-menu-link" key={child.href} href={link(child.href)}><span>{child.label}{child.description&&<small>{child.description}</small>}</span><ArrowUpRight size={16}/></a>)}</div>
-       </section>)}
-      </div>
+     <div className="lx-nav-control"><a href={link(item.href)} aria-current={'/'+page.slug===item.href?'page':undefined}>{item.label}</a>{!!item.groups?.length&&<button ref={el=>{buttons.current[i]=el;}} aria-label={'展開'+item.label} aria-expanded={open===i} aria-controls={'lx-menu-'+i} onClick={()=>{setSearch(false);setOpen(open===i?null:i);}}><ChevronDown size={14}/></button>}</div>
+     {!!item.groups?.length&&<div className="lx-mega" id={'lx-menu-'+i} hidden={open!==i}>
+      <MegaMenu item={item} project={project} link={link}/>
      </div>}
     </div>)}
    </nav>

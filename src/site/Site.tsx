@@ -34,6 +34,7 @@ import {LumiraxHeader,LumiraxFooter} from './LumiraxChrome';
 import {YouTubeVideo} from './YouTubeVideo';
 import {ScrollPrincipleVideo} from './ScrollPrincipleVideo';
 import { ComparisonTable } from "./ComparisonTable";
+import { HorizontalCarousel } from "./HorizontalCarousel";
 import { resolveNode, responsiveStyle } from "../shared/design.mjs";
 import {
   Store,
@@ -1028,6 +1029,9 @@ function NodeView({ n, ctx }: { n: StudioNode; ctx: Context }) {
     const width = typeof style.width === "number" ? `${style.width}px` : style.width;
     if (width && /^\d+(\.\d+)?px$/.test(width)) style.width = `min(100%, ${width})`;
   }
+  const horizontalCarousel = !ctx.design && n.type === "grid" && n.props.horizontalCarousel === true
+    && n.props.layout !== "free" && n.children.filter(child => !child.hidden).length > 1;
+  if (horizontalCarousel) style.display = "block";
   if (n.props.layout === "free")
     Object.assign(style, { padding: 0, height: "auto", display: "block" });
   const pbr=surfaceData(n.props.pbr);
@@ -1165,6 +1169,8 @@ function NodeView({ n, ctx }: { n: StudioNode; ctx: Context }) {
               })
             }
           />
+        ) : horizontalCarousel ? (
+          <HorizontalCarousel label={n.name}>{children()}</HorizontalCarousel>
         ) : (
           children()
         );

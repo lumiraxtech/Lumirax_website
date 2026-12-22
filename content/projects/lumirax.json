@@ -457,7 +457,8 @@
               "name": "產業應用",
               "type": "grid",
               "props": {
-                "layoutRole": "industry-cards"
+                "layoutRole": "industry-cards",
+                "horizontalCarousel": true
               },
               "style": {
                 "display": "grid",
@@ -3573,10 +3574,12 @@
                 "sourceAssetId": "8631103a-63d2-45e1-b530-cc0c465e089a",
                 "controls": true,
                 "autoplay": false,
-                "scrollScrub": true,
+                "scrollScrub": false,
                 "height": 600,
                 "scrollDistance": 1600,
-                "frameRate": 30
+                "frameRate": 30,
+                "loop": false,
+                "fit": "contain"
               },
               "style": {
                 "width": "100%"
