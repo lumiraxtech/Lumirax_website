@@ -3239,9 +3239,10 @@
                       "name": "航太",
                       "type": "image",
                       "props": {
-                        "src": "/library/generated/gemini-technology-32.jpeg",
-                        "alt": "航太",
-                        "layoutRole": "visual"
+                        "src": "/library/uploads/7c9a9b20-245d-4e8a-aa67-0c2c774cb524.webp",
+                        "alt": "航太應用情境示意",
+                        "layoutRole": "visual",
+                        "sourceAssetId": "7c9a9b20-245d-4e8a-aa67-0c2c774cb524"
                       },
                       "style": {},
                       "children": []
@@ -3327,9 +3328,10 @@
                       "name": "化工",
                       "type": "image",
                       "props": {
-                        "src": "/library/generated/gemini-dining-47.jpeg",
-                        "alt": "化工",
-                        "layoutRole": "visual"
+                        "src": "/library/uploads/a660a0d2-70f9-4f60-8c47-798a29b1da31.webp",
+                        "alt": "化工應用情境示意",
+                        "layoutRole": "visual",
+                        "sourceAssetId": "a660a0d2-70f9-4f60-8c47-798a29b1da31"
                       },
                       "style": {},
                       "children": []
@@ -3415,9 +3417,10 @@
                       "name": "汽車",
                       "type": "image",
                       "props": {
-                        "src": "/library/generated/gemini-technology-10.png",
-                        "alt": "汽車",
-                        "layoutRole": "visual"
+                        "src": "/library/uploads/00f497df-764c-4898-8faa-d76e3003599d.webp",
+                        "alt": "汽車應用情境示意",
+                        "layoutRole": "visual",
+                        "sourceAssetId": "00f497df-764c-4898-8faa-d76e3003599d"
                       },
                       "style": {},
                       "children": []
