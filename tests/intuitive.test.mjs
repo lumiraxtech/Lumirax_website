@@ -5,6 +5,7 @@ import {createApp} from '../server/app.mjs';
 import {createSeed} from '../src/shared/seed.mjs';
 import {validateProject,findNode} from '../src/shared/core.mjs';
 import {materialCompatibility,applyMaterialAt,applyFrames,alignFree,snapFrame,convertFree} from '../src/shared/canvas-design.mjs';
+import {enclosingBounds,nearestSpacing,spacingBetween} from '../src/editor/canvas-distance.mjs';
 const image={id:'image-test',name:'原圖',type:'image',path:'/library/original/orbit-grid.svg',meta:{}};
 const fixture=()=>{const p=createSeed();p.pages[0].nodes=[{id:'region',name:'自由區',type:'section',props:{layout:'free',designWidth:1200,freeHeight:640},style:{},children:[{id:'title',name:'標題',type:'heading',props:{text:'原始文字',frame:{x:32,y:40,width:300,height:100,rotation:0}},style:{},children:[]},{id:'photo',name:'圖片',type:'image',props:{src:image.path,frame:{x:400,y:160,width:200,height:150,rotation:0}},style:{},children:[]}]}];return p;};
 test('拖放依類型區分可用目標，尚未分析模型不能加入空白畫布',()=>{
@@ -46,6 +47,26 @@ test('對齊及貼齊保留物件大小，關閉自由布局恢復原本流程�
  assert.equal(snapFrame({x:397,y:157,width:80,height:40},[{x:400,y:160,width:200,height:100}]).frame.x,400);
  const flow=convertFree(p,pg.id,'region');assert.equal(findNode(flow,'region').props.layout,undefined);
  assert.deepEqual(findNode(flow,'photo').props.frame,findNode(p,'photo').props.frame);
+});
+test('畫布間距以物件邊緣量測並換算成自由排版像素',()=>{
+ const a={left:20,right:120,top:20,bottom:90};
+ const b={left:160,right:212,top:40,bottom:80};
+ assert.deepEqual(spacingBetween(a,b,0.5),[{axis:'x',start:120,end:160,cross:60,fromEdge:60,toEdge:60,pixels:80}]);
+ assert.equal(spacingBetween(a,{...b,left:120})[0].pixels,0);
+ assert.deepEqual(spacingBetween(a,{...b,left:100}),[]);
+ const diagonal=spacingBetween(a,{...b,top:140,bottom:175});
+ assert.deepEqual(diagonal.map(line=>[line.axis,line.pixels]),[['x',40],['y',50]]);
+ assert.deepEqual([diagonal[0].fromEdge,diagonal[0].toEdge],[90,140]);
+});
+test('拖曳間距會選取最近的水平與垂直物件，並跳過重疊物件',()=>{
+ const bounds=enclosingBounds([{left:0,right:30,top:0,bottom:20},{left:25,right:70,top:15,bottom:40}]);
+ assert.deepEqual(bounds,{left:0,right:70,top:0,bottom:40});
+ const near={left:84,right:106,top:15,bottom:28};
+ const below={left:25,right:55,top:60,bottom:90};
+ const diagonal={left:75,right:80,top:55,bottom:65};
+ const lines=nearestSpacing(bounds,[{...near,left:95},bounds,diagonal,near,below]);
+ assert.deepEqual(lines.map(line=>[line.axis,line.pixels]),[['x',14],['y',20]]);
+ assert.deepEqual(nearestSpacing(bounds,[diagonal]).map(line=>line.pixels),[5,15]);
 });
 test('三種生成草稿獨立保存並受工作階段與版本保護，不改網站專案',async()=>{
  const db=openDatabase(':memory:');seedDatabase(db);const before=getProject(db);

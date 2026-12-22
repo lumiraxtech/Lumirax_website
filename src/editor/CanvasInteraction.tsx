@@ -8,27 +8,43 @@ import {
   lockedAncestor,
 } from "../shared/canvas-design.mjs";
 import { walk } from "../shared/core.mjs";
+import { enclosingBounds, nearestSpacing, spacingBetween } from "./canvas-distance.mjs";
+import { CanvasDistance, type DistanceReading } from "./CanvasDistance";
 import "./canvas-interaction.css";
 const post = (data: any) =>
   parent.postMessage({ source: "website-canvas", ...data }, location.origin);
+const nodeSelector = "[data-node-id]";
+const editableSelector = "input,textarea,select,[contenteditable=true]";
+const element = (id: string) =>
+  document.querySelector<HTMLElement>(`[data-node-id="${CSS.escape(id)}"]`);
+
+function hoverTarget(source: HTMLElement, x: number, y: number) {
+  const first = document.elementsFromPoint(x,y)
+    .map(el => el.closest<HTMLElement>(nodeSelector)).find(Boolean);
+  if (!first || source.contains(first)) return null;
+  const parentNode = source.parentElement?.closest(nodeSelector);
+  for (let node: HTMLElement | null = first; node && !node.contains(source); node = node.parentElement?.closest<HTMLElement>(nodeSelector) || null) {
+    if (node.parentElement?.closest(nodeSelector) === parentNode) return node;
+  }
+  return first.contains(source) ? null : first;
+}
+
 export function CanvasInteraction({ state }: { state: any }) {
   const [hover, setHover] = useState<any>(null),
     [textEditing, setTextEditing] = useState<string | null>(null),
     [boxes, setBoxes] = useState<any[]>([]),
     [guides, setGuides] = useState<any[]>([]),
+    [distance, setDistance] = useState<DistanceReading | null>(null),
     [gesture, setGesture] = useState(false);
   const session = useRef<any>(null),
     latest = useRef(state);
+  const cursor = useRef<{x:number;y:number;alt:boolean;pageId:string} | null>(null);
   latest.current = state;
   const page = state.project.pages.find((p: any) => p.id === state.pageId),
     nodes = new Map<string, any>();
   if (page)
     walk(page.nodes, (n: any) =>
       nodes.set(n.id, { ...n, locked: n.locked || lockedAncestor(page, n.id) }),
-    );
-  const element = (id: string) =>
-    [...document.querySelectorAll<HTMLElement>("[data-node-id]")].find(
-      (el) => el.dataset.nodeId === id,
     );
   const measure = () => {
     if (session.current) return;
@@ -81,6 +97,82 @@ export function CanvasInteraction({ state }: { state: any }) {
       observer.disconnect();
     };
   }, [state.project, state.selected, state.selectedIds, state.pageId]);
+  useEffect(() => {
+    if (!state.design || state.dragAsset || textEditing) {
+      cursor.current = null;
+      setDistance(null);
+      return;
+    }
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      if (session.current) return;
+      const point = cursor.current;
+      const selected = (latest.current.selectedIds || [latest.current.selected]).filter(Boolean);
+      const source = point?.alt && point.pageId === latest.current.pageId && selected.length === 1
+        ? element(selected[0]) : null;
+      const target = source && point ? hoverTarget(source, point.x, point.y) : null;
+      if (!source || !target) { setDistance(null); return; }
+
+      const from = source.getBoundingClientRect();
+      const to = target.getBoundingClientRect();
+      const layout = source.closest<HTMLElement>(".free-layout-content");
+      const sameLayout = layout && layout === target.closest(".free-layout-content");
+      const scale = sameLayout ? layout.getBoundingClientRect().width / Number(layout.dataset.designWidth) : 1;
+      const lines = spacingBetween(from, to, Number.isFinite(scale) && scale > 0 ? scale : 1);
+      const overlap = lines.length ? undefined : {
+        x:(Math.max(from.left,to.left)+Math.min(from.right,to.right))/2,
+        y:(Math.max(from.top,to.top)+Math.min(from.bottom,to.bottom))/2,
+      };
+      setDistance({lines,target:to,overlap});
+    };
+    const schedule = () => { if (!frame) frame = requestAnimationFrame(update); };
+    const movePointer = (event: PointerEvent) => {
+      const wasMeasuring = cursor.current?.alt;
+      cursor.current = {x:event.clientX,y:event.clientY,alt:event.altKey && !event.ctrlKey && !event.metaKey,pageId:latest.current.pageId};
+      if (!session.current && (cursor.current.alt || wasMeasuring)) schedule();
+    };
+    const clear = () => {
+      cursor.current = null;
+      if (!session.current) setDistance(null);
+    };
+    const leave = (event: PointerEvent) => { if (!event.relatedTarget) clear(); };
+    const key = (event: KeyboardEvent) => {
+      if (event.key === "Escape") { clear(); return; }
+      const point = cursor.current;
+      if (event.key !== "Alt" || !point) return;
+      if (event.type === "keydown" && (event.ctrlKey || event.metaKey || (event.target as Element)?.closest?.(editableSelector))) return;
+      point.alt = event.type === "keydown";
+      if (!session.current) {
+        if (latest.current.selected) event.preventDefault();
+        schedule();
+      }
+    };
+    // Selecting a layer in the workbench can leave keyboard focus outside the canvas iframe.
+    const keyboardWindows = parent === window ? [window] : [window, parent];
+    for (const target of keyboardWindows) {
+      target.addEventListener("keydown",key);
+      target.addEventListener("keyup",key);
+    }
+    document.addEventListener("pointermove",movePointer,{passive:true});
+    document.addEventListener("pointerout",leave);
+    addEventListener("blur",clear);
+    addEventListener("scroll",schedule,true);
+    addEventListener("resize",schedule);
+    schedule();
+    return () => {
+      cancelAnimationFrame(frame);
+      for (const target of keyboardWindows) {
+        target.removeEventListener("keydown",key);
+        target.removeEventListener("keyup",key);
+      }
+      document.removeEventListener("pointermove",movePointer);
+      document.removeEventListener("pointerout",leave);
+      removeEventListener("blur",clear);
+      removeEventListener("scroll",schedule,true);
+      removeEventListener("resize",schedule);
+    };
+  }, [state.design,state.dragAsset,state.pageId,state.project,state.selected,state.selectedIds,textEditing]);
   useLayoutEffect(() => {
     const asset = state.dragAsset;
     const all = [...document.querySelectorAll<HTMLElement>("[data-node-id]")];
@@ -336,6 +428,7 @@ export function CanvasInteraction({ state }: { state: any }) {
       session.current = null;
       setGesture(false);
       setGuides([]);
+      setDistance(null);
       measure();
     }
   }
@@ -389,13 +482,17 @@ export function CanvasInteraction({ state }: { state: any }) {
     )
       return;
     const inner = element(rows[0].parent.id)?.querySelector(
-        ".free-layout-content",
+        ":scope > .free-layout-content",
       ),
       r = inner?.getBoundingClientRect();
     if (!r) return;
     const scale = r.width / (rows[0].parent.props.designWidth || 1200);
+    if (!Number.isFinite(scale) || scale <= 0) return;
+    const peers = handle === "move" ? [...inner!.querySelectorAll<HTMLElement>(":scope > [data-free-child]")]
+      .filter(el => !rows.some((row: any) => row.el === el) && el.dataset.nodeType !== "spacer") : [];
     session.current = {
       rows,
+      peers,
       startX: e.clientX,
       startY: e.clientY,
       scale,
@@ -411,6 +508,7 @@ export function CanvasInteraction({ state }: { state: any }) {
           180) /
         Math.PI,
     };
+    setDistance(null);
     setGesture(true);
     e.currentTarget.setPointerCapture(e.pointerId);
   }
@@ -513,9 +611,16 @@ export function CanvasInteraction({ state }: { state: any }) {
         rotate: f.rotation + "deg",
       });
     }
+    const rectangles = s.rows.map((row: any) => row.el.getBoundingClientRect() as DOMRect);
+    if (s.handle === "move") {
+      const candidates = s.peers.map((el: HTMLElement) => el.getBoundingClientRect())
+        .filter((rect: DOMRect) => rect.width > 0 && rect.height > 0 && rect.right > 0 && rect.bottom > 0 && rect.left < innerWidth && rect.top < innerHeight);
+      const lines = nearestSpacing(enclosingBounds(rectangles), candidates, s.scale);
+      setDistance(lines.length ? {lines} : null);
+    }
     setBoxes(
-      s.rows.map((row: any) => {
-        const rect = row.el.getBoundingClientRect();
+      s.rows.map((row: any, index: number) => {
+        const rect = rectangles[index];
         return {
           id: row.id,
           x: rect.x,
@@ -535,6 +640,7 @@ export function CanvasInteraction({ state }: { state: any }) {
     session.current = null;
     setGesture(false);
     setGuides([]);
+    setDistance(null);
     const changes = s.rows
       .filter((r: any) => r.next)
       .map((row: any) => ({
@@ -584,6 +690,7 @@ export function CanvasInteraction({ state }: { state: any }) {
                   onPointerMove={move}
                   onPointerUp={finish}
                   onPointerCancel={cancel}
+                  onLostPointerCapture={cancel}
                 />
                 {boxes.length === 1 && (
                   <>
@@ -623,6 +730,7 @@ export function CanvasInteraction({ state }: { state: any }) {
           style={g.axis === "x" ? { left: g.position } : { top: g.position }}
         />
       ))}
+      {!state.dragAsset && distance && <CanvasDistance {...distance} />}
       {state.dragAsset && (
         <div className="canvas-drag-banner">
           {state.dragAsset.name} · 亮起的物件可套用，深色物件不相容
@@ -682,7 +790,7 @@ export function CanvasInteraction({ state }: { state: any }) {
       )}
       {gesture && (
         <div className="canvas-gesture-hint">
-          拖曳調整 · Shift 鎖定方向／比例 · Alt 暫停吸附 · Esc 取消
+          {session.current?.handle === "move" ? "即時量測 · Shift 鎖定方向 · Alt 暫停吸附 · Esc 取消" : "拖曳調整 · Shift 鎖定比例／角度 · Esc 取消"}
         </div>
       )}
     </div>

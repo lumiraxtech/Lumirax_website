@@ -1863,7 +1863,7 @@ export function App() {
             <MousePointer2 size={10} />
             {playing ? "互動預覽中" : "選取模式"}
           </span>
-          <span>拖放素材 · 雙擊改文字 · Shift 多選 · 箭頭微調</span>
+          <span>拖放素材 · 雙擊改文字 · Shift 多選 · Alt 查看間距 · 箭頭微調</span>
           <span>{selectedNode?.name || "未選取元素"}</span>
         </div>
       </div>
