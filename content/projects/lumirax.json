@@ -4848,9 +4848,10 @@
                       "name": "航太",
                       "type": "image",
                       "props": {
-                        "src": "/library/generated/gemini-technology-32.jpeg",
-                        "alt": "航太",
-                        "layoutRole": "visual"
+                        "src": "/library/uploads/7c9a9b20-245d-4e8a-aa67-0c2c774cb524.webp",
+                        "alt": "航太應用情境示意",
+                        "layoutRole": "visual",
+                        "sourceAssetId": "7c9a9b20-245d-4e8a-aa67-0c2c774cb524"
                       },
                       "style": {},
                       "children": []
@@ -4936,9 +4937,10 @@
                       "name": "化工",
                       "type": "image",
                       "props": {
-                        "src": "/library/generated/gemini-dining-47.jpeg",
-                        "alt": "化工",
-                        "layoutRole": "visual"
+                        "src": "/library/uploads/a660a0d2-70f9-4f60-8c47-798a29b1da31.webp",
+                        "alt": "化工應用情境示意",
+                        "layoutRole": "visual",
+                        "sourceAssetId": "a660a0d2-70f9-4f60-8c47-798a29b1da31"
                       },
                       "style": {},
                       "children": []
@@ -5024,9 +5026,10 @@
                       "name": "汽車",
                       "type": "image",
                       "props": {
-                        "src": "/library/generated/gemini-technology-10.png",
-                        "alt": "汽車",
-                        "layoutRole": "visual"
+                        "src": "/library/uploads/00f497df-764c-4898-8faa-d76e3003599d.webp",
+                        "alt": "汽車應用情境示意",
+                        "layoutRole": "visual",
+                        "sourceAssetId": "00f497df-764c-4898-8faa-d76e3003599d"
                       },
                       "style": {},
                       "children": []
@@ -5112,9 +5115,10 @@
                       "name": "建築",
                       "type": "image",
                       "props": {
-                        "src": "/library/generated/gemini-architecture.jpeg",
-                        "alt": "建築",
-                        "layoutRole": "visual"
+                        "src": "/library/uploads/ea3a68f7-58b2-437f-bc2e-c13624350242.webp",
+                        "alt": "建築應用情境示意",
+                        "layoutRole": "visual",
+                        "sourceAssetId": "ea3a68f7-58b2-437f-bc2e-c13624350242"
                       },
                       "style": {},
                       "children": []
@@ -13646,19 +13650,20 @@
         },
         {
           "id": "lx-917",
-          "name": "自動化",
+          "name": "自動化與無人載具",
           "type": "section",
           "props": {
-            "layoutRole": "section"
+            "layoutRole": "section",
+            "anchor": "automation-platforms"
           },
           "style": {},
           "children": [
             {
               "id": "lx-914",
-              "name": "Automation",
+              "name": "Automation and unmanned platforms",
               "type": "text",
               "props": {
-                "text": "Automation",
+                "text": "Automation and unmanned platforms",
                 "layoutRole": "eyebrow"
               },
               "style": {},
@@ -13666,10 +13671,10 @@
             },
             {
               "id": "lx-915",
-              "name": "自動化",
+              "name": "自動化與無人載具",
               "type": "heading",
               "props": {
-                "text": "自動化",
+                "text": "自動化與無人載具",
                 "level": 2
               },
               "style": {
@@ -13697,10 +13702,10 @@
             },
             {
               "id": "lx-916",
-              "name": "讓檢測融入既有節拍。",
+              "name": "從工作台掃描到難以接近的場域，依工件與現場條件選擇合適的載具。",
               "type": "text",
               "props": {
-                "text": "讓檢測融入既有節拍。",
+                "text": "從工作台掃描到難以接近的場域，依工件與現場條件選擇合適的載具。",
                 "layoutRole": "lead"
               },
               "style": {},
@@ -13708,42 +13713,42 @@
             },
             {
               "id": "lx-913",
-              "name": "自動化",
+              "name": "自動化與無人載具",
               "type": "grid",
               "props": {
                 "layoutRole": "cards"
               },
               "style": {
                 "display": "grid",
-                "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
+                "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
                 "gap": 26
               },
               "children": [
                 {
-                  "id": "lx-905",
-                  "name": "產線品質",
+                  "id": "lx-938",
+                  "name": "機械手臂",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card",
-                    "href": "/technology-production-quality"
+                    "layoutRole": "card"
                   },
                   "style": {},
                   "children": [
                     {
-                      "id": "lx-899",
-                      "name": "產線品質",
+                      "id": "lx-932",
+                      "name": "機械手臂",
                       "type": "image",
                       "props": {
-                        "src": "/library/generated/gemini-technology-10.png",
-                        "alt": "產線品質",
-                        "layoutRole": "visual"
+                        "src": "/library/uploads/edb682ea-91b9-4fe3-9765-28b2ae00984d.webp",
+                        "alt": "六軸機械手臂以感測探頭掃描曲面複合材料",
+                        "layoutRole": "visual",
+                        "sourceAssetId": "edb682ea-91b9-4fe3-9765-28b2ae00984d"
                       },
                       "style": {},
                       "children": []
                     },
                     {
-                      "id": "lx-904",
-                      "name": "產線品質內容",
+                      "id": "lx-937",
+                      "name": "機械手臂內容",
                       "type": "section",
                       "props": {
                         "layoutRole": "card-copy"
@@ -13751,22 +13756,22 @@
                       "style": {},
                       "children": [
                         {
-                          "id": "lx-900",
-                          "name": "Application",
+                          "id": "lx-933",
+                          "name": "Robotic arm",
                           "type": "text",
                           "props": {
-                            "text": "Application",
+                            "text": "Robotic arm",
                             "layoutRole": "eyebrow"
                           },
                           "style": {},
                           "children": []
                         },
                         {
-                          "id": "lx-901",
-                          "name": "產線品質",
+                          "id": "lx-934",
+                          "name": "機械手臂",
                           "type": "heading",
                           "props": {
-                            "text": "產線品質",
+                            "text": "機械手臂",
                             "level": 3
                           },
                           "style": {
@@ -13783,11 +13788,11 @@
                           }
                         },
                         {
-                          "id": "lx-902",
-                          "name": "以機械手臂、龍門掃描架與輸送帶整合掃描、瑕疵標記及產品履歷。",
+                          "id": "lx-935",
+                          "name": "以機械手臂規劃掃描路徑，讓感測器依工件曲面調整角度與距離。",
                           "type": "text",
                           "props": {
-                            "text": "以機械手臂、龍門掃描架與輸送帶整合掃描、瑕疵標記及產品履歷。",
+                            "text": "以機械手臂規劃掃描路徑，讓感測器依工件曲面調整角度與距離。",
                             "layoutRole": "body"
                           },
                           "style": {},
@@ -13808,30 +13813,30 @@
                   }
                 },
                 {
-                  "id": "lx-912",
-                  "name": "航太維修",
+                  "id": "lx-905",
+                  "name": "桌上型裝置",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card",
-                    "href": "/technology-aerospace-maintenance"
+                    "layoutRole": "card"
                   },
                   "style": {},
                   "children": [
                     {
-                      "id": "lx-906",
-                      "name": "航太維修",
+                      "id": "lx-899",
+                      "name": "桌上型裝置",
                       "type": "image",
                       "props": {
-                        "src": "/library/generated/gemini-technology-10.png",
-                        "alt": "航太維修",
-                        "layoutRole": "visual"
+                        "src": "/library/uploads/92e2f28e-ba7c-40e5-ab60-bdeb13b3ecf1.webp",
+                        "alt": "桌上型檢測設備內的掃描探頭與材料試片",
+                        "layoutRole": "visual",
+                        "sourceAssetId": "92e2f28e-ba7c-40e5-ab60-bdeb13b3ecf1"
                       },
                       "style": {},
                       "children": []
                     },
                     {
-                      "id": "lx-911",
-                      "name": "航太維修內容",
+                      "id": "lx-904",
+                      "name": "桌上型裝置內容",
                       "type": "section",
                       "props": {
                         "layoutRole": "card-copy"
@@ -13839,22 +13844,22 @@
                       "style": {},
                       "children": [
                         {
-                          "id": "lx-907",
-                          "name": "Application",
+                          "id": "lx-900",
+                          "name": "Benchtop scanner",
                           "type": "text",
                           "props": {
-                            "text": "Application",
+                            "text": "Benchtop scanner",
                             "layoutRole": "eyebrow"
                           },
                           "style": {},
                           "children": []
                         },
                         {
-                          "id": "lx-908",
-                          "name": "航太維修",
+                          "id": "lx-901",
+                          "name": "桌上型裝置",
                           "type": "heading",
                           "props": {
-                            "text": "航太維修",
+                            "text": "桌上型裝置",
                             "level": 3
                           },
                           "style": {
@@ -13871,11 +13876,11 @@
                           }
                         },
                         {
-                          "id": "lx-909",
-                          "name": "從機上快篩到維修資料索引，串接機身座標與歷次結構檢測紀錄。",
+                          "id": "lx-902",
+                          "name": "在受控的桌上型設備內掃描試片，方便比較材料與測試條件。",
                           "type": "text",
                           "props": {
-                            "text": "從機上快篩到維修資料索引，串接機身座標與歷次結構檢測紀錄。",
+                            "text": "在受控的桌上型設備內掃描試片，方便比較材料與測試條件。",
                             "layoutRole": "body"
                           },
                           "style": {},
@@ -13894,93 +13899,101 @@
                     "strength": 0.5,
                     "easing": "smooth"
                   }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "lx-943",
-          "name": "無人載具",
-          "type": "section",
-          "props": {
-            "layoutRole": "section"
-          },
-          "style": {},
-          "children": [
-            {
-              "id": "lx-940",
-              "name": "Unmanned",
-              "type": "text",
-              "props": {
-                "text": "Unmanned",
-                "layoutRole": "eyebrow"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-941",
-              "name": "無人載具",
-              "type": "heading",
-              "props": {
-                "text": "無人載具",
-                "level": 2
-              },
-              "style": {
-                "fontSize": 42,
-                "lineHeight": 1.4,
-                "fontWeight": 600,
-                "letterSpacing": "-.035em"
-              },
-              "children": [],
-              "responsive": {
-                "mobile": {
-                  "fontSize": 29
-                }
-              },
-              "motion": {
-                "preset": "rise",
-                "trigger": "entrance",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
-              }
-            },
-            {
-              "id": "lx-942",
-              "name": "讓感測器抵達更難到達的位置。",
-              "type": "text",
-              "props": {
-                "text": "讓感測器抵達更難到達的位置。",
-                "layoutRole": "lead"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-939",
-              "name": "無人載具",
-              "type": "grid",
-              "props": {
-                "layoutRole": "cards"
-              },
-              "style": {
-                "display": "grid",
-                "gridTemplateColumns": "repeat(3, minmax(0, 1fr))",
-                "gap": 26
-              },
-              "children": [
+                },
+                {
+                  "id": "lx-931",
+                  "name": "龍門式掃描架",
+                  "type": "section",
+                  "props": {
+                    "layoutRole": "card"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-925",
+                      "name": "龍門式掃描架",
+                      "type": "image",
+                      "props": {
+                        "src": "/library/uploads/53b300c0-6c9e-44f4-b1f1-1c0484518da5.webp",
+                        "alt": "橫跨大型板材的龍門式掃描架與移動感測頭",
+                        "layoutRole": "visual",
+                        "sourceAssetId": "53b300c0-6c9e-44f4-b1f1-1c0484518da5"
+                      },
+                      "style": {},
+                      "children": []
+                    },
+                    {
+                      "id": "lx-930",
+                      "name": "龍門式掃描架內容",
+                      "type": "section",
+                      "props": {
+                        "layoutRole": "card-copy"
+                      },
+                      "style": {},
+                      "children": [
+                        {
+                          "id": "lx-926",
+                          "name": "Gantry scanner",
+                          "type": "text",
+                          "props": {
+                            "text": "Gantry scanner",
+                            "layoutRole": "eyebrow"
+                          },
+                          "style": {},
+                          "children": []
+                        },
+                        {
+                          "id": "lx-927",
+                          "name": "龍門式掃描架",
+                          "type": "heading",
+                          "props": {
+                            "text": "龍門式掃描架",
+                            "level": 3
+                          },
+                          "style": {
+                            "fontSize": 23,
+                            "lineHeight": 1.4,
+                            "fontWeight": 600,
+                            "letterSpacing": "-.035em"
+                          },
+                          "children": [],
+                          "responsive": {
+                            "mobile": {
+                              "fontSize": 21
+                            }
+                          }
+                        },
+                        {
+                          "id": "lx-928",
+                          "name": "以龍門架帶動感測器掃描大面積板材，依位置記錄量測結果。",
+                          "type": "text",
+                          "props": {
+                            "text": "以龍門架帶動感測器掃描大面積板材，依位置記錄量測結果。",
+                            "layoutRole": "body"
+                          },
+                          "style": {},
+                          "children": []
+                        }
+                      ]
+                    }
+                  ],
+                  "motion": {
+                    "preset": "rise",
+                    "trigger": "entrance",
+                    "duration": 900,
+                    "delay": 0,
+                    "start": 4,
+                    "end": 70,
+                    "strength": 0.5,
+                    "easing": "smooth"
+                  }
+                },
                 {
                   "id": "lx-924",
                   "name": "無人機",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card",
-                    "href": "/technology-drone"
+                    "layoutRole": "card"
                   },
                   "style": {},
                   "children": [
@@ -13989,9 +14002,10 @@
                       "name": "無人機",
                       "type": "image",
                       "props": {
-                        "src": "/library/generated/gemini-technology-10.png",
-                        "alt": "無人機",
-                        "layoutRole": "visual"
+                        "src": "/library/uploads/eaa811a5-72e4-4514-8a8b-7480dced1a0b.webp",
+                        "alt": "民用四旋翼無人機在建築外牆附近進行巡檢",
+                        "layoutRole": "visual",
+                        "sourceAssetId": "eaa811a5-72e4-4514-8a8b-7480dced1a0b"
                       },
                       "style": {},
                       "children": []
@@ -14007,10 +14021,10 @@
                       "children": [
                         {
                           "id": "lx-919",
-                          "name": "Application",
+                          "name": "Inspection drone",
                           "type": "text",
                           "props": {
-                            "text": "Application",
+                            "text": "Inspection drone",
                             "layoutRole": "eyebrow"
                           },
                           "style": {},
@@ -14039,10 +14053,10 @@
                         },
                         {
                           "id": "lx-921",
-                          "name": "輕量化感測模組搭配飛行載具，規劃高空外牆與大型構件的巡檢路徑。",
+                          "name": "以無人機輔助巡檢難以接近的區域，蒐集可供後續複查的影像。",
                           "type": "text",
                           "props": {
-                            "text": "輕量化感測模組搭配飛行載具，規劃高空外牆與大型構件的巡檢路徑。",
+                            "text": "以無人機輔助巡檢難以接近的區域，蒐集可供後續複查的影像。",
                             "layoutRole": "body"
                           },
                           "style": {},
@@ -14063,30 +14077,30 @@
                   }
                 },
                 {
-                  "id": "lx-931",
-                  "name": "無人軌道",
+                  "id": "lx-912",
+                  "name": "吸盤式機器人",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card",
-                    "href": "/technology-rail"
+                    "layoutRole": "card"
                   },
                   "style": {},
                   "children": [
                     {
-                      "id": "lx-925",
-                      "name": "無人軌道",
+                      "id": "lx-906",
+                      "name": "吸盤式機器人",
                       "type": "image",
                       "props": {
-                        "src": "/library/generated/gemini-technology-10.png",
-                        "alt": "無人軌道",
-                        "layoutRole": "visual"
+                        "src": "/library/uploads/668c3cff-7c06-46c6-8e73-cb8349f71147.webp",
+                        "alt": "以真空吸盤附著在垂直複合材料板上的檢測機器人",
+                        "layoutRole": "visual",
+                        "sourceAssetId": "668c3cff-7c06-46c6-8e73-cb8349f71147"
                       },
                       "style": {},
                       "children": []
                     },
                     {
-                      "id": "lx-930",
-                      "name": "無人軌道內容",
+                      "id": "lx-911",
+                      "name": "吸盤式機器人內容",
                       "type": "section",
                       "props": {
                         "layoutRole": "card-copy"
@@ -14094,22 +14108,22 @@
                       "style": {},
                       "children": [
                         {
-                          "id": "lx-926",
-                          "name": "Application",
+                          "id": "lx-907",
+                          "name": "Vacuum-adhesion robot",
                           "type": "text",
                           "props": {
-                            "text": "Application",
+                            "text": "Vacuum-adhesion robot",
                             "layoutRole": "eyebrow"
                           },
                           "style": {},
                           "children": []
                         },
                         {
-                          "id": "lx-927",
-                          "name": "無人軌道",
+                          "id": "lx-908",
+                          "name": "吸盤式機器人",
                           "type": "heading",
                           "props": {
-                            "text": "無人軌道",
+                            "text": "吸盤式機器人",
                             "level": 3
                           },
                           "style": {
@@ -14126,99 +14140,11 @@
                           }
                         },
                         {
-                          "id": "lx-928",
-                          "name": "依場域配置固定軌道巡檢，記錄位置、掃描資料與異常事件。",
+                          "id": "lx-909",
+                          "name": "透過吸盤附著於適合的表面，搭載感測設備沿指定路徑巡檢。",
                           "type": "text",
                           "props": {
-                            "text": "依場域配置固定軌道巡檢，記錄位置、掃描資料與異常事件。",
-                            "layoutRole": "body"
-                          },
-                          "style": {},
-                          "children": []
-                        }
-                      ]
-                    }
-                  ],
-                  "motion": {
-                    "preset": "rise",
-                    "trigger": "entrance",
-                    "duration": 900,
-                    "delay": 0,
-                    "start": 4,
-                    "end": 70,
-                    "strength": 0.5,
-                    "easing": "smooth"
-                  }
-                },
-                {
-                  "id": "lx-938",
-                  "name": "機器手臂",
-                  "type": "section",
-                  "props": {
-                    "layoutRole": "card",
-                    "href": "/technology-robotic-arm"
-                  },
-                  "style": {},
-                  "children": [
-                    {
-                      "id": "lx-932",
-                      "name": "機器手臂",
-                      "type": "image",
-                      "props": {
-                        "src": "/library/generated/gemini-technology-10.png",
-                        "alt": "機器手臂",
-                        "layoutRole": "visual"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-937",
-                      "name": "機器手臂內容",
-                      "type": "section",
-                      "props": {
-                        "layoutRole": "card-copy"
-                      },
-                      "style": {},
-                      "children": [
-                        {
-                          "id": "lx-933",
-                          "name": "Application",
-                          "type": "text",
-                          "props": {
-                            "text": "Application",
-                            "layoutRole": "eyebrow"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
-                          "id": "lx-934",
-                          "name": "機器手臂",
-                          "type": "heading",
-                          "props": {
-                            "text": "機器手臂",
-                            "level": 3
-                          },
-                          "style": {
-                            "fontSize": 23,
-                            "lineHeight": 1.4,
-                            "fontWeight": 600,
-                            "letterSpacing": "-.035em"
-                          },
-                          "children": [],
-                          "responsive": {
-                            "mobile": {
-                              "fontSize": 21
-                            }
-                          }
-                        },
-                        {
-                          "id": "lx-935",
-                          "name": "六軸姿態規劃配合曲面工件，維持感測器與材料表面的適當距離。",
-                          "type": "text",
-                          "props": {
-                            "text": "六軸姿態規劃配合曲面工件，維持感測器與材料表面的適當距離。",
+                            "text": "透過吸盤附著於適合的表面，搭載感測設備沿指定路徑巡檢。",
                             "layoutRole": "body"
                           },
                           "style": {},
@@ -14244,19 +14170,20 @@
         },
         {
           "id": "lx-962",
-          "name": "AI損傷分析",
+          "name": "人工智慧損傷分析",
           "type": "section",
           "props": {
-            "layoutRole": "section"
+            "layoutRole": "section",
+            "anchor": "ai-damage-analysis"
           },
           "style": {},
           "children": [
             {
               "id": "lx-959",
-              "name": "Damage analysis",
+              "name": "AI-assisted damage analysis",
               "type": "text",
               "props": {
-                "text": "Damage analysis",
+                "text": "AI-assisted damage analysis",
                 "layoutRole": "eyebrow"
               },
               "style": {},
@@ -14264,10 +14191,10 @@
             },
             {
               "id": "lx-960",
-              "name": "AI損傷分析",
+              "name": "人工智慧損傷分析",
               "type": "heading",
               "props": {
-                "text": "AI損傷分析",
+                "text": "人工智慧損傷分析",
                 "level": 2
               },
               "style": {
@@ -14295,10 +14222,10 @@
             },
             {
               "id": "lx-961",
-              "name": "讓影像成為可採取行動的判讀。",
+              "name": "結合檢測訊號與影像分析，協助辨識異常位置並保留判讀資料。",
               "type": "text",
               "props": {
-                "text": "讓影像成為可採取行動的判讀。",
+                "text": "結合檢測訊號與影像分析，協助辨識異常位置並保留判讀資料。",
                 "layoutRole": "lead"
               },
               "style": {},
@@ -14306,7 +14233,7 @@
             },
             {
               "id": "lx-958",
-              "name": "AI損傷分析",
+              "name": "人工智慧損傷分析",
               "type": "grid",
               "props": {
                 "layoutRole": "cards"
@@ -14322,8 +14249,7 @@
                   "name": "智慧分析",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card",
-                    "href": "/technology-intelligent-analysis"
+                    "layoutRole": "card"
                   },
                   "style": {},
                   "children": [
@@ -14332,9 +14258,10 @@
                       "name": "智慧分析",
                       "type": "image",
                       "props": {
-                        "src": "/library/generated/gemini-wafer-inspection.png",
-                        "alt": "智慧分析",
-                        "layoutRole": "visual"
+                        "src": "/library/uploads/242823ee-e12d-41fa-9368-5df95ee8777a.webp",
+                        "alt": "工程師在工作站檢視複合材料的偽色損傷影像",
+                        "layoutRole": "visual",
+                        "sourceAssetId": "242823ee-e12d-41fa-9368-5df95ee8777a"
                       },
                       "style": {},
                       "children": []
@@ -14350,10 +14277,10 @@
                       "children": [
                         {
                           "id": "lx-945",
-                          "name": "Application",
+                          "name": "Intelligent analysis",
                           "type": "text",
                           "props": {
-                            "text": "Application",
+                            "text": "Intelligent analysis",
                             "layoutRole": "eyebrow"
                           },
                           "style": {},
@@ -14410,8 +14337,7 @@
                   "name": "穿透檢查",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card",
-                    "href": "/technology-penetration"
+                    "layoutRole": "card"
                   },
                   "style": {},
                   "children": [
@@ -14420,9 +14346,10 @@
                       "name": "穿透檢查",
                       "type": "image",
                       "props": {
-                        "src": "/library/generated/gemini-wafer-inspection.png",
-                        "alt": "穿透檢查",
-                        "layoutRole": "visual"
+                        "src": "/library/uploads/5689ed6a-177c-4335-8cfa-163ab2b6c97a.webp",
+                        "alt": "兩個量測探頭對準材料試片，旁側螢幕呈現偽色訊號",
+                        "layoutRole": "visual",
+                        "sourceAssetId": "5689ed6a-177c-4335-8cfa-163ab2b6c97a"
                       },
                       "style": {},
                       "children": []
@@ -14438,10 +14365,10 @@
                       "children": [
                         {
                           "id": "lx-952",
-                          "name": "Application",
+                          "name": "Through-material inspection",
                           "type": "text",
                           "props": {
-                            "text": "Application",
+                            "text": "Through-material inspection",
                             "layoutRole": "eyebrow"
                           },
                           "style": {},
@@ -37953,23 +37880,28 @@
             "items": [
               {
                 "label": "航太",
-                "href": "/industry-aerospace"
+                "href": "/industry-aerospace",
+                "labelEn": "Aerospace"
               },
               {
                 "label": "化工",
-                "href": "/industry-chemical"
+                "href": "/industry-chemical",
+                "labelEn": "Chemical processing"
               },
               {
                 "label": "汽車",
-                "href": "/industry-automotive"
+                "href": "/industry-automotive",
+                "labelEn": "Automotive"
               },
               {
                 "label": "建築",
-                "href": "/industry-construction"
+                "href": "/industry-construction",
+                "labelEn": "Built environment"
               },
               {
                 "label": "軍工產業",
-                "href": "/industry-defense"
+                "href": "/industry-defense",
+                "labelEn": "Defense industry"
               }
             ]
           },
@@ -37978,19 +37910,23 @@
             "items": [
               {
                 "label": "複合材料",
-                "href": "/industry-composites"
+                "href": "/industry-composites",
+                "labelEn": "Composites"
               },
               {
                 "label": "木材",
-                "href": "/industry-wood"
+                "href": "/industry-wood",
+                "labelEn": "Wood and timber"
               },
               {
                 "label": "電子與半導體",
-                "href": "/industry-electronics"
+                "href": "/industry-electronics",
+                "labelEn": "Electronics and semiconductors"
               },
               {
                 "label": "餐飲",
-                "href": "/industry-food"
+                "href": "/industry-food",
+                "labelEn": "Food and beverage"
               }
             ]
           }
@@ -38001,48 +37937,42 @@
         "href": "/technologies",
         "groups": [
           {
-            "label": "自動化",
-            "href": "/technology-automation",
+            "label": "自動化與無人載具",
+            "href": "/technologies#automation-platforms",
             "items": [
               {
-                "label": "產線品質",
-                "href": "/technology-production-quality"
+                "label": "機械手臂",
+                "href": "#"
               },
               {
-                "label": "航太維修",
-                "href": "/technology-aerospace-maintenance"
-              }
-            ]
-          },
-          {
-            "label": "無人載具",
-            "href": "/technology-unmanned",
-            "items": [
+                "label": "桌上型裝置",
+                "href": "#"
+              },
+              {
+                "label": "龍門式掃描架",
+                "href": "#"
+              },
               {
                 "label": "無人機",
-                "href": "/technology-drone"
+                "href": "#"
               },
               {
-                "label": "無人軌道",
-                "href": "/technology-rail"
-              },
-              {
-                "label": "機器手臂",
-                "href": "/technology-robotic-arm"
+                "label": "吸盤式機器人",
+                "href": "#"
               }
             ]
           },
           {
-            "label": "AI損傷分析",
-            "href": "/technology-damage-analysis",
+            "label": "人工智慧損傷分析",
+            "href": "/technologies#ai-damage-analysis",
             "items": [
               {
                 "label": "智慧分析",
-                "href": "/technology-intelligent-analysis"
+                "href": "#"
               },
               {
                 "label": "穿透檢查",
-                "href": "/technology-penetration"
+                "href": "#"
               }
             ]
           }

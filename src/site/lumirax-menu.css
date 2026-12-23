@@ -146,6 +146,18 @@
   background: #eaf2f7;
   border-color: #c7d9e6;
 }
+.lx-industry-menu-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.lx-industry-menu-name small {
+  display: block;
+  margin-top: 3px;
+  color: #526879;
+  font-size: 12px;
+  line-height: 1.35;
+  font-weight: 500;
+}
 
 .lx-industry-menu img {
   width: clamp(54px, 6vw, 89px);

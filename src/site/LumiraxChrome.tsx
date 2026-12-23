@@ -12,7 +12,7 @@ import './lumirax-menu.css';
 // previews and exported sites share the same footer without an external file.
 const whiteLogo='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(whiteLogoSvg);
 type Props={project:Project;page:Page;link:(path:string)=>string};
-type MenuLink = { label: string; href: string; description?: string };
+type MenuLink = { label: string; labelEn?: string; href: string; description?: string };
 type MenuGroup = { label: string; href?: string; image?: string; items: MenuLink[] };
 type MenuItem = MenuLink & { groups?: MenuGroup[] };
 
@@ -41,7 +41,7 @@ function MegaMenu({item, project, link}: { item: MenuItem; project: Project; lin
    {groups.flatMap(group => group.items).map(child => <li key={child.href}>
     <a href={link(child.href)}>
      {covers.get(child.href) && <img src={covers.get(child.href)} alt="" loading="lazy"/>}
-     <span>{child.label}</span><ArrowUpRight size={16} aria-hidden="true"/>
+     <span className="lx-industry-menu-name">{child.label}{typeof child.labelEn === 'string' && child.labelEn && <small lang="en">{child.labelEn}</small>}</span><ArrowUpRight size={16} aria-hidden="true"/>
     </a>
    </li>)}
   </ul> : <div className="lx-mega-grid">
@@ -49,7 +49,10 @@ function MegaMenu({item, project, link}: { item: MenuItem; project: Project; lin
     {products && assetPath(group.image) && <div className="lx-menu-product-visual"><img src={assetPath(group.image)} alt="" loading="lazy"/></div>}
     <div className="lx-menu-group-body">
      <h3>{group.href ? <a href={link(group.href)}>{group.label}</a> : group.label}</h3>
-     {group.items.map(child => {
+     {group.items.map((child, index) => {
+      if (child.href === '#') return <div key={index} className="lx-menu-entry">
+       <span className="lx-menu-link lx-menu-label">{child.label}</span>
+      </div>;
       const destination = products ? project.pages.find(p => `/${p.slug}` === child.href) : undefined;
       const sections = destination ? productSections.filter(({anchor}) => destination.nodes.some(n => n.props.anchor === anchor)) : [];
       return <div key={child.href} className="lx-menu-entry">
@@ -155,7 +158,7 @@ export function LumiraxFooter({project,link,onEdit,onReorder}:Pick<Props,'projec
     </div>)}
    </dl>
   </div>
-  {footer.showNavigation && orderedFooterNavigation(project).map(item=><div key={item.href}><h3><a href={link(item.href)}>{item.label}</a></h3>{footer.showNavigationChildren && (item.groups||[]).flatMap(group=>group.items).map(child=><a key={child.href} href={link(child.href)}>{child.label}</a>)}</div>)}</div>,
+  {footer.showNavigation && orderedFooterNavigation(project).map(item=><div key={item.href}><h3><a href={link(item.href)}>{item.label}</a></h3>{footer.showNavigationChildren && (item.groups||[]).flatMap(group=>group.items).filter(child=>child.href!=='#').map(child=><a key={child.href} href={link(child.href)}>{child.label}</a>)}</div>)}</div>,
   legal: <div className="lx-footer-bottom"><span>© {new Date().getFullYear()} {footer.legalName}</span>{footer.notice && <span>{footer.notice}</span>}{footer.privacyLabel && privacyLink !== '#' && <a href={link(privacyLink)}>{footer.privacyLabel}</a>}<button onClick={()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})} aria-label="回到頂端"><ArrowUp size={18}/></button></div>,
  };
  const {order, alignment, contactArrangement, spacing, logoWidth} = footer.layout;
