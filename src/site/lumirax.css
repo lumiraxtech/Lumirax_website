@@ -103,6 +103,32 @@
 .site-lumirax [data-lx=industry-pain] details{border:1px solid #dce6ef;border-radius:8px;margin-top:14px;padding:0 25px;background:#f6f9fc}
 .site-lumirax [data-lx=industry-pain] summary{color:#203f67;font-size:19px;gap:20px}
 .site-lumirax [data-lx=industry-pain] p{font-size:15px;max-width:1000px;line-height:1.95}
+.site-lumirax [data-lx=industry-pain-media] {
+  display: grid;
+  align-items: center;
+  gap: clamp(22px, 3.25vw, 52px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.site-lumirax [data-lx=industry-pain-video] {
+  min-width: 0;
+  margin-top: 0;
+}
+.site-lumirax [data-lx=industry-pain-video] .video-node {
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid #dce6ef;
+}
+.site-lumirax [data-lx=industry-pain-video] :is(.video-node, .video-node > div) {
+  height: auto !important;
+  aspect-ratio: 3 / 2;
+}
+.site-lumirax [data-lx=industry-pain-video] video { display: block; height: 100%; }
+.site-lumirax [data-lx=industry-pain-media] [data-lx=industry-pain] details:first-child { margin-top: 0; }
+.site-lumirax #automation-platforms [data-lx=card][id],
+.site-lumirax #ai-damage-analysis [data-lx=card][id] { scroll-margin-top: 24px; }
+@media (max-width: 800px) {
+  .site-lumirax [data-lx=industry-pain-media] { grid-template-columns: minmax(0, 1fr) !important; }
+}
 .site-lumirax [data-lx=industry-solution]{align-items:center;margin-top:48px}
 .site-lumirax [data-lx=industry-flow]{display:grid;gap:14px;min-width:0}
 .site-lumirax [data-lx=industry-flow-step]{position:relative;padding:25px 26px 25px 72px;background:#edf4fa;border:1px solid #d5e3ed;border-radius:10px}

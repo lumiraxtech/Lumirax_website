@@ -7253,29 +7253,59 @@
               "children": []
             },
             {
-              "id": "lx-ind-aerospace-8",
-              "type": "accordion",
-              "name": "航太產業痛點",
+              "id": "lx-aerospace-pain-media",
+              "type": "grid",
+              "name": "航太產業痛點圖文",
               "props": {
-                "layoutRole": "industry-pain",
-                "expanded": true,
-                "items": [
-                  {
-                    "title": "01 隱形積水與層間剝離，外觀不易察覺",
-                    "body": "雷達罩、整流罩與複材前緣內部可能出現蜂巢積水或層間剝離。表面外觀難以完整反映內部狀況，維修團隊需要可定位、可覆核的檢測資訊。"
-                  },
-                  {
-                    "title": "02 曲面與高處作業，增加檢測前置流程",
-                    "body": "機身大曲率與高處作業使探頭貼合、耦合劑準備與架設程序更加繁複；現場操作的一致性，也直接影響資料的比較與判讀。"
-                  },
-                  {
-                    "title": "03 判讀與文件分散，延長維修決策鏈",
-                    "body": "檢測圖譜、機身位置與維修手冊若分散管理，需仰賴資深人員逐項比對。大修流程需要把損傷資訊、維修索引與歷次記錄串在一起。"
-                  }
-                ]
+                "layoutRole": "industry-pain-media"
               },
               "style": {},
-              "children": []
+              "children": [
+                {
+                  "id": "lx-aerospace-pain-film",
+                  "type": "video",
+                  "name": "航太產業三大痛點動畫",
+                  "props": {
+                    "layoutRole": "industry-pain-video",
+                    "src": "/library/uploads/44a8850c-10fe-410b-8211-804fce18010d.mp4",
+                    "poster": "/library/uploads/44a8850c-10fe-410b-8211-804fce18010d-poster.webp",
+                    "sourceAssetId": "44a8850c-10fe-410b-8211-804fce18010d",
+                    "title": "航太維修三大痛點動畫：蜂巢積水與層間剝離、曲面與高處作業、判讀與維修文件分散",
+                    "height": 400,
+                    "fit": "contain",
+                    "autoplay": true,
+                    "loop": true,
+                    "controls": true
+                  },
+                  "style": {},
+                  "children": []
+                },
+                {
+                  "id": "lx-ind-aerospace-8",
+                  "type": "accordion",
+                  "name": "航太產業痛點",
+                  "props": {
+                    "layoutRole": "industry-pain",
+                    "expanded": true,
+                    "items": [
+                      {
+                        "title": "01 隱形積水與層間剝離，外觀不易察覺",
+                        "body": "雷達罩、整流罩與複材前緣內部可能出現蜂巢積水或層間剝離。表面外觀難以完整反映內部狀況，維修團隊需要可定位、可覆核的檢測資訊。"
+                      },
+                      {
+                        "title": "02 曲面與高處作業，增加檢測前置流程",
+                        "body": "機身大曲率與高處作業使探頭貼合、耦合劑準備與架設程序更加繁複；現場操作的一致性，也直接影響資料的比較與判讀。"
+                      },
+                      {
+                        "title": "03 判讀與文件分散，延長維修決策鏈",
+                        "body": "檢測圖譜、機身位置與維修手冊若分散管理，需仰賴資深人員逐項比對。大修流程需要把損傷資訊、維修索引與歷次記錄串在一起。"
+                      }
+                    ]
+                  },
+                  "style": {},
+                  "children": []
+                }
+              ]
             }
           ]
         },
@@ -13729,7 +13759,8 @@
                   "name": "機械手臂",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "anchor": "robotic-arm"
                   },
                   "style": {},
                   "children": [
@@ -13817,7 +13848,8 @@
                   "name": "桌上型裝置",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "anchor": "benchtop-scanner"
                   },
                   "style": {},
                   "children": [
@@ -13905,7 +13937,8 @@
                   "name": "龍門式掃描架",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "anchor": "gantry-scanner"
                   },
                   "style": {},
                   "children": [
@@ -13993,7 +14026,8 @@
                   "name": "無人機",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "anchor": "inspection-drone"
                   },
                   "style": {},
                   "children": [
@@ -14081,7 +14115,8 @@
                   "name": "吸盤式機器人",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "anchor": "vacuum-adhesion-robot"
                   },
                   "style": {},
                   "children": [
@@ -14169,7 +14204,8 @@
                   "name": "智慧產線設計",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "anchor": "smart-production-line"
                   },
                   "style": {},
                   "children": [
@@ -14337,7 +14373,8 @@
                   "name": "智慧分析",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "anchor": "intelligent-analysis"
                   },
                   "style": {},
                   "children": [
@@ -14425,7 +14462,8 @@
                   "name": "穿透檢查",
                   "type": "section",
                   "props": {
-                    "layoutRole": "card"
+                    "layoutRole": "card",
+                    "anchor": "through-material-inspection"
                   },
                   "style": {},
                   "children": [
@@ -36437,27 +36475,27 @@
             "items": [
               {
                 "label": "機械手臂",
-                "href": "#"
+                "href": "/technologies#robotic-arm"
               },
               {
                 "label": "桌上型裝置",
-                "href": "#"
+                "href": "/technologies#benchtop-scanner"
               },
               {
                 "label": "龍門式掃描架",
-                "href": "#"
+                "href": "/technologies#gantry-scanner"
               },
               {
                 "label": "無人機",
-                "href": "#"
+                "href": "/technologies#inspection-drone"
               },
               {
                 "label": "吸盤式機器人",
-                "href": "#"
+                "href": "/technologies#vacuum-adhesion-robot"
               },
               {
                 "label": "智慧產線設計",
-                "href": "#"
+                "href": "/technologies#smart-production-line"
               }
             ]
           },
@@ -36467,11 +36505,11 @@
             "items": [
               {
                 "label": "智慧分析",
-                "href": "#"
+                "href": "/technologies#intelligent-analysis"
               },
               {
                 "label": "穿透檢查",
-                "href": "#"
+                "href": "/technologies#through-material-inspection"
               }
             ]
           }
@@ -36570,7 +36608,7 @@
         "href": "/careers"
       },
       {
-        "label": "支援",
+        "label": "支援中心",
         "href": "/support",
         "groups": [
           {

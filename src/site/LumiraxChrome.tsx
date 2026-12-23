@@ -57,7 +57,9 @@ function MegaMenu({item, project, link}: { item: MenuItem; project: Project; lin
      </h3>
      <ul className="lx-technology-menu">
       {group.items.map((child, index) => {
-       const card = technologyCards.find(node => node.name === child.label);
+       const destinationAnchor = child.href.split('#')[1];
+       const card = technologyCards.find(node => destinationAnchor && node.props.anchor === destinationAnchor)
+        ?? technologyCards.find(node => node.name === child.label);
        const image = assetPath(card?.children.find(node => node.type === 'image')?.props.src);
        const copy = card?.children.find(node => node.props.layoutRole === 'card-copy');
        const english = child.labelEn || copy?.children.find(node => node.props.layoutRole === 'eyebrow')?.props.text;

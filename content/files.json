@@ -173473,5 +173473,15 @@
     "path": "public/library/previews/upload-48f23cfb-aa9a-4090-8667-a480587879ac.webp",
     "bytes": 29936,
     "sha256": "1f5f410e734eb6afddf3da1265b09e4d398845a448a7ec54b539b7b85700c755"
+  },
+  {
+    "path": "public/library/uploads/44a8850c-10fe-410b-8211-804fce18010d.mp4",
+    "bytes": 269291,
+    "sha256": "6e014b686ac179fdda443de1b49061644abad59abf2c21d030b2ba91e14cfd91"
+  },
+  {
+    "path": "public/library/uploads/44a8850c-10fe-410b-8211-804fce18010d-poster.webp",
+    "bytes": 38850,
+    "sha256": "5d04821f8397347b3f4fd575857d79da1ffbba18be97671f62c97d4af0a02e9a"
   }
 ]

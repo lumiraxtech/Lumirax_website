@@ -207,6 +207,7 @@
   font-weight: 600;
 }
 .lx-technology-menu a:hover { background: #eaf2f7; }
+.lx-technology-menu a > svg { flex-shrink: 0; margin-inline-start: auto; }
 .lx-technology-menu :is(img, .lx-technology-menu-icon) {
   display: grid;
   place-items: center;
