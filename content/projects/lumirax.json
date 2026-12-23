@@ -14163,6 +14163,94 @@
                     "strength": 0.5,
                     "easing": "smooth"
                   }
+                },
+                {
+                  "id": "lx-technology-smart-line",
+                  "name": "智慧產線設計",
+                  "type": "section",
+                  "props": {
+                    "layoutRole": "card"
+                  },
+                  "style": {},
+                  "children": [
+                    {
+                      "id": "lx-technology-smart-line-1",
+                      "name": "智慧產線設計",
+                      "type": "image",
+                      "props": {
+                        "layoutRole": "visual",
+                        "src": "/library/uploads/48f23cfb-aa9a-4090-8667-a480587879ac.webp",
+                        "sourceAssetId": "48f23cfb-aa9a-4090-8667-a480587879ac",
+                        "alt": "複合材料零件沿自動輸送線通過檢測工站，旁側螢幕顯示檢測影像"
+                      },
+                      "style": {},
+                      "children": []
+                    },
+                    {
+                      "id": "lx-technology-smart-line-2",
+                      "name": "智慧產線設計內容",
+                      "type": "section",
+                      "props": {
+                        "layoutRole": "card-copy"
+                      },
+                      "style": {},
+                      "children": [
+                        {
+                          "id": "lx-technology-smart-line-3",
+                          "name": "Smart production line design",
+                          "type": "text",
+                          "props": {
+                            "text": "Smart production line design",
+                            "layoutRole": "eyebrow"
+                          },
+                          "style": {},
+                          "children": []
+                        },
+                        {
+                          "id": "lx-technology-smart-line-4",
+                          "name": "智慧產線設計",
+                          "type": "heading",
+                          "props": {
+                            "text": "智慧產線設計",
+                            "level": 3
+                          },
+                          "style": {
+                            "fontSize": 23,
+                            "lineHeight": 1.4,
+                            "fontWeight": 600,
+                            "letterSpacing": "-.035em"
+                          },
+                          "children": [],
+                          "responsive": {
+                            "mobile": {
+                              "fontSize": 21
+                            }
+                          }
+                        },
+                        {
+                          "id": "lx-technology-smart-line-5",
+                          "name": "規劃上料、輸送、線上檢測與分流，把各工站的量測結果納入同一套品質追蹤流程。",
+                          "type": "text",
+                          "props": {
+                            "text": "規劃上料、輸送、線上檢測與分流，把各工站的量測結果納入同一套品質追蹤流程。",
+                            "layoutRole": "body"
+                          },
+                          "style": {},
+                          "children": []
+                        }
+                      ]
+                    }
+                  ],
+                  "motion": {
+                    "preset": "rise",
+                    "trigger": "entrance",
+                    "duration": 900,
+                    "delay": 0,
+                    "start": 4,
+                    "end": 70,
+                    "strength": 0.5,
+                    "easing": "smooth"
+                  }
                 }
               ]
             }
@@ -37958,6 +38046,10 @@
               },
               {
                 "label": "吸盤式機器人",
+                "href": "#"
+              },
+              {
+                "label": "智慧產線設計",
                 "href": "#"
               }
             ]
