@@ -21712,16 +21712,17 @@
           "name": "財務資訊",
           "type": "section",
           "props": {
-            "layoutRole": "section"
+            "layoutRole": "section",
+            "anchor": "financial-information"
           },
           "style": {},
           "children": [
             {
               "id": "lx-1477",
-              "name": "Corporate",
+              "name": "Financial information",
               "type": "text",
               "props": {
-                "text": "Corporate",
+                "text": "Financial information",
                 "layoutRole": "eyebrow"
               },
               "style": {},
@@ -21760,10 +21761,10 @@
             },
             {
               "id": "lx-1479",
-              "name": "透明、清晰且持續更新的公司資訊。",
+              "name": "查閱每月營收、營運公告、公司年報及定期財務報表。",
               "type": "text",
               "props": {
-                "text": "透明、清晰且持續更新的公司資訊。",
+                "text": "查閱每月營收、營運公告、公司年報及定期財務報表。",
                 "layoutRole": "lead"
               },
               "style": {},
@@ -21802,17 +21803,6 @@
                       "style": {},
                       "children": [
                         {
-                          "id": "lx-1458",
-                          "name": "財務資訊",
-                          "type": "text",
-                          "props": {
-                            "text": "財務資訊",
-                            "layoutRole": "eyebrow"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
                           "id": "lx-1459",
                           "name": "營運報告",
                           "type": "heading",
@@ -21835,10 +21825,10 @@
                         },
                         {
                           "id": "lx-1460",
-                          "name": "查看營運報告與相關資訊。",
+                          "name": "營運公告與每月營收的查詢專區。",
                           "type": "text",
                           "props": {
-                            "text": "查看營運報告與相關資訊。",
+                            "text": "營運公告與每月營收的查詢專區。",
                             "layoutRole": "body"
                           },
                           "style": {},
@@ -21878,17 +21868,6 @@
                       "style": {},
                       "children": [
                         {
-                          "id": "lx-1464",
-                          "name": "財務資訊",
-                          "type": "text",
-                          "props": {
-                            "text": "財務資訊",
-                            "layoutRole": "eyebrow"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
                           "id": "lx-1465",
                           "name": "公司年報",
                           "type": "heading",
@@ -21911,10 +21890,10 @@
                         },
                         {
                           "id": "lx-1466",
-                          "name": "查看公司年報與相關資訊。",
+                          "name": "依年度查詢公司年報與相關文件。",
                           "type": "text",
                           "props": {
-                            "text": "查看公司年報與相關資訊。",
+                            "text": "依年度查詢公司年報與相關文件。",
                             "layoutRole": "body"
                           },
                           "style": {},
@@ -21954,17 +21933,6 @@
                       "style": {},
                       "children": [
                         {
-                          "id": "lx-1470",
-                          "name": "財務資訊",
-                          "type": "text",
-                          "props": {
-                            "text": "財務資訊",
-                            "layoutRole": "eyebrow"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
                           "id": "lx-1471",
                           "name": "財務報表",
                           "type": "heading",
@@ -21987,10 +21955,10 @@
                         },
                         {
                           "id": "lx-1472",
-                          "name": "查看財務報表與相關資訊。",
+                          "name": "依年度與期間查詢合併財報及個體財報。",
                           "type": "text",
                           "props": {
-                            "text": "查看財務報表與相關資訊。",
+                            "text": "依年度與期間查詢合併財報及個體財報。",
                             "layoutRole": "body"
                           },
                           "style": {},
@@ -22019,16 +21987,17 @@
           "name": "股東專區",
           "type": "section",
           "props": {
-            "layoutRole": "section"
+            "layoutRole": "section",
+            "anchor": "shareholder-services"
           },
           "style": {},
           "children": [
             {
               "id": "lx-1500",
-              "name": "Corporate",
+              "name": "Shareholder services",
               "type": "text",
               "props": {
-                "text": "Corporate",
+                "text": "Shareholder services",
                 "layoutRole": "eyebrow"
               },
               "style": {},
@@ -22067,10 +22036,10 @@
             },
             {
               "id": "lx-1502",
-              "name": "透明、清晰且持續更新的公司資訊。",
+              "name": "查閱股東會、法人說明會、股利分派及股務服務資訊。",
               "type": "text",
               "props": {
-                "text": "透明、清晰且持續更新的公司資訊。",
+                "text": "查閱股東會、法人說明會、股利分派及股務服務資訊。",
                 "layoutRole": "lead"
               },
               "style": {},
@@ -22109,17 +22078,6 @@
                       "style": {},
                       "children": [
                         {
-                          "id": "lx-1481",
-                          "name": "股東專區",
-                          "type": "text",
-                          "props": {
-                            "text": "股東專區",
-                            "layoutRole": "eyebrow"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
                           "id": "lx-1482",
                           "name": "股東會",
                           "type": "heading",
@@ -22142,10 +22100,10 @@
                         },
                         {
                           "id": "lx-1483",
-                          "name": "查看股東會與相關資訊。",
+                          "name": "查詢股東會召開資訊、會前文件及會後紀錄。",
                           "type": "text",
                           "props": {
-                            "text": "查看股東會與相關資訊。",
+                            "text": "查詢股東會召開資訊、會前文件及會後紀錄。",
                             "layoutRole": "body"
                           },
                           "style": {},
@@ -22185,17 +22143,6 @@
                       "style": {},
                       "children": [
                         {
-                          "id": "lx-1487",
-                          "name": "股東專區",
-                          "type": "text",
-                          "props": {
-                            "text": "股東專區",
-                            "layoutRole": "eyebrow"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
                           "id": "lx-1488",
                           "name": "法說會",
                           "type": "heading",
@@ -22218,10 +22165,10 @@
                         },
                         {
                           "id": "lx-1489",
-                          "name": "查看法說會與相關資訊。",
+                          "name": "查詢法人說明會的活動資訊、簡報與影音資料。",
                           "type": "text",
                           "props": {
-                            "text": "查看法說會與相關資訊。",
+                            "text": "查詢法人說明會的活動資訊、簡報與影音資料。",
                             "layoutRole": "body"
                           },
                           "style": {},
@@ -22261,17 +22208,6 @@
                       "style": {},
                       "children": [
                         {
-                          "id": "lx-1493",
-                          "name": "股東專區",
-                          "type": "text",
-                          "props": {
-                            "text": "股東專區",
-                            "layoutRole": "eyebrow"
-                          },
-                          "style": {},
-                          "children": []
-                        },
-                        {
                           "id": "lx-1494",
                           "name": "相關資訊",
                           "type": "heading",
@@ -22294,10 +22230,10 @@
                         },
                         {
                           "id": "lx-1495",
-                          "name": "查看相關資訊與相關資訊。",
+                          "name": "查詢股利分派與股務服務資訊。",
                           "type": "text",
                           "props": {
-                            "text": "查看相關資訊與相關資訊。",
+                            "text": "查詢股利分派與股務服務資訊。",
                             "layoutRole": "body"
                           },
                           "style": {},
@@ -24780,49 +24716,16 @@
                 },
                 {
                   "id": "lx-1646",
-                  "name": "資訊揭露專區｜正式文件、日期與內容待公司提供。",
+                  "name": "營運公告與每月營收的查詢專區。",
                   "type": "text",
                   "props": {
-                    "text": "資訊揭露專區｜正式文件、日期與內容待公司提供。",
+                    "text": "營運公告與每月營收的查詢專區。",
                     "layoutRole": "lead"
-                  },
-                  "style": {},
-                  "children": []
-                },
-                {
-                  "id": "lx-1647",
-                  "name": "向下探索 ↓",
-                  "type": "text",
-                  "props": {
-                    "text": "向下探索 ↓",
-                    "layoutRole": "scroll-cue"
                   },
                   "style": {},
                   "children": []
                 }
               ]
-            },
-            {
-              "id": "lx-1649",
-              "name": "營運報告",
-              "type": "image",
-              "props": {
-                "src": "/library/generated/gemini-technology-42.jpeg",
-                "alt": "營運報告",
-                "layoutRole": "intro-image"
-              },
-              "style": {},
-              "children": [],
-              "motion": {
-                "preset": "parallax",
-                "trigger": "scroll",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
-              }
             }
           ]
         },
@@ -24831,27 +24734,17 @@
           "name": "營運報告資料一覽",
           "type": "section",
           "props": {
-            "layoutRole": "section"
+            "layoutRole": "section",
+            "anchor": "disclosure-operations"
           },
           "style": {},
           "children": [
             {
-              "id": "lx-1663",
-              "name": "Information center",
-              "type": "text",
-              "props": {
-                "text": "Information center",
-                "layoutRole": "eyebrow"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1664",
-              "name": "營運報告資料一覽",
+              "id": "lx-operations-1-heading",
+              "name": "每月營收",
               "type": "heading",
               "props": {
-                "text": "營運報告資料一覽",
+                "text": "每月營收",
                 "level": 2
               },
               "style": {
@@ -24865,222 +24758,37 @@
                 "mobile": {
                   "fontSize": 29
                 }
-              },
-              "motion": {
-                "preset": "rise",
-                "trigger": "entrance",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
               }
             },
             {
-              "id": "lx-1665",
-              "name": "本頁先提供可編輯的文件與資訊展示布局。",
-              "type": "text",
+              "id": "lx-operations-1-table",
+              "name": "每月營收表格",
+              "type": "section",
               "props": {
-                "text": "本頁先提供可編輯的文件與資訊展示布局。",
-                "layoutRole": "lead"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1661",
-              "name": "文件分類",
-              "type": "grid",
-              "props": {
-                "layoutRole": "cards"
-              },
-              "style": {
-                "display": "grid",
-                "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
-                "gap": 26
-              },
-              "children": [
-                {
-                  "id": "lx-1655",
-                  "name": "最新資料",
-                  "type": "section",
-                  "props": {
-                    "layoutRole": "document-card"
-                  },
-                  "style": {},
-                  "children": [
-                    {
-                      "id": "lx-1651",
-                      "name": "Latest / 待上架",
-                      "type": "text",
-                      "props": {
-                        "text": "Latest / 待上架",
-                        "layoutRole": "eyebrow"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1652",
-                      "name": "最新營運報告",
-                      "type": "heading",
-                      "props": {
-                        "text": "最新營運報告",
-                        "level": 3
-                      },
-                      "style": {
-                        "fontSize": 23,
-                        "lineHeight": 1.4,
-                        "fontWeight": 600,
-                        "letterSpacing": "-.035em"
-                      },
-                      "children": [],
-                      "responsive": {
-                        "mobile": {
-                          "fontSize": 21
-                        }
-                      }
-                    },
-                    {
-                      "id": "lx-1653",
-                      "name": "目前尚未提供正式文件。核定後可在此放入摘要、日期與 PDF 下載。",
-                      "type": "text",
-                      "props": {
-                        "text": "目前尚未提供正式文件。核定後可在此放入摘要、日期與 PDF 下載。",
-                        "layoutRole": "body"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1654",
-                      "name": "聯絡公司窗口",
-                      "type": "button",
-                      "props": {
-                        "text": "聯絡公司窗口",
-                        "href": "/contact",
-                        "layoutRole": "secondary"
-                      },
-                      "style": {},
-                      "children": []
-                    }
-                  ]
-                },
-                {
-                  "id": "lx-1660",
-                  "name": "歷年資料",
-                  "type": "section",
-                  "props": {
-                    "layoutRole": "document-card"
-                  },
-                  "style": {},
-                  "children": [
-                    {
-                      "id": "lx-1656",
-                      "name": "Archive / 示範分類",
-                      "type": "text",
-                      "props": {
-                        "text": "Archive / 示範分類",
-                        "layoutRole": "eyebrow"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1657",
-                      "name": "歷年營運報告",
-                      "type": "heading",
-                      "props": {
-                        "text": "歷年營運報告",
-                        "level": 3
-                      },
-                      "style": {
-                        "fontSize": 23,
-                        "lineHeight": 1.4,
-                        "fontWeight": 600,
-                        "letterSpacing": "-.035em"
-                      },
-                      "children": [],
-                      "responsive": {
-                        "mobile": {
-                          "fontSize": 21
-                        }
-                      }
-                    },
-                    {
-                      "id": "lx-1658",
-                      "name": "示範：依年度整理資料；不以虛構財務數字或未核定文件作為正式揭露。",
-                      "type": "text",
-                      "props": {
-                        "text": "示範：依年度整理資料；不以虛構財務數字或未核定文件作為正式揭露。",
-                        "layoutRole": "body"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1659",
-                      "name": "歷年資料分類",
-                      "type": "accordion",
-                      "props": {
-                        "items": [
-                          {
-                            "title": "2026 年度｜資料待補",
-                            "body": "正式文件、會議日期與下載連結尚未提供。"
-                          },
-                          {
-                            "title": "歷年資料｜待建立",
-                            "body": "可於編輯器新增年度分類與對應文件。"
-                          }
-                        ]
-                      },
-                      "style": {},
-                      "children": []
-                    }
-                  ]
+                "layoutRole": "comparison-table",
+                "table": {
+                  "label": "每月營收",
+                  "columns": [
+                    "年度",
+                    "月份",
+                    "當月營收",
+                    "年增率",
+                    "累計營收",
+                    "公告文件"
+                  ],
+                  "rows": [],
+                  "emptyMessage": "目前尚無月營收資料。"
                 }
-              ]
-            },
-            {
-              "id": "lx-1662",
-              "name": "示範資料架構；尚無正式財務揭露、股東會或法說會公告。",
-              "type": "text",
-              "props": {
-                "text": "示範資料架構；尚無正式財務揭露、股東會或法說會公告。",
-                "layoutRole": "demo-note"
-              },
-              "style": {},
-              "children": []
-            }
-          ]
-        },
-        {
-          "id": "lx-1672",
-          "name": "下一個檢測挑戰，從對話開始",
-          "type": "section",
-          "props": {
-            "layoutRole": "cta"
-          },
-          "style": {},
-          "children": [
-            {
-              "id": "lx-1669",
-              "name": "Start a conversation",
-              "type": "text",
-              "props": {
-                "text": "Start a conversation",
-                "layoutRole": "eyebrow"
               },
               "style": {},
               "children": []
             },
             {
-              "id": "lx-1670",
-              "name": "下一個檢測挑戰，從對話開始",
+              "id": "lx-operations-2-heading",
+              "name": "營運公告",
               "type": "heading",
               "props": {
-                "text": "下一個檢測挑戰，從對話開始",
+                "text": "營運公告",
                 "level": 2
               },
               "style": {
@@ -25094,49 +24802,25 @@
                 "mobile": {
                   "fontSize": 29
                 }
-              },
-              "motion": {
-                "preset": "rise",
-                "trigger": "entrance",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
               }
             },
             {
-              "id": "lx-1671",
-              "name": "告訴我們材料、場域與檢測目標，一起規劃適合的驗證路徑。",
-              "type": "text",
+              "id": "lx-operations-2-table",
+              "name": "營運公告表格",
+              "type": "section",
               "props": {
-                "text": "告訴我們材料、場域與檢測目標，一起規劃適合的驗證路徑。",
-                "layoutRole": "lead"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1667",
-              "name": "與洸研討論需求",
-              "type": "button",
-              "props": {
-                "text": "與洸研討論需求",
-                "href": "/inquiry",
-                "layoutRole": "primary"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1668",
-              "name": "探索合作可能",
-              "type": "button",
-              "props": {
-                "text": "探索合作可能",
-                "href": "/partnership",
-                "layoutRole": "secondary"
+                "layoutRole": "comparison-table",
+                "table": {
+                  "label": "營運公告",
+                  "columns": [
+                    "期間",
+                    "公告日期",
+                    "公告名稱",
+                    "公告文件"
+                  ],
+                  "rows": [],
+                  "emptyMessage": "目前尚無營運公告。"
+                }
               },
               "style": {},
               "children": []
@@ -25146,7 +24830,7 @@
       ],
       "seo": {
         "title": "營運報告｜洸研科技 Lumirax",
-        "description": "洸研科技營運報告。亞太赫茲檢測、多模態資料與智慧分析的完整檢測服務。",
+        "description": "營運公告與每月營收的查詢專區。",
         "noindex": true
       },
       "locale": "zh-Hant",
@@ -25209,49 +24893,16 @@
                 },
                 {
                   "id": "lx-1675",
-                  "name": "資訊揭露專區｜正式文件、日期與內容待公司提供。",
+                  "name": "依年度查詢公司年報與相關文件。",
                   "type": "text",
                   "props": {
-                    "text": "資訊揭露專區｜正式文件、日期與內容待公司提供。",
+                    "text": "依年度查詢公司年報與相關文件。",
                     "layoutRole": "lead"
-                  },
-                  "style": {},
-                  "children": []
-                },
-                {
-                  "id": "lx-1676",
-                  "name": "向下探索 ↓",
-                  "type": "text",
-                  "props": {
-                    "text": "向下探索 ↓",
-                    "layoutRole": "scroll-cue"
                   },
                   "style": {},
                   "children": []
                 }
               ]
-            },
-            {
-              "id": "lx-1678",
-              "name": "公司年報",
-              "type": "image",
-              "props": {
-                "src": "/library/generated/gemini-technology-42.jpeg",
-                "alt": "公司年報",
-                "layoutRole": "intro-image"
-              },
-              "style": {},
-              "children": [],
-              "motion": {
-                "preset": "parallax",
-                "trigger": "scroll",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
-              }
             }
           ]
         },
@@ -25260,27 +24911,17 @@
           "name": "公司年報資料一覽",
           "type": "section",
           "props": {
-            "layoutRole": "section"
+            "layoutRole": "section",
+            "anchor": "disclosure-annual-reports"
           },
           "style": {},
           "children": [
             {
-              "id": "lx-1692",
-              "name": "Information center",
-              "type": "text",
-              "props": {
-                "text": "Information center",
-                "layoutRole": "eyebrow"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1693",
-              "name": "公司年報資料一覽",
+              "id": "lx-annual-reports-1-heading",
+              "name": "公司年報一覽",
               "type": "heading",
               "props": {
-                "text": "公司年報資料一覽",
+                "text": "公司年報一覽",
                 "level": 2
               },
               "style": {
@@ -25294,278 +24935,25 @@
                 "mobile": {
                   "fontSize": 29
                 }
-              },
-              "motion": {
-                "preset": "rise",
-                "trigger": "entrance",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
               }
             },
             {
-              "id": "lx-1694",
-              "name": "本頁先提供可編輯的文件與資訊展示布局。",
-              "type": "text",
+              "id": "lx-annual-reports-1-table",
+              "name": "公司年報一覽表格",
+              "type": "section",
               "props": {
-                "text": "本頁先提供可編輯的文件與資訊展示布局。",
-                "layoutRole": "lead"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1690",
-              "name": "文件分類",
-              "type": "grid",
-              "props": {
-                "layoutRole": "cards"
-              },
-              "style": {
-                "display": "grid",
-                "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
-                "gap": 26
-              },
-              "children": [
-                {
-                  "id": "lx-1684",
-                  "name": "最新資料",
-                  "type": "section",
-                  "props": {
-                    "layoutRole": "document-card"
-                  },
-                  "style": {},
-                  "children": [
-                    {
-                      "id": "lx-1680",
-                      "name": "Latest / 待上架",
-                      "type": "text",
-                      "props": {
-                        "text": "Latest / 待上架",
-                        "layoutRole": "eyebrow"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1681",
-                      "name": "最新公司年報",
-                      "type": "heading",
-                      "props": {
-                        "text": "最新公司年報",
-                        "level": 3
-                      },
-                      "style": {
-                        "fontSize": 23,
-                        "lineHeight": 1.4,
-                        "fontWeight": 600,
-                        "letterSpacing": "-.035em"
-                      },
-                      "children": [],
-                      "responsive": {
-                        "mobile": {
-                          "fontSize": 21
-                        }
-                      }
-                    },
-                    {
-                      "id": "lx-1682",
-                      "name": "目前尚未提供正式文件。核定後可在此放入摘要、日期與 PDF 下載。",
-                      "type": "text",
-                      "props": {
-                        "text": "目前尚未提供正式文件。核定後可在此放入摘要、日期與 PDF 下載。",
-                        "layoutRole": "body"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1683",
-                      "name": "聯絡公司窗口",
-                      "type": "button",
-                      "props": {
-                        "text": "聯絡公司窗口",
-                        "href": "/contact",
-                        "layoutRole": "secondary"
-                      },
-                      "style": {},
-                      "children": []
-                    }
-                  ]
-                },
-                {
-                  "id": "lx-1689",
-                  "name": "歷年資料",
-                  "type": "section",
-                  "props": {
-                    "layoutRole": "document-card"
-                  },
-                  "style": {},
-                  "children": [
-                    {
-                      "id": "lx-1685",
-                      "name": "Archive / 示範分類",
-                      "type": "text",
-                      "props": {
-                        "text": "Archive / 示範分類",
-                        "layoutRole": "eyebrow"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1686",
-                      "name": "歷年公司年報",
-                      "type": "heading",
-                      "props": {
-                        "text": "歷年公司年報",
-                        "level": 3
-                      },
-                      "style": {
-                        "fontSize": 23,
-                        "lineHeight": 1.4,
-                        "fontWeight": 600,
-                        "letterSpacing": "-.035em"
-                      },
-                      "children": [],
-                      "responsive": {
-                        "mobile": {
-                          "fontSize": 21
-                        }
-                      }
-                    },
-                    {
-                      "id": "lx-1687",
-                      "name": "示範：依年度整理資料；不以虛構財務數字或未核定文件作為正式揭露。",
-                      "type": "text",
-                      "props": {
-                        "text": "示範：依年度整理資料；不以虛構財務數字或未核定文件作為正式揭露。",
-                        "layoutRole": "body"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1688",
-                      "name": "歷年資料分類",
-                      "type": "accordion",
-                      "props": {
-                        "items": [
-                          {
-                            "title": "2026 年度｜資料待補",
-                            "body": "正式文件、會議日期與下載連結尚未提供。"
-                          },
-                          {
-                            "title": "歷年資料｜待建立",
-                            "body": "可於編輯器新增年度分類與對應文件。"
-                          }
-                        ]
-                      },
-                      "style": {},
-                      "children": []
-                    }
-                  ]
+                "layoutRole": "comparison-table",
+                "table": {
+                  "label": "公司年報一覽",
+                  "columns": [
+                    "年度",
+                    "文件名稱",
+                    "公告日期",
+                    "年報文件"
+                  ],
+                  "rows": [],
+                  "emptyMessage": "目前尚無公司年報。"
                 }
-              ]
-            },
-            {
-              "id": "lx-1691",
-              "name": "示範資料架構；尚無正式財務揭露、股東會或法說會公告。",
-              "type": "text",
-              "props": {
-                "text": "示範資料架構；尚無正式財務揭露、股東會或法說會公告。",
-                "layoutRole": "demo-note"
-              },
-              "style": {},
-              "children": []
-            }
-          ]
-        },
-        {
-          "id": "lx-1701",
-          "name": "下一個檢測挑戰，從對話開始",
-          "type": "section",
-          "props": {
-            "layoutRole": "cta"
-          },
-          "style": {},
-          "children": [
-            {
-              "id": "lx-1698",
-              "name": "Start a conversation",
-              "type": "text",
-              "props": {
-                "text": "Start a conversation",
-                "layoutRole": "eyebrow"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1699",
-              "name": "下一個檢測挑戰，從對話開始",
-              "type": "heading",
-              "props": {
-                "text": "下一個檢測挑戰，從對話開始",
-                "level": 2
-              },
-              "style": {
-                "fontSize": 42,
-                "lineHeight": 1.4,
-                "fontWeight": 600,
-                "letterSpacing": "-.035em"
-              },
-              "children": [],
-              "responsive": {
-                "mobile": {
-                  "fontSize": 29
-                }
-              },
-              "motion": {
-                "preset": "rise",
-                "trigger": "entrance",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
-              }
-            },
-            {
-              "id": "lx-1700",
-              "name": "告訴我們材料、場域與檢測目標，一起規劃適合的驗證路徑。",
-              "type": "text",
-              "props": {
-                "text": "告訴我們材料、場域與檢測目標，一起規劃適合的驗證路徑。",
-                "layoutRole": "lead"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1696",
-              "name": "與洸研討論需求",
-              "type": "button",
-              "props": {
-                "text": "與洸研討論需求",
-                "href": "/inquiry",
-                "layoutRole": "primary"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1697",
-              "name": "探索合作可能",
-              "type": "button",
-              "props": {
-                "text": "探索合作可能",
-                "href": "/partnership",
-                "layoutRole": "secondary"
               },
               "style": {},
               "children": []
@@ -25575,7 +24963,7 @@
       ],
       "seo": {
         "title": "公司年報｜洸研科技 Lumirax",
-        "description": "洸研科技公司年報。亞太赫茲檢測、多模態資料與智慧分析的完整檢測服務。",
+        "description": "依年度查詢公司年報與相關文件。",
         "noindex": true
       },
       "locale": "zh-Hant",
@@ -25638,49 +25026,16 @@
                 },
                 {
                   "id": "lx-1704",
-                  "name": "資訊揭露專區｜正式文件、日期與內容待公司提供。",
+                  "name": "依年度與期間查詢合併財報及個體財報。",
                   "type": "text",
                   "props": {
-                    "text": "資訊揭露專區｜正式文件、日期與內容待公司提供。",
+                    "text": "依年度與期間查詢合併財報及個體財報。",
                     "layoutRole": "lead"
-                  },
-                  "style": {},
-                  "children": []
-                },
-                {
-                  "id": "lx-1705",
-                  "name": "向下探索 ↓",
-                  "type": "text",
-                  "props": {
-                    "text": "向下探索 ↓",
-                    "layoutRole": "scroll-cue"
                   },
                   "style": {},
                   "children": []
                 }
               ]
-            },
-            {
-              "id": "lx-1707",
-              "name": "財務報表",
-              "type": "image",
-              "props": {
-                "src": "/library/generated/gemini-technology-42.jpeg",
-                "alt": "財務報表",
-                "layoutRole": "intro-image"
-              },
-              "style": {},
-              "children": [],
-              "motion": {
-                "preset": "parallax",
-                "trigger": "scroll",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
-              }
             }
           ]
         },
@@ -25689,27 +25044,17 @@
           "name": "財務報表資料一覽",
           "type": "section",
           "props": {
-            "layoutRole": "section"
+            "layoutRole": "section",
+            "anchor": "disclosure-financial-statements"
           },
           "style": {},
           "children": [
             {
-              "id": "lx-1721",
-              "name": "Information center",
-              "type": "text",
-              "props": {
-                "text": "Information center",
-                "layoutRole": "eyebrow"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1722",
-              "name": "財務報表資料一覽",
+              "id": "lx-financial-statements-1-heading",
+              "name": "定期財務報表",
               "type": "heading",
               "props": {
-                "text": "財務報表資料一覽",
+                "text": "定期財務報表",
                 "level": 2
               },
               "style": {
@@ -25723,278 +25068,26 @@
                 "mobile": {
                   "fontSize": 29
                 }
-              },
-              "motion": {
-                "preset": "rise",
-                "trigger": "entrance",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
               }
             },
             {
-              "id": "lx-1723",
-              "name": "本頁先提供可編輯的文件與資訊展示布局。",
-              "type": "text",
+              "id": "lx-financial-statements-1-table",
+              "name": "定期財務報表表格",
+              "type": "section",
               "props": {
-                "text": "本頁先提供可編輯的文件與資訊展示布局。",
-                "layoutRole": "lead"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1719",
-              "name": "文件分類",
-              "type": "grid",
-              "props": {
-                "layoutRole": "cards"
-              },
-              "style": {
-                "display": "grid",
-                "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
-                "gap": 26
-              },
-              "children": [
-                {
-                  "id": "lx-1713",
-                  "name": "最新資料",
-                  "type": "section",
-                  "props": {
-                    "layoutRole": "document-card"
-                  },
-                  "style": {},
-                  "children": [
-                    {
-                      "id": "lx-1709",
-                      "name": "Latest / 待上架",
-                      "type": "text",
-                      "props": {
-                        "text": "Latest / 待上架",
-                        "layoutRole": "eyebrow"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1710",
-                      "name": "最新財務報表",
-                      "type": "heading",
-                      "props": {
-                        "text": "最新財務報表",
-                        "level": 3
-                      },
-                      "style": {
-                        "fontSize": 23,
-                        "lineHeight": 1.4,
-                        "fontWeight": 600,
-                        "letterSpacing": "-.035em"
-                      },
-                      "children": [],
-                      "responsive": {
-                        "mobile": {
-                          "fontSize": 21
-                        }
-                      }
-                    },
-                    {
-                      "id": "lx-1711",
-                      "name": "目前尚未提供正式文件。核定後可在此放入摘要、日期與 PDF 下載。",
-                      "type": "text",
-                      "props": {
-                        "text": "目前尚未提供正式文件。核定後可在此放入摘要、日期與 PDF 下載。",
-                        "layoutRole": "body"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1712",
-                      "name": "聯絡公司窗口",
-                      "type": "button",
-                      "props": {
-                        "text": "聯絡公司窗口",
-                        "href": "/contact",
-                        "layoutRole": "secondary"
-                      },
-                      "style": {},
-                      "children": []
-                    }
-                  ]
-                },
-                {
-                  "id": "lx-1718",
-                  "name": "歷年資料",
-                  "type": "section",
-                  "props": {
-                    "layoutRole": "document-card"
-                  },
-                  "style": {},
-                  "children": [
-                    {
-                      "id": "lx-1714",
-                      "name": "Archive / 示範分類",
-                      "type": "text",
-                      "props": {
-                        "text": "Archive / 示範分類",
-                        "layoutRole": "eyebrow"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1715",
-                      "name": "歷年財務報表",
-                      "type": "heading",
-                      "props": {
-                        "text": "歷年財務報表",
-                        "level": 3
-                      },
-                      "style": {
-                        "fontSize": 23,
-                        "lineHeight": 1.4,
-                        "fontWeight": 600,
-                        "letterSpacing": "-.035em"
-                      },
-                      "children": [],
-                      "responsive": {
-                        "mobile": {
-                          "fontSize": 21
-                        }
-                      }
-                    },
-                    {
-                      "id": "lx-1716",
-                      "name": "示範：依年度整理資料；不以虛構財務數字或未核定文件作為正式揭露。",
-                      "type": "text",
-                      "props": {
-                        "text": "示範：依年度整理資料；不以虛構財務數字或未核定文件作為正式揭露。",
-                        "layoutRole": "body"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1717",
-                      "name": "歷年資料分類",
-                      "type": "accordion",
-                      "props": {
-                        "items": [
-                          {
-                            "title": "2026 年度｜資料待補",
-                            "body": "正式文件、會議日期與下載連結尚未提供。"
-                          },
-                          {
-                            "title": "歷年資料｜待建立",
-                            "body": "可於編輯器新增年度分類與對應文件。"
-                          }
-                        ]
-                      },
-                      "style": {},
-                      "children": []
-                    }
-                  ]
+                "layoutRole": "comparison-table",
+                "table": {
+                  "label": "定期財務報表",
+                  "columns": [
+                    "年度",
+                    "報告期間",
+                    "合併財務報表",
+                    "個體財務報表",
+                    "公告日期"
+                  ],
+                  "rows": [],
+                  "emptyMessage": "目前尚無財務報表。"
                 }
-              ]
-            },
-            {
-              "id": "lx-1720",
-              "name": "示範資料架構；尚無正式財務揭露、股東會或法說會公告。",
-              "type": "text",
-              "props": {
-                "text": "示範資料架構；尚無正式財務揭露、股東會或法說會公告。",
-                "layoutRole": "demo-note"
-              },
-              "style": {},
-              "children": []
-            }
-          ]
-        },
-        {
-          "id": "lx-1730",
-          "name": "下一個檢測挑戰，從對話開始",
-          "type": "section",
-          "props": {
-            "layoutRole": "cta"
-          },
-          "style": {},
-          "children": [
-            {
-              "id": "lx-1727",
-              "name": "Start a conversation",
-              "type": "text",
-              "props": {
-                "text": "Start a conversation",
-                "layoutRole": "eyebrow"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1728",
-              "name": "下一個檢測挑戰，從對話開始",
-              "type": "heading",
-              "props": {
-                "text": "下一個檢測挑戰，從對話開始",
-                "level": 2
-              },
-              "style": {
-                "fontSize": 42,
-                "lineHeight": 1.4,
-                "fontWeight": 600,
-                "letterSpacing": "-.035em"
-              },
-              "children": [],
-              "responsive": {
-                "mobile": {
-                  "fontSize": 29
-                }
-              },
-              "motion": {
-                "preset": "rise",
-                "trigger": "entrance",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
-              }
-            },
-            {
-              "id": "lx-1729",
-              "name": "告訴我們材料、場域與檢測目標，一起規劃適合的驗證路徑。",
-              "type": "text",
-              "props": {
-                "text": "告訴我們材料、場域與檢測目標，一起規劃適合的驗證路徑。",
-                "layoutRole": "lead"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1725",
-              "name": "與洸研討論需求",
-              "type": "button",
-              "props": {
-                "text": "與洸研討論需求",
-                "href": "/inquiry",
-                "layoutRole": "primary"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1726",
-              "name": "探索合作可能",
-              "type": "button",
-              "props": {
-                "text": "探索合作可能",
-                "href": "/partnership",
-                "layoutRole": "secondary"
               },
               "style": {},
               "children": []
@@ -26004,7 +25097,7 @@
       ],
       "seo": {
         "title": "財務報表｜洸研科技 Lumirax",
-        "description": "洸研科技財務報表。亞太赫茲檢測、多模態資料與智慧分析的完整檢測服務。",
+        "description": "依年度與期間查詢合併財報及個體財報。",
         "noindex": true
       },
       "locale": "zh-Hant",
@@ -26035,10 +25128,10 @@
               "children": [
                 {
                   "id": "lx-1731",
-                  "name": "Investor relations",
+                  "name": "Shareholder services",
                   "type": "text",
                   "props": {
-                    "text": "Investor relations",
+                    "text": "Shareholder services",
                     "layoutRole": "eyebrow"
                   },
                   "style": {},
@@ -26067,49 +25160,16 @@
                 },
                 {
                   "id": "lx-1733",
-                  "name": "資訊揭露專區｜正式文件、日期與內容待公司提供。",
+                  "name": "查詢股東會召開資訊、會前文件及會後紀錄。",
                   "type": "text",
                   "props": {
-                    "text": "資訊揭露專區｜正式文件、日期與內容待公司提供。",
+                    "text": "查詢股東會召開資訊、會前文件及會後紀錄。",
                     "layoutRole": "lead"
-                  },
-                  "style": {},
-                  "children": []
-                },
-                {
-                  "id": "lx-1734",
-                  "name": "向下探索 ↓",
-                  "type": "text",
-                  "props": {
-                    "text": "向下探索 ↓",
-                    "layoutRole": "scroll-cue"
                   },
                   "style": {},
                   "children": []
                 }
               ]
-            },
-            {
-              "id": "lx-1736",
-              "name": "股東會",
-              "type": "image",
-              "props": {
-                "src": "/library/generated/gemini-technology-42.jpeg",
-                "alt": "股東會",
-                "layoutRole": "intro-image"
-              },
-              "style": {},
-              "children": [],
-              "motion": {
-                "preset": "parallax",
-                "trigger": "scroll",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
-              }
             }
           ]
         },
@@ -26118,27 +25178,17 @@
           "name": "股東會資料一覽",
           "type": "section",
           "props": {
-            "layoutRole": "section"
+            "layoutRole": "section",
+            "anchor": "disclosure-shareholder-meetings"
           },
           "style": {},
           "children": [
             {
-              "id": "lx-1750",
-              "name": "Information center",
-              "type": "text",
-              "props": {
-                "text": "Information center",
-                "layoutRole": "eyebrow"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1751",
-              "name": "股東會資料一覽",
+              "id": "lx-shareholder-meetings-1-heading",
+              "name": "股東會文件",
               "type": "heading",
               "props": {
-                "text": "股東會資料一覽",
+                "text": "股東會文件",
                 "level": 2
               },
               "style": {
@@ -26152,278 +25202,26 @@
                 "mobile": {
                   "fontSize": 29
                 }
-              },
-              "motion": {
-                "preset": "rise",
-                "trigger": "entrance",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
               }
             },
             {
-              "id": "lx-1752",
-              "name": "本頁先提供可編輯的文件與資訊展示布局。",
-              "type": "text",
+              "id": "lx-shareholder-meetings-1-table",
+              "name": "股東會文件表格",
+              "type": "section",
               "props": {
-                "text": "本頁先提供可編輯的文件與資訊展示布局。",
-                "layoutRole": "lead"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1748",
-              "name": "文件分類",
-              "type": "grid",
-              "props": {
-                "layoutRole": "cards"
-              },
-              "style": {
-                "display": "grid",
-                "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
-                "gap": 26
-              },
-              "children": [
-                {
-                  "id": "lx-1742",
-                  "name": "最新資料",
-                  "type": "section",
-                  "props": {
-                    "layoutRole": "document-card"
-                  },
-                  "style": {},
-                  "children": [
-                    {
-                      "id": "lx-1738",
-                      "name": "Latest / 待上架",
-                      "type": "text",
-                      "props": {
-                        "text": "Latest / 待上架",
-                        "layoutRole": "eyebrow"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1739",
-                      "name": "最新股東會",
-                      "type": "heading",
-                      "props": {
-                        "text": "最新股東會",
-                        "level": 3
-                      },
-                      "style": {
-                        "fontSize": 23,
-                        "lineHeight": 1.4,
-                        "fontWeight": 600,
-                        "letterSpacing": "-.035em"
-                      },
-                      "children": [],
-                      "responsive": {
-                        "mobile": {
-                          "fontSize": 21
-                        }
-                      }
-                    },
-                    {
-                      "id": "lx-1740",
-                      "name": "目前尚未提供正式文件。核定後可在此放入摘要、日期與 PDF 下載。",
-                      "type": "text",
-                      "props": {
-                        "text": "目前尚未提供正式文件。核定後可在此放入摘要、日期與 PDF 下載。",
-                        "layoutRole": "body"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1741",
-                      "name": "聯絡公司窗口",
-                      "type": "button",
-                      "props": {
-                        "text": "聯絡公司窗口",
-                        "href": "/contact",
-                        "layoutRole": "secondary"
-                      },
-                      "style": {},
-                      "children": []
-                    }
-                  ]
-                },
-                {
-                  "id": "lx-1747",
-                  "name": "歷年資料",
-                  "type": "section",
-                  "props": {
-                    "layoutRole": "document-card"
-                  },
-                  "style": {},
-                  "children": [
-                    {
-                      "id": "lx-1743",
-                      "name": "Archive / 示範分類",
-                      "type": "text",
-                      "props": {
-                        "text": "Archive / 示範分類",
-                        "layoutRole": "eyebrow"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1744",
-                      "name": "歷年股東會",
-                      "type": "heading",
-                      "props": {
-                        "text": "歷年股東會",
-                        "level": 3
-                      },
-                      "style": {
-                        "fontSize": 23,
-                        "lineHeight": 1.4,
-                        "fontWeight": 600,
-                        "letterSpacing": "-.035em"
-                      },
-                      "children": [],
-                      "responsive": {
-                        "mobile": {
-                          "fontSize": 21
-                        }
-                      }
-                    },
-                    {
-                      "id": "lx-1745",
-                      "name": "示範：依年度整理資料；不以虛構財務數字或未核定文件作為正式揭露。",
-                      "type": "text",
-                      "props": {
-                        "text": "示範：依年度整理資料；不以虛構財務數字或未核定文件作為正式揭露。",
-                        "layoutRole": "body"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1746",
-                      "name": "歷年資料分類",
-                      "type": "accordion",
-                      "props": {
-                        "items": [
-                          {
-                            "title": "2026 年度｜資料待補",
-                            "body": "正式文件、會議日期與下載連結尚未提供。"
-                          },
-                          {
-                            "title": "歷年資料｜待建立",
-                            "body": "可於編輯器新增年度分類與對應文件。"
-                          }
-                        ]
-                      },
-                      "style": {},
-                      "children": []
-                    }
-                  ]
+                "layoutRole": "comparison-table",
+                "table": {
+                  "label": "股東會文件",
+                  "columns": [
+                    "年度",
+                    "召開日期",
+                    "開會通知書",
+                    "議事手冊",
+                    "議事錄"
+                  ],
+                  "rows": [],
+                  "emptyMessage": "目前尚無股東會公告或文件。"
                 }
-              ]
-            },
-            {
-              "id": "lx-1749",
-              "name": "示範資料架構；尚無正式財務揭露、股東會或法說會公告。",
-              "type": "text",
-              "props": {
-                "text": "示範資料架構；尚無正式財務揭露、股東會或法說會公告。",
-                "layoutRole": "demo-note"
-              },
-              "style": {},
-              "children": []
-            }
-          ]
-        },
-        {
-          "id": "lx-1759",
-          "name": "下一個檢測挑戰，從對話開始",
-          "type": "section",
-          "props": {
-            "layoutRole": "cta"
-          },
-          "style": {},
-          "children": [
-            {
-              "id": "lx-1756",
-              "name": "Start a conversation",
-              "type": "text",
-              "props": {
-                "text": "Start a conversation",
-                "layoutRole": "eyebrow"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1757",
-              "name": "下一個檢測挑戰，從對話開始",
-              "type": "heading",
-              "props": {
-                "text": "下一個檢測挑戰，從對話開始",
-                "level": 2
-              },
-              "style": {
-                "fontSize": 42,
-                "lineHeight": 1.4,
-                "fontWeight": 600,
-                "letterSpacing": "-.035em"
-              },
-              "children": [],
-              "responsive": {
-                "mobile": {
-                  "fontSize": 29
-                }
-              },
-              "motion": {
-                "preset": "rise",
-                "trigger": "entrance",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
-              }
-            },
-            {
-              "id": "lx-1758",
-              "name": "告訴我們材料、場域與檢測目標，一起規劃適合的驗證路徑。",
-              "type": "text",
-              "props": {
-                "text": "告訴我們材料、場域與檢測目標，一起規劃適合的驗證路徑。",
-                "layoutRole": "lead"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1754",
-              "name": "與洸研討論需求",
-              "type": "button",
-              "props": {
-                "text": "與洸研討論需求",
-                "href": "/inquiry",
-                "layoutRole": "primary"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1755",
-              "name": "探索合作可能",
-              "type": "button",
-              "props": {
-                "text": "探索合作可能",
-                "href": "/partnership",
-                "layoutRole": "secondary"
               },
               "style": {},
               "children": []
@@ -26433,7 +25231,7 @@
       ],
       "seo": {
         "title": "股東會｜洸研科技 Lumirax",
-        "description": "洸研科技股東會。亞太赫茲檢測、多模態資料與智慧分析的完整檢測服務。",
+        "description": "查詢股東會召開資訊、會前文件及會後紀錄。",
         "noindex": true
       },
       "locale": "zh-Hant",
@@ -26464,10 +25262,10 @@
               "children": [
                 {
                   "id": "lx-1760",
-                  "name": "Investor relations",
+                  "name": "Shareholder services",
                   "type": "text",
                   "props": {
-                    "text": "Investor relations",
+                    "text": "Shareholder services",
                     "layoutRole": "eyebrow"
                   },
                   "style": {},
@@ -26496,49 +25294,16 @@
                 },
                 {
                   "id": "lx-1762",
-                  "name": "資訊揭露專區｜正式文件、日期與內容待公司提供。",
+                  "name": "查詢法人說明會的活動資訊、簡報與影音資料。",
                   "type": "text",
                   "props": {
-                    "text": "資訊揭露專區｜正式文件、日期與內容待公司提供。",
+                    "text": "查詢法人說明會的活動資訊、簡報與影音資料。",
                     "layoutRole": "lead"
-                  },
-                  "style": {},
-                  "children": []
-                },
-                {
-                  "id": "lx-1763",
-                  "name": "向下探索 ↓",
-                  "type": "text",
-                  "props": {
-                    "text": "向下探索 ↓",
-                    "layoutRole": "scroll-cue"
                   },
                   "style": {},
                   "children": []
                 }
               ]
-            },
-            {
-              "id": "lx-1765",
-              "name": "法說會",
-              "type": "image",
-              "props": {
-                "src": "/library/generated/gemini-technology-42.jpeg",
-                "alt": "法說會",
-                "layoutRole": "intro-image"
-              },
-              "style": {},
-              "children": [],
-              "motion": {
-                "preset": "parallax",
-                "trigger": "scroll",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
-              }
             }
           ]
         },
@@ -26547,27 +25312,17 @@
           "name": "法說會資料一覽",
           "type": "section",
           "props": {
-            "layoutRole": "section"
+            "layoutRole": "section",
+            "anchor": "disclosure-investor-conferences"
           },
           "style": {},
           "children": [
             {
-              "id": "lx-1779",
-              "name": "Information center",
-              "type": "text",
-              "props": {
-                "text": "Information center",
-                "layoutRole": "eyebrow"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1780",
-              "name": "法說會資料一覽",
+              "id": "lx-investor-conferences-1-heading",
+              "name": "法人說明會資料",
               "type": "heading",
               "props": {
-                "text": "法說會資料一覽",
+                "text": "法人說明會資料",
                 "level": 2
               },
               "style": {
@@ -26581,278 +25336,25 @@
                 "mobile": {
                   "fontSize": 29
                 }
-              },
-              "motion": {
-                "preset": "rise",
-                "trigger": "entrance",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
               }
             },
             {
-              "id": "lx-1781",
-              "name": "本頁先提供可編輯的文件與資訊展示布局。",
-              "type": "text",
+              "id": "lx-investor-conferences-1-table",
+              "name": "法人說明會資料表格",
+              "type": "section",
               "props": {
-                "text": "本頁先提供可編輯的文件與資訊展示布局。",
-                "layoutRole": "lead"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1777",
-              "name": "文件分類",
-              "type": "grid",
-              "props": {
-                "layoutRole": "cards"
-              },
-              "style": {
-                "display": "grid",
-                "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
-                "gap": 26
-              },
-              "children": [
-                {
-                  "id": "lx-1771",
-                  "name": "最新資料",
-                  "type": "section",
-                  "props": {
-                    "layoutRole": "document-card"
-                  },
-                  "style": {},
-                  "children": [
-                    {
-                      "id": "lx-1767",
-                      "name": "Latest / 待上架",
-                      "type": "text",
-                      "props": {
-                        "text": "Latest / 待上架",
-                        "layoutRole": "eyebrow"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1768",
-                      "name": "最新法說會",
-                      "type": "heading",
-                      "props": {
-                        "text": "最新法說會",
-                        "level": 3
-                      },
-                      "style": {
-                        "fontSize": 23,
-                        "lineHeight": 1.4,
-                        "fontWeight": 600,
-                        "letterSpacing": "-.035em"
-                      },
-                      "children": [],
-                      "responsive": {
-                        "mobile": {
-                          "fontSize": 21
-                        }
-                      }
-                    },
-                    {
-                      "id": "lx-1769",
-                      "name": "目前尚未提供正式文件。核定後可在此放入摘要、日期與 PDF 下載。",
-                      "type": "text",
-                      "props": {
-                        "text": "目前尚未提供正式文件。核定後可在此放入摘要、日期與 PDF 下載。",
-                        "layoutRole": "body"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1770",
-                      "name": "聯絡公司窗口",
-                      "type": "button",
-                      "props": {
-                        "text": "聯絡公司窗口",
-                        "href": "/contact",
-                        "layoutRole": "secondary"
-                      },
-                      "style": {},
-                      "children": []
-                    }
-                  ]
-                },
-                {
-                  "id": "lx-1776",
-                  "name": "歷年資料",
-                  "type": "section",
-                  "props": {
-                    "layoutRole": "document-card"
-                  },
-                  "style": {},
-                  "children": [
-                    {
-                      "id": "lx-1772",
-                      "name": "Archive / 示範分類",
-                      "type": "text",
-                      "props": {
-                        "text": "Archive / 示範分類",
-                        "layoutRole": "eyebrow"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1773",
-                      "name": "歷年法說會",
-                      "type": "heading",
-                      "props": {
-                        "text": "歷年法說會",
-                        "level": 3
-                      },
-                      "style": {
-                        "fontSize": 23,
-                        "lineHeight": 1.4,
-                        "fontWeight": 600,
-                        "letterSpacing": "-.035em"
-                      },
-                      "children": [],
-                      "responsive": {
-                        "mobile": {
-                          "fontSize": 21
-                        }
-                      }
-                    },
-                    {
-                      "id": "lx-1774",
-                      "name": "示範：依年度整理資料；不以虛構財務數字或未核定文件作為正式揭露。",
-                      "type": "text",
-                      "props": {
-                        "text": "示範：依年度整理資料；不以虛構財務數字或未核定文件作為正式揭露。",
-                        "layoutRole": "body"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1775",
-                      "name": "歷年資料分類",
-                      "type": "accordion",
-                      "props": {
-                        "items": [
-                          {
-                            "title": "2026 年度｜資料待補",
-                            "body": "正式文件、會議日期與下載連結尚未提供。"
-                          },
-                          {
-                            "title": "歷年資料｜待建立",
-                            "body": "可於編輯器新增年度分類與對應文件。"
-                          }
-                        ]
-                      },
-                      "style": {},
-                      "children": []
-                    }
-                  ]
+                "layoutRole": "comparison-table",
+                "table": {
+                  "label": "法人說明會資料",
+                  "columns": [
+                    "活動日期",
+                    "活動名稱",
+                    "簡報資料",
+                    "影音回放"
+                  ],
+                  "rows": [],
+                  "emptyMessage": "目前尚無法人說明會公告或資料。"
                 }
-              ]
-            },
-            {
-              "id": "lx-1778",
-              "name": "示範資料架構；尚無正式財務揭露、股東會或法說會公告。",
-              "type": "text",
-              "props": {
-                "text": "示範資料架構；尚無正式財務揭露、股東會或法說會公告。",
-                "layoutRole": "demo-note"
-              },
-              "style": {},
-              "children": []
-            }
-          ]
-        },
-        {
-          "id": "lx-1788",
-          "name": "下一個檢測挑戰，從對話開始",
-          "type": "section",
-          "props": {
-            "layoutRole": "cta"
-          },
-          "style": {},
-          "children": [
-            {
-              "id": "lx-1785",
-              "name": "Start a conversation",
-              "type": "text",
-              "props": {
-                "text": "Start a conversation",
-                "layoutRole": "eyebrow"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1786",
-              "name": "下一個檢測挑戰，從對話開始",
-              "type": "heading",
-              "props": {
-                "text": "下一個檢測挑戰，從對話開始",
-                "level": 2
-              },
-              "style": {
-                "fontSize": 42,
-                "lineHeight": 1.4,
-                "fontWeight": 600,
-                "letterSpacing": "-.035em"
-              },
-              "children": [],
-              "responsive": {
-                "mobile": {
-                  "fontSize": 29
-                }
-              },
-              "motion": {
-                "preset": "rise",
-                "trigger": "entrance",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
-              }
-            },
-            {
-              "id": "lx-1787",
-              "name": "告訴我們材料、場域與檢測目標，一起規劃適合的驗證路徑。",
-              "type": "text",
-              "props": {
-                "text": "告訴我們材料、場域與檢測目標，一起規劃適合的驗證路徑。",
-                "layoutRole": "lead"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1783",
-              "name": "與洸研討論需求",
-              "type": "button",
-              "props": {
-                "text": "與洸研討論需求",
-                "href": "/inquiry",
-                "layoutRole": "primary"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1784",
-              "name": "探索合作可能",
-              "type": "button",
-              "props": {
-                "text": "探索合作可能",
-                "href": "/partnership",
-                "layoutRole": "secondary"
               },
               "style": {},
               "children": []
@@ -26862,7 +25364,7 @@
       ],
       "seo": {
         "title": "法說會｜洸研科技 Lumirax",
-        "description": "洸研科技法說會。亞太赫茲檢測、多模態資料與智慧分析的完整檢測服務。",
+        "description": "查詢法人說明會的活動資訊、簡報與影音資料。",
         "noindex": true
       },
       "locale": "zh-Hant",
@@ -26893,10 +25395,10 @@
               "children": [
                 {
                   "id": "lx-1789",
-                  "name": "Investor relations",
+                  "name": "Shareholder services",
                   "type": "text",
                   "props": {
-                    "text": "Investor relations",
+                    "text": "Shareholder services",
                     "layoutRole": "eyebrow"
                   },
                   "style": {},
@@ -26925,49 +25427,16 @@
                 },
                 {
                   "id": "lx-1791",
-                  "name": "資訊揭露專區｜正式文件、日期與內容待公司提供。",
+                  "name": "查詢股利分派與股務服務資訊。",
                   "type": "text",
                   "props": {
-                    "text": "資訊揭露專區｜正式文件、日期與內容待公司提供。",
+                    "text": "查詢股利分派與股務服務資訊。",
                     "layoutRole": "lead"
-                  },
-                  "style": {},
-                  "children": []
-                },
-                {
-                  "id": "lx-1792",
-                  "name": "向下探索 ↓",
-                  "type": "text",
-                  "props": {
-                    "text": "向下探索 ↓",
-                    "layoutRole": "scroll-cue"
                   },
                   "style": {},
                   "children": []
                 }
               ]
-            },
-            {
-              "id": "lx-1794",
-              "name": "相關資訊",
-              "type": "image",
-              "props": {
-                "src": "/library/generated/gemini-technology-42.jpeg",
-                "alt": "相關資訊",
-                "layoutRole": "intro-image"
-              },
-              "style": {},
-              "children": [],
-              "motion": {
-                "preset": "parallax",
-                "trigger": "scroll",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
-              }
             }
           ]
         },
@@ -26976,27 +25445,17 @@
           "name": "相關資訊資料一覽",
           "type": "section",
           "props": {
-            "layoutRole": "section"
+            "layoutRole": "section",
+            "anchor": "disclosure-investor-information"
           },
           "style": {},
           "children": [
             {
-              "id": "lx-1808",
-              "name": "Information center",
-              "type": "text",
-              "props": {
-                "text": "Information center",
-                "layoutRole": "eyebrow"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1809",
-              "name": "相關資訊資料一覽",
+              "id": "lx-investor-information-1-heading",
+              "name": "股利分派",
               "type": "heading",
               "props": {
-                "text": "相關資訊資料一覽",
+                "text": "股利分派",
                 "level": 2
               },
               "style": {
@@ -27010,222 +25469,36 @@
                 "mobile": {
                   "fontSize": 29
                 }
-              },
-              "motion": {
-                "preset": "rise",
-                "trigger": "entrance",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
               }
             },
             {
-              "id": "lx-1810",
-              "name": "本頁先提供可編輯的文件與資訊展示布局。",
-              "type": "text",
+              "id": "lx-investor-information-1-table",
+              "name": "股利分派表格",
+              "type": "section",
               "props": {
-                "text": "本頁先提供可編輯的文件與資訊展示布局。",
-                "layoutRole": "lead"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1806",
-              "name": "文件分類",
-              "type": "grid",
-              "props": {
-                "layoutRole": "cards"
-              },
-              "style": {
-                "display": "grid",
-                "gridTemplateColumns": "repeat(2, minmax(0, 1fr))",
-                "gap": 26
-              },
-              "children": [
-                {
-                  "id": "lx-1800",
-                  "name": "最新資料",
-                  "type": "section",
-                  "props": {
-                    "layoutRole": "document-card"
-                  },
-                  "style": {},
-                  "children": [
-                    {
-                      "id": "lx-1796",
-                      "name": "Latest / 待上架",
-                      "type": "text",
-                      "props": {
-                        "text": "Latest / 待上架",
-                        "layoutRole": "eyebrow"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1797",
-                      "name": "最新相關資訊",
-                      "type": "heading",
-                      "props": {
-                        "text": "最新相關資訊",
-                        "level": 3
-                      },
-                      "style": {
-                        "fontSize": 23,
-                        "lineHeight": 1.4,
-                        "fontWeight": 600,
-                        "letterSpacing": "-.035em"
-                      },
-                      "children": [],
-                      "responsive": {
-                        "mobile": {
-                          "fontSize": 21
-                        }
-                      }
-                    },
-                    {
-                      "id": "lx-1798",
-                      "name": "目前尚未提供正式文件。核定後可在此放入摘要、日期與 PDF 下載。",
-                      "type": "text",
-                      "props": {
-                        "text": "目前尚未提供正式文件。核定後可在此放入摘要、日期與 PDF 下載。",
-                        "layoutRole": "body"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1799",
-                      "name": "聯絡公司窗口",
-                      "type": "button",
-                      "props": {
-                        "text": "聯絡公司窗口",
-                        "href": "/contact",
-                        "layoutRole": "secondary"
-                      },
-                      "style": {},
-                      "children": []
-                    }
-                  ]
-                },
-                {
-                  "id": "lx-1805",
-                  "name": "歷年資料",
-                  "type": "section",
-                  "props": {
-                    "layoutRole": "document-card"
-                  },
-                  "style": {},
-                  "children": [
-                    {
-                      "id": "lx-1801",
-                      "name": "Archive / 示範分類",
-                      "type": "text",
-                      "props": {
-                        "text": "Archive / 示範分類",
-                        "layoutRole": "eyebrow"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1802",
-                      "name": "歷年相關資訊",
-                      "type": "heading",
-                      "props": {
-                        "text": "歷年相關資訊",
-                        "level": 3
-                      },
-                      "style": {
-                        "fontSize": 23,
-                        "lineHeight": 1.4,
-                        "fontWeight": 600,
-                        "letterSpacing": "-.035em"
-                      },
-                      "children": [],
-                      "responsive": {
-                        "mobile": {
-                          "fontSize": 21
-                        }
-                      }
-                    },
-                    {
-                      "id": "lx-1803",
-                      "name": "示範：依年度整理資料；不以虛構財務數字或未核定文件作為正式揭露。",
-                      "type": "text",
-                      "props": {
-                        "text": "示範：依年度整理資料；不以虛構財務數字或未核定文件作為正式揭露。",
-                        "layoutRole": "body"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-1804",
-                      "name": "歷年資料分類",
-                      "type": "accordion",
-                      "props": {
-                        "items": [
-                          {
-                            "title": "2026 年度｜資料待補",
-                            "body": "正式文件、會議日期與下載連結尚未提供。"
-                          },
-                          {
-                            "title": "歷年資料｜待建立",
-                            "body": "可於編輯器新增年度分類與對應文件。"
-                          }
-                        ]
-                      },
-                      "style": {},
-                      "children": []
-                    }
-                  ]
+                "layoutRole": "comparison-table",
+                "table": {
+                  "label": "股利分派",
+                  "columns": [
+                    "年度",
+                    "現金股利",
+                    "股票股利",
+                    "除權息日",
+                    "發放日"
+                  ],
+                  "rows": [],
+                  "emptyMessage": "目前尚無股利分派資料。"
                 }
-              ]
-            },
-            {
-              "id": "lx-1807",
-              "name": "示範資料架構；尚無正式財務揭露、股東會或法說會公告。",
-              "type": "text",
-              "props": {
-                "text": "示範資料架構；尚無正式財務揭露、股東會或法說會公告。",
-                "layoutRole": "demo-note"
-              },
-              "style": {},
-              "children": []
-            }
-          ]
-        },
-        {
-          "id": "lx-1817",
-          "name": "下一個檢測挑戰，從對話開始",
-          "type": "section",
-          "props": {
-            "layoutRole": "cta"
-          },
-          "style": {},
-          "children": [
-            {
-              "id": "lx-1814",
-              "name": "Start a conversation",
-              "type": "text",
-              "props": {
-                "text": "Start a conversation",
-                "layoutRole": "eyebrow"
               },
               "style": {},
               "children": []
             },
             {
-              "id": "lx-1815",
-              "name": "下一個檢測挑戰，從對話開始",
+              "id": "lx-investor-information-2-heading",
+              "name": "股務服務",
               "type": "heading",
               "props": {
-                "text": "下一個檢測挑戰，從對話開始",
+                "text": "股務服務",
                 "level": 2
               },
               "style": {
@@ -27239,49 +25512,25 @@
                 "mobile": {
                   "fontSize": 29
                 }
-              },
-              "motion": {
-                "preset": "rise",
-                "trigger": "entrance",
-                "duration": 900,
-                "delay": 0,
-                "start": 4,
-                "end": 70,
-                "strength": 0.5,
-                "easing": "smooth"
               }
             },
             {
-              "id": "lx-1816",
-              "name": "告訴我們材料、場域與檢測目標，一起規劃適合的驗證路徑。",
-              "type": "text",
+              "id": "lx-investor-information-2-table",
+              "name": "股務服務表格",
+              "type": "section",
               "props": {
-                "text": "告訴我們材料、場域與檢測目標，一起規劃適合的驗證路徑。",
-                "layoutRole": "lead"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1812",
-              "name": "與洸研討論需求",
-              "type": "button",
-              "props": {
-                "text": "與洸研討論需求",
-                "href": "/inquiry",
-                "layoutRole": "primary"
-              },
-              "style": {},
-              "children": []
-            },
-            {
-              "id": "lx-1813",
-              "name": "探索合作可能",
-              "type": "button",
-              "props": {
-                "text": "探索合作可能",
-                "href": "/partnership",
-                "layoutRole": "secondary"
+                "layoutRole": "comparison-table",
+                "table": {
+                  "label": "股務服務",
+                  "columns": [
+                    "服務項目",
+                    "承辦單位",
+                    "聯絡方式",
+                    "文件或說明"
+                  ],
+                  "rows": [],
+                  "emptyMessage": "目前尚無股務服務資訊。"
+                }
               },
               "style": {},
               "children": []
@@ -27291,7 +25540,7 @@
       ],
       "seo": {
         "title": "相關資訊｜洸研科技 Lumirax",
-        "description": "洸研科技相關資訊。亞太赫茲檢測、多模態資料與智慧分析的完整檢測服務。",
+        "description": "查詢股利分派與股務服務資訊。",
         "noindex": true
       },
       "locale": "zh-Hant",
@@ -30576,6 +28825,164 @@
       },
       "locale": "zh-Hant",
       "group": "新聞中心"
+    },
+    {
+      "id": "lx-page-careers",
+      "name": "人才招募",
+      "slug": "careers",
+      "group": "人才招募",
+      "locale": "zh-Hant",
+      "seo": {
+        "title": "人才招募｜洸研科技 Lumirax",
+        "description": "和洸研一起探索亞太赫茲非接觸檢測，將研發成果帶進產業現場。",
+        "noindex": true
+      },
+      "nodes": [
+        {
+          "id": "lx-careers-intro",
+          "name": "人才招募",
+          "type": "section",
+          "props": {
+            "layoutRole": "intro"
+          },
+          "style": {},
+          "children": [
+            {
+              "id": "lx-careers-intro-copy",
+              "name": "頁首文字",
+              "type": "section",
+              "props": {
+                "layoutRole": "intro-copy"
+              },
+              "style": {},
+              "children": [
+                {
+                  "id": "lx-careers-eyebrow",
+                  "name": "Careers",
+                  "type": "text",
+                  "props": {
+                    "layoutRole": "eyebrow",
+                    "text": "Careers"
+                  },
+                  "style": {},
+                  "children": []
+                },
+                {
+                  "id": "lx-careers-title",
+                  "name": "人才招募",
+                  "type": "heading",
+                  "props": {
+                    "text": "人才招募",
+                    "level": 1
+                  },
+                  "style": {
+                    "fontSize": 60,
+                    "lineHeight": 1.4,
+                    "fontWeight": 600,
+                    "letterSpacing": "-.035em"
+                  },
+                  "children": [],
+                  "responsive": {
+                    "mobile": {
+                      "fontSize": 38
+                    }
+                  }
+                },
+                {
+                  "id": "lx-careers-lead",
+                  "name": "招募介紹",
+                  "type": "text",
+                  "props": {
+                    "layoutRole": "lead",
+                    "text": "和洸研一起探索亞太赫茲非接觸檢測，將研發成果帶進產業現場。"
+                  },
+                  "style": {},
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "lx-careers-intro-image",
+              "name": "研發團隊情境圖",
+              "type": "image",
+              "props": {
+                "src": "/library/uploads/adf763d9-f4fe-4e7f-a2b8-1ad0b8e13f77.webp",
+                "alt": "研發團隊在實驗室共同檢視材料試片與檢測資料的示意圖",
+                "layoutRole": "intro-image",
+                "sourceAssetId": "adf763d9-f4fe-4e7f-a2b8-1ad0b8e13f77"
+              },
+              "style": {},
+              "children": [],
+              "motion": {
+                "preset": "parallax",
+                "trigger": "scroll",
+                "duration": 900,
+                "delay": 0,
+                "start": 4,
+                "end": 70,
+                "strength": 0.5,
+                "easing": "smooth"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lx-careers-openings",
+          "name": "目前職缺",
+          "type": "section",
+          "props": {
+            "layoutRole": "section",
+            "anchor": "openings"
+          },
+          "style": {},
+          "children": [
+            {
+              "id": "lx-careers-openings-title",
+              "name": "目前職缺",
+              "type": "heading",
+              "props": {
+                "text": "目前職缺",
+                "level": 2
+              },
+              "style": {
+                "fontSize": 42,
+                "lineHeight": 1.4,
+                "fontWeight": 600,
+                "letterSpacing": "-.035em"
+              },
+              "children": [],
+              "responsive": {
+                "mobile": {
+                  "fontSize": 29
+                }
+              }
+            },
+            {
+              "id": "lx-careers-empty",
+              "name": "職缺公告狀態",
+              "type": "text",
+              "props": {
+                "layoutRole": "lead",
+                "text": "目前尚無已公告職缺。"
+              },
+              "style": {},
+              "children": []
+            },
+            {
+              "id": "lx-careers-contact",
+              "name": "聯絡洸研",
+              "type": "button",
+              "props": {
+                "text": "聯絡洸研",
+                "href": "/contact",
+                "layoutRole": "secondary"
+              },
+              "style": {},
+              "children": []
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "lx-page-support",
@@ -38157,6 +36564,10 @@
             ]
           }
         ]
+      },
+      {
+        "label": "人才招募",
+        "href": "/careers"
       },
       {
         "label": "支援",

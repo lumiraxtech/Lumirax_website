@@ -664,9 +664,34 @@
 .comparison-table-scroll tbody tr > * { background: var(--table-row-color); }
 .comparison-table-scroll tbody tr:last-child > * { border-bottom: 0; }
 
+.site-lumirax [data-lx=section][id^="disclosure-"] > [data-lx=comparison-table] {
+  margin-top: 24px;
+  padding: 0;
+}
+.site-lumirax [data-lx=section][id^="disclosure-"] > [data-lx=comparison-table] + .node-heading {
+  margin-top: clamp(42px, 6vw, 76px);
+}
+.comparison-table-scroll[data-document-archive] table { min-width: 34rem; }
+.comparison-table-scroll[data-document-archive] thead th {
+  background: #edf3f7;
+  color: #193751;
+}
+.comparison-table-scroll[data-document-archive] thead th:first-child { width: auto; }
+.comparison-table-scroll[data-document-archive] tbody tr:first-child { --table-row-color: #fff; }
+.comparison-table-scroll[data-document-archive] .document-archive-empty {
+  position: static;
+  padding-block: 30px;
+  color: #526879;
+  box-shadow: none;
+}
+.document-archive-empty span {
+  position: sticky;
+  left: 12px;
+}
+
 @media (max-width: 800px) {
   .comparison-table-hint { display: block; }
-  .comparison-table-scroll tr > :first-child {
+  .comparison-table-scroll tr > :first-child:not(.document-archive-empty) {
     position: sticky;
     left: 0;
     box-shadow: 1px 0 #d2dfe9;

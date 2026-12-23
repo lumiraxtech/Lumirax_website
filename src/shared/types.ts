@@ -27,6 +27,7 @@ export type ComparisonTableData = {
   label: string;
   columns: string[];
   rows: string[][];
+  emptyMessage?: string;
 };
 export type Page = {
   group?:string;

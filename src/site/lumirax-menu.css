@@ -176,6 +176,57 @@
   margin-left: auto;
 }
 
+.lx-mega-technologies .lx-mega-grid {
+  grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
+}
+.lx-mega-technologies .lx-menu-group h3 small {
+  display: block;
+  margin-top: 4px;
+  color: #526879;
+  font-size: 12px;
+  font-weight: 500;
+}
+.lx-technology-menu {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lx-technology-menu li > :is(a, div) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 62px;
+  padding: 6px 9px 6px 6px;
+  border: 1px solid #e2ebf1;
+  border-radius: 8px;
+  background: #fff;
+  color: #173b63;
+  font-size: 14px;
+  font-weight: 600;
+}
+.lx-technology-menu a:hover { background: #eaf2f7; }
+.lx-technology-menu :is(img, .lx-technology-menu-icon) {
+  display: grid;
+  place-items: center;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  border-radius: 5px;
+  object-fit: cover;
+  background: #eaf2f7;
+}
+@media (min-width: 1200px), (min-width: 560px) and (max-width: 980px) {
+  .lx-mega-technologies .lx-menu-group:first-child .lx-technology-menu {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1200px) and (max-width: 1340px) {
+  .lx-nav { gap: 15px; }
+  .lx-nav-row { gap: 22px; }
+}
+
 @media (max-width: 980px) {
   .lx-mega-inner { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .lx-mega-products .lx-menu-intro { grid-template-columns: minmax(0, 1fr) auto; }

@@ -3,10 +3,10 @@
   "projects": [
     {
       "id": "lumirax",
-      "sourceRevision": 289,
+      "sourceRevision": 292,
       "path": "projects/lumirax.json",
-      "sha256": "7af98ac7106e27aecf22ba35173302010fdae84aeacbb6a33dec53b0b1ab7ec1",
-      "pages": 63
+      "sha256": "189487d12a34647d84d89dd3c642007fef576656054857a22ad226cd4eecb47c",
+      "pages": 64
     },
     {
       "id": "orbita",

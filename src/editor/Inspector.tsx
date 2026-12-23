@@ -45,6 +45,9 @@ type Props = {
 function ComparisonFields({table,onChange}: {table:ComparisonTableData; onChange:(table:ComparisonTableData)=>void}) {
   return <>
     <Input label="表格名稱" value={table.label} onChange={label=>onChange({...table,label})} />
+    {table.emptyMessage !== undefined && (
+      <Input label="無資料時的提示" value={table.emptyMessage} onChange={emptyMessage=>onChange({...table,emptyMessage})} />
+    )}
     {table.columns.map((column,index)=>(
       <Input key={index} label={`第 ${index + 1} 欄標題`} value={column} onChange={value=>{
         const columns=[...table.columns];
@@ -63,8 +66,18 @@ function ComparisonFields({table,onChange}: {table:ComparisonTableData; onChange
             onChange({...table,rows});
           }} />
         ))}
+        {table.emptyMessage !== undefined && (
+          <button type="button" className="small-button" onClick={()=>onChange({...table,rows:table.rows.filter((_,rowIndex)=>rowIndex!==index)})}>
+            <Trash2 size={14} /> 移除這列
+          </button>
+        )}
       </details>
     ))}
+    {table.emptyMessage !== undefined && (
+      <button type="button" className="small-button" onClick={()=>onChange({...table,rows:[...table.rows,table.columns.map(()=>"")]})}>
+        <Plus size={14} /> 新增資料列
+      </button>
+    )}
   </>;
 }
 

@@ -1,5 +1,5 @@
 import {Fragment,useEffect,useRef,useState,type CSSProperties} from 'react';
-import {ArrowRight,ArrowUpRight,ChevronDown,Menu,X,Search,ArrowUp,MapPin,Phone,Mail,Clock,Hash,Pencil} from 'lucide-react';
+import {ArrowRight,ArrowUpRight,ChevronDown,Menu,X,Search,ArrowUp,MapPin,Phone,Mail,Clock,Hash,Pencil,ScanLine} from 'lucide-react';
 import type {Project,Page} from '../shared/types';
 import {assetPath, safeLink} from '../shared/core.mjs';
 import {LUMIRAX_COMPANY_CONTACT, lumiraxPhoneHref} from '../shared/lumirax-contact.mjs';
@@ -27,11 +27,12 @@ function MegaMenu({item, project, link}: { item: MenuItem; project: Project; lin
  const groups = item.groups || [];
  const industries = item.href === '/industries';
  const products = item.href === '/products';
+ const technologies = item.href === '/technologies';
  const overview = project.pages.find(p => `/${p.slug}` === item.href);
  const homeIndustries = industries ? project.pages.find(p => !p.slug)?.nodes.find(n => n.props.layoutRole === 'industries') : undefined;
  const industryCards = homeIndustries?.children.find(n => n.props.layoutRole === 'industry-cards')?.children || [];
  const covers = new Map(industryCards.map(card => [card.props.href, assetPath(card.children.find(n => n.type === 'image')?.props.src)]));
- return <div className={`lx-mega-inner${products ? ' lx-mega-products' : ''}`}>
+ return <div className={`lx-mega-inner${products ? ' lx-mega-products' : ''}${technologies ? ' lx-mega-technologies' : ''}`}>
   <div className="lx-menu-intro">
    <h2>{item.label}</h2>
    {overview?.seo.description && <p>{overview.seo.description}</p>}
@@ -45,7 +46,30 @@ function MegaMenu({item, project, link}: { item: MenuItem; project: Project; lin
     </a>
    </li>)}
   </ul> : <div className="lx-mega-grid">
-   {groups.map(group => <section className="lx-menu-group" key={group.label}>
+   {groups.map(group => {
+    const anchor = group.href?.split('#')[1];
+    const technologySection = technologies && anchor ? overview?.nodes.find(node => node.props.anchor === anchor) : undefined;
+    const technologyCards = technologySection?.children.find(node => node.props.layoutRole === 'cards')?.children || [];
+    const groupEnglish = technologySection?.children.find(node => node.props.layoutRole === 'eyebrow')?.props.text;
+    if (technologies) return <section className="lx-menu-group" key={group.label}>
+     <h3>{group.href ? <a href={link(group.href)}>{group.label}</a> : group.label}
+      {groupEnglish && <small lang="en">{groupEnglish}</small>}
+     </h3>
+     <ul className="lx-technology-menu">
+      {group.items.map((child, index) => {
+       const card = technologyCards.find(node => node.name === child.label);
+       const image = assetPath(card?.children.find(node => node.type === 'image')?.props.src);
+       const copy = card?.children.find(node => node.props.layoutRole === 'card-copy');
+       const english = child.labelEn || copy?.children.find(node => node.props.layoutRole === 'eyebrow')?.props.text;
+       const title = <>
+        {image ? <img src={image} alt="" loading="lazy"/> : <span className="lx-technology-menu-icon"><ScanLine size={20} aria-hidden="true"/></span>}
+        <span className="lx-industry-menu-name">{child.label}{english && <small lang="en">{english}</small>}</span>
+       </>;
+       return <li key={index}>{child.href === '#' ? <div>{title}</div> : <a href={link(child.href)}>{title}<ArrowUpRight size={16} aria-hidden="true"/></a>}</li>;
+      })}
+     </ul>
+    </section>;
+    return <section className="lx-menu-group" key={group.label}>
     {products && assetPath(group.image) && <div className="lx-menu-product-visual"><img src={assetPath(group.image)} alt="" loading="lazy"/></div>}
     <div className="lx-menu-group-body">
      <h3>{group.href ? <a href={link(group.href)}>{group.label}</a> : group.label}</h3>
@@ -63,7 +87,7 @@ function MegaMenu({item, project, link}: { item: MenuItem; project: Project; lin
       </div>;
      })}
     </div>
-   </section>)}
+   </section>;})}
   </div>}
  </div>;
 }
@@ -133,6 +157,7 @@ export function LumiraxFooter({project,link,onEdit,onReorder}:Pick<Props,'projec
  const footer=lumiraxFooterSettings(project);
  const actionLink=safeLink(footer.actionHref.trim());
  const privacyLink=safeLink(footer.privacyHref.trim());
+ const careers=(project.settings.navigation as MenuItem[]|undefined)?.find(item=>item.href==='/careers');
  const logo=assetPath(footer.logo.trim())||assetPath(project.settings.logo);
  const footerLogo=logo==='/library/lumirax/logo-horizontal.png'?whiteLogo:logo;
  const contactRows=[
@@ -159,7 +184,7 @@ export function LumiraxFooter({project,link,onEdit,onReorder}:Pick<Props,'projec
    </dl>
   </div>
   {footer.showNavigation && orderedFooterNavigation(project).map(item=><div key={item.href}><h3><a href={link(item.href)}>{item.label}</a></h3>{footer.showNavigationChildren && (item.groups||[]).flatMap(group=>group.items).filter(child=>child.href!=='#').map(child=><a key={child.href} href={link(child.href)}>{child.label}</a>)}</div>)}</div>,
-  legal: <div className="lx-footer-bottom"><span>© {new Date().getFullYear()} {footer.legalName}</span>{footer.notice && <span>{footer.notice}</span>}{footer.privacyLabel && privacyLink !== '#' && <a href={link(privacyLink)}>{footer.privacyLabel}</a>}<button onClick={()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})} aria-label="回到頂端"><ArrowUp size={18}/></button></div>,
+  legal: <div className="lx-footer-bottom"><span>© {new Date().getFullYear()} {footer.legalName}</span>{footer.notice && <span>{footer.notice}</span>}{!footer.showNavigation && careers && <a href={link(careers.href)}>{careers.label}</a>}{footer.privacyLabel && privacyLink !== '#' && <a href={link(privacyLink)}>{footer.privacyLabel}</a>}<button onClick={()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})} aria-label="回到頂端"><ArrowUp size={18}/></button></div>,
  };
  const {order, alignment, contactArrangement, spacing, logoWidth} = footer.layout;
  return <footer className="lx-footer" data-editable-footer={onEdit ? 'true' : undefined}
