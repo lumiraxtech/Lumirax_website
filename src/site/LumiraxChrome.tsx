@@ -145,7 +145,7 @@ export function LumiraxFooter({project,link,onEdit}:Props&{onEdit?:()=>void}){
    </div>
    {footer.actionLabel && actionLink !== '#' && <a href={link(actionLink)}>{footer.actionLabel}<ArrowUpRight size={24}/></a>}
   </div>}
-  <div className="lx-footer-grid"><div>
+  <div className="lx-footer-grid" data-navigation-hidden={!footer.showNavigation || undefined}><div>
    <a className="lx-brand" href={link('/')}><img src={footerLogo} alt={`${project.brand} ${footer.legalName}`.trim()}/></a>
    <dl className="lx-footer-contact">
     {contactRows.map(({label,value,url,Icon})=>value&&<div key={label}>
@@ -153,7 +153,7 @@ export function LumiraxFooter({project,link,onEdit}:Props&{onEdit?:()=>void}){
     </div>)}
    </dl>
   </div>
-  {(project.settings.navigation||[]).filter((i:any)=>i.href!=='/').map((item:any)=><div key={item.href}><h3><a href={link(item.href)}>{item.label}</a></h3>{(item.groups||[]).flatMap((g:any)=>g.items).map((child:any)=><a key={child.href} href={link(child.href)}>{child.label}</a>)}</div>)}</div>
+  {footer.showNavigation && (project.settings.navigation||[]).filter((i:any)=>i.href!=='/').map((item:any)=><div key={item.href}><h3><a href={link(item.href)}>{item.label}</a></h3>{(item.groups||[]).flatMap((g:any)=>g.items).map((child:any)=><a key={child.href} href={link(child.href)}>{child.label}</a>)}</div>)}</div>
   <div className="lx-footer-bottom"><span>© {new Date().getFullYear()} {footer.legalName}</span>{footer.notice && <span>{footer.notice}</span>}{footer.privacyLabel && privacyLink !== '#' && <a href={link(privacyLink)}>{footer.privacyLabel}</a>}<button onClick={()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})} aria-label="回到頂端"><ArrowUp size={18}/></button></div>
  </footer>;
 }

@@ -12,13 +12,13 @@ const defaults = {
   privacyHref: "/policy-privacy",
 };
 
-export type LumiraxFooterSettings = typeof defaults;
+export type LumiraxFooterSettings = typeof defaults & { showNavigation: boolean };
 
 export function lumiraxFooterSettings(project: Project): LumiraxFooterSettings {
   const saved = project.settings.lumiraxFooter;
   const result = { ...defaults };
-  for (const key of Object.keys(defaults) as (keyof LumiraxFooterSettings)[]) {
+  for (const key of Object.keys(defaults) as (keyof typeof defaults)[]) {
     if (typeof saved?.[key] === "string") result[key] = saved[key];
   }
-  return result;
+  return { ...result, showNavigation: saved?.showNavigation !== false };
 }

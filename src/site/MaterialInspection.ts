@@ -1,6 +1,12 @@
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
 
+const defectDepth = 0.22;
+export const inspectionDefects = [
+  { label: "層間剝離", x: -1.08, y: 0.14, width: 0.50, depth: 0.18, height: 0.028 },
+  { label: "內部損傷", x: 1.08, y: -0.46, width: 0.24, depth: 0.21, height: 0.074 },
+];
+
 export function buildMaterialInspection(group: THREE.Group, materials: THREE.Material[]) {
   function material(parameters: THREE.MeshStandardMaterialParameters) {
     const value = new THREE.MeshStandardMaterial(parameters);
@@ -42,20 +48,16 @@ export function buildMaterialInspection(group: THREE.Group, materials: THREE.Mat
   mesh(new RoundedBoxGeometry(1.08, 0.12, 0.21, 2, 0.04), graphite, 0.25, 1.26, -0.17);
   for (const x of [-1.08, 1.08]) box(0.48, 0.023, 0.036, x, 0.648, 0.39, trace);
 
-  const sites = [
-    { x: -1.08, y: 0.14, width: 0.50, depth: 0.18, height: 0.028 },
-    { x: 1.08, y: -0.46, width: 0.24, depth: 0.21, height: 0.074 },
-  ];
   const torus = new THREE.TorusGeometry(1, 0.045, 8, 56);
-  const highlights = sites.map(({ x, y, width, depth, height }) => {
-    const flaw = mesh(new THREE.SphereGeometry(1, 24, 12), defect, x, y, 0.22);
+  const highlights = inspectionDefects.map(({ x, y, width, depth, height }) => {
+    const flaw = mesh(new THREE.SphereGeometry(1, 24, 12), defect, x, y, defectDepth);
     flaw.scale.set(width, height, depth);
-    const contour = mesh(torus, marker, x, y, 0.22);
+    const contour = mesh(torus, marker, x, y, defectDepth);
     contour.rotation.x = Math.PI / 2;
     contour.scale.set(width, depth, width);
     return contour;
   });
-  const pulsers = sites.flatMap((site, channel) => [false, true].flatMap(echo =>
+  const pulsers = inspectionDefects.flatMap((site, channel) => [false, true].flatMap(echo =>
     Array.from({ length: 4 }, (_, band) => {
       const light = new THREE.MeshBasicMaterial({
         color: echo ? "#ffc56d" : "#4fffe4",
@@ -72,7 +74,7 @@ export function buildMaterialInspection(group: THREE.Group, materials: THREE.Mat
     }),
   ));
 
-  return (phase: number) => {
+  function animate(phase: number) {
     for (const { wave, light, site, echo, start, duration } of pulsers) {
       const travel = THREE.MathUtils.euclideanModulo(phase - start, 1) / duration;
       wave.visible = travel < 1;
@@ -86,5 +88,6 @@ export function buildMaterialInspection(group: THREE.Group, materials: THREE.Mat
       const hit = THREE.MathUtils.euclideanModulo(phase - 0.51 - channel * 0.12, 0.25);
       ring.scale.setZ(0.88 + 0.12 * Math.cos(hit * Math.PI * 8));
     });
-  };
+  }
+  return { animate, anchors: highlights.map(ring => ring.position) };
 }

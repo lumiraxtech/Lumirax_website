@@ -518,6 +518,20 @@
   font-weight: 700;
   margin-right: .6em;
 }
+.site-lumirax .node-video[data-lx=inline-scan-video] {
+  container-type: inline-size;
+  margin-top: 0;
+}
+.site-lumirax [data-lx=inline-scan-video] .video-node,
+.site-lumirax [data-lx=inline-scan-video] .video-node > div {
+  max-height: 56.25cqw;
+}
+.site-lumirax [data-lx=inline-scan-video] video { display: block; }
+.lx-footer-grid[data-navigation-hidden] {
+  grid-template-columns: minmax(0, 1fr);
+  padding-block: clamp(28px, 4vw, 44px);
+}
+.lx-footer-grid[data-navigation-hidden] > div:first-child { grid-row: auto; }
 .site-lumirax [data-lx=comparison-table] {
   margin-top: clamp(22px, 4vw, 42px);
   min-width: 0;

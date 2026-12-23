@@ -576,6 +576,7 @@ function Video({ n, ctx }: { n: StudioNode; ctx: Context }) {
             ref={video}
             src={src}
             poster={assetPath(n.props.poster)}
+            aria-label={n.props.title || n.name}
             controls={n.props.controls}
             style={n.props.fit === "contain"
               ? { objectFit: "contain", background: "#0b192d" }

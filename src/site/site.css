@@ -700,6 +700,70 @@ body {
 .inspection-scene .annotation-three span { color: #ffc97b; }
 .inspection-scene .scene-progress i { background: #65e7d8; }
 .inspection-scene .scene-fallback { object-fit: contain; }
+.inspection-defect-labels {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+.inspection-defect-pin {
+  --leader: clamp(20px, 4vw, 48px);
+  position: absolute;
+  visibility: hidden;
+  width: 0;
+  height: 0;
+  color: #ffd184;
+}
+.inspection-defect-pin::before,
+.inspection-defect-pin::after {
+  content: "";
+  position: absolute;
+  background: currentColor;
+}
+.inspection-defect-pin::before {
+  width: 8px;
+  height: 8px;
+  border: 2px solid #152537;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+.inspection-defect-pin::after {
+  left: -1px;
+  bottom: 0;
+  width: 2px;
+  height: var(--leader);
+}
+.inspection-defect-pin span,
+.inspection-defect-key span {
+  padding: .35em .65em;
+  border: 1px solid #e0a955;
+  border-radius: 5px;
+  background: #0b192d;
+  color: #ffe3b5;
+  font-size: clamp(13px, 1.4vw, 17px);
+  font-weight: 650;
+  white-space: nowrap;
+}
+.inspection-defect-pin span {
+  position: absolute;
+  bottom: var(--leader);
+  transform: translateX(-50%);
+}
+.inspection-defect-pin:nth-child(2)::after,
+.inspection-defect-pin:nth-child(2) span {
+  bottom: auto;
+}
+.inspection-defect-pin:nth-child(2) span { top: var(--leader); }
+.inspection-defect-key {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  pointer-events: none;
+}
 .scan-playback {
   display: grid;
   place-items: center;

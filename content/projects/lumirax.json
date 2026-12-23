@@ -1329,7 +1329,7 @@
               "type": "scroll-product",
               "props": {
                 "title": "看見材料內部",
-                "description": "藍綠色入射波持續進入材料，橘黃色回波從異常處返回。捲動或拖曳可改變觀看角度。畫面為原理示意。",
+                "description": "藍綠色入射波進入材料，橘黃色回波從異常處返回。標籤指出層間剝離與內部損傷的位置。捲動或拖曳可改變觀看角度。",
                 "model": "material-inspection",
                 "dark": true,
                 "height": 1620,
@@ -1337,7 +1337,7 @@
                 "annotations": [
                   "入射掃描波",
                   "異常回波",
-                  "層間分離"
+                  "材料內部異常"
                 ],
                 "modelPoster": "/library/uploads/53edc513-093f-4d4f-91dd-4804e12a1c0b.webp",
                 "modelFallbackVideo": "/library/uploads/63524236-06ea-46f1-90ef-9fb3fc5b057d.mp4"
@@ -1822,20 +1822,25 @@
               "children": [
                 {
                   "id": "lx-113",
-                  "name": "晶圓移動與掃描動態示意",
-                  "type": "image",
+                  "name": "樣品移動與掃描示範",
+                  "type": "video",
                   "props": {
-                    "src": "/library/generated/gemini-technology-wafer-inspection.gif",
-                    "alt": "晶圓移動與掃描動態示意",
-                    "layoutRole": "visual",
-                    "staticPoster": "/library/previews/upload-gemini-technology-wafer-inspection-static.webp"
+                    "layoutRole": "inline-scan-video",
+                    "src": "/library/uploads/145394eb-149c-47f6-b16d-1135f7c54c06.mp4",
+                    "sourceAssetId": "145394eb-149c-47f6-b16d-1135f7c54c06",
+                    "poster": "/library/uploads/eb3bb260-75a2-419a-8e13-764e955f929f.webp",
+                    "height": 380,
+                    "fit": "contain",
+                    "controls": true,
+                    "autoplay": true,
+                    "loop": true
                   },
                   "style": {},
                   "children": []
                 },
                 {
                   "id": "lx-117",
-                  "name": "動態圖展示",
+                  "name": "掃描影片說明",
                   "type": "section",
                   "props": {
                     "layoutRole": "box"
@@ -1865,22 +1870,11 @@
                     },
                     {
                       "id": "lx-115",
-                      "name": "動態圖示範檢測平台的移動與掃描概念。可直接從左側素材庫拖曳替換，或放入實際產品動",
+                      "name": "影片展示掃描設備與材料試片，並可看到光線投射在試片表面的情形。",
                       "type": "text",
                       "props": {
-                        "text": "動態圖示範檢測平台的移動與掃描概念。可直接從左側素材庫拖曳替換，或放入實際產品動畫。",
+                        "text": "影片展示掃描設備與材料試片，並可看到光線投射在試片表面的情形。",
                         "layoutRole": "body"
-                      },
-                      "style": {},
-                      "children": []
-                    },
-                    {
-                      "id": "lx-116",
-                      "name": "原創生成場域動態示意，非洸研設備實測。",
-                      "type": "text",
-                      "props": {
-                        "text": "原創生成場域動態示意，非洸研設備實測。",
-                        "layoutRole": "demo-note"
                       },
                       "style": {},
                       "children": []
@@ -38235,6 +38229,9 @@
       "phone": "+886 02 2226 0186",
       "email": "official.team@lumiraxtech.com",
       "taxId": "62254730"
+    },
+    "lumiraxFooter": {
+      "showNavigation": false
     }
   }
 }

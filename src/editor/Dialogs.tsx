@@ -633,7 +633,7 @@ function LumiraxContactFields({project,change}:ProjectFields) {
 
 function LumiraxFooterFields({project,change}:ProjectFields) {
   const footer = lumiraxFooterSettings(project);
-  const changeFooter = (key:keyof LumiraxFooterSettings,value:string) => change(p=>{
+  const changeFooter = <K extends keyof LumiraxFooterSettings,>(key:K,value:LumiraxFooterSettings[K]) => change(p=>{
     p.settings.lumiraxFooter = {...p.settings.lumiraxFooter,[key]:value};
   });
   const invalidAction = !!footer.actionHref.trim() && safeLink(footer.actionHref.trim()) === '#';
@@ -658,10 +658,8 @@ function LumiraxFooterFields({project,change}:ProjectFields) {
       <Input label="隱私連結網址" value={footer.privacyHref} maxLength={500} placeholder="/policy-privacy" aria-invalid={invalidPrivacy || undefined} onChange={v=>changeFooter('privacyHref',v)}/>
     </div>
     {(invalidAction || invalidPrivacy) && <p className="muted">連結請輸入站內路徑（如 /inquiry）或完整網址。</p>}
-    <details>
-      <summary>導覽連結（與主選單共用）</summary>
-      <NavigationEditor project={project} change={change}/>
-    </details>
+    <Toggle label="顯示頁尾導覽連結" value={footer.showNavigation} onChange={v=>changeFooter('showNavigation',v)}/>
+    <p className="muted">可在「全站」分頁編輯主選單和頁尾共用的連結。</p>
   </>;
 }
 

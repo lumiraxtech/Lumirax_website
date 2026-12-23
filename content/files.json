@@ -173378,5 +173378,20 @@
     "path": "public/library/previews/upload-93a31584-183d-48b1-a3a6-3517731ad878.webp",
     "bytes": 21164,
     "sha256": "8d4187a0f2367d3d8559ca5bcc48dab99991acc32d39a441f836142ca9c76ef2"
+  },
+  {
+    "path": "public/library/uploads/145394eb-149c-47f6-b16d-1135f7c54c06.mp4",
+    "bytes": 9994244,
+    "sha256": "cc267ba07204b651f58f8592acb6c1cdce22086822550cf39ae6c1ef170a8908"
+  },
+  {
+    "path": "public/library/uploads/eb3bb260-75a2-419a-8e13-764e955f929f.webp",
+    "bytes": 77098,
+    "sha256": "30a880b6aef42d9a8d81eafa13f9c2a764bc29d42c9ee8752f01bfe1592e8d62"
+  },
+  {
+    "path": "public/library/previews/upload-eb3bb260-75a2-419a-8e13-764e955f929f.webp",
+    "bytes": 17664,
+    "sha256": "4afaa0ad8769a5f8596c08e6ace2e79b3c193ed6f3919e91380e7d4cc4dee658"
   }
 ]
