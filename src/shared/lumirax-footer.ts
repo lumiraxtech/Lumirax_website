@@ -12,7 +12,33 @@ const defaults = {
   privacyHref: "/policy-privacy",
 };
 
-export type LumiraxFooterSettings = typeof defaults & { showNavigation: boolean };
+export const footerSections = {
+  message: "標語與行動按鈕",
+  details: "公司資訊與導覽",
+  legal: "版權與底部連結",
+} as const;
+
+export type FooterSection = keyof typeof footerSections;
+export type FooterLayout = {
+  order: FooterSection[];
+  alignment: "default" | "start" | "center" | "end";
+  contactArrangement: "stacked" | "side-by-side";
+  spacing: "default" | "compact" | "spacious";
+  logoWidth: number;
+};
+
+export const defaultFooterLayout: FooterLayout = {
+  order: ["message", "details", "legal"],
+  alignment: "default",
+  contactArrangement: "stacked",
+  spacing: "default",
+  logoWidth: 210,
+};
+
+export type LumiraxFooterSettings = typeof defaults & {
+  showNavigation: boolean;
+  layout: FooterLayout;
+};
 
 export function lumiraxFooterSettings(project: Project): LumiraxFooterSettings {
   const saved = project.settings.lumiraxFooter;
@@ -20,5 +46,25 @@ export function lumiraxFooterSettings(project: Project): LumiraxFooterSettings {
   for (const key of Object.keys(defaults) as (keyof typeof defaults)[]) {
     if (typeof saved?.[key] === "string") result[key] = saved[key];
   }
-  return { ...result, showNavigation: saved?.showNavigation !== false };
+  const layout = saved?.layout;
+  const order = Array.isArray(layout?.order)
+    ? defaultFooterLayout.order.filter(section => layout.order.includes(section))
+    : [];
+  order.sort((a, b) => layout.order.indexOf(a) - layout.order.indexOf(b));
+  for (const section of defaultFooterLayout.order) {
+    if (!order.includes(section)) order.push(section);
+  }
+  return {
+    ...result,
+    showNavigation: saved?.showNavigation !== false,
+    layout: {
+      order,
+      alignment: ["start", "center", "end"].includes(layout?.alignment) ? layout.alignment : "default",
+      contactArrangement: layout?.contactArrangement === "side-by-side" ? "side-by-side" : "stacked",
+      spacing: ["compact", "spacious"].includes(layout?.spacing) ? layout.spacing : "default",
+      logoWidth: Number.isFinite(layout?.logoWidth)
+        ? Math.max(80, Math.min(320, Math.round(layout.logoWidth)))
+        : defaultFooterLayout.logoWidth,
+    },
+  };
 }

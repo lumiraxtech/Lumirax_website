@@ -1542,7 +1542,7 @@ export function Site({
           page.nodes.map((n) => <NodeView n={n} ctx={ctx} key={n.id} />)
         )}
       </main>
-      {project.settings.siteIdentity==='lumirax'?<LumiraxFooter project={project} page={page} link={path=>href(ctx,path)} onEdit={design ? editFooter : undefined}/>:<footer className="site-footer">
+      {project.settings.siteIdentity==='lumirax'?<LumiraxFooter project={project} link={path=>href(ctx,path)} onEdit={design ? editFooter : undefined}/>:<footer className="site-footer">
         {(project.settings.materialAttributions || []).map((a: any) => (
           <p key={a.url} className="material-attribution">
             圖示：

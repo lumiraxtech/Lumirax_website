@@ -1,4 +1,4 @@
-import {useEffect,useRef,useState} from 'react';
+import {Fragment,useEffect,useRef,useState,type CSSProperties} from 'react';
 import {ArrowRight,ArrowUpRight,ChevronDown,Menu,X,Search,ArrowUp,MapPin,Phone,Mail,Clock,Hash,Pencil} from 'lucide-react';
 import type {Project,Page} from '../shared/types';
 import {assetPath, safeLink} from '../shared/core.mjs';
@@ -121,7 +121,7 @@ export function LumiraxHeader({project,page,link}:Props){
   {open!==null&&<button className="lx-menu-backdrop" aria-label="收合分類選單" onClick={()=>setOpen(null)}/>}
  </header>;
 }
-export function LumiraxFooter({project,link,onEdit}:Props&{onEdit?:()=>void}){
+export function LumiraxFooter({project,link,onEdit}:Pick<Props,'project'|'link'>&{onEdit?:()=>void}){
  const contact={...LUMIRAX_COMPANY_CONTACT, ...project.settings.companyContact};
  const footer=lumiraxFooterSettings(project);
  const actionLink=safeLink(footer.actionHref.trim());
@@ -135,17 +135,15 @@ export function LumiraxFooter({project,link,onEdit}:Props&{onEdit?:()=>void}){
   {label:'營業時間', value:contact.businessHours, Icon:Clock},
   {label:'統一編號', value:contact.taxId, Icon:Hash},
  ];
- return <footer className="lx-footer" data-editable-footer={onEdit ? 'true' : undefined}
-  onClickCapture={onEdit ? event=>{event.preventDefault();event.stopPropagation();onEdit();} : undefined}>
-  {onEdit && <button type="button" className="lx-footer-edit"><Pencil size={15}/>編輯共用頁尾</button>}
-  {(footer.title || footer.english || (footer.actionLabel && actionLink !== '#')) && <div className="lx-footer-lead">
+ const sections = {
+  message: (footer.title || footer.english || (footer.actionLabel && actionLink !== '#')) && <div className="lx-footer-lead">
    <div>
     {footer.title && <h2>{footer.title}</h2>}
     {footer.english && <p lang="en">{footer.english}</p>}
    </div>
    {footer.actionLabel && actionLink !== '#' && <a href={link(actionLink)}>{footer.actionLabel}<ArrowUpRight size={24}/></a>}
-  </div>}
-  <div className="lx-footer-grid" data-navigation-hidden={!footer.showNavigation || undefined}><div>
+  </div>,
+  details: <div className="lx-footer-grid" data-navigation-hidden={!footer.showNavigation || undefined}><div className="lx-footer-company">
    <a className="lx-brand" href={link('/')}><img src={footerLogo} alt={`${project.brand} ${footer.legalName}`.trim()}/></a>
    <dl className="lx-footer-contact">
     {contactRows.map(({label,value,url,Icon})=>value&&<div key={label}>
@@ -153,7 +151,15 @@ export function LumiraxFooter({project,link,onEdit}:Props&{onEdit?:()=>void}){
     </div>)}
    </dl>
   </div>
-  {footer.showNavigation && (project.settings.navigation||[]).filter((i:any)=>i.href!=='/').map((item:any)=><div key={item.href}><h3><a href={link(item.href)}>{item.label}</a></h3>{(item.groups||[]).flatMap((g:any)=>g.items).map((child:any)=><a key={child.href} href={link(child.href)}>{child.label}</a>)}</div>)}</div>
-  <div className="lx-footer-bottom"><span>© {new Date().getFullYear()} {footer.legalName}</span>{footer.notice && <span>{footer.notice}</span>}{footer.privacyLabel && privacyLink !== '#' && <a href={link(privacyLink)}>{footer.privacyLabel}</a>}<button onClick={()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})} aria-label="回到頂端"><ArrowUp size={18}/></button></div>
+  {footer.showNavigation && (project.settings.navigation||[]).filter((i:any)=>i.href!=='/').map((item:any)=><div key={item.href}><h3><a href={link(item.href)}>{item.label}</a></h3>{(item.groups||[]).flatMap((g:any)=>g.items).map((child:any)=><a key={child.href} href={link(child.href)}>{child.label}</a>)}</div>)}</div>,
+  legal: <div className="lx-footer-bottom"><span>© {new Date().getFullYear()} {footer.legalName}</span>{footer.notice && <span>{footer.notice}</span>}{footer.privacyLabel && privacyLink !== '#' && <a href={link(privacyLink)}>{footer.privacyLabel}</a>}<button onClick={()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})} aria-label="回到頂端"><ArrowUp size={18}/></button></div>,
+ };
+ const {order, alignment, contactArrangement, spacing, logoWidth} = footer.layout;
+ return <footer className="lx-footer" data-editable-footer={onEdit ? 'true' : undefined}
+  data-alignment={alignment} data-contact-arrangement={contactArrangement} data-spacing={spacing}
+  style={{"--footer-logo-width": `${logoWidth}px`} as CSSProperties}
+  onClickCapture={onEdit ? event=>{event.preventDefault();event.stopPropagation();onEdit();} : undefined}>
+  {onEdit && <button type="button" className="lx-footer-edit"><Pencil size={15}/>編輯共用頁尾</button>}
+  {order.map(section => <Fragment key={section}>{sections[section]}</Fragment>)}
  </footer>;
 }

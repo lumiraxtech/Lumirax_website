@@ -1,6 +1,7 @@
 import { templatePage } from "../shared/design.mjs";
 import { useEffect, useRef, useState } from "react";
 import {NavigationEditor} from './NavigationEditor';
+import {FooterLayoutEditor} from './FooterLayoutEditor';
 import {LUMIRAX_COMPANY_CONTACT,updateLumiraxContact} from '../shared/lumirax-contact.mjs';
 import {lumiraxFooterSettings,type LumiraxFooterSettings} from '../shared/lumirax-footer';
 import {assetPath,safeLink,validateNavigation} from '../shared/core.mjs';
@@ -686,11 +687,12 @@ export function SettingsDialog({
       title="網站設定"
       subtitle="全站樣式、頁面搜尋資訊與品質檢查。"
       close={close}
+      wide={tab === "footer-layout"}
     >
       <div className="dialog-tabs">
         {[
           ["site", "全站"],
-          ...(isLumirax ? [["footer", "共用頁尾"]] : []),
+          ...(isLumirax ? [["footer", "共用頁尾"], ["footer-layout", "頁尾排版"]] : []),
           ["seo", "此頁 SEO"],
           ["audit", "品質檢查"],
           ["services", "服務狀態"],
@@ -706,6 +708,7 @@ export function SettingsDialog({
         ))}
       </div>
       <div className="dialog-content">
+        {tab === "footer-layout" && <FooterLayoutEditor project={project} change={change}/>}
         {tab === "site" && (
           <>
             <Input
