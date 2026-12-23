@@ -150,6 +150,9 @@ function Canvas() {
         editFooter={state.design && !state.dragAsset ? () =>
           parent.postMessage({source: "website-canvas", type: "edit-footer", pageId: page.id}, location.origin)
         : undefined}
+        reorderFooter={state.design && !state.dragAsset && state.footerEditable ? (order, previous) =>
+          parent.postMessage({source: "website-canvas", type: "reorder-footer", pageId: page.id, order, previous}, location.origin)
+        : undefined}
       />
       <CanvasInteraction state={state} />
     </>

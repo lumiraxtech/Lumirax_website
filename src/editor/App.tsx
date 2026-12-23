@@ -6,6 +6,7 @@ import {
   type CSSProperties,
 } from "react";
 import {canvasDropPoint} from '../shared/material-drag.mjs';
+import {isFooterOrder, lumiraxFooterSettings, updateFooterLayout} from "../shared/lumirax-footer";
 import {
   PanelsTopLeft,
   ShoppingBag,
@@ -250,6 +251,7 @@ export function App() {
         dragId: activeDrag.current?.id,
         placeMode,
         design: !playing,
+        footerEditable: !studio.locked,
         scrub: playing ? null : scrub,
         sequence: ++messageVersion.current,
       },
@@ -265,6 +267,7 @@ export function App() {
     playing,
     scrub,
     workspace,
+    studio.locked,
   ]);
   useEffect(() => {
     frame.current?.contentWindow?.postMessage(
@@ -313,6 +316,15 @@ export function App() {
       if (e.data.type === "ready") sendState();
       if (e.data.type === "edit-footer" && e.data.pageId === page?.id && !playing && !studio.locked && project?.settings.siteIdentity === 'lumirax') {
         setDialog("footer");
+      }
+      if (e.data.type === "reorder-footer" && e.data.pageId === page?.id && !playing && !studio.locked
+        && !activeDrag.current && project?.settings.siteIdentity === "lumirax") {
+        const {order, previous} = e.data;
+        const current = lumiraxFooterSettings(project).layout.order;
+        if (isFooterOrder(order) && isFooterOrder(previous) && current.every((section, index) => section === previous[index])
+          && current.some((section, index) => section !== order[index])) {
+          change(draft => updateFooterLayout(draft, {order}));
+        } else sendState();
       }
       if (e.data.type === "activity") {
         dispatchEvent(new Event("studio-activity"));

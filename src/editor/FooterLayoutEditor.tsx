@@ -1,6 +1,6 @@
 import {ArrowDown, ArrowUp} from "lucide-react";
 import type {Project} from "../shared/types";
-import {defaultFooterLayout, footerSections, lumiraxFooterSettings, type FooterLayout} from "../shared/lumirax-footer";
+import {defaultFooterLayout, footerSections, lumiraxFooterSettings, moveFooterSection, updateFooterLayout, type FooterLayout} from "../shared/lumirax-footer";
 import {LumiraxFooter} from "../site/LumiraxChrome";
 import {NumberField, Select} from "./Fields";
 
@@ -11,16 +11,9 @@ type Props = {
 
 export function FooterLayoutEditor({project, change}: Props) {
   const {layout} = lumiraxFooterSettings(project);
-  const updateLayout = (patch: Partial<FooterLayout>) => change(draft => {
-    const {layout: current} = lumiraxFooterSettings(draft);
-    draft.settings.lumiraxFooter = {...draft.settings.lumiraxFooter, layout: {...current, ...patch}};
-  });
-  const move = (index: number, offset: number) => {
-    const order = [...layout.order];
-    const [section] = order.splice(index, 1);
-    order.splice(index + offset, 0, section);
-    updateLayout({order});
-  };
+  const updateLayout = (patch: Partial<FooterLayout>) => change(draft => updateFooterLayout(draft, patch));
+  const move = (index: number, offset: number) =>
+    updateLayout({order: moveFooterSection(layout.order, index, index + offset)});
   const hasCustomLayout = JSON.stringify(layout) !== JSON.stringify(defaultFooterLayout);
 
   return <div className="footer-layout-editor">

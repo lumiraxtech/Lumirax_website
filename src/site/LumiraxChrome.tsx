@@ -4,6 +4,7 @@ import type {Project,Page} from '../shared/types';
 import {assetPath, safeLink} from '../shared/core.mjs';
 import {LUMIRAX_COMPANY_CONTACT, lumiraxPhoneHref} from '../shared/lumirax-contact.mjs';
 import {lumiraxFooterSettings} from '../shared/lumirax-footer';
+import {FooterCanvasSections} from './FooterCanvasSections';
 import whiteLogoSvg from './assets/lumirax-logo-white.svg?raw';
 import './lumirax-menu.css';
 
@@ -121,7 +122,10 @@ export function LumiraxHeader({project,page,link}:Props){
   {open!==null&&<button className="lx-menu-backdrop" aria-label="收合分類選單" onClick={()=>setOpen(null)}/>}
  </header>;
 }
-export function LumiraxFooter({project,link,onEdit}:Pick<Props,'project'|'link'>&{onEdit?:()=>void}){
+export function LumiraxFooter({project,link,onEdit,onReorder}:Pick<Props,'project'|'link'>&{
+ onEdit?:()=>void;
+ onReorder?:React.ComponentProps<typeof FooterCanvasSections>['onReorder'];
+}){
  const contact={...LUMIRAX_COMPANY_CONTACT, ...project.settings.companyContact};
  const footer=lumiraxFooterSettings(project);
  const actionLink=safeLink(footer.actionHref.trim());
@@ -158,8 +162,16 @@ export function LumiraxFooter({project,link,onEdit}:Pick<Props,'project'|'link'>
  return <footer className="lx-footer" data-editable-footer={onEdit ? 'true' : undefined}
   data-alignment={alignment} data-contact-arrangement={contactArrangement} data-spacing={spacing}
   style={{"--footer-logo-width": `${logoWidth}px`} as CSSProperties}
-  onClickCapture={onEdit ? event=>{event.preventDefault();event.stopPropagation();onEdit();} : undefined}>
+  onClickCapture={onEdit ? event=>{
+   const target = event.target as Element;
+   if (target.closest('.lx-footer-grip') || target.matches('.lx-footer-canvas-sections')) return;
+   event.preventDefault();
+   event.stopPropagation();
+   onEdit();
+  } : undefined}>
   {onEdit && <button type="button" className="lx-footer-edit"><Pencil size={15}/>編輯共用頁尾</button>}
-  {order.map(section => <Fragment key={section}>{sections[section]}</Fragment>)}
+  {onReorder
+   ? <FooterCanvasSections order={order} sections={sections} onReorder={onReorder}/>
+   : order.map(section => <Fragment key={section}>{sections[section]}</Fragment>)}
  </footer>;
 }

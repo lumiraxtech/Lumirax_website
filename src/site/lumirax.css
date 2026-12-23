@@ -74,15 +74,6 @@
   .horizontal-carousel-track { --carousel-card-width: 86%; }
 }
 
-/* Let the industry cards span the page while aligning copy and controls with the rest of the site. */
-.site-lumirax [data-lx=industries]:has(> [data-lx=industry-cards] > .horizontal-carousel) {
-  --lx-industry-inset: max(6%, calc((100% - 1320px) / 2));
-  padding-inline: 0 !important;
-}
-.site-lumirax [data-lx=industries]:has(> [data-lx=industry-cards] > .horizontal-carousel) > :not([data-lx=industry-cards]),
-.site-lumirax [data-lx=industries] > [data-lx=industry-cards] .horizontal-carousel-controls {
-  margin-inline: var(--lx-industry-inset);
-}
 .site-lumirax [data-lx=industries] > [data-lx=industry-cards] .horizontal-carousel-track {
   --carousel-card-max: 450px;
   padding-inline: 0;
@@ -90,21 +81,6 @@
 }
 .site-lumirax [data-lx=industries] > [data-lx=industry-cards] .horizontal-carousel-track::-webkit-scrollbar {
   display: none;
-}
-@media (max-width: 1199px) {
-  .site-lumirax [data-lx=industries]:has(> [data-lx=industry-cards] > .horizontal-carousel) {
-    --lx-industry-inset: 5%;
-  }
-}
-@media (max-width: 650px) {
-  .site-lumirax [data-lx=industries]:has(> [data-lx=industry-cards] > .horizontal-carousel) {
-    --lx-industry-inset: 6%;
-  }
-}
-@media (max-width: 599px) {
-  .site-lumirax [data-lx=industries]:has(> [data-lx=industry-cards] > .horizontal-carousel) {
-    --lx-industry-inset: 7%;
-  }
 }
 .principle-scrub{position:relative;height:calc(100svh + var(--principle-scroll-distance,1600px))}
 .principle-scrub-stage{position:sticky;top:0;height:100svh;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:28px 0;background:#fff}
@@ -290,6 +266,40 @@
   color: #173b63;
   font-size: 12px;
 }
+.lx-footer-canvas-sections[data-dragging] {
+  cursor: grabbing;
+  overflow-anchor: none;
+  user-select: none;
+}
+.lx-footer-canvas-section {
+  position: relative;
+  min-width: 0;
+}
+.lx-footer-canvas-section:hover,
+.lx-footer-canvas-section:focus-within {
+  outline: 1px dashed #78a9c5;
+}
+.lx-footer-canvas-section[data-moving] {
+  outline: 2px solid #76e1cf;
+  background: #15324a;
+}
+.site-lumirax .lx-footer .lx-footer-grip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  margin: 0 0 7px;
+  padding: 5px 8px;
+  border: 1px solid #7499b2;
+  border-radius: 4px;
+  background: #17344e;
+  color: #eef8ff;
+  font-size: 12px;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+.site-lumirax .lx-footer-canvas-sections[data-dragging] .lx-footer-grip { cursor: grabbing; }
 .lx-footer-lead p {
   margin: 14px 0 0;
   color: #a9c9d8;

@@ -1401,6 +1401,7 @@ export function Site({
   select,
   edit,
   editFooter,
+  reorderFooter,
   editorViewState,
 }: {
   project: Project;
@@ -1414,6 +1415,7 @@ export function Site({
   select?: Context["select"];
   edit?: Context["edit"];
   editFooter?: () => void;
+  reorderFooter?: React.ComponentProps<typeof LumiraxFooter>['onReorder'];
   editorViewState?: Context["editorViewState"];
 }) {
   const [menu, setMenu] = useState(false);
@@ -1542,7 +1544,7 @@ export function Site({
           page.nodes.map((n) => <NodeView n={n} ctx={ctx} key={n.id} />)
         )}
       </main>
-      {project.settings.siteIdentity==='lumirax'?<LumiraxFooter project={project} link={path=>href(ctx,path)} onEdit={design ? editFooter : undefined}/>:<footer className="site-footer">
+      {project.settings.siteIdentity==='lumirax'?<LumiraxFooter key={page.id} project={project} link={path=>href(ctx,path)} onEdit={design ? editFooter : undefined} onReorder={design ? reorderFooter : undefined}/>:<footer className="site-footer">
         {(project.settings.materialAttributions || []).map((a: any) => (
           <p key={a.url} className="material-attribution">
             圖示：

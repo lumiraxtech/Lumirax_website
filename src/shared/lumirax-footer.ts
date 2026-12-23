@@ -35,6 +35,24 @@ export const defaultFooterLayout: FooterLayout = {
   logoWidth: 210,
 };
 
+export function isFooterOrder(order: unknown): order is FooterSection[] {
+  return Array.isArray(order)
+    && order.length === defaultFooterLayout.order.length
+    && defaultFooterLayout.order.every(section => order.includes(section));
+}
+
+export function moveFooterSection(order: FooterSection[], from: number, to: number) {
+  const updated = [...order];
+  const [section] = updated.splice(from, 1);
+  updated.splice(to, 0, section);
+  return updated;
+}
+
+export function updateFooterLayout(project: Project, patch: Partial<FooterLayout>) {
+  const {layout} = lumiraxFooterSettings(project);
+  project.settings.lumiraxFooter = {...project.settings.lumiraxFooter, layout: {...layout, ...patch}};
+}
+
 export type LumiraxFooterSettings = typeof defaults & {
   showNavigation: boolean;
   layout: FooterLayout;
