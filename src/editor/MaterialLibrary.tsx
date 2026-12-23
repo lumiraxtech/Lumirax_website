@@ -293,15 +293,17 @@ export function MaterialLibrary({
       setBusy(false);
     }
   }
+  function showWorkspaceAsset(asset: Asset) {
+    searches.current.delete(":workspace");
+    changeCategory("workspace");
+    setQ("");
+    setFavorite(false);
+    setDynamics("");
+    return select(asset);
+  }
   useEffect(() => {
     if (focusAsset) {
-      setType(materialGroup(focusAsset.type));
-      setQ("");
-      setMine(true);
-      setIndustry("");
-      setStyle("");
-      setOffset(0);
-      void select(focusAsset);
+      void showWorkspaceAsset(focusAsset);
       void refresh();
     }
   }, [focusAsset]);
@@ -324,10 +326,8 @@ export function MaterialLibrary({
           });
       }
       if (last) {
-        setScreen("browse");
-        setType(icon ? "icon" : "");
         setFlaticon(false);
-        await select(last);
+        await showWorkspaceAsset(last);
       }
     });
   }
@@ -397,7 +397,7 @@ export function MaterialLibrary({
         <nav className="material-nav">
           {embedded ? <div className="compact-material-category">
             <select aria-label="素材類別" value={mine?'workspace':trash?'trash':type} onChange={e=>changeCategory(e.target.value)}>
-              <option value="workspace">工作區素材</option>
+              <option value="workspace">我的素材（含上傳）</option>
               {types.map(([id,name])=><option key={id} value={id}>{name}</option>)}
               <option value="trash">回收區 · {facets.stats.trashed||0}</option>
             </select>
@@ -416,7 +416,7 @@ export function MaterialLibrary({
               setOffset(0);
             }}
           >
-            工作區素材
+            我的素材（含上傳）
           </button>
           {types.map(([id, name]) => (
             <button
@@ -503,9 +503,9 @@ export function MaterialLibrary({
                   <Star size={16} />
                   收藏
                 </button>
-                <button onClick={() => file.current?.click()}>
+                <button disabled={busy} onClick={() => file.current?.click()}>
                   <Upload size={16} />
-                  匯入素材
+                  上傳素材
                 </button>
                 <input
                   ref={file}
@@ -513,7 +513,11 @@ export function MaterialLibrary({
                   type="file"
                   multiple
                   accept="image/*,video/mp4,video/webm,.glb,.obj,.stl"
-                  onChange={(e) => void upload(e.target.files)}
+                  onChange={event => {
+                    const files = Array.from(event.currentTarget.files ?? []);
+                    event.currentTarget.value = "";
+                    if (files.length) void upload(files);
+                  }}
                 />
               </div>
               <div className="material-filters">

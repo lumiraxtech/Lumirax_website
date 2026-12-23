@@ -53,8 +53,27 @@ export function updateFooterLayout(project: Project, patch: Partial<FooterLayout
   project.settings.lumiraxFooter = {...project.settings.lumiraxFooter, layout: {...layout, ...patch}};
 }
 
+export function orderedFooterNavigation(project: Project) {
+  const menu = (project.settings.navigation || []) as Array<{
+    label: string;
+    href: string;
+    groups?: Array<{items: Array<{label: string; href: string}>}>;
+  }>;
+  const remaining = new Map(menu.filter(item => item.href !== "/").map(item => [item.href, item]));
+  const saved = project.settings.lumiraxFooter?.navigationOrder;
+  const ordered = [];
+  if (Array.isArray(saved)) for (const href of saved) {
+    const item = remaining.get(href);
+    if (!item) continue;
+    ordered.push(item);
+    remaining.delete(href);
+  }
+  return [...ordered, ...remaining.values()];
+}
+
 export type LumiraxFooterSettings = typeof defaults & {
   showNavigation: boolean;
+  showNavigationChildren: boolean;
   layout: FooterLayout;
 };
 
@@ -75,6 +94,7 @@ export function lumiraxFooterSettings(project: Project): LumiraxFooterSettings {
   return {
     ...result,
     showNavigation: saved?.showNavigation !== false,
+    showNavigationChildren: saved?.showNavigationChildren !== false,
     layout: {
       order,
       alignment: ["start", "center", "end"].includes(layout?.alignment) ? layout.alignment : "default",

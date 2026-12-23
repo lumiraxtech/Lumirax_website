@@ -3,7 +3,7 @@ import {ArrowRight,ArrowUpRight,ChevronDown,Menu,X,Search,ArrowUp,MapPin,Phone,M
 import type {Project,Page} from '../shared/types';
 import {assetPath, safeLink} from '../shared/core.mjs';
 import {LUMIRAX_COMPANY_CONTACT, lumiraxPhoneHref} from '../shared/lumirax-contact.mjs';
-import {lumiraxFooterSettings} from '../shared/lumirax-footer';
+import {lumiraxFooterSettings,orderedFooterNavigation} from '../shared/lumirax-footer';
 import {FooterCanvasSections} from './FooterCanvasSections';
 import whiteLogoSvg from './assets/lumirax-logo-white.svg?raw';
 import './lumirax-menu.css';
@@ -155,7 +155,7 @@ export function LumiraxFooter({project,link,onEdit,onReorder}:Pick<Props,'projec
     </div>)}
    </dl>
   </div>
-  {footer.showNavigation && (project.settings.navigation||[]).filter((i:any)=>i.href!=='/').map((item:any)=><div key={item.href}><h3><a href={link(item.href)}>{item.label}</a></h3>{(item.groups||[]).flatMap((g:any)=>g.items).map((child:any)=><a key={child.href} href={link(child.href)}>{child.label}</a>)}</div>)}</div>,
+  {footer.showNavigation && orderedFooterNavigation(project).map(item=><div key={item.href}><h3><a href={link(item.href)}>{item.label}</a></h3>{footer.showNavigationChildren && (item.groups||[]).flatMap(group=>group.items).map(child=><a key={child.href} href={link(child.href)}>{child.label}</a>)}</div>)}</div>,
   legal: <div className="lx-footer-bottom"><span>© {new Date().getFullYear()} {footer.legalName}</span>{footer.notice && <span>{footer.notice}</span>}{footer.privacyLabel && privacyLink !== '#' && <a href={link(privacyLink)}>{footer.privacyLabel}</a>}<button onClick={()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})} aria-label="回到頂端"><ArrowUp size={18}/></button></div>,
  };
  const {order, alignment, contactArrangement, spacing, logoWidth} = footer.layout;

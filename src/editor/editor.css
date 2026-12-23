@@ -287,6 +287,19 @@
 .tool-rail > button:hover > span {
   display: block;
 }
+.tool-rail > .studio-upload-images {
+  flex-direction: column;
+  gap: 2px;
+}
+.tool-rail > .studio-upload-images > span {
+  display: block;
+  position: static;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 9px;
+}
 .tool-rail button.active {
   color: var(--mint);
   background: #25372f;
@@ -1463,6 +1476,7 @@
   gap: 24px;
 }
 .footer-layout-editor h3 { margin: 0 0 12px; }
+.footer-layout-editor .footer-layout-nav-title { margin-top: 20px; }
 .footer-layout-order {
   display: grid;
   gap: 7px;
@@ -1490,6 +1504,45 @@
   grid-row: auto;
 }
 .footer-layout-preview .lx-footer-bottom { flex-wrap: wrap; }
+.image-crop-content {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+}
+.image-crop-stage {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  overflow: hidden;
+  cursor: crosshair;
+  touch-action: none;
+}
+.image-crop-stage img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 48vh;
+  user-select: none;
+}
+.image-crop-selection {
+  position: absolute;
+  pointer-events: none;
+  border: 2px solid white;
+  box-shadow: 0 0 0 100vmax #102236ae;
+}
+.image-crop-content .image-crop-fields {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.image-crop-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-self: end;
+}
 @media (max-width: 720px) {
   .footer-layout-editor { grid-template-columns: 1fr; }
 }

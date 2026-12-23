@@ -463,7 +463,8 @@ export function CanvasInteraction({ state }: { state: any }) {
         handle,
         breakpoint,
         pageId: current.pageId,
-        base: { width: dimensions?.width ?? null, minHeight: dimensions?.minHeight ?? null },
+        base: { width: dimensions?.width ?? null, minHeight: dimensions?.minHeight ?? null, maxWidth: dimensions?.maxWidth ?? null },
+        inlineMaxWidth: el.style.maxWidth,
         startX: e.clientX,
         startY: e.clientY,
         width: el.offsetWidth,
@@ -549,12 +550,23 @@ export function CanvasInteraction({ state }: { state: any }) {
       const dx = e.clientX - s.startX, dy = e.clientY - s.startY;
       if (!s.size && Math.abs(dx) + Math.abs(dy) < 2) return;
       const el: HTMLElement = s.rows[0].el;
-      const size: { width?: number; minHeight?: number } = {};
+      const size: { width?: number; minHeight?: number; maxWidth?: number } = {};
       const pixels = (value: number) => Math.min(20000, Math.max(12, Math.round(value)));
       if (s.handle.includes("e")) {
-        size.width = pixels(s.width + dx);
-        el.style.width = `min(100%, ${size.width}px)`;
-        size.width = pixels(el.getBoundingClientRect().width);
+        const target = pixels(s.width + dx);
+        el.style.maxWidth = s.inlineMaxWidth;
+        el.style.width = `min(100%, ${target}px)`;
+        const limited = pixels(el.getBoundingClientRect().width);
+        size.width = limited;
+        if (dx > 0 && limited < target && getComputedStyle(el).maxWidth !== "none") {
+          el.style.maxWidth = "none";
+          const available = pixels(el.getBoundingClientRect().width);
+          if (available > limited) {
+            size.width = available;
+            size.maxWidth = available;
+            el.style.maxWidth = `${available}px`;
+          } else el.style.maxWidth = s.inlineMaxWidth;
+        }
       }
       if (s.handle.includes("s")) {
         size.minHeight = pixels(s.height + dy);
@@ -847,7 +859,7 @@ export function CanvasInteraction({ state }: { state: any }) {
       )}
       {gesture && (
         <div className="canvas-gesture-hint">
-          {session.current?.flowText ? "調整文字方塊 · Esc 取消" : session.current?.handle === "move" ? "即時量測 · Shift 鎖定方向 · Alt 暫停吸附 · Esc 取消" : "拖曳調整 · Shift 鎖定比例／角度 · Esc 取消"}
+          {session.current?.flowText ? (session.current.size?.maxWidth ? "調整文字方塊寬度與上限 · Esc 取消" : "調整文字方塊 · Esc 取消") : session.current?.handle === "move" ? "即時量測 · Shift 鎖定方向 · Alt 暫停吸附 · Esc 取消" : "拖曳調整 · Shift 鎖定比例／角度 · Esc 取消"}
         </div>
       )}
     </div>

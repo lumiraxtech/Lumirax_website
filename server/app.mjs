@@ -1,12 +1,12 @@
 import express from "express";
 import { randomBytes, randomUUID, createHash } from "node:crypto";
-import { writeFile, mkdir } from "node:fs/promises";
-import { resolve } from "node:path";
+import { writeFile, mkdir, readFile, realpath } from "node:fs/promises";
+import { extname, resolve, sep } from "node:path";
 import sharp from "sharp";
 import {createImagePreview}from'./asset-previews.mjs';
 import { getProject, saveProject, queryAssets, putAsset } from "./db.mjs";
 import { sanitizeSvg, validateSubmission, validateGlb } from "./security.mjs";
-import { auditProject, findNode, walk } from "../src/shared/core.mjs";
+import { assetPath, auditProject, findNode, walk } from "../src/shared/core.mjs";
 import { formValues } from "../src/shared/forms.mjs";
 import { exportSite } from "./export.mjs";
 import { installExpansion } from "./expansion.mjs";
@@ -14,6 +14,7 @@ import { visitor, projectForVisitor } from "./business.mjs";
 import { installMaterials, materialStats } from "./materials.mjs";
 import { installProduction } from "./production.mjs";
 import {installCreation} from './creation.mjs';
+import {editAnimatedSvg, editRasterImage} from './image-edit.mjs';
 export function createApp({ db, root, port = 5198, dataDirectory }) {
   const app = express(),
     sessions = new Map(),
@@ -266,6 +267,51 @@ export function createApp({ db, root, port = 5198, dataDirectory }) {
     } catch (e) {
       e.status = 400;
       next(e);
+    }
+  });
+  app.post("/api/image-crop", auth, async (req, res, next) => {
+    try {
+      const {sourcePath, crop, name} = req.body;
+      if (!assetPath(sourcePath) || !/^\.(png|jpe?g|webp|gif|svg)$/i.test(extname(sourcePath))) {
+        throw new Error("請選擇素材庫中的圖片");
+      }
+      const library = await realpath(resolve(root, "public/library"));
+      const source = await realpath(resolve(root, "public", "." + sourcePath));
+      if (!source.startsWith(library + sep)) throw new Error("圖片不在本機素材庫");
+      const original = db.prepare("SELECT * FROM assets WHERE path=?").get(sourcePath);
+      const meta = original ? JSON.parse(original.meta) : {};
+      if (meta.licenseReview) throw new Error("請先完成原圖的授權資料");
+      const input = await readFile(source);
+      const metadata = await sharp(input, {limitInputPixels:64_000_000}).metadata();
+      const {width, height, left, top} = crop || {};
+      if (![width, height, left, top].every(Number.isInteger) || width < 1 || height < 1 || left < 0 || top < 0
+        || left + width > metadata.width || top + height > (metadata.pageHeight || metadata.height)) {
+        throw new Error("裁切範圍超出圖片");
+      }
+      const svg = metadata.format === "svg";
+      const animated = (metadata.pages || 1) > 1 || (svg && /<(?:animate|animateTransform)\b/.test(input.toString()));
+      const options = {crop:{left,top,width,height},width};
+      const bytes = svg ? await editAnimatedSvg(input, options) : await editRasterImage(input, options, animated);
+      const id = randomUUID();
+      const path = "/library/uploads/" + id + (svg ? ".svg" : ".webp");
+      const asset = {
+        id, path, category:"上傳", type:animated ? "animated-image" : "image",
+        name:(typeof name === "string" ? name.trim() : "").slice(0, 120) || "裁切圖片",
+        tags:"裁切", license:original?.license || "依來源授權",
+        source:original?.source || "本機素材庫", author:original?.author || "",
+        sha256:createHash("sha256").update(bytes).digest("hex"),
+        meta:{countsAs:1,animated,dynamic:animated,croppedFrom:sourcePath,
+          ...(meta.attribution ? {attribution:meta.attribution} : {}),
+          ...(meta.attributions ? {attributions:meta.attributions} : {}),
+          ...await createImagePreview(root,id,bytes,{svg,animated})},
+      };
+      await mkdir(resolve(root, "public/library/uploads"), {recursive:true});
+      await writeFile(resolve(root, "public", "." + path), bytes);
+      putAsset(db, asset);
+      res.json(asset);
+    } catch (error) {
+      error.status = 400;
+      next(error);
     }
   });
   app.get("/api/project/:id/submissions", auth, (req, res) =>

@@ -39,6 +39,7 @@ import {
   EyeOff,
   Component,
   Download,
+  Upload,
   Check,
   Cloud,
   Globe,
@@ -96,6 +97,8 @@ import { BusinessDialog } from "./BusinessDialog";
 import { AdvancedDialog } from "./AdvancedDialog";
 import { instance, detachComponent } from "../shared/design.mjs";
 import { MaterialLibrary } from "./MaterialLibrary";
+import { uploadMaterial } from "./ProductionStudio";
+import { ImageCropDialog } from "./ImageCropDialog";
 import { CreationWorkspace } from "./CreationWorkspace";
 import {FlaticonBrowser} from './FlaticonBrowser';
 import {
@@ -171,6 +174,7 @@ export function App() {
     [placeMode,setPlaceMode]=useState(false),
     [creationAsset, setCreationAsset] = useState<Asset | null>(null),
     [libraryAsset, setLibraryAsset] = useState<Asset | null>(null),
+    [cropNodeId, setCropNodeId] = useState(""),
     [flaticonBrowser,setFlaticonBrowser]=useState(false),
     [management, setManagement] = useState(false),
     [canvasPreview, setCanvasPreview] = useState<Asset | null>(null),
@@ -192,6 +196,7 @@ export function App() {
     [stageSize, setStageSize] = useState({ width: 800, height: 600 }),
     [collapsed, setCollapsed] = useState<Set<string>>(new Set()),
     [busy, setBusy] = useState(false);
+  const [uploadingImages, setUploadingImages] = useState(false);
   const frame = useRef<HTMLIFrameElement>(null),
     previewFrame = useRef<HTMLIFrameElement>(null),
     activeDrag = useRef<any>(null),
@@ -200,7 +205,8 @@ export function App() {
     stage = useRef<HTMLDivElement>(null),
     revision = useRef(studio.revision),
     messageVersion = useRef(0),
-    loadFile = useRef<HTMLInputElement>(null);
+    loadFile = useRef<HTMLInputElement>(null),
+    imageFiles = useRef<HTMLInputElement>(null);
   revision.current = studio.revision;
   useEffect(()=>{if(studio.locked){pointerDrag.current=null;activeDrag.current=null;setDragAsset(null);setPlaceMode(false);void (window as any).websiteStudioGemini?.cancel();void (window as any).websiteStudioGemini?.hide();void (window as any).websiteStudioBrowser?.hide();}},[studio.locked]);
   const page = project?.pages.find((p) => p.id === pageId) || project?.pages[0];
@@ -597,6 +603,35 @@ export function App() {
       { source: "website-studio", type: "measure-free", id: selected },
       location.origin,
     );
+  }
+  async function importImages(files: File[]) {
+    if (!files.length || uploadingImages || studio.locked) return;
+    setUploadingImages(true);
+    let latest: Asset | null = null;
+    let count = 0;
+    const errors: string[] = [];
+    try {
+      for (const file of files) {
+        try {
+          latest = await uploadMaterial(api, file);
+          count++;
+        } catch (error) {
+          errors.push(file.name + '：' + (error as Error).message);
+        }
+      }
+      if (latest) {
+        endMaterialDrag(true);
+        setWorkspace("design");
+        setAssetTarget({});
+        setPanel("assets");
+        setShowLeft(true);
+        setLibraryAsset(latest);
+        setToast(`已上傳 ${count} 張圖片，請到「我的素材」查看`);
+      }
+      if (errors.length) studio.setError(errors.join("\n"));
+    } finally {
+      setUploadingImages(false);
+    }
   }
   function openCreation(asset: Asset | null, kind?: string) {
     setFlaticonBrowser(false);
@@ -1196,6 +1231,18 @@ export function App() {
             </button>
           );
         })}
+        <button type="button" className="studio-upload-images" title="上傳自己的圖片"
+          aria-label={uploadingImages ? "圖片上傳中" : "上傳圖片"}
+          disabled={uploadingImages || studio.locked} onClick={() => imageFiles.current?.click()}>
+          <Upload size={18}/><span>{uploadingImages ? "上傳中…" : "上傳圖片"}</span>
+        </button>
+        <input ref={imageFiles} type="file" aria-label="選擇要上傳的圖片" hidden multiple
+          accept=".png,.jpg,.jpeg,.webp,.gif,.svg"
+          onChange={event => {
+            const files = Array.from(event.currentTarget.files ?? []);
+            event.currentTarget.value = "";
+            void importImages(files);
+          }}/>
         <div className="rail-divider" />
         {(
           [
@@ -1912,6 +1959,7 @@ export function App() {
         node={selectedNode || null}
         project={project}
         breakpoint={breakpoint}
+        viewport={viewport}
         update={update}
         freeTextFrame={freeTextFrame}
         resizeFreeText={resizeFreeText}
@@ -1919,6 +1967,7 @@ export function App() {
         duplicate={duplicate}
         move={move}
         pickAsset={pickAsset}
+        cropImage={() => setCropNodeId(selectedNode?.id || "")}
         makeComponent={() => {
           if (!selectedNode) return;
           change((p) => {
@@ -2078,6 +2127,19 @@ export function App() {
           onChange={(e) => importProject(e.target.files?.[0])}
         />
       </footer>
+      {cropNodeId && selectedNode?.id === cropNodeId && selectedNode.type === "image" && !studio.locked && (
+        <ImageCropDialog key={cropNodeId} node={selectedNode} api={api} close={() => setCropNodeId("")}
+          apply={asset => {
+            const original = selectedNode.props.src;
+            update(node => {
+              if (node.type !== "image" || node.props.src !== original) throw new Error("圖片已更換，請重新選擇裁切範圍");
+              setMaterialMedia(node.props, "src", asset);
+              node.props.sourceAssetId = asset.id;
+            });
+            setCropNodeId("");
+            setToast("已套用裁切，原圖保留在素材庫");
+          }}/>
+      )}
       {studio.error && (
         <div className="workspace-error" role="alert">
           <AlertTriangle size={16} />

@@ -62,6 +62,14 @@ test('流動文字尺寸使用所選斷點，維持其他版型與字級並拒�
  assert.equal(original.responsive,undefined);
  assert.throws(()=>applyFlowTextSize(updated,page.id,size),/其他操作/);
  assert.throws(()=>applyFlowTextSize(p,page.id,{...size,size:{width:0}}),/尺寸不正確/);
+ original.style.maxWidth=260;
+ original.responsive={mobile:{maxWidth:140}};
+ const wider={...size,base:{width:null,maxWidth:140},size:{width:190,maxWidth:190}};
+ const resized=findNode(applyFlowTextSize(p,page.id,wider),'title');
+ assert.equal(resized.style.maxWidth,260);
+ assert.deepEqual(resized.responsive.mobile,{width:190,maxWidth:190});
+ assert.throws(()=>applyFlowTextSize(p,page.id,{...wider,base:{width:null,maxWidth:120}}),/其他操作/);
+ assert.throws(()=>applyFlowTextSize(p,page.id,{...wider,size:{maxWidth:190}}),/尺寸不正確/);
  region.locked=true;
  assert.throws(()=>applyFlowTextSize(p,page.id,size),/未鎖定/);
 });

@@ -10,9 +10,11 @@ import {
   Unlock,
   ImagePlus,
   Plus,
+  Scissors,
 } from "lucide-react";
 import type { StudioNode, Project, ComparisonTableData } from "../shared/types";
-import { MOTION_PRESETS, sampleMotion } from "../shared/core.mjs";
+import { assetPath, MOTION_PRESETS, sampleMotion } from "../shared/core.mjs";
+import { responsiveStyle } from "../shared/design.mjs";
 import { formFields } from "../shared/forms.mjs";
 import {youtubeVideoId} from '../shared/external-video.mjs';
 import {
@@ -28,6 +30,7 @@ type Props = {
   node: StudioNode | null;
   project: Project;
   breakpoint: string;
+  viewport: number;
   update: (fn: (n: StudioNode) => void) => void;
   freeTextFrame: { width: number; height: number } | null;
   resizeFreeText: (axis: "width" | "height", value: number) => void;
@@ -35,6 +38,7 @@ type Props = {
   duplicate: () => void;
   move: (delta: number) => void;
   pickAsset: (field?: string, itemIndex?: number) => void;
+  cropImage: () => void;
   makeComponent: () => void;
 };
 
@@ -68,6 +72,7 @@ export function Inspector({
   node: n,
   project,
   breakpoint,
+  viewport,
   update,
   freeTextFrame,
   resizeFreeText,
@@ -75,6 +80,7 @@ export function Inspector({
   duplicate,
   move,
   pickAsset,
+  cropImage,
   makeComponent,
 }: Props) {
   const [tab, setTab] = useState("content");
@@ -102,10 +108,7 @@ export function Inspector({
         node.responsive[breakpoint][key] = value;
       }
     });
-  const style =
-    breakpoint === "desktop"
-      ? n.style
-      : { ...n.style, ...n.responsive?.[breakpoint] };
+  const style = {...responsiveStyle(n, project, viewport), ...n.responsive?.[breakpoint]};
   const sizeValue = (value: string) => /^\d+(\.\d+)?$/.test(value.trim()) ? Number(value) : value;
   const setMotion = (key: string, value: any) =>
     update((node) => {
@@ -288,6 +291,11 @@ export function Inspector({
                     )}
                     <span>選擇素材</span>
                   </button>
+                  {n.type === "image" && assetPath(n.props.src) && (
+                    <button type="button" className="small-button" onClick={cropImage}>
+                      <Scissors size={14}/> 裁切圖片
+                    </button>
+                  )}
                   <Input
                     label="素材路徑"
                     value={n.props.src}
@@ -832,22 +840,27 @@ export function Inspector({
                   onChange={(v) => setStyle("width", sizeValue(v))}
                 />
                 <Input
-                  label="最大寬度"
-                  value={style.maxWidth || "none"}
-                  onChange={(v) => setStyle("maxWidth", sizeValue(v))}
-                />
-                <Input
                   label="最小高度"
                   value={style.minHeight || "auto"}
                   onChange={(v) => setStyle("minHeight", sizeValue(v))}
                 />
                 </>}
                 <Input
+                  label="最大寬度"
+                  value={style.maxWidth ?? ""}
+                  placeholder="none"
+                  onChange={(v) => setStyle("maxWidth", sizeValue(v))}
+                />
+                <Input
                   label="間距"
                   value={style.gap || 0}
                   onChange={(v) => setStyle("gap", /^\d+$/.test(v) ? +v : v)}
                 />
               </div>
+              <button type="button" className="small-button" onClick={() => setStyle("maxWidth", "none")}>
+                解除最大寬度
+              </button>
+              <p className="info-note">解除後可在目前的裝置版面調整寬度。流動排版仍受外層容器或欄寬限制。</p>
               <Select
                 label="排列方式"
                 value={style.display || "block"}

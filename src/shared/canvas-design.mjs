@@ -468,7 +468,8 @@ export function applyFlowTextSize(project, pageId, { id, breakpoint, base, size 
     throw new Error("無法套用文字方塊尺寸，請確認目前的裝置尺寸");
   }
   const fields = Object.keys(size || {});
-  if (!fields.length || fields.some(key => !["width", "minHeight"].includes(key) ||
+  if (!fields.length || (fields.includes("maxWidth") && size.maxWidth !== size.width) ||
+    fields.some(key => !["width", "minHeight", "maxWidth"].includes(key) ||
     !Number.isFinite(size[key]) || size[key] < 12 || size[key] > 20000)) {
     throw new Error("文字方塊尺寸不正確");
   }
