@@ -3557,6 +3557,53 @@
               "children": []
             },
             {
+              "id": "lx-handheld-assembly-heading",
+              "type": "heading",
+              "name": "手持探傷儀 3D 爆炸圖",
+              "props": {
+                "text": "手持探傷儀 3D 爆炸圖",
+                "level": 3,
+                "anchor": "hardware-exploded-view"
+              },
+              "style": {
+                "fontSize": 27,
+                "fontWeight": 600,
+                "lineHeight": 1.45
+              },
+              "responsive": {
+                "mobile": {
+                  "fontSize": 23
+                }
+              },
+              "children": []
+            },
+            {
+              "id": "lx-handheld-assembly-model",
+              "type": "product",
+              "name": "手持探傷儀 3D 爆炸圖",
+              "props": {
+                "title": "手持探傷儀 3D 爆炸圖",
+                "animateModel": true,
+                "autoplay": true,
+                "modelSrc": "/library/uploads/ce270426-4cfb-45bb-a519-c6d621b3886b.glb",
+                "sourceAssetId": "ce270426-4cfb-45bb-a519-c6d621b3886b",
+                "modelPoster": "/library/uploads/ce270426-4cfb-45bb-a519-c6d621b3886b-poster.webp"
+              },
+              "style": {},
+              "children": []
+            },
+            {
+              "id": "lx-handheld-assembly-note",
+              "type": "text",
+              "name": "3D 示意說明",
+              "props": {
+                "layoutRole": "demo-note",
+                "text": "依產品渲染圖重建可見外部組件。拖曳模型可旋轉視角。"
+              },
+              "style": {},
+              "children": []
+            },
+            {
               "id": "lx-239",
               "name": "亞太赫茲反射成像原理示意",
               "type": "video",

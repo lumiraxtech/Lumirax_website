@@ -384,6 +384,41 @@ function Carousel({ n, ctx }: { n: StudioNode; ctx: Context }) {
     </section>
   );
 }
+function AnimatedProduct({ n, design }: { n: StudioNode; design: boolean }) {
+  const reduced = useReducedMotion();
+  const [ready,setReady] = useState(false);
+  const [mode,setMode] = useState<"auto"|"playing"|"paused"|"assembled"|"exploded">("auto");
+  const playing = !design && (mode === "playing" || (mode === "auto" && !reduced && n.props.autoplay !== false));
+  const pose = design || mode === "exploded" ? 0.5 : mode === "assembled" ? 0 : undefined;
+  return (
+    <div className="animated-product">
+      <div className="animated-product-view">
+        <ThreeScene
+          modelSrc={n.props.modelSrc}
+          modelPoster={n.props.modelPoster}
+          modelLabel={n.props.title || n.name}
+          environment={n.props.environment}
+          animateModel
+          modelPose={pose}
+          onAnimationReady={setReady}
+          paused={!playing}
+          interactive={!design && ready}
+        />
+      </div>
+      {!design && ready && (
+        <div className="animated-product-controls" role="group" aria-label="3D 組件動畫控制">
+          <button type="button" aria-pressed={mode === "assembled"} onClick={() => setMode("assembled")}>完整組裝</button>
+          <button type="button" onClick={() => setMode(playing ? "paused" : "playing")}>
+            {playing ? <Pause size={16} aria-hidden="true" /> : <Play size={16} aria-hidden="true" />}
+            {playing ? "暫停動畫" : "播放動畫"}
+          </button>
+          <button type="button" aria-pressed={mode === "exploded"} onClick={() => setMode("exploded")}>分解展示</button>
+        </div>
+      )}
+    </div>
+  );
+}
+
 function ScrollProduct({ n, ctx }: { n: StudioNode; ctx: Context }) {
   const ref = useRef<HTMLDivElement>(null),
     reduced = useReducedMotion(),
@@ -1243,7 +1278,7 @@ function NodeView({ n, ctx }: { n: StudioNode; ctx: Context }) {
       );
       break;
     case "product":
-      content = (
+      content = n.props.animateModel ? <AnimatedProduct key={n.props.modelSrc} n={n} design={ctx.design} /> : (
         <div className="product-view" style={{ height: n.props.height || 440 }}>
           <ThreeScene
             model={n.props.model}

@@ -12,6 +12,10 @@ type Props = {
   modelSrc?: string;
   modelPoster?: string;
   modelFallbackVideo?: string;
+  animateModel?: boolean;
+  modelPose?: number;
+  modelLabel?: string;
+  onAnimationReady?: (ready: boolean) => void;
   color?: string;
   progress?: number;
   explode?: number;
@@ -34,6 +38,7 @@ export function ThreeScene(props: Props) {
     mediaReduced = useReducedMotion();
   current.current = { ...props, reduced: props.reduced || mediaReduced };
   const [failed, setFailed] = useState(false),
+    [modelLoaded, setModelLoaded] = useState(false),
     [modelError, setModelError] = useState(""),[near,setNear]=useState(false);
   const orbit=useRef({x:0,y:0,pointer:-1,lastX:0,lastY:0});
   useEffect(() => {
@@ -47,6 +52,8 @@ export function ThreeScene(props: Props) {
     const el = host.current;
     if (!el||!near) return;
     setFailed(false);
+    setModelLoaded(false);
+    if (props.animateModel) current.current.onAnimationReady?.(false);
     setModelError("");
     let renderer: THREE.WebGLRenderer;
     try {
@@ -65,7 +72,8 @@ export function ThreeScene(props: Props) {
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.0;
     el.appendChild(renderer.domElement);
-    const lost=(event:Event)=>{event.preventDefault();setFailed(true);},restored=()=>setFailed(false);
+    const lost=(event:Event)=>{event.preventDefault();setFailed(true);current.current.onAnimationReady?.(false);};
+    const restored=()=>{setFailed(false);current.current.onAnimationReady?.(!!modelMixer);};
     renderer.domElement.addEventListener('webglcontextlost',lost);
     renderer.domElement.addEventListener('webglcontextrestored',restored);
     const scene = new THREE.Scene(),
@@ -99,6 +107,8 @@ export function ThreeScene(props: Props) {
     let positions: Float32Array | undefined;
     let original: Float32Array | undefined;
     let inspectionModel: ReturnType<typeof buildMaterialInspection> | undefined;
+    let modelMixer: THREE.AnimationMixer | undefined;
+    let animationDuration = 0;
     const metal = (color: string, roughness = 0.3, metalness = 0.75) => {
       const m = new THREE.MeshStandardMaterial({ color, roughness, metalness });
       materials.push(m);
@@ -155,6 +165,9 @@ export function ThreeScene(props: Props) {
       group.add(new THREE.Points(particleGeo, m));
       camera.position.set(0, 0, 8);
       camera.lookAt(0, 0, 0);
+    } else if (props.animateModel) {
+      camera.position.set(0, 0.85, 8.7);
+      camera.lookAt(0,0,0);
     } else if (inspection) {
       inspectionModel = buildMaterialInspection(group, materials);
       camera.position.set(0, 2.88, 8.9);
@@ -310,13 +323,21 @@ export function ThreeScene(props: Props) {
                 materials.push(material);
             }
           });
+          if (props.animateModel && gltf.animations.length > 0) {
+            const animation = gltf.animations[0];
+            animationDuration = animation.duration;
+            modelMixer = new THREE.AnimationMixer(imported);
+            modelMixer.clipAction(animation).play();
+            current.current.onAnimationReady?.(true);
+          }
+          setModelLoaded(true);
           updateSurface();
         },
         undefined,
         () => {
           if (alive)
             setModelError(
-              "GLB 模型無法載入，暫以內建模型顯示。請檢查素材格式與路徑。",
+              props.animateModel ? "暫時無法載入 3D 模型，以下為產品實際渲染圖。" : "GLB 模型無法載入，暫以內建模型顯示。請檢查素材格式與路徑。",
             );
         },
       );
@@ -401,13 +422,15 @@ export function ThreeScene(props: Props) {
         group.position.y = reduced ? 0 : Math.sin(t * 0.7) * 0.025;
         const scale = 1 + (c.progress !== undefined ? progress * 0.18 : 0);
         group.scale.setScalar(scale);
-        for (const p of parts)
-          p.mesh.position
-            .copy(p.base)
-            .addScaledVector(
-              p.dir,
-              (c.explode || 0) * (c.progress !== undefined ? progress : 1),
+        if (modelMixer) {
+          if (c.modelPose !== undefined) modelMixer.setTime(THREE.MathUtils.clamp(c.modelPose,0,1)*animationDuration);
+          else if (!c.paused) modelMixer.update(delta);
+        } else {
+          for (const p of parts)
+            p.mesh.position.copy(p.base).addScaledVector(
+              p.dir, (c.explode || 0) * (c.progress !== undefined ? progress : 1),
             );
+        }
       }
       renderer.render(scene, camera);
     }
@@ -417,6 +440,7 @@ export function ThreeScene(props: Props) {
       cancelAnimationFrame(frame);
       ro.disconnect();
       io.disconnect();
+      modelMixer?.stopAllAction();
       el.removeEventListener("pointermove", pointer);
       const geometries = new Set<THREE.BufferGeometry>();
       scene.traverse((obj) => {
@@ -441,6 +465,7 @@ export function ThreeScene(props: Props) {
     props.model,
     props.modelSrc,
     props.particles,
+    props.animateModel,
     props.count,
     props.color,
     props.environment,
@@ -457,7 +482,7 @@ export function ThreeScene(props: Props) {
       onPointerCancel={()=>{orbit.current.pointer=-1;}}
       onKeyDown={e=>{if(!props.interactive)return;if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home'].includes(e.key)){e.preventDefault();if(e.key==='Home'){orbit.current.x=0;orbit.current.y=0;}else if(e.key==='ArrowLeft')orbit.current.x-=.15;else if(e.key==='ArrowRight')orbit.current.x+=.15;else orbit.current.y=Math.max(-.8,Math.min(.8,orbit.current.y+(e.key==='ArrowUp'?-.1:.1)));}}}
       className={"three-scene" + (props.particles ? " particle-scene" : "")}
-      aria-label={inspection ? "亞太赫茲材料檢測三維示意，標示層間剝離與內部損傷" :props.particles ? "原創粒子流場" :props.model==='material-preview'?'材質球三維預覽': "原創工業產品三維模型"}
+      aria-label={props.modelLabel || (inspection ? "亞太赫茲材料檢測三維示意，標示層間剝離與內部損傷" :props.particles ? "原創粒子流場" :props.model==='material-preview'?'材質球三維預覽': "原創工業產品三維模型")}
       role={props.interactive?'region':'img'}
     >
       {modelError && (
@@ -465,7 +490,7 @@ export function ThreeScene(props: Props) {
           {modelError}
         </p>
       )}
-      {(failed||(!near&&!props.particles)) && (
+      {(failed||(!near&&!props.particles)||(props.animateModel&&!modelLoaded)) && (
         failed && inspection && !current.current.reduced && assetPath(props.modelFallbackVideo) ? (
           <video
             className="scene-fallback"
@@ -480,8 +505,8 @@ export function ThreeScene(props: Props) {
           />
         ) : <img
           className="scene-fallback"
-          src={(inspection && assetPath(props.modelPoster))||surfaceData(props.pbr)?.colorMap||`/library/original/frames/product-${String(Math.round((props.progress ?? 0.3) * 35)).padStart(2, "0")}.svg`}
-          alt={inspection ? "材料剖面、掃描訊號與缺陷回波的靜態示意" :props.pbr?'材質貼圖預覽（完整光澤需三維加速）':failed?"原創產品幾何展示（此裝置未啟用三維加速）":"原創產品靜態預覽"}
+          src={assetPath(props.modelPoster)||surfaceData(props.pbr)?.colorMap||`/library/original/frames/product-${String(Math.round((props.progress ?? 0.3) * 35)).padStart(2, "0")}.svg`}
+          alt={props.modelLabel || (inspection ? "材料剖面、掃描訊號與缺陷回波的靜態示意" :props.pbr?'材質貼圖預覽（完整光澤需三維加速）':failed?"原創產品幾何展示（此裝置未啟用三維加速）":"原創產品靜態預覽")}
         />
       )}
       {inspection && (failed || !near ? (

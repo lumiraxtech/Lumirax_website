@@ -363,35 +363,44 @@ export function Inspector({
                     value={n.props.modelSrc || ""}
                     onChange={(v) => prop("modelSrc", v)}
                   />
-                  <Select
-                    label="原創產品模型"
-                    value={n.props.model || "edge"}
-                    options={[
-                      ["edge", "EDGE 邊緣運算"],
-                      ["sensor", "VISION 光學感測"],
-                      ["controller", "CONTROL 模組控制"],
-                      ...(n.type === "scroll-product" ? [["material-inspection", "亞太赫茲材料檢測"]] : []),
-                    ]}
-                    onChange={(v) => prop("model", v)}
-                  />
-                  {n.props.model === "material-inspection" && !n.props.modelSrc ? (
-                    <Input label="靜態預覽圖片路徑" value={n.props.modelPoster || ""} onChange={(v) => prop("modelPoster", v)} />
+                  {n.props.animateModel ? (
+                    <>
+                      <Input label="靜態預覽圖片路徑" value={n.props.modelPoster || ""} onChange={(v) => prop("modelPoster", v)} />
+                      <Toggle label="開啟預覽時自動播放動畫" value={n.props.autoplay !== false} onChange={v=>prop("autoplay",v)} />
+                    </>
                   ) : (
                     <>
-                      <Input
-                        label="金屬色彩"
-                        value={n.props.color || "#b8c0cc"}
-                        onChange={(v) => prop("color", v)}
-                        type="color"
+                      <Select
+                        label="原創產品模型"
+                        value={n.props.model || "edge"}
+                        options={[
+                          ["edge", "EDGE 邊緣運算"],
+                          ["sensor", "VISION 光學感測"],
+                          ["controller", "CONTROL 模組控制"],
+                          ...(n.type === "scroll-product" ? [["material-inspection", "亞太赫茲材料檢測"]] : []),
+                        ]}
+                        onChange={(v) => prop("model", v)}
                       />
-                      <NumberField
-                        label="分解距離"
-                        value={n.props.explode ?? 0.45}
-                        step={0.05}
-                        min={0}
-                        max={2}
-                        onChange={(v) => prop("explode", v)}
-                      />
+                      {n.props.model === "material-inspection" && !n.props.modelSrc ? (
+                        <Input label="靜態預覽圖片路徑" value={n.props.modelPoster || ""} onChange={(v) => prop("modelPoster", v)} />
+                      ) : (
+                        <>
+                          <Input
+                            label="金屬色彩"
+                            value={n.props.color || "#b8c0cc"}
+                            onChange={(v) => prop("color", v)}
+                            type="color"
+                          />
+                          <NumberField
+                            label="分解距離"
+                            value={n.props.explode ?? 0.45}
+                            step={0.05}
+                            min={0}
+                            max={2}
+                            onChange={(v) => prop("explode", v)}
+                          />
+                        </>
+                      )}
                     </>
                   )}
                   <button
@@ -405,7 +414,7 @@ export function Inspector({
                       {n.props.environment.split("/").pop()}
                     </small>
                   )}
-                  {n.type === "product" && (
+                  {n.type === "product" && !n.props.animateModel && (
                     <Toggle
                       label="緩慢旋轉"
                       value={n.props.rotate}
